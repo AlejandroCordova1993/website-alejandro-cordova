@@ -1,4 +1,4 @@
-import {STORAGE_KEY} from './state.js?v=lc-112b6991d513';
+import {STORAGE_KEY} from './state.js?v=lc-5b602d1da165';
 
 // All writers use the same browser lock. The raw baseline detects edits made
 // since this tab loaded, including imports and deletion in another tab.
