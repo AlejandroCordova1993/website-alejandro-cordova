@@ -112,7 +112,7 @@ export const visualSchemas={
   "label": "Tres perspectivas sobre el pronunciamiento de Sarayaku",
   "object": {
     "label": "El caso",
-    "text": "El pueblo recibe la noticia del fallo y anuncia ante la opinión pública que estará atento a su cumplimiento."
+    "text": "Sarayaku cuenta que recibió la notificación del fallo en un caso que seguía desde 2003. En el quinto párrafo anuncia ante la opinión pública que vigilará su cumplimiento."
   },
   "columns": [
     "Marca y lectura posible",
@@ -124,7 +124,7 @@ export const visualSchemas={
       "sub": "dialéctico-relacional",
       "cells": [
         "El pueblo lleva una decisión judicial al espacio público y expresa qué hará tras conocerla.",
-        "Compara la atribución del fallo a la Corte en la apertura con la primera persona plural del cierre."
+        "En la apertura, «nos» identifica a quién se comunicó el fallo. En el quinto párrafo, «estaremos» identifica a quienes anuncian su vigilancia. La firma del presidente enmarca esa declaración como voz del pueblo."
       ]
     },
     {
@@ -140,20 +140,20 @@ export const visualSchemas={
       "sub": "histórico-discursivo",
       "cells": [
         "El escrito presenta al pueblo como participante en un proceso y atribuye la victoria al esfuerzo colectivo.",
-        "Observa cómo nombra a los participantes y qué acciones les atribuye. La fecha y las referencias al proceso sitúan esa caracterización."
+        "En el párrafo 5, el pueblo reconoce su propio esfuerzo y nombra a personas y organizaciones solidarias. Esa elección presenta la victoria como un logro compartido."
       ]
     }
   ],
   "verdict": "Una misma expresión admite preguntas distintas. Para explicar el compromiso público, relaciona la voz del pueblo con el fallo que acaba de conocer.",
   "task": {
     "label": "En la ficha 3",
-    "text": "Usa un concepto que te ayude a explicar el paso de recibir la noticia a asumir un compromiso."
+    "text": "La pregunta sobre la voz colectiva puede resolverse siguiendo la primera persona del plural en los dos pasajes."
   },
   "source": "Análisis docente del pronunciamiento de Sarayaku (25 de julio de 2012), párrafos 1 y 5. Fairclough (1992: 73–75), dimensiones, y en Wodak y Meyer (2003: 184–185), enfoque dialéctico-relacional; van Dijk (1999: 124–125), modelos de contexto y de acontecimiento; Wodak (2003: 113–115), estrategias discursivas; Pardo (2012: 48), panorama de enfoques.",
   "anchors": [
-    "el pueblo recibe una decisión de la Corte",
-    "qué conocimiento del caso presupone el texto",
-    "cómo se nombra a los actores"
+    "seguía el caso desde 2003",
+    "qué necesita saber el destinatario",
+    "a quién atribuye el pueblo el mérito"
   ]
 },
  'partitura-propuesta':{
@@ -212,12 +212,12 @@ export const visualSchemas={
   "vertices": [
     {
       "label": "Apertura del comunicado",
-      "gives": "Sitúa al pueblo como destinatario de la sentencia.",
-      "limit": "Párrafo 1: identifica quién comunica el fallo."
+      "gives": "El pueblo recibe la notificación y recuerda su participación en el proceso.",
+      "limit": "En el párrafo 1, localiza quién recibe la noticia y desde cuándo sigue el caso."
     },
     {
       "label": "Cierre del comunicado",
-      "gives": "Expresa la posición pública del pueblo tras recibir el fallo.",
+      "gives": "El pueblo anuncia que vigilará el cumplimiento y vincula esa postura con la defensa de los territorios indígenas.",
       "limit": "Párrafo 5: localiza el verbo que anuncia una actuación futura."
     },
     {
@@ -226,7 +226,7 @@ export const visualSchemas={
       "limit": "Página 100, «Y dispone», punto 3: identifica al obligado y la circunstancia."
     }
   ],
-  "verdict": "Ambos pasajes expresan la posición pública del pueblo en julio de 2012. La sentencia permite precisar la obligación que da sentido a esa vigilancia.",
+  "verdict": "La consulta previa es una de las medidas que el pueblo puede exigir al Estado. Conocerla aclara una razón para mantenerse atento incluso después de la victoria.",
   "task": {
     "label": "En la ficha 3",
     "text": "Comprueba tu explicación con estos registros y precisa qué sostienes después del contraste."
@@ -234,8 +234,8 @@ export const visualSchemas={
   "source": "Pronunciamiento de Sarayaku, párrs. 1 y 5. Corte Interamericana, sentencia de 27 de junio de 2012, «Y dispone», punto 3. Principio de triangulación: Wodak, en Wodak y Meyer (comps., 2003: 104).",
   "anchors": [
     "dos fuentes",
-    "posición pública del pueblo",
-    "registros de cumplimiento posteriores"
+    "una de las medidas del fallo",
+    "registros de lo que se hizo"
   ]
 },
  'recontextualizar-clausula':{
@@ -390,15 +390,15 @@ export const visualSchemas={
   object:{label:'La cláusula',text:'Artículo 3: 65 % para excelencia académica y 35 % por vulnerabilidad.'},
   claimLabel:'En la cláusula',
   steps:[
-   {verb:'Describir',dimension:'el texto',question:'¿Qué dicen las palabras?',claim:'Denominaciones y porcentajes articulan dos criterios con distinto peso numérico.',evidence:'el artículo 3 y su localizador.'},
-   {verb:'Interpretar',dimension:'la práctica discursiva',question:'¿Quién la produce, cómo circula, cómo se lee?',claim:'Los considerandos retoman normas y valores de inclusión y equidad como razones para el reparto. La identificación del órgano emisor permite situar esa justificación institucional.',evidence:'considerandos, referencias y órgano emisor del documento; su publicación y las respuestas de lectores aportarían datos sobre circulación y recepción.'},
-   {verb:'Explicar',dimension:'la práctica social',question:'¿Qué relación social mantiene o cambia?',claim:'La norma organiza el acceso mediante dos fundamentos de asignación y da mayor peso numérico a la excelencia. Evaluar su relación con la equidad exige explicitar un criterio y examinar a quién abarca cada categoría.',evidence:'artículo 3, definición de beneficiarios y fines invocados; para estudiar los resultados, datos de adjudicación.'}
+   {verb:'Describir',dimension:'el texto',question:'¿Qué dispone?',claim:'Asigna una proporción a cada criterio.',evidence:'los dos porcentajes del artículo 3.'},
+   {verb:'Interpretar',dimension:'la práctica discursiva',question:'¿Cómo se justifica la decisión?',claim:'El Consejo invoca inclusión y equidad al presentar la norma.',evidence:'el encabezado y los considerandos, donde se exponen sus razones.'},
+   {verb:'Explicar',dimension:'la práctica social',question:'¿Cómo se organiza el acceso?',claim:'El reparto previsto da mayor peso a la excelencia académica.',evidence:'las categorías de beneficiarios y las proporciones del artículo 3.'}
   ],
-  scale:'Adaptación de Fairclough: texto, práctica discursiva y práctica social se relacionan y sus fronteras no son tajantes. Los fines invocados orientan la lectura de los porcentajes; volver a las marcas del texto y a sus condiciones permite examinar cómo se justifica la distribución.',
-  task:{label:'En la ficha 3',text:'Comprueba un dato de contexto y explica qué aclara sobre el fragmento.'},
+  scale:'Adaptación de Fairclough: texto, práctica discursiva y práctica social. Volver a las marcas del texto permite comprobar cómo se justifica el reparto.',
+  task:{label:'Sentido del contraste',text:'Aquí la institución explica su propia decisión. Sarayaku hace pública su posición ante una decisión que tomó la Corte.'},
   limit:'para saber quién recibió las ayudas, consulta registros de adjudicación y contrasta su aplicación con los criterios del reglamento.',
   source:'Paráfrasis del curso del artículo 3 del Reglamento de Becas (2022). Tres dimensiones del análisis: Fairclough (1992: 73).',
-  anchors:['65 % para excelencia académica y 35 % por vulnerabilidad','El documento organiza a los beneficiarios mediante dos criterios y asigna distinto peso a cada uno','Los considerandos sitúan esa distribución bajo fines de inclusión y equidad','conocer los beneficiarios efectivos requiere datos de adjudicación','quién los establece y qué razones invoca']
+  anchors:['dos criterios de asignación','los considerandos exponen las razones','la institución invoca inclusión y equidad']
  },
  'verbos-cita':{
   type:'contrast',planned:'s10-e1',topic:'Citar también encuadra',placed:true,replaces:'example',
@@ -544,24 +544,24 @@ export const visualSchemas={
   "model": "Modelo · Goodwin y Duranti, según el manual",
   "center": {
     "label": "Contexto",
-    "text": "El pueblo comunica el fallo y se dirige a un público más amplio que las partes del caso."
+    "text": "Sarayaku habla del fallo ante la opinión pública. Cada dimensión ayuda a identificar qué información tenemos para interpretar ese acto."
   },
   "facets": [
     {
       "name": "Localización o marco socioespacial",
-      "example": "El texto se firma en Sarayaku el día de la notificación del fallo y se dirige a la opinión pública nacional e internacional."
+      "example": "Dónde, cuándo y ante quién se toma la palabra. Al pie del escrito, el lugar y la fecha sitúan el pronunciamiento en Sarayaku el 25 de julio de 2012. El nombre y el cargo identifican a José Gualinga como presidente. El título indica a qué público se dirige."
     },
     {
       "name": "Comportamiento no verbal",
-      "example": "En una interacción presencial pueden observarse gestos y miradas. En la versión escrita, observa cómo la firma separada del cuerpo identifica a quien suscribe el pronunciamiento."
+      "example": "Cómo intervienen las personas con el cuerpo. Para describir un gesto o una mirada haría falta observar la intervención o contar con una grabación. En este documento escrito quedan fuera de observación."
     },
     {
       "name": "La lengua como contexto",
-      "example": "En el cierre, «la sentencia» retoma el fallo presentado al comienzo. El futuro sitúa la vigilancia después de la notificación."
+      "example": "Unas palabras ayudan a interpretar otras. En el quinto párrafo, «la sentencia» remite a la decisión de la Corte presentada al comienzo. Ese entorno de palabras es el cotexto."
     },
     {
       "name": "Contexto extrasituacional",
-      "example": "El punto 3 del fallo documenta la obligación estatal de consulta. Este dato ayuda a entender por qué el comunicado se proyecta hacia el futuro."
+      "example": "Información que se conoce más allá del pasaje. El punto 3 del fallo precisa el deber estatal de consulta ante determinados proyectos. Ese dato ayuda a entender qué puede exigir el pueblo cuando anuncia que seguirá atento."
     }
   ],
   "task": {
@@ -570,11 +570,10 @@ export const visualSchemas={
   },
   "source": "Cuatro dimensiones del contexto: Goodwin y Duranti (1992), en Calsamiglia y Tusón (2012, §4.3 · páginas 127–128 del archivo). Aplicación docente al pronunciamiento de Sarayaku (2012).",
   "anchors": [
-    "localización o marco socioespacial",
-    "comportamiento no verbal",
-    "lengua como contexto",
-    "contexto extrasituacional",
-    "la misma interacción"
+    "cuatro dimensiones del contexto",
+    "observar a las personas mientras intervienen",
+    "qué vigilará el pueblo",
+    "punto 3 de «Y dispone»"
   ]
 }
 };

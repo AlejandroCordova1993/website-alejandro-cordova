@@ -234,15 +234,14 @@ export const classContent={
   {
     "block": 1,
     "title": "Elegir un enfoque cambia la investigación",
-    "explanation": "El enfoque conecta la pregunta con un concepto y con las palabras que se pueden examinar. En el pronunciamiento de Sarayaku, el pueblo recibe una decisión de la Corte y luego toma la palabra ante la opinión pública.",
+    "explanation": "En el primer párrafo, Sarayaku cuenta que la Corte le comunicó el fallo. También recuerda que su pueblo seguía el caso desde 2003. Al final habla ante la opinión pública en nombre de quienes defenderán que la sentencia se cumpla.",
     "points": [
-      "En el primer párrafo, observa quién comunica el fallo y quién lo recibe. En el cierre, identifica quién asume el compromiso expresado en futuro.",
-      "Fairclough llama práctica discursiva a los procesos de producción, circulación e interpretación de un texto. Aquí podemos estudiar cómo el pueblo presenta una sentencia judicial ante otros públicos.",
-      "Los enfoques de van Dijk y Wodak permiten examinar, respectivamente, qué conocimiento del caso presupone el texto y cómo se nombra a los actores. La matriz compara sus preguntas."
+      "La categoría «primera persona del plural» permite seguir a quien habla. En «nos ha comunicado», el pueblo recibe la noticia. En «estaremos atentos», el mismo pueblo anuncia lo que hará.",
+      "La matriz muestra tres formas de leer esos pasajes. Fairclough ayuda a seguir el paso de una decisión judicial a un pronunciamiento público. Van Dijk permite examinar qué necesita saber el destinatario. Wodak ayuda a reconocer a quién atribuye el pueblo el mérito de la victoria."
     ],
-    "example": "La Corte comunica la sentencia al pueblo. Sarayaku toma la palabra y declara «estaremos atentos».",
-    "reading": "Con Fairclough podemos relacionar el fallo judicial con el pronunciamiento público. Desde van Dijk, cabe examinar qué identificaciones facilita el primer párrafo a quienes desconocen el caso. Desde Wodak, interesa cómo se nombra y caracteriza al pueblo al reconocer su lucha. Cada enfoque requiere datos adecuados a su pregunta.",
-    "prompt": "¿Qué papel asume Sarayaku al comienzo del pronunciamiento y cuál se atribuye en el cierre?",
+    "example": "Sarayaku recuerda el proceso que siguió y anuncia ante sus lectores que vigilará el cumplimiento de la sentencia.",
+    "reading": "El título identifica a los destinatarios. El plural y la firma de José Gualinga como presidente muestran cómo se presenta la voz colectiva.",
+    "prompt": "¿Qué papel se atribuye el pueblo cuando relata el proceso y cuando anuncia lo que hará?",
     "source": "pardo",
     "lesson": 1
   }
@@ -251,30 +250,28 @@ export const classContent={
   {
     "block": 1,
     "title": "Contextualizar exige fuentes y función",
-    "explanation": "Un dato de contexto ayuda a entender una expresión precisa. Al recibir el fallo, Sarayaku celebra el reconocimiento de sus derechos. El futuro de «estaremos atentos» cobra un sentido más preciso cuando sabemos qué obligaciones seguían abiertas.",
+    "explanation": "Para entender qué vigilará el pueblo, podemos empezar por las palabras que siguen a «estaremos atentos». El quinto párrafo menciona el cumplimiento de la sentencia y el respeto a los territorios indígenas frente a actividades extractivas.",
     "points": [
-      "La primera clase distinguió dimensiones espacio-temporales, situacionales, socioculturales y cognitivas. Goodwin y Duranti, según Calsamiglia y Tusón, organizan el contexto en cuatro dimensiones: localización o marco socioespacial, comportamiento no verbal, lengua como contexto y contexto extrasituacional. Son formas complementarias de examinar la misma interacción. El marco sitúa la actividad; palabras y recursos no verbales orientan su interpretación; los conocimientos extrasituacionales enlazan saberes sociales e interpretaciones de los participantes.",
-      "El punto 3 de «Y dispone» establece que el Estado debe consultar al pueblo ante futuros proyectos que puedan afectar su territorio. Señala quién queda obligado y en qué circunstancia.",
-      "Compara el plural de quien recibe la noticia con el plural que anuncia la vigilancia del cumplimiento. El título identifica a quién se dirige el pronunciamiento y la firma sitúa la voz pública que habla en nombre del pueblo."
+      "Goodwin y Duranti distinguen cuatro dimensiones del contexto. El cuadro muestra qué pistas aporta el escrito y qué dimensión requeriría observar a las personas mientras intervienen.",
+      "Para precisar una de las medidas del fallo, consulta el punto 3 de «Y dispone», página 100. El Estado debe consultar previamente al pueblo ante los proyectos previstos allí que puedan afectar su territorio. La consulta debe ser adecuada y efectiva."
     ],
-    "example": "El primer párrafo presenta al pueblo como destinatario de la noticia. El cierre le atribuye una acción futura.",
-    "reading": "La sentencia establece una obligación estatal y el comunicado anuncia que el pueblo seguirá pendiente de su cumplimiento. Leídos juntos, permiten explicar cómo una victoria jurídica se convierte en motivo para tomar la palabra públicamente. El texto permite estudiar la postura expresada en ese momento.",
-    "prompt": "¿Qué palabras del pasaje se entienden mejor al conocer el dato de contexto?",
+    "example": "El párrafo 5 enlaza la satisfacción por la victoria con el compromiso de vigilar lo que ocurra después.",
+    "reading": "El comunicado permite reconocer cómo interpreta Sarayaku la decisión. La sentencia permite identificar a quién corresponde consultar, a quién se debe consultar y ante qué proyectos.",
+    "prompt": "¿Qué aporta la sentencia a la lectura de «estaremos atentos»?",
     "source": "guia-3",
     "lesson": 0
   },
   {
     "block": 1,
     "title": "De una formulación a un problema social",
-    "explanation": "El reglamento de becas de la UCE sirve como ejemplo docente para observar cómo una institución justifica una decisión. Al volver a Sarayaku, la pregunta es quién puede exigir el cumplimiento de lo decidido y cómo se presenta ante otros públicos.",
+    "explanation": "Al recoger la decisión de la Corte en un escrito dirigido a la opinión pública, Sarayaku la sitúa en la historia de su lucha. Esta relación entre textos se llama intertextualidad. Podemos observar qué conserva el pueblo del fallo y qué añade al tomar la palabra.",
     "points": [
-      "Observa qué criterios organiza la norma, quién los establece y qué razones invoca.",
-      "Explicita el criterio de evaluación y separa la representación normativa de su aplicación.",
-      "Los considerandos incorporan otras voces y textos para fundamentar la decisión: esa intertextualidad forma parte de la práctica discursiva. Aportan razones invocadas; la difusión efectiva y las interpretaciones de lectores se estudian mediante registros correspondientes."
+      "La Corte establece obligaciones para el Estado. En el quinto párrafo, Sarayaku reconoce el apoyo de otras personas y organizaciones y vincula su victoria con la defensa de los territorios de otros pueblos indígenas. Así amplía el alcance público de su mensaje."
     ],
-    "example": "En el artículo 3 del ejemplar de becas, el reparto es 65 % para excelencia académica y 35 % por vulnerabilidad.",
-    "reading": "El documento organiza a los beneficiarios mediante dos criterios y asigna distinto peso a cada uno. Los considerandos sitúan esa distribución bajo fines de inclusión y equidad. Podemos analizar cómo se presenta la combinación de reconocimiento académico y vulnerabilidad como distribución institucional justificada. Evaluarla exige explicitar el criterio de equidad y examinar las categorías completas; conocer los beneficiarios efectivos requiere datos de adjudicación.",
-    "prompt": "¿Qué relación social podemos explicar con estas marcas y qué afirmación exigiría otros datos?",
+    "exampleSummary": "Contraste opcional · Cómo justifica el reparto el Reglamento de Becas",
+    "example": "El artículo 3 distingue dos criterios de asignación y los considerandos exponen las razones de la norma.",
+    "reading": "En los considerandos, la institución invoca inclusión y equidad. El artículo distribuye las ayudas según dos criterios. Comparar ambas partes permite examinar cómo justifica esa decisión.",
+    "prompt": "¿Qué añade la voz de Sarayaku al comunicar la decisión de la Corte?",
     "source": "guia-3",
     "lesson": 2
   }
@@ -283,14 +280,14 @@ export const classContent={
   {
     "block": 1,
     "title": "Triangular para resolver una dificultad",
-    "explanation": "Triangular es contrastar fuentes o perspectivas para comprobar una interpretación. Aquí disponemos de dos fuentes: el pronunciamiento expresa la posición pública del pueblo y la sentencia documenta una obligación del Estado. Los dos pasajes del pronunciamiento pertenecen a una misma voz.",
+    "explanation": "Las dos fuentes responden a preguntas distintas. El pronunciamiento muestra cómo explica Sarayaku la victoria y qué se compromete a vigilar. La sentencia precisa qué medidas dispuso la Corte y quién debía adoptarlas.",
     "points": [
-      "La apertura y el cierre permiten seguir cómo el pueblo pasa de comunicar una noticia a anunciar un compromiso ante sus lectores.",
-      "El punto 3 de la sentencia precisa una obligación futura. Para estudiar lo que ocurrió después se necesitarían registros de cumplimiento posteriores."
+      "En el quinto párrafo, la defensa de los territorios frente a actividades extractivas sitúa la vigilancia en un problema que también concierne a otros pueblos indígenas.",
+      "El punto 3 documenta una de las medidas del fallo. Para estudiar su cumplimiento posterior, harían falta registros de lo que se hizo después de la sentencia."
     ],
-    "example": "El pueblo expresa que estará atento a que se cumpla el fallo. La sentencia precisa una de las medidas que debe cumplir el Estado.",
-    "reading": "La interpretación se apoya en lo que cada fuente puede documentar: el comunicado da acceso a una posición pública y la sentencia a una decisión judicial. Comprobar una actuación posterior requeriría un registro de esa actuación.",
-    "prompt": "¿Qué palabras de tu párrafo describen un compromiso y cuáles afirmarían que ya se cumplió?",
+    "example": "Sarayaku anuncia su vigilancia. La Corte establece una obligación de consulta para el Estado.",
+    "reading": "Comparar los dos documentos permite distinguir el compromiso público del pueblo, la obligación estatal y la pregunta sobre lo que ocurrió después.",
+    "prompt": "¿Qué parte de tu interpretación puedes respaldar con cada documento?",
     "source": "wodak",
     "lesson": 3
   }
@@ -299,14 +296,13 @@ export const classContent={
   {
     "block": 0,
     "title": "Transferir una operación a un caso nuevo",
-    "explanation": "La transferencia conserva una forma de investigar y ajusta sus categorías al nuevo problema. Una herramienta resulta pertinente cuando responde a la pregunta, permite analizar una marca y orienta qué dato contextual buscar. La respuesta distingue descripción, interpretación, fundamento y límite.",
+    "explanation": "Transferir consiste en usar con otro caso una forma de analizar que ya conoces. En Sarayaku, el plural ayudaba a reconocer quién tomaba la palabra. En la conversación del café interesa cómo cambia la manera de dirigirse a otra persona.",
     "points": [
-      "Pregunta: qué relación queremos explicar; por ejemplo, «¿Cómo cambia el trato al pasar de “mi amor” a “Cristina”?». Marca: qué expresión o recurso permite examinarla. Dato: qué información situada puede sostener o modificar la interpretación.",
-      "Si la nueva pregunta trata del vínculo entre participantes, el tratamiento y la respuesta pueden ser más pertinentes que buscar un agente omitido. La elección se justifica por lo que la herramienta permite explicar."
+      "Una pregunta posible es «¿Cómo cambia el trato cuando el hablante pasa de “mi amor” a “Cristina”?». Las marcas son las dos formas que usa para dirigirse a ella. La palabra «perdón» señala que vuelve sobre lo que acaba de decir."
     ],
-    "example": "Una omisión en un aviso y una omisión en un reglamento pueden tener condiciones de uso diferentes. En el café, «mi amor» y «perdón, Cristina» plantean otro problema: cómo se reajusta el trato.",
-    "reading": "Para estudiar responsabilidad, la agencia sigue siendo útil: el artículo anterior puede identificar al responsable que un aviso aislado deja sin nombrar. Para estudiar el reajuste de cercanía en el café, las marcas son el tratamiento afectivo y su reparación; el turno previo y la respuesta permiten situar ese cambio. Buscar agentes omitidos deja de ser central porque no responde a esa pregunta. Se conserva la relación entre forma, acción y contexto; se selecciona la herramienta que explica el nuevo caso.",
-    "prompt": "¿Qué operación se conserva y qué evidencia necesitamos examinar de nuevo?",
+    "example": "«Bueno, mi amor, perdón, Cristina».",
+    "reading": "El hablante corrige su propia forma de dirigirse a Cristina. En el análisis de la conversación, ese ajuste se llama reparación. Cambia la expresión afectuosa por el nombre propio. La sonrisa de Cristina es la respuesta que se observa en la escena. Atribuirle una emoción precisa exigiría más información.",
+    "prompt": "¿Qué palabras del intercambio permiten identificar cómo cambia el trato?",
     "source": "guia-3",
     "lesson": 4
   }
