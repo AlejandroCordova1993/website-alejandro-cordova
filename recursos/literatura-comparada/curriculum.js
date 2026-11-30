@@ -1,4 +1,4 @@
-import {activityByKey,activityHref} from './activities.js?v=lc-7e4a87bafac1';
+import {activityByKey,activityHref} from './activities.js?v=lc-a2fcca63ef55';
 // Course decisions approved in Planificación versión 2 revisada (11 October 2026).
 // Stable notebook keys identify the actual task, independently of its screen position.
 export const courseModules = [

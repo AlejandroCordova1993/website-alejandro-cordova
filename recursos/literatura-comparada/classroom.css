@@ -201,6 +201,7 @@ dialog.reading-dialog[open]{display:flex;flex-direction:column}
 .activity-page .activity-readings ul{padding-left:20px}
 .activity-page .activity-readings a{font-size:16px;white-space:normal}
 .class-activity-entry>h3{font:600 23px/1.4 var(--sans);margin:0 0 12px}
+.paper-session+.class-activity-entry{margin-top:1.5rem}
 .class-activity-entry>.button{margin:12px 0 4px}
 .class-page--focused .class-overview{grid-template-columns:1fr}
 .class-page--focused .session-guide{margin-bottom:20px}

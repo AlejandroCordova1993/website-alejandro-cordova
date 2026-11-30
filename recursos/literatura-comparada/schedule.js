@@ -110,7 +110,7 @@ export const minimumContents=[
     "module": 2,
     "title": "Lo canónico y no canónico. Discusión entre centro y periferia",
     "weeks": "5–6",
-    "evidence": "Mapa de voces y ficha 3: comparar acceso, voz y reconocimiento; justificar centro y periferia."
+    "evidence": "En la apertura oral de la semana 5, el grupo retoma su selección institucional y discute qué lugar daría a «Takina/Poema» para ese público. El mapa de voces y la ficha 3 trabajan la voz, el destinatario y la autoridad en Guamán Poma y Chikangana."
   },
   {
     "module": 2,
