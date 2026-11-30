@@ -86,7 +86,7 @@ export const visualSchemas={
   limit:'para distinguir quién actúa y quién decide, contrasta la formulación con otros pasajes o documentos sobre la decisión.',
   task:{label:'En tu carta',text:'Señala a quién atribuyes una acción. Explica cómo esa formulación representa su responsabilidad ante los lectores.'},
   source:'Ejemplos. Pasiva sin agente y nominalización: Fairclough (1992: 178–179). Impersonales y pasivas sin agente que borran al locutor: Calsamiglia y Tusón (2012, §5.1.1 · página 138 del archivo).',
-  anchors:['La comisión revisó las solicitudes','Las solicitudes fueron revisadas por la comisión','Se revisaron las solicitudes','La nominalización «la revisión» convierte el proceso en un nombre','El agente realiza la acción; la autoridad que la decide puede ser otra','La omisión se interpreta junto con los participantes identificados en el documento']
+  anchors:['La comisión revisó las solicitudes','Las solicitudes fueron revisadas por la comisión','Se revisaron las solicitudes','La revisión de las solicitudes duró dos días']
  },
  'personas-cuadrante':{
   type:'quadrant',planned:'s9-e1',topic:'Personas y destinatarios se reconstruyen',placed:true,
@@ -348,41 +348,41 @@ export const visualSchemas={
    {words:'nuevamente',label:'Presuposición',note:'presenta una entrega anterior como dada por supuesta; no prueba que haya ocurrido.'},
    {words:'el certificado',label:'Referencia',note:'identificarlo exige otras referencias del texto o de la situación.'}
   ],
-  verdict:'«Adjunte nuevamente» pide repetir una entrega y trata la anterior como información compartida: sitúa al estudiante en un trámite ya iniciado. «Algunos grupos entregaron» puede sugerir «no todos»; «de hecho, todos» cancela esa implicatura. La entrega previa presupuesta por «nuevamente» no queda demostrada por la orden.',
+  verdict:'En la primera escena, «nuevamente» trata la entrega anterior como un dato compartido. En la segunda, el oyente interpreta que todavía faltan entregas. El docente puede aclarar «de hecho, todos» porque «algunos» dejaba abierta esa posibilidad.',
   task:{label:'Al leer la carta del compañero',text:'Marca un pasaje que requiera aportar información. Explica qué entendiste y qué palabras o conocimientos te ayudaron.'},
   source:'Ejemplo. Presuposición: Calsamiglia y Tusón (2012, §7.2.1 · páginas 191–192 del archivo) y Brown y Yule (1983: 28–31). Implicatura y su cancelación: Grice, en Escandell (1996: 86–87).',
-  anchors:['Adjunte nuevamente el certificado','presenta una acción anterior como información dada por supuesta','comprobar la entrega anterior exige consultar el expediente','Un lector nuevo necesitaría recuperar esa información','se reconstruye en contexto y puede cancelarse','De hecho, todos los consultados lo permiten']
+  anchors:['Adjunte nuevamente el certificado','presenta una entrega anterior como información compartida','«algunos grupos» puede sugerir que quedan entregas pendientes','«De hecho, todos» retira esa sugerencia']
  },
  'composicion-aviso':{
   type:'composition',planned:'s6-e1',topic:'La composición orienta la lectura',placed:true,replaces:'example',
-  label:'El mismo aviso en dos composiciones',
-  words:{title:'Convocatoria de becas',body:'Las solicitudes se entregan en la Secretaría de la facultad.',requirements:'Requisitos: matrícula vigente y acreditación de ingresos.'},
+  label:'Dos maneras de anunciar el cambio de sala del coro',
+  words:{title:'Ensayo del coro',body:'Jueves, 17:00.',requirements:'Esta vez ensayamos en el auditorio.'},
   layouts:[
-   {label:'Disposición 1',style:'first',description:'Disposición 1: el título arriba, en letra grande; la entrega en el centro; los requisitos al final, en letra pequeña.',blocks:[{role:'title'},{role:'body'},{role:'requirements'}]},
-   {label:'Disposición 2',style:'second',description:'Disposición 2: los requisitos arriba, en letra grande y dentro de un recuadro; después, el título y la entrega.',blocks:[{role:'requirements'},{role:'title'},{role:'body'}]}
+   {label:'Disposición 1',style:'first',description:'Disposición 1: «Ensayo del coro» aparece en grande arriba. Siguen «Jueves, 17:00» y, al pie y en letra pequeña, «Esta vez ensayamos en el auditorio».',blocks:[{role:'title'},{role:'body'},{role:'requirements'}]},
+   {label:'Disposición 2',style:'second',description:'Disposición 2: «Esta vez ensayamos en el auditorio» aparece arriba, en grande y dentro de un recuadro. Después se leen «Ensayo del coro» y «Jueves, 17:00».',blocks:[{role:'requirements'},{role:'title'},{role:'body'}]}
   ],
   criteria:[
-   {label:'Valor informativo · posición',values:['Título, entrega y, al final, requisitos.','Requisitos primero; después, título y entrega.']},
-   {label:'Prominencia · tamaño y grosor',values:['Los requisitos, en letra pequeña.','Los requisitos ganan tamaño y peso.']},
-   {label:'Encuadre · separación y agrupación',values:['Sin recuadro: los requisitos quedan junto al pie.','Un recuadro separa los requisitos del resto.']}
+   {label:'Posición · dónde aparece el cambio de sala',values:['Al pie, después de la hora.','Al comienzo, antes del título.']},
+   {label:'Prominencia · qué destaca',values:['El título tiene mayor tamaño.','El lugar del ensayo gana tamaño y grosor.']},
+   {label:'Encuadre · qué queda separado',values:['El lugar aparece junto a los demás datos.','Un recuadro separa el lugar del título y la hora.']}
   ],
-  verdict:'La primera disposición destaca la convocatoria y la entrega; la segunda presenta primero las condiciones de acceso. Las mismas palabras proponen así distintas prioridades al destinatario.',
-  task:{label:'En tu carta',text:'Revisa si el título y los párrafos hacen visible tu propuesta y sus condiciones. Compara una decisión de disposición conservando las mismas palabras.'},
+  verdict:'El primer aviso facilita reconocer de qué actividad se trata. El segundo da prioridad a la novedad que importa a quienes ya asisten al coro: esta vez deben ir al auditorio.',
+  task:{label:'En tu carta',text:'Si el permiso que propones depende de una condición, prueba qué ocurre al destacarlos juntos. El comentario del lector te ayudará a elegir la disposición.'},
   source:'Ejemplo del curso. Tipografía y diseño gráfico: Calsamiglia y Tusón (2012, §3.5 · página 86 del archivo). Valor informativo, prominencia y encuadre: Kress y van Leeuwen (2021: 181–182).',
-  anchors:['«Requisitos» aparece en letra pequeña','conserva las mismas palabras y gana tamaño y posición inicial','Tamaño, posición, agrupación y encuadre proponen jerarquías','Para saber qué leen primero los destinatarios, compara las versiones con lectores','Se conserva la información verbal y cambia su jerarquía']
+  anchors:['Esta vez ensayamos en el auditorio','La posición indica por dónde puede empezar la lectura','La prominencia es lo que hace que algo destaque','El encuadre es lo que agrupa o separa la información']
  },
  'diseno-lectura':{
   type:'contrast',planned:'s6-e2',topic:'Revisar la carta a partir de la lectura del compañero',placed:true,replaces:'example',
-  label:'Lo que el diseño propone y lo que el lector hizo',
-  question:'La lectura del compañero ayuda a precisar la propuesta.',
+  label:'Una decisión de revisión a partir de un comentario sobre la voz',
+  question:'La autora quiere pedir criterios comunes para usar IA. Solo ella firma la carta.',
   columns:[
-   {label:'Formulación inicial',text:'Título: «Permitir la IA». Al final: «para revisar borradores».',marks:['«Permitir la IA»'],note:'La propuesta y su condición aparecen separadas.'},
-   {label:'Lectura del compañero',text:'Entiende una autorización para producir trabajos completos.',note:'Su comentario hace visible cómo interpretó este escrito.'}
+   {label:'Borrador de la autora',text:'«Los estudiantes exigimos criterios comunes».',marks:['Los estudiantes exigimos'],note:'El plural presenta la petición como una postura compartida.'},
+   {label:'Comentario de su compañero',text:'«Entendí que hablabas por todo el curso. ¿Lo acordamos entre todos?».',note:'El lector identifica la voz colectiva y pregunta a quién representa.'}
   ],
-  verdict:'El autor cambia el título a «Permitir IA para revisar borradores». La condición queda junto a la propuesta y precisa el uso que defiende. Explica que tomó esa decisión a partir del comentario recibido.',
-  task:{label:'En tu carta',text:'Explica tres decisiones con sus formulaciones y motivos. Puedes conservar una expresión que tu lector comprendió con claridad.'},
-  source:'Ejemplo del curso. Tipografía y diseño gráfico: Calsamiglia y Tusón (2012, §3.5 · página 86 del archivo). El lector, sujeto activo de la lectura: §3.4.2 · páginas 83–84 del archivo.',
-  anchors:['El título dice «Permitir la IA»','la condición «para revisar borradores» aparece al final','El compañero entiende una autorización para producir trabajos completos','El autor reúne propuesta y condición en el título: «Permitir IA para revisar borradores»']
+  verdict:'La autora escribe «Como estudiante, solicito criterios comunes». Mantiene lo que pide, cambia a una voz individual y puede explicar por qué: quiere responder por su propia postura.',
+  task:{label:'En tu carta',text:'La decisión de presentación ya cuenta. Al justificar las otras dos, relaciona el pasaje, el comentario que recibiste y la formulación que elegiste conservar o cambiar.'},
+  source:'Ejemplo del curso. Marcas de persona y papeles de emisor y receptor: Calsamiglia y Tusón (2012, §5.1 · páginas 137–149 del archivo). La lectura como construcción de sentido: §3.4.2, páginas 83–84 del archivo.',
+  anchors:['Los estudiantes exigimos criterios comunes','¿Lo acordamos entre todos?','Como estudiante, solicito criterios comunes','porque solo ella firma la carta']
  },
  'recorrido-reparto':{
   type:'path',planned:'s7-e2',topic:'De una formulación a un problema social',placed:true,replaces:'example',

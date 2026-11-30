@@ -319,7 +319,7 @@ export const sessions=[
       [
         20,
         "Representar personas y responsabilidades",
-        "Con «Teoría», compara formas de nombrar a estudiantes y docentes y de atribuir acciones. Distingue una obligación, una posibilidad y una propuesta en sus contextos."
+        "Con «Teoría», compara formas de nombrar a estudiantes y docentes y de atribuirles acciones. En una petición, identifica a quién se pide actuar. En un compromiso, identifica quién asume la responsabilidad."
       ],
       [
         20,

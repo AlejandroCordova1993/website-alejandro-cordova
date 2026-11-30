@@ -50,7 +50,7 @@ export const classManualSources={
  's1-e1':['foundations'],'s1-e2':['foundations','cotext'],
  's2-e1':['oral','deixis','transcription','speechActs','intentions','context','linguistic'],'s2-e2':['body','voice','linguistic','oral','oralVariation','argument'],
  's3-e1':['voice','voices','linguistic','transcription'],'s3-e2':['transcription','linguistic','voice'],
- 's4-e1':['writing','emissionRoles','modalityTypes','processes','argument'],'s4-e2':['persons','modalityTypes','speechActs'],
+ 's4-e1':['writing','emissionRoles','modalityTypes','processes','argument'],'s4-e2':['persons','speechActs'],
  's5-e1':['implicit','implicatures','corpus'],'s5-e2':['implicit','texture','writtenLanguage','argument'],'s6-e1':['materiality'],'s6-e2':['materiality','processes','intentions','persons'],
  's7-e1':['context','deixis'],'s7-e2':['context','deixis'],'s8-e1':['research'],
  's9-e1':['persons'],'s9-e2':['voices'],'s10-e1':['voices'],'s10-e2':['voices'],

@@ -149,12 +149,12 @@ export const classContent={
   {
     "block": 1,
     "title": "Agencia y representación de participantes",
-    "explanation": "Una cláusula relaciona un proceso o estado con sus participantes. El sujeto es una función gramatical, normalmente identificable por la concordancia con el verbo; el agente realiza la acción. Las cláusulas distribuyen atención y responsabilidad al representar un acontecimiento. En «Las solicitudes fueron revisadas por la comisión», las solicitudes son sujeto y la comisión realiza la revisión. La nominalización «la revisión» convierte el proceso en un nombre y permite retomarlo como asunto. Estas elecciones permiten presentar quién interviene, qué se hizo y qué se toma como información ya conocida.",
+    "explanation": "«La comisión revisó las solicitudes» es una cláusula. Una cláusula es una unidad gramatical en la que se dice algo de alguien o de algo, normalmente mediante un verbo. Aquí «revisó» nombra la acción, «la comisión» indica quién la realizó y «las solicitudes» indica qué se revisó.",
     "points": [
-      "El agente realiza la acción; la autoridad que la decide puede ser otra. Un actor social es una persona, colectivo u organización que participa en la práctica. La omisión se interpreta junto con los participantes identificados en el documento.",
-      "La [[modalidad|modalidad]] permite distinguir la medida que el autor considera necesaria del grado de certeza con que presenta un hecho. Observa las palabras y quién escribe a quién.",
+      "El sujeto concuerda con el verbo. El agente es quien realiza la acción. En «Las solicitudes fueron revisadas por la comisión», el verbo concuerda con «las solicitudes», pero el agente sigue siendo la comisión. En «Se revisaron las solicitudes» el lector tendría que buscar en el resto del escrito quién las revisó.",
+      "Una [[nominalizacion|nominalización]] permite presentar una acción o una cualidad mediante un sustantivo. Compara «La comisión revisó las solicitudes» con «La revisión de las solicitudes duró dos días». «Revisó» cuenta qué hizo la comisión. «La revisión» nombra esa misma acción y permite hablar de su duración. La segunda frase deja abierta la identidad de quien revisó.",
       "«Solicito que la dirección publique los criterios de uso de IA» es una petición. Quien escribe pide que actúe la dirección. «Me comprometo a indicar cómo usé la IA en mi borrador» es un compromiso. Quien firma asume la acción. En ambos casos, las palabras realizan un [[acto-habla|acto de habla]].",
-      "Nombrar a un colectivo también selecciona una perspectiva: «quienes usan IA» lo define por una práctica; «quienes necesitan orientación» lo presenta desde una necesidad de apoyo. Explica qué relación construye la denominación que realmente aparece en el texto."
+      "Los actores sociales son las personas, grupos o instituciones que intervienen. La dirección puede decidir una medida y el profesorado aplicarla. Nombrar al estudiantado como «quienes usan IA» destaca una práctica. Llamarlo «quienes necesitan orientación» lo presenta desde una necesidad de apoyo."
     ],
     "example": "«La comisión revisó las solicitudes» / «Se revisaron las solicitudes».",
     "reading": "La primera versión vincula una actuación con la comisión; la segunda centra la atención en el trámite realizado. Si la comisión ya está identificada, el lector puede recuperar ese vínculo. Si aparece aislada, la segunda versión deja pendiente a quién atribuir la actuación. La diferencia permite analizar la representación de la responsabilidad en cada situación.",
@@ -164,10 +164,12 @@ export const classContent={
   }
 ],
  's5-e1':[
-  topic(1,'El lector aporta conocimientos','Al leer una carta, el compañero reconoce lo que el autor propone y también interpreta lo que este da por sabido o deja entrever. Su primera lectura permite ver qué palabras orientaron esa interpretación.',
-   ['En esta actividad, el [[corpus|corpus]] reúne los borradores, las versiones finales y los comentarios. Ahora tienes delante el borrador del compañero. Para situar uno de tus tres comentarios basta con indicar, por ejemplo, «carta de Ana, párrafo 2» y copiar la frase elegida.','«Mantengamos el permiso para revisar borradores con IA» da por existente el permiso. Es una [[presuposicion|presuposición]]. «Propongo permitir la revisión de borradores con IA» presenta esa autorización como una iniciativa.','«Algunos de los docentes consultados permiten revisar borradores con IA» puede sugerir que el permiso se limita a una parte del grupo. Si el autor añade «De hecho, todos los consultados lo permiten», aclara lo que ocurre. Esa primera lectura, «solo algunos», es una [[implicatura|implicatura]] que se reconstruye en contexto y puede cancelarse.'],
-   '«Adjunte nuevamente el certificado».','«Nuevamente» presenta una acción anterior como información dada por supuesta: una presuposición, según Calsamiglia y Tusón y Brown y Yule. La petición sitúa al destinatario como alguien que ya participa en el trámite y puede reconocer el certificado. Un lector nuevo necesitaría recuperar esa información. El análisis explica qué conocimiento presupone el escrito; comprobar la entrega anterior exige consultar el expediente.',
-   'Distingue las palabras del texto y el conocimiento que aportaste para interpretarlas.','escandell',1)
+  topic(1,'El lector aporta conocimientos','Cuando alguien dice «Marta volvió a cantar en el coro», comunica su regreso y da por sabido que Marta ya cantaba allí. En una conversación también entendemos cosas que el hablante sugiere por la manera en que responde.',
+   ['Una [[presuposicion|presuposición]] es información que quien habla presenta como ya compartida. La pista aquí es «volvió a». Incluso si decimos «Marta no volvió a cantar en el coro», seguimos dando por sentado que antes cantaba allí.',
+    'Una [[implicatura|implicatura conversacional]] es algo que el hablante da a entender y que el oyente reconstruye en esa situación. Si invitas a cenar a alguien y responde «Mañana madrugo», puedes entender que prefiere quedarse en casa. Si añade «pero iré un rato», retira esa sugerencia y sigue siendo cierto que madruga.',
+    'En la carta, «mantengamos el permiso» presenta el permiso como existente. Al comentar ese pasaje puedes precisar «entendí que ya teníamos permiso por la palabra “mantengamos”». Para localizar tu comentario en el [[corpus|corpus]] de la actividad basta indicar de quién es la carta y en qué párrafo aparece.'],
+   '«Adjunte nuevamente el certificado».','En la viñeta, «nuevamente» presenta una entrega anterior como información compartida. La persona que recibe la indicación puede aceptarla o aclarar que es su primer trámite. En la segunda escena, «algunos grupos» puede sugerir que quedan entregas pendientes. «De hecho, todos» retira esa sugerencia.',
+   'Distingue qué información presenta el hablante como compartida y qué te lleva a entender su respuesta en esa situación.','escandell',1)
  ],
  's5-e2':[
   {
@@ -188,12 +190,12 @@ export const classContent={
   {
     "block": 1,
     "title": "Del significado local al tema global",
-    "explanation": "Cada afirmación de la carta aporta una idea. Al leerlas juntas, el compañero reconstruye la propuesta, las razones que la sostienen y las condiciones que la delimitan. Esa organización del significado global se llama macroestructura.",
+    "explanation": "Al leer se pueden distinguir tres escalas. Una frase se enlaza con la que la precede. Varias frases desarrollan juntas una razón o una explicación. Al relacionar esos pasajes, el lector reconstruye qué sostiene el texto en su conjunto.",
     "points": [
-      "La cohesión enlaza segmentos mediante referencias, recurrencias y conectores. Una referencia puede recuperar una expresión anterior, su antecedente; la recurrencia léxica mantiene el asunto mediante palabras repetidas o relacionadas; un conector señala cómo se relacionan dos partes.",
-      "La segmentación en párrafos y la puntuación ayudan a reconocer dónde termina una razón y dónde empieza la siguiente. Un conector como «por eso» anuncia qué conclusión extrae el autor.",
-      "Generalizar consiste en reunir varios casos bajo una categoría. «Revisar ortografía y puntuación» puede resumirse como «revisar aspectos de la escritura». Si hace falta saber exactamente qué usos se permiten, conserva los dos términos.",
-      "La [[macroestructura|macroestructura]] se aprecia al comparar la carta completa con la propuesta que el compañero entendió.",
+      "La [[microestructura|microestructura]] se aprecia en los enlaces cercanos. En «Pedimos criterios comunes. Necesitamos conocerlos antes de escribir», el pronombre «los» remite a «criterios comunes». Esa referencia permite saber qué necesitan conocer los estudiantes.",
+      "En el nivel intermedio o [[mesoestructura|mesoestructura]], interesa qué hacen juntas varias frases. Si un párrafo describe las dificultades que crean las indicaciones distintas y el siguiente propone un acuerdo, el primero explica el problema y el segundo presenta una respuesta.",
+      "La [[macroestructura|macroestructura]] es la organización del significado global. En esta carta podría resumirse así: «Los estudiantes piden acordar criterios de uso de IA para saber cómo revisar sus trabajos». Una síntesis fiel conserva las condiciones que limitan la propuesta.",
+      "Generalizar consiste en reunir varios casos bajo una categoría. «Ortografía y puntuación» pueden resumirse como «aspectos de la escritura». Si la carta permite solo esos dos usos, conviene nombrarlos.",
       "En «La IA responde rápido. Por tanto, su respuesta es correcta», el conector enlaza las frases y el lector puede seguir la conclusión. Para sostenerla haría falta mostrar que la respuesta es correcta. La rapidez por sí sola aporta otra clase de información."
     ],
     "example": "Una carta dice «Propongo permitir IA para revisar borradores cuando podamos justificar los cambios». El compañero resume «Propone permitir la IA».",
@@ -207,25 +209,26 @@ export const classContent={
   {
     "block": 1,
     "title": "La composición orienta la lectura",
-    "explanation": "Al revisar la presentación de tu carta, observa qué encuentra primero tu compañero. Tamaño, posición, agrupación y encuadre proponen jerarquías. El soporte es el material o dispositivo donde aparece el escrito, el formato es su tamaño y organización material y la tipografía es la forma visual de las letras. Títulos, encabezados y numeración orientan la lectura. Las dos versiones del aviso de ayudas que aparecen abajo ilustran qué ocurre al cambiar de lugar una condición.",
+    "explanation": "Imagina que alguien va al ensayo del coro y suele acudir a la sala habitual. Los dos avisos del cuadro comunican el mismo cambio de sala con las mismas palabras. Fíjate en dónde aparece «Esta vez ensayamos en el auditorio» en cada versión.",
     "points": [
-      "Prominencia es el grado en que un elemento atrae la atención: aumentar tamaño y grosor de «Requisitos» lo destaca. Encuadre es la separación o conexión visual: el recuadro agrupa las condiciones y las diferencia del resto.",
-      "Valor informativo es el papel que adquiere un elemento por su posición en el conjunto. En este aviso, llevar los requisitos al inicio propone comprobarlos antes de continuar. Esa lectura se interpreta según las convenciones del documento.",
-      "Para saber qué leen primero los destinatarios, compara las versiones con lectores."
-      ,"En la carta, prueba a resaltar «permitir la IA» y luego la frase completa «permitir la IA para revisar borradores». Las palabras siguen en el mismo sitio. Solo cambia qué parte destaca al leer."
+      "La posición indica por dónde puede empezar la lectura. En el primer aviso aparece arriba «Ensayo del coro». En el segundo, el cambio de sala ocupa ese lugar. En este contexto, verlo al principio puede ayudar a quien ya conoce la hora y busca dónde ir.",
+      "La prominencia es lo que hace que algo destaque a la vista, por ejemplo el tamaño y el grosor de las letras. El encuadre es lo que agrupa o separa la información. En el segundo aviso, un recuadro separa el nuevo lugar del resto.",
+      "En tu carta ocurre algo parecido. Si destacas «Permitir la IA», llama la atención el permiso. Si destacas «Permitir la IA para revisar borradores», la condición también queda a la vista. El comentario de tu compañero te dirá qué reconoció al leer."
     ],
-    "example": "En un aviso, «Requisitos» aparece en letra pequeña; en otra disposición conserva las mismas palabras y gana tamaño y posición inicial.",
-    "reading": "La segunda disposición destaca las condiciones como entrada a la lectura: propone que el destinatario compruebe si puede participar. Se conserva la información verbal y cambia su jerarquía. La respuesta del lector permitirá contrastar si ese recorrido propuesto coincide con su lectura.",
+    "example": "En el primer aviso, el nuevo lugar de ensayo aparece al pie. En el segundo, «Esta vez ensayamos en el auditorio» aparece al comienzo.",
+    "reading": "Destacar el cambio de sala propone un recorrido de lectura. Lo que encontró primero una persona concreta se conoce al escuchar su respuesta.",
     "prompt": "Relaciona una decisión de presentación de la carta con lo que el compañero identifica al leerla.",
     "source": "kress",
     "lesson": 3
   }
 ],
  's6-e2':[
-  topic(1,'Revisar la carta a partir de la lectura del compañero','El autor propone una posición mediante palabras y una presentación. El compañero reconstruye esa posición al leer. Comparar ambas permite revisar cómo se representan las personas, qué acción se pide y qué condiciones se hacen visibles. La explicación de la revisión relaciona una elección concreta con esa lectura.',
-   ['Una decisión de revisión puede cambiar una denominación, precisar quién actúa, fundamentar una razón o acercar una condición a la propuesta. Describe la formulación inicial, la final y el motivo.','La respuesta del compañero documenta su lectura en este intercambio. Una formulación clara también puede conservarse: explica qué reconoció el lector y qué palabras lo ayudaron.','Si consultas IA, contrasta sus sugerencias con el texto y la lectura del compañero. La decisión de aceptar, adaptar o rechazar una sugerencia se justifica con el mismo criterio discursivo.'],
-   'El título dice «Permitir la IA»; la condición «para revisar borradores» aparece al final. El compañero entiende una autorización para producir trabajos completos.','El autor reúne propuesta y condición en el título: «Permitir IA para revisar borradores». Explica que buscaba delimitar el uso permitido y que el comentario del lector mostró otra interpretación. En otra revisión, sustituye «los estudiantes exigimos» por «como estudiante, propongo» para asumir su posición individual. Una decisión atiende a la lectura de la propuesta; la otra, a la voz que representa al autor.',
-   'Explica tres decisiones de tu revisión con el pasaje correspondiente y su motivo.','calsamiglia',3)
+  topic(1,'Revisar la carta a partir de la lectura del compañero','Un comentario permite comparar lo que querías comunicar con lo que alguien entendió de un pasaje. La decisión de presentación de la clase anterior ya cuenta. Para explicar las otras dos decisiones, vuelve a las palabras de tu borrador que comentó tu compañero.',
+   ['Una decisión puede precisar quién habla. Si el borrador dice «los estudiantes exigimos» y el compañero pregunta a quiénes representa esa voz, quien firma puede elegir «como estudiante, solicito» para asumir la petición a título personal.',
+    'También se puede conservar una formulación. Si el lector identifica que «solo para revisar borradores» delimita el permiso, su comentario explica por qué esas palabras conviene mantenerlas.',
+    'Si consultaste IA, puedes contrastar su sugerencia con el pasaje y el comentario recibido para explicar tu decisión.'],
+   'Borrador: «Los estudiantes exigimos criterios comunes». Comentario: «Entendí que hablabas por todo el curso. ¿Lo acordamos entre todos?».','La autora elige «Como estudiante, solicito criterios comunes». Mantiene la petición de criterios y cambia la voz colectiva por una individual, porque solo ella firma la carta.',
+   'Retoma la decisión de presentación y justifica las otras dos con los pasajes y comentarios correspondientes.','calsamiglia',3)
  ],
  's7-e1':[
   {
