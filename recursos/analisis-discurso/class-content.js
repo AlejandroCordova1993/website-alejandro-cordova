@@ -125,21 +125,22 @@ export const classContent={
   }
 ],
  's4-e1':[
-  topic(1,'Escribir y representar una posición','La enunciación escrita es el acto de dirigirse a otros por medio de un texto en una situación concreta. En tu carta abierta, tú firmas una propuesta sobre el uso de IA. La dirección puede decidir sobre ella y los compañeros también pueden leerla y discutirla. Al planificar, escribir y revisar la carta, eliges desde qué posición hablar y qué papel atribuir a cada grupo.',
+  topic(1,'Escribir y representar una posición','La enunciación escrita es el acto de dirigirse a otros por medio de un texto en una situación concreta. Quien escribe «Como estudiante, propongo que la dirección acuerde criterios para usar IA en los trabajos universitarios» asume la propuesta y señala quién puede actuar. Al planificar, escribir y revisar la carta, eliges desde qué posición hablas y qué papel atribuyes a los demás.',
    ['El tema es el asunto; la [[tesis|tesis]] es la posición que se defiende. Una [[razon-argumentativa|razón]] explica por qué sostenerla; un [[apoyo-argumentativo|apoyo]] aporta un dato, fuente o ejemplo pertinente. Una [[objecion|objeción]] plantea una dificultad a la que el autor responde.','La [[representacion|representación discursiva]] incluye cómo se presenta a personas, grupos y hechos. «Como estudiante» sitúa una voz individual; «los estudiantes exigimos» construye una voz colectiva que debe situarse en su relación con el grupo.'],
-   'La carta propone permitir la IA para revisar borradores si el autor justifica sus cambios. Da dos razones. Comparar formulaciones ayuda a elegir la más clara para el lector. Explicar la elección permite al docente valorar el criterio del estudiante. La UNESCO propone un uso educativo de la IA centrado en las personas. El autor retoma esa orientación para defender que sea el estudiante quien decida qué sugerencias acepta. Ante el riesgo de aceptarlas sin comprenderlas, propone conservar el borrador y explicar tres decisiones.',
+   'En el ejemplo de la lectura, un estudiante propone permitir la IA para revisar borradores si el autor justifica sus cambios. Da dos razones. Comparar formulaciones ayuda a elegir la más clara para el lector. Explicar la elección permite al docente valorar el criterio del estudiante. La UNESCO propone un uso educativo de la IA centrado en las personas. El autor retoma esa orientación para defender que sea el estudiante quien decida qué sugerencias acepta. Ante el riesgo de aceptarlas sin comprenderlas, propone conservar el borrador y explicar tres decisiones.',
    'La primera razón explica qué se gana al revisar el borrador. La segunda explica por qué conviene pedir que el autor justifique los cambios. La lectura previa contiene el párrafo completo y la referencia. El autor puede defender otra posición y fundamentarla.',
    'Reconoce en el ejemplo la propuesta, sus razones y las responsabilidades que atribuye a cada participante.','calsamiglia',5),
   {
     "block": 1,
-    "title": "Cómo el reglamento organiza el reparto",
-    "explanation": "El Consejo Universitario dicta el reglamento. El artículo 1 identifica a las instancias que administran las becas y el artículo 3 les indica cómo repartirlas. La expresión «se deberá destinar» adquiere su fuerza obligatoria por aparecer en una norma de esa autoridad.",
+    "title": "La modalidad en una carta abierta",
+    "explanation": "«La dirección debería acordar criterios para usar IA en los trabajos universitarios». Con «debería», quien firma recomienda una medida a la dirección. Si escribe «Es posible que la dirección ya haya acordado esos criterios», expresa una duda sobre una decisión que quizá ya se tomó.",
     "points": [
-      "La [[modalidad|modalidad]] se reconoce en palabras como «deberá» y «es posible». En el reglamento, «se deberá destinar» obliga. En una carta, «La dirección debería acordar criterios» recomienda. Ambas expresiones tienen valor deóntico. «Es posible que la dirección ya haya acordado criterios» expresa incertidumbre sobre un hecho y tiene valor epistémico."
+      "La [[modalidad|modalidad]] indica cómo se sitúa quien escribe ante lo que dice. Cuando presenta una acción como obligatoria, permitida o recomendable, el valor es deóntico. Cuando indica con cuánta certeza presenta un hecho, el valor es epistémico."
     ],
+    "exampleSummary": "Ejemplo de contraste · Cómo expresa una obligación el Reglamento de Becas de la UCE",
     "example": "«Se deberá destinar el 65% de las becas para excelencia académica y el 35 % por vulnerabilidad».",
     "reading": "«Se deberá destinar» expresa una obligación: modalidad deóntica. El reparto reserva una proporción mayor para excelencia académica y otra para vulnerabilidad. La formulación establece cómo debe distribuir la institución las ayudas y clasifica a sus posibles beneficiarios mediante esos criterios. El encabezado y los artículos 1–2 permiten reconstruir la autoridad y los responsables de la disposición.",
-    "prompt": "Relaciona la obligación, los porcentajes y los grupos de beneficiarios con la decisión institucional.",
+    "prompt": "Compara «debería acordar» en la carta con «se deberá destinar» en la norma. ¿Quién recomienda una medida y quién tiene autoridad para exigirla?",
     "source": "calsamiglia",
     "lesson": 0
   }
@@ -206,7 +207,7 @@ export const classContent={
   {
     "block": 1,
     "title": "La composición orienta la lectura",
-    "explanation": "Tamaño, posición, agrupación y encuadre proponen jerarquías. El soporte es el material o dispositivo donde aparece el escrito; el formato, su tamaño y organización material; la tipografía, la forma visual de las letras. Títulos, encabezados y numeración son elementos paratextuales que orientan el cuerpo escrito. En un aviso de ayudas, esta organización puede presentar primero la oportunidad, los requisitos o el procedimiento: hace visible lo que se espera del destinatario.",
+    "explanation": "Al revisar la presentación de tu carta, observa qué encuentra primero tu compañero. Tamaño, posición, agrupación y encuadre proponen jerarquías. El soporte es el material o dispositivo donde aparece el escrito, el formato es su tamaño y organización material y la tipografía es la forma visual de las letras. Títulos, encabezados y numeración orientan la lectura. Las dos versiones del aviso de ayudas que aparecen abajo ilustran qué ocurre al cambiar de lugar una condición.",
     "points": [
       "Prominencia es el grado en que un elemento atrae la atención: aumentar tamaño y grosor de «Requisitos» lo destaca. Encuadre es la separación o conexión visual: el recuadro agrupa las condiciones y las diferencia del resto.",
       "Valor informativo es el papel que adquiere un elemento por su posición en el conjunto. En este aviso, llevar los requisitos al inicio propone comprobarlos antes de continuar. Esa lectura se interpreta según las convenciones del documento.",

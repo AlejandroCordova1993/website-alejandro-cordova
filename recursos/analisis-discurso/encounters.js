@@ -275,7 +275,7 @@ export const sessions=[
     "title": "Escribir una posición y representar a otros",
     "question": "¿Desde qué posición escribimos y cómo presentamos a las personas?",
     "resource": "guia-2",
-    "product": "Inicio de la misma carta: destinatario, tesis provisional y dos razones.",
+    "product": "Plan de una carta abierta sobre el uso de IA en trabajos universitarios: destinatario, tesis provisional y dos razones.",
     "agenda": [
       [
         10,
@@ -298,7 +298,7 @@ export const sessions=[
         "Lee tu tesis a un compañero y comprueba que se entienda la propuesta. Conserva el plan en el mismo borrador para continuar la carta."
       ]
     ],
-    "preparation": "Lee «Escribir una posición y representar a otros» en «Teoría». En clase prepararás el destinatario, la tesis y dos razones de tu carta. El artículo 3 es el ejemplo que comentaremos juntos."
+    "preparation": "En esta unidad escribirás una carta abierta a la dirección de la carrera sobre las condiciones para usar inteligencia artificial (IA) en los trabajos universitarios. Lee «Escribir una posición y representar a otros». En esta primera clase elegirás qué proponer y con qué dos razones defenderlo."
   },
   {
     "id": "s4-e2",

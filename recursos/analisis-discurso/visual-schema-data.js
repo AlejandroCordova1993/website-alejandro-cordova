@@ -319,7 +319,7 @@ export const visualSchemas={
   anchors:['No [pausa] aceptamos esa explicación','La puntuación de un subtítulo es una decisión de escritura que debe contrastarse con el audio','La leyenda precisa qué representa cada marca y la escucha decide dónde corresponde','su posible función requiere las palabras próximas y la continuación']
  },
  'accion-clausula':{
-  type:'annotated',planned:'s4-e1',topic:'Cómo el reglamento organiza el reparto',placed:true,replaces:'example',
+  type:'annotated',planned:'s4-e1',topic:'La modalidad en una carta abierta',placed:true,replaces:'example',
   label:'Artículo 3: obligación y criterios de reparto',
   text:'«Se deberá destinar el 65% de las becas para excelencia académica y el 35 % por vulnerabilidad».',
   marks:[
@@ -327,8 +327,8 @@ export const visualSchemas={
    {words:'65% de las becas para excelencia académica',label:'Primer criterio y proporción',note:'reserva la mayor parte de las becas para excelencia académica.'},
    {words:'35 % por vulnerabilidad',label:'Segundo criterio y proporción',note:'reserva otra parte para vulnerabilidad. Las categorías indican cómo se agrupa a los posibles beneficiarios.'}
   ],
-  verdict:'La disposición obliga a la institución a distribuir las ayudas en dos proporciones y da mayor peso a la excelencia académica. El análisis relaciona esa forma de escribir con una prioridad institucional y con las categorías de estudiantes que construye el reglamento.',
-  task:{label:'Del ejemplo a la carta',text:'El Consejo dicta el reparto. Quien firma la carta recomienda una medida a la dirección de la carrera.'},
+  verdict:'El Consejo Universitario dicta esta norma. El artículo 1 identifica a las instancias que administran las becas y el artículo 3 les fija las proporciones del reparto. La obligación procede de la autoridad del Consejo y recae sobre quienes administran las ayudas.',
+  task:{label:'En la carta sobre IA',text:'«La dirección debería acordar criterios» también se refiere a una acción, pero aquí una estudiante recomienda a la dirección qué hacer.'},
   source:'UCE, Reglamento de Becas para Estudiantes de Tercer Nivel, ejemplar con reforma de 2022, artículo 3, página 2 del archivo. Interpretación del curso. Modalidad en Calsamiglia y Tusón (2012, §6.4.1 · páginas 166–167 impresas, 177–178 en el visor).',
   anchors:['Se deberá destinar','65%','35 %','excelencia académica','vulnerabilidad']
  },
@@ -533,7 +533,7 @@ export const visualSchemas={
   back:'No forman un circuito fijo: cada proceso puede activar los otros, y revisar puede llevar a cambiar el plan.',
   task:{label:'En tu carta',text:'Mientras escribes, vuelve a tu posición y a tus razones cuando necesites ajustarlas. Conserva el primer borrador para explicar después tus decisiones.'},
   source:'Modelo de Flower y Hayes (1980, 1981), en Calsamiglia y Tusón (2012, §3.4.1 · página 81 del archivo). En el modelo completo, un «monitor» coordina cuándo planificar, poner las ideas por escrito o revisar.',
-  anchors:['En tu carta abierta, tú firmas una propuesta','Al planificar, escribir y revisar la carta']
+  anchors:['asume la propuesta y señala quién puede actuar','Al planificar, escribir y revisar la carta']
  },
  'contexto-dimensiones':{
   "type": "facets",

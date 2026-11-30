@@ -67,7 +67,10 @@ export function createClassroomRenderer({field,button,link,resourceCard,prose,re
  function asksForGuide(s){return preparationReadingOpen.has(s.id);}
  const hasConcept=text=>/\[\[[a-z-]+/.test(String(text||''));
  const glossaryHint=`<p class="glossary-hint">${uiIcon('glossary')}<span>Las palabras con subrayado punteado abren su definición del glosario.</span></p>`;
- function topicExample(s,t){return `${t.example&&!hasExampleSchema(s.id,t.title)?`<div class="theory-example"><p class="caption">Ejemplo</p><blockquote>${esc(t.example)}</blockquote><p>${esc(t.reading)}</p></div>`:''}${exampleSchemas(s.id,t.title)}${afterExampleSchemas(s.id,t.title)}`;}
+ function topicExample(s,t){
+  const example=`${t.example&&!hasExampleSchema(s.id,t.title)?`<div class="theory-example"><p class="caption">Ejemplo</p><blockquote>${esc(t.example)}</blockquote><p>${esc(t.reading)}</p></div>`:''}${exampleSchemas(s.id,t.title)}${afterExampleSchemas(s.id,t.title)}`;
+  return t.exampleSummary?`<details class="theory-reading"><summary>${esc(t.exampleSummary)}</summary>${example}</details>`:example;
+ }
  function theory(s){
   const topics=classContent[s.id]||[];
   const guide=(preparationLessons[s.id]||[]).map(i=>lessons[s.unit][i]).filter(Boolean);
@@ -81,7 +84,8 @@ export function createClassroomRenderer({field,button,link,resourceCard,prose,re
  }
  function resourceSection(s){
   const sources=[...new Set((classContent[s.id]||[]).flatMap(t=>t.perspectives?perspectives.map(p=>p.source):[t.source]).filter(Boolean))].map(id=>resourceById[id]).filter(r=>r&&!r.id.startsWith('guia')&&r.id!==s.resource).map(r=>referenceForClass(r,s));
-  const writingSource=s.unit===2&&s.week===4?`<h3>Fuente para apoyar tu carta</h3>${compactResource(resourceById['unesco-ia'])}<p class="consult-links">Ejemplo explicado en la teoría: <a href="${esc(resourceHref(resourceById.becas))}" target="_blank" rel="noopener noreferrer">reglamento de becas, artículos 1–3</a>.</p>`:'';
+  const regulationSource=s.id==='s4-e1'?`<p class="consult-links">Fuente del ejemplo de obligación institucional · <a href="${esc(resourceHref(resourceById.becas))}" target="_blank" rel="noopener noreferrer">Reglamento de Becas de la UCE, artículos 1–3</a>.</p>`:'';
+  const writingSource=s.unit===2&&s.week===4?`<h3>Fuente para apoyar tu carta</h3>${compactResource(resourceById['unesco-ia'])}${regulationSource}`:'';
   return `${sectionStart('recursos','resources','Recursos',3)}${writingSource}${s.unit===3&&!classWork(s).assessment?compactResource(resourceById[s.id==='s7-e1'?'sarayaku':'sentencia-sarayaku']):''}${sources.length?`<details class="resource-more"><summary>Para ampliar · ${sources.length} ${sources.length===1?'lectura opcional':'lecturas opcionales'}</summary>${sources.map(compactResource).join('')}</details>`:''}<p class="consult-links">Para repasar toda la unidad: <a href="#unidad/${s.unit}/observar">guía de la unidad</a></p>${sectionEnd}`;
  }
  function diagnosis(s,state,editable){
