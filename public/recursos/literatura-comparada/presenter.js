@@ -1,8 +1,8 @@
-import {modules,moduleById,history,schools} from './course.js?v=lc-05ea30eca0ce';
-import {resourceById} from './corpus.js?v=lc-05ea30eca0ce';
-import {weeks} from './schedule.js?v=lc-05ea30eca0ce';
-import {sessionSlides} from './class-sessions.js?v=lc-05ea30eca0ce';
-import {dayLabel} from './encounters.js?v=lc-05ea30eca0ce';
+import {modules,moduleById,history,schools} from './course.js?v=lc-112b6991d513';
+import {resourceById} from './corpus.js?v=lc-112b6991d513';
+import {weeks} from './schedule.js?v=lc-112b6991d513';
+import {sessionSlides} from './class-sessions.js?v=lc-112b6991d513';
+import {dayLabel} from './encounters.js?v=lc-112b6991d513';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 export function createPresenter(dialog){

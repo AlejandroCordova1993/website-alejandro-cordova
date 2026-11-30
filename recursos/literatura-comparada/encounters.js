@@ -74,7 +74,7 @@ export const encounters=[
  ['Sitúa oralitura y el estudio de Brígido-Corachán y Domínguez; presenta a Kowii como una intervención situada desde Ecuador.','Distingue práctica contemporánea y explicación automática por procedencia.'],
  ['Guía la lectura de pp. 84–87 y las versiones de Takina/Poema. Dentro del mismo tiempo de lectura, lee el apartado de Kowii sobre rimanakuy.','Examina voz, destinatario y disposición; usa la pregunta por escucha y diálogo como apoyo y declara el alcance de tu lectura del castellano.'],
  ['Confronta los procedimientos con la crónica colonial.','Elige un detalle de cada obra y explica cómo una diferencia de época, género o mediación afecta a tu comparación.'],
- ['Delimita la Ficha 3 y los registros de circulación.','Selecciona evidencia y un mediador que puedas documentar.'])),
+ ['Si la identidad del destinatario queda abierta, ayuda al grupo a precisar qué pistas ofrece el pasaje.','Elige un detalle de la crónica de Guamán Poma y otro de «Takina/Poema». Apóyate en cada detalle para explicar a quién se dirige la voz en esa obra.'])),
  meeting(6,'miercoles','Comparar sin homogeneizar las voces','Argumentar diferencias entre la crónica y el poema.','Ficha 3 · borrador de 250–350 palabras; revisión y entrega de la versión final antes de la siguiente semana.',regular(
  ['Recupera límites lingüísticos y preguntas de la primera sesión.','Comprueba atribuciones y localizadores de ambos objetos.'],
  ['Explica cómo sostener una relación de poder sin reducir las obras a identidades.','Pon a prueba una afirmación general con un pasaje.'],
