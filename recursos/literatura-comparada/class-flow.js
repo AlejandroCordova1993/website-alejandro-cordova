@@ -1,6 +1,6 @@
-import {activityByKey,activityFromHash,activityHref} from './activities.js?v=lc-5b602d1da165';
-import {encounters,autonomousPlan} from './encounters.js?v=lc-5b602d1da165';
-import {weeklyReadings} from './journey.js?v=lc-5b602d1da165';
+import {activityByKey,activityFromHash,activityHref} from './activities.js?v=lc-eba250b2c109';
+import {encounters,autonomousPlan} from './encounters.js?v=lc-eba250b2c109';
+import {weeklyReadings} from './journey.js?v=lc-eba250b2c109';
 
 export const classHref=e=>`#semana/${e.week}/${e.day==='lunes'?1:2}`;
 export function classFromHash(hash){

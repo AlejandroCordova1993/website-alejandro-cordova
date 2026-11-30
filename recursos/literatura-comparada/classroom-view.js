@@ -1,22 +1,22 @@
-import {encounters,dayLabel} from './encounters.js?v=lc-5b602d1da165';
-import {classHref,classPlan,classPreparation,classContinuation,classReadingGroups} from './class-flow.js?v=lc-5b602d1da165';
-import {resourceById} from './corpus.js?v=lc-5b602d1da165';
-import {toneHead,uiIcon} from './ui-icons.js?v=lc-5b602d1da165';
-import {glossaryLinks,concepts} from './glossary.js?v=lc-5b602d1da165';
-import {theoryNoteHtml} from './theory-notes.js?v=lc-5b602d1da165';
-import {sessionTheoryHtml} from './session-learning.js?v=lc-5b602d1da165';
-import {weekTwoGuideHtml} from './week-two-learning.js?v=lc-5b602d1da165';
-import {essayStageLink} from './teaching.js?v=lc-5b602d1da165';
-import {activityBriefFor} from './activity-briefs.js?v=lc-5b602d1da165';
-import {activityForEncounter,activityHref} from './activities.js?v=lc-5b602d1da165';
-import {paperSessionGuides,paperActivityAdvance} from './paper-activities.js?v=lc-5b602d1da165';
+import {encounters,dayLabel} from './encounters.js?v=lc-eba250b2c109';
+import {classHref,classPlan,classPreparation,classContinuation,classReadingGroups} from './class-flow.js?v=lc-eba250b2c109';
+import {resourceById} from './corpus.js?v=lc-eba250b2c109';
+import {toneHead,uiIcon} from './ui-icons.js?v=lc-eba250b2c109';
+import {glossaryLinks,concepts} from './glossary.js?v=lc-eba250b2c109';
+import {theoryNoteHtml} from './theory-notes.js?v=lc-eba250b2c109';
+import {sessionTheoryHtml} from './session-learning.js?v=lc-eba250b2c109';
+import {weekTwoGuideHtml} from './week-two-learning.js?v=lc-eba250b2c109';
+import {essayStageLink} from './teaching.js?v=lc-eba250b2c109';
+import {activityBriefFor} from './activity-briefs.js?v=lc-eba250b2c109';
+import {activityForEncounter,activityHref} from './activities.js?v=lc-eba250b2c109';
+import {paperSessionGuides,paperActivityAdvance} from './paper-activities.js?v=lc-eba250b2c109';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 const canonReadings={
- '3-lunes':{url:'./materiales/canon.html?v=lc-5b602d1da165#fundamentos',label:'Leer fundamentos y listas A/B',selection:'Lee la distinción entre valor y selección, Bloom y Bourdieu. Después examina las listas A/B. Guillory se trabaja en la sesión 2.'},
- '3-miercoles':{url:'./materiales/canon.html?v=lc-5b602d1da165#transmision',label:'Leer transmisión y registros C/D',selection:'Lee «Guillory: transmisión y acceso a la lectura» y los registros C/D. La reseña de Trujillo es opcional.'},
- '4-lunes':{url:'./materiales/canon.html?v=lc-5b602d1da165#tipos',label:'Leer tipos de canon y repertorio',selection:'Lee los ámbitos de selección y «Del procedimiento a las razones de elección». Recupera A/B y C/D como ejemplos para revisar las decisiones de tus dos selecciones.'},
- '4-miercoles':{url:'./materiales/canon.html?v=lc-5b602d1da165#ficha2',label:'Consultar la consigna de las dos selecciones',selection:'Revisen la consigna y sus fuentes. El ejemplo comentado está en Teoría; revisen las obras que eligieron. El dossier no añade otra lectura teórica.'}
+ '3-lunes':{url:'./materiales/canon.html?v=lc-eba250b2c109#fundamentos',label:'Leer fundamentos y listas A/B',selection:'Lee la distinción entre valor y selección, Bloom y Bourdieu. Después examina las listas A/B. Guillory se trabaja en la sesión 2.'},
+ '3-miercoles':{url:'./materiales/canon.html?v=lc-eba250b2c109#transmision',label:'Leer transmisión y registros C/D',selection:'Lee «Guillory: transmisión y acceso a la lectura» y los registros C/D. La reseña de Trujillo es opcional.'},
+ '4-lunes':{url:'./materiales/canon.html?v=lc-eba250b2c109#tipos',label:'Leer tipos de canon y repertorio',selection:'Lee los ámbitos de selección y «Del procedimiento a las razones de elección». Recupera A/B y C/D como ejemplos para revisar las decisiones de tus dos selecciones.'},
+ '4-miercoles':{url:'./materiales/canon.html?v=lc-eba250b2c109#ficha2',label:'Consultar la consigna de las dos selecciones',selection:'Revisen la consigna y sus fuentes. El ejemplo comentado está en Teoría; revisen las obras que eligieron. El dossier no añade otra lectura teórica.'}
 };
 
 export function renderClassPage(e,ctx){
@@ -35,7 +35,7 @@ export function renderClassPage(e,ctx){
  if(e.week>=3)workspace=activity?`<div class="class-activity-entry"><h3>${esc(activity.title)}</h3><p>${esc(paperActivityAdvance(e))}</p><p class="caption">${activity.key==='1-canon'?'Los apuntes pueden hacerse a mano. El producto grupal es de formato libre, físico o digital.':'Trabaja a mano y continúa en las mismas notas. Los avances preparan un solo producto.'}</p><a class="text-link" href="${activityHref(activity.key)}">Ver instrucciones del trabajo</a></div>`:`<div class="class-activity-entry"><h3>Ensayo final, consigna y defensa</h3><p>${e.day==='lunes'?'Continúa el guion de defensa y revisa el ensayo digital con sus evidencias y referencias.':'Completa las defensas pendientes y entrega el PDF con el ensayo, la consigna y las referencias por el canal indicado por el docente. Guardarlo en esta web no lo envía.'}</p><a class="button primary" href="#proyecto" data-project-target="cierre">Continuar el ensayo final</a></div>`;
  if(e.week<=2)workspace=`<section class="paper-session"><p>Trabaja a mano en tu cuaderno o en hojas que puedas conservar juntas.</p><ol class="paper-steps">${paperGuide.steps.map(t=>`<li>${esc(t)}</li>`).join('')}</ol><p><strong>Al terminar:</strong> ${esc(paperGuide.result)}</p></section>`;
  if(e.id==='8-miercoles'){
-  workspace+='<section class="class-reading-group"><h3>Repaso opcional</h3><p><a class="text-link" href="./cuestionario-semanas-1-a-8.html?v=lc-5b602d1da165">Practicar con las 40 preguntas de las semanas 1 a 8</a></p></section>';
+  workspace+='<section class="class-reading-group"><h3>Repaso opcional</h3><p><a class="text-link" href="./cuestionario-semanas-1-a-8.html?v=lc-eba250b2c109">Practicar con las 40 preguntas de las semanas 1 a 8</a></p></section>';
  }
  if(e.id==='5-lunes'){
   const poem=resourceById.chikangana;
