@@ -28,7 +28,7 @@ export const weeks=[
   {
     "week": 6,
     "title": "Oralitura lengua y autorrepresentación",
-    "description": "Docencia: oralitura, contemporaneidad indígena, autorrepresentación y versiones lingüísticas; fragmento de Kowii sobre palabra y diálogo leído en aula. Práctica: comparar Guamán Poma y «Takina/Poema» por voz, destinatario y relación entre palabra e imagen; iniciar la ficha 3. Autónomo: Brígido-Corachán y Domínguez, pp. 84–87, con el poema completo, y terminación de la ficha. Se inicia la cartografía con sus registros de circulación."
+    "description": "Docencia: oralitura, autorrepresentación indígena contemporánea y versiones lingüísticas. En clase se lee el fragmento de Kowii sobre palabra y diálogo. Práctica: comparar la voz y el destinatario en la crónica de Guamán Poma y en «Takina/Poema». En la sesión 2 se redacta el borrador de la ficha 3. Autónomo: leer a Brígido-Corachán y Domínguez, pp. 84–87, incluido el poema de la p. 85. Evidencia: cada estudiante revisa y entrega en papel la ficha 3 de 250–350 palabras antes de la semana 7. En la semana 7 comienza la cartografía grupal."
   },
   {
     "week": 7,
@@ -38,7 +38,7 @@ export const weeks=[
   {
     "week": 8,
     "title": "Límites y futuro de la categoría",
-    "description": "Docencia: problemas de apropiación, homogeneización y visibilidad; futuros posibles sustentados en los casos. Práctica: revisar la cartografía y sus fuentes. Autónomo: relectura sin texto nuevo. Evidencia: sumativa individual en aula de 600–800 palabras; comparar dos objetos, discutir un problema de representación y justificar una condición de circulación futura."
+    "description": "Docencia: apropiación, homogeneización y condiciones de visibilidad. Práctica: comparar cómo dos obras representan una voz o una experiencia y justificar cómo una de ellas podría llegar a otros lectores. Para esa propuesta se puede retomar una idea del mapa. Autónomo: releer los pasajes elegidos. Evidencia: en la sesión 2 cada estudiante escribe y entrega en clase un análisis comparativo de 600–800 palabras en papel. El grupo conserva la cartografía para revisarla y entregarla en la semana 13."
   },
   {
     "week": 9,

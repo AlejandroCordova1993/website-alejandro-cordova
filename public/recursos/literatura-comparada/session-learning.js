@@ -1,8 +1,8 @@
 // Orientaciones docentes para las mismas actividades y claves del cuaderno.
 // Definiciones de trabajo, no citas ni sustitutos de las fuentes del curso.
-import {paperSessionGuides} from './paper-activities.js?v=lc-a2fcca63ef55';
-import {activityBriefFor} from './activity-briefs.js?v=lc-a2fcca63ef55';
-import {weekTwoConcepts,weekTwoPrompts,weekTwoFieldHints} from './week-two-learning.js?v=lc-a2fcca63ef55';
+import {paperSessionGuides} from './paper-activities.js?v=lc-05ea30eca0ce';
+import {activityBriefFor} from './activity-briefs.js?v=lc-05ea30eca0ce';
+import {weekTwoConcepts,weekTwoPrompts,weekTwoFieldHints} from './week-two-learning.js?v=lc-05ea30eca0ce';
 const concepts={
  procedimiento:['Procedimiento narrativo','Una manera concreta de construir el relato: ordenar hechos, repetir una expresión, ocultar información o presentar una suposición como certeza. Identificarlo exige describir qué hace la escritura en un pasaje.'],
  indicio:['Observación e indicio textual','Observar es señalar palabras, una disposición o un detalle verificable del texto. Ese detalle funciona como indicio cuando explicas qué interpretación permite fundamentar; una cita aislada todavía no constituye una explicación.'],
@@ -37,6 +37,7 @@ const concepts={
  red:['Red e iniciativa colectiva','Una red relaciona agentes y acciones mediante vínculos identificables. Documentar una iniciativa colectiva exige participantes, actividad compartida y fuentes; reunir obras con un tema parecido o publicadas en internet no demuestra por sí solo esa organización.'],
  asimetria:['Asimetría','Diferencia en la capacidad de seleccionar, editar, traducir, distribuir o ser escuchado dentro de un circuito. Explica qué decisión controla cada agente y con qué fuente lo sabes; el tamaño de un nodo no lo demuestra.'],
  circulacion:['Circulación documentada','Recorrido comprobable de una obra entre agentes, medios y públicos. Publicación, traducción, disponibilidad y lectura efectiva son hechos distintos. Registra qué acredita tu fuente y evita convertir acceso potencial en recepción demostrada.'],
+ circulacionTransnacional:['Circulación transnacional y globalización literaria','Hay circulación transnacional cuando una obra o una práctica literaria cruza una frontera, por ejemplo mediante la prensa o la traducción. La globalización literaria es el proceso por el que esos circuitos se multiplican y se conectan a escala mundial. Su alcance es desigual: las decisiones sobre qué se edita, en qué lenguas y por qué medios se distribuye influyen en qué obras llegan a otros públicos.'],
  condicion:['Condición de circulación futura','Propuesta razonada para ampliar o transformar un intercambio: dificultad, agente, acción y límite. Distingue una dificultad documentada de una hipótesis. Si faltan pruebas, identifica qué documento permitiría comprobarla; la propuesta depende de esa comprobación. No es una predicción.'],
  riesgos:['Apropiación, homogeneización y visibilidad condicionada','Aquí interesa la apropiación como relación de poder. Ocurre cuando alguien toma palabras ajenas y se arroga la facultad de decidir cómo se atribuyen, interpretan o difunden. Para juzgar un caso importan los créditos, los acuerdos que se conocen y la posibilidad de intervenir de quienes aportaron esas palabras. Una selección homogeneiza cuando borra diferencias entre voces. La visibilidad es condicionada cuando una obra llega al público bajo exigencias concretas, por ejemplo, publicar únicamente en la lengua que acepta una editorial.'],
  presupuesto:['Presupuesto de lectura','Anticipación desde la que comprendes: expectativas sobre lo verosímil, la justicia o el sentido de un desenlace. Hazla explícita y vuelve al pasaje que la confirma o dificulta; una reacción personal no describe a todos los lectores.'],
@@ -145,8 +146,8 @@ const sessions={
  result:'Registros iniciales de agentes, medios y fuentes, con diferencias entre evidencia e interpretación.',
  delivery:'Hoy preparas la cartografía. La sesión 2 organiza la primera versión y la semana 13 revisa escalas; el proceso se califica una sola vez.',
  check:'Cada relación propuesta debe indicar qué une, qué fuente tiene o falta y cuál es su alcance.',fieldLabel:'Mis registros iniciales para la cartografía'},
- '7/2':{key:'2-cartografia',stage:'preparacion',concepts:['cartografia','red','circulacion','asimetria'],
- example:'Tras el taller de 1997 en Chile, Chikangana reúne en El Espectador poemas de varios pueblos, entre ellos uno del poeta kichwa Ariruma Kowii. El estudio (p. 81) cita la idea con que los presenta: encuentra una esperanza compartida en cantos que expresan distintas maneras de entender el mundo. Conocemos así la lectura que propone Chikangana. Para saber cómo la recibieron los lectores harían falta sus testimonios.',
+ '7/2':{key:'2-cartografia',stage:'preparacion',concepts:['cartografia','red','circulacionTransnacional','asimetria'],
+ example:'Tras participar en un taller en Chile en 1997, Chikangana publicó en el periódico colombiano El Espectador poemas de varios pueblos, entre ellos uno del poeta kichwa Ariruma Kowii. Al reunirlos, propuso leer una esperanza compartida en cantos que expresan distintas maneras de entender el mundo. El estudio (p. 81) documenta ese vínculo transnacional entre el taller y la prensa. Para saber dónde y cómo se leyó esa selección harían falta otras fuentes, como reseñas o testimonios de lectores.',
  steps:paperSessionGuides['7/2'].steps,
  result:'Primera versión de la cartografía con vínculos trazados y comentario de sus fuentes y límites.',
  delivery:'Conserva esta versión para revisarla en la semana 13. No se pide una segunda cartografía independiente ni una calificación adicional.',

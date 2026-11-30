@@ -1,8 +1,8 @@
-import {weeks} from './schedule.js?v=lc-a2fcca63ef55';
-import {unitActivities} from './curriculum.js?v=lc-a2fcca63ef55';
-import {translationRows} from './corpus.js?v=lc-a2fcca63ef55';
-import {activityTitle} from './teaching.js?v=lc-a2fcca63ef55';
-import {encounterById,dayLabel} from './encounters.js?v=lc-a2fcca63ef55';
+import {weeks} from './schedule.js?v=lc-05ea30eca0ce';
+import {unitActivities} from './curriculum.js?v=lc-05ea30eca0ce';
+import {translationRows} from './corpus.js?v=lc-05ea30eca0ce';
+import {activityTitle} from './teaching.js?v=lc-05ea30eca0ce';
+import {encounterById,dayLabel} from './encounters.js?v=lc-05ea30eca0ce';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // Teaching prompts are original syntheses. Texts and attributions are in Leer.
 const lessons={
@@ -35,7 +35,7 @@ const lessons={
  6:[
   ['Oralitura y contemporaneidad','La relación entre oralidad y escritura incluye decisiones actuales de autoría, edición y circulación. Evita tratarla solo como supervivencia del pasado.','Brígido-Corachán y Domínguez, pp. 84–87.'],
   ['Takina / Poema: versiones y disposición','Observa voz, destinatario y organización del poema en sus dos versiones. Kowii permite preguntar por escucha y diálogo; su fragmento apoya el mismo cotejo.','Conserva la reproducción visual de p. 85. Kowii: p. 8, apartado sobre rimanakuy, leído en aula.'],
-  ['Ficha 3 y primeros registros','Compara Guamán Poma–Chikangana con evidencias. Inicia registros de obras, mediadores, fechas y medios para la cartografía.','Ficha 3: 250–350 palabras.']
+  ['Ficha 3: voces y destinatarios','Compara un detalle de Guamán Poma con uno de «Takina/Poema». Explica la diferencia que encuentras y responde a una objeción a tu interpretación.','Ficha 3 individual de 250–350 palabras. La cartografía grupal empieza en la semana 7.']
  ],
  7:[
   ['Autor, voz y movimiento','Distingue autoría literaria, persona representada e iniciativa colectiva. Una red necesita participantes, prácticas o publicaciones documentadas.','Guía local de iniciativa colectiva y capítulo de oralitura.'],
