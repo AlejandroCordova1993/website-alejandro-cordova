@@ -89,19 +89,19 @@ export const visualSchemas={
   anchors:['La comisión revisó las solicitudes','Las solicitudes fueron revisadas por la comisión','Se revisaron las solicitudes','La revisión de las solicitudes duró dos días']
  },
  'personas-cuadrante':{
-  type:'quadrant',planned:'s9-e1',topic:'Personas y destinatarios se reconstruyen',placed:true,
+  type:'quadrant',planned:'s9-e1',topic:'Personas y destinatarios se reconstruyen',placed:true,position:'after-example',
   label:'A quién incluye cada referencia en su situación',
   rowQuestion:'¿Incluye a quien enuncia?',colQuestion:'¿Incluye a quien recibe?',
   cells:{
-   yy:{forms:'«nosotros» inclusivo',example:'De profesor a alumnos: «Vamos a seguir con los problemas de matemáticas». Presenta la actividad como compartida.'},
-   yn:{forms:'«yo»; «esta comisión»',example:'Un «nosotros» que deja fuera a quien recibe, o «esta comisión» al nombrarse: construyen una voz distinta de sus destinatarios.'},
-   ny:{forms:'«tú», «usted», «los solicitantes»',example:'«Los solicitantes», cuando designa a quien lee, lo sitúa en un papel dentro del trámite.'},
-   nn:{forms:'«ellas», «la comisión»',example:'Cuando nombran a alguien que no interviene en el intercambio: se habla sobre ese grupo, sin convertirlo en destinatario.'}
+   yy:{forms:'Plural que incluye al destinatario',example:'Una guía dice a su grupo «Vamos a cruzar la plaza». La acción reúne a la guía y al grupo.'},
+   yn:{forms:'«yo» o «la comisión» al firmar',example:'En «La comisión publicará los resultados», la propia comisión se nombra para anunciar lo que hará.'},
+   ny:{forms:'«tú», «usted» o «los solicitantes»',example:'En una convocatoria, «Los solicitantes deben firmar» se dirige a quienes van a presentar la solicitud.'},
+   nn:{forms:'«ellas» o «la comisión» cuando se habla de otras personas',example:'Una persona comenta con su vecina «La comisión se reúne mañana». La comisión es el grupo del que hablan.'}
   },
   limit:'la forma por sí sola no decide a quién incluye: «la comisión» cambia de casilla según quién enuncia. El destinatario construido no identifica a todos los lectores reales.',
   task:{label:'En la ficha 4',text:'En los tres pasajes de la ficha, los nombres, posesivos y formas verbales ayudan a distinguir a quien habla, al público y a los grupos mencionados.'},
   source:'Formas de persona: Calsamiglia y Tusón (2012, §§5.1.1–5.1.4 · páginas 138–143 del archivo); receptor nombrado como «estudiante» o «usuario», página 139 del archivo; «nosotros» inclusivo y su ejemplo, página 141 del archivo; el locutor que se nombra a sí mismo, como «este departamento», página 143 del archivo. El cuadrante es síntesis del curso.',
-  anchors:['nosotros','«los solicitantes» puede designar a los destinatarios','una institución puede nombrarse a sí misma, como «esta comisión»','La forma por sí sola no decide a quién incluye','Distingue a quien habla, a quienes aparecen en sus palabras y al público al que se dirige','nombres, posesivos y terminaciones verbales']
+  anchors:['«considero» está en primera persona','El saludo nombra al Comité Nobel','De quién habla','a quien habla y a quien escucha']
  },
  'enfoques-matriz':{
   "type": "matrix",
@@ -187,15 +187,15 @@ export const visualSchemas={
  'regla-de-paso':{
   type:'argument',planned:'s14-e1',topic:'El argumento necesita una regla de paso',placed:true,replaces:'example',
   label:'La razón, el criterio que la conecta y la conclusión',
-  premise:{label:'Premisa',connector:'dado que',text:'declarar el uso de IA informa al docente sobre la ayuda que recibió el estudiante'},
-  conclusion:{label:'Conclusión',text:'conviene declarar el uso de IA'},
-  law:{label:'Ley de paso',connector:'puesto que',text:'conocer qué ayuda recibió el estudiante permite evaluar mejor la autoría del trabajo'},
-  backing:{label:'Garantía',connector:'debido a que',text:'evaluar la autoría exige distinguir los aportes propios de la ayuda externa'},
-  reserve:{label:'Reserva',connector:'a menos que',text:'sea una práctica en la que no se evalúe la autoría'},
-  limit:'el esquema reconstruye una propuesta de carta. Aquí la garantía apoya la ley de paso. Una objeción puede cuestionar la premisa si la declaración se limita a «usé IA» y deja sin explicar qué ayuda recibió el estudiante.',
+  premise:{label:'Premisa',connector:'dado que',text:'la función termina a las ocho y media y el último autobús sale a las ocho'},
+  conclusion:{label:'Conclusión',text:'conviene adelantar la función'},
+  law:{label:'Ley de paso',connector:'puesto que',text:'programar la salida antes del último autobús facilita el regreso de quien depende de ese servicio'},
+  backing:{label:'Garantía',connector:'debido a que',text:'la pauta de accesibilidad del centro cultural pide que el horario permita volver en transporte público'},
+  reserve:{label:'Reserva',connector:'a menos que',text:'haya un servicio alternativo a la salida'},
+  limit:'la garantía apoya la ley de paso. Una objeción puede cuestionar la premisa si el autobús tiene un horario distinto el día de la función.',
   task:{label:'En la ficha 6',text:'Di qué sostienes, qué expresión lo respalda y por qué. Después examina una objeción.'},
   source:'Ejemplo. Esquema de Plantin (1996: 38) con garantía y reserva de Toulmin (1958), en Calsamiglia y Tusón (2012, §10.3 · páginas 297–298 del archivo).',
-  anchors:['Conviene declarar el uso de IA porque así el docente sabe qué ayuda recibió el estudiante','La tesis de la carta funciona aquí como conclusión','conocer qué ayuda hubo es pertinente para evaluar la autoría','Un apoyo de la carta puede respaldar la premisa','la reserva acota en qué casos se aplica la regla']
+  anchors:['Conviene adelantar la función','la hora del último autobús','La garantía respalda esa regla','Si alguien señala que los sábados el último autobús sale más tarde']
  },
  'triangulacion-fuentes':{
   "type": "triangle",
@@ -251,7 +251,7 @@ export const visualSchemas={
   verdict:'Quien leía la carta como parte de la comunidad universitaria pasa a ser la persona a quien se dirige la pregunta.',
   task:{label:'En la ficha 5',text:'Compara las dos piezas de tu ruta: qué se conserva, omite o reformula, con vínculo documentado o adaptación identificada.'},
   source:'Carta de ejemplo del curso. La adaptación es propia. Recontextualización: apartado «Recontextualizar implica seleccionar» de la lectura integrada de «Teoría» y de la guía de la unidad 5, síntesis docente de Fairclough, Discourse and Social Change (1992).',
-  anchors:['La misma propuesta pasa de una carta abierta a un aviso','La carta abierta pide una decisión a la dirección','La pregunta «¿qué ejemplos te ayudarían?» invita al estudiante a intervenir','La propuesta sigue pendiente en las dos piezas']
+  anchors:['La misma propuesta pasa de una carta abierta a un aviso','el autor pide una decisión a la dirección','La pregunta «¿qué ejemplos te ayudarían?» invita al estudiante','En ambas piezas, la decisión está pendiente']
  },
  'intercambio-accesible':{
   type:'turns',planned:'s14-e2',topic:'Una respuesta modifica la interacción',placed:true,replaces:'example',
@@ -278,16 +278,15 @@ export const visualSchemas={
  },
  'negacion-voces':{
   type:'voices',planned:'s9-e2',topic:'Responsabilidad y perspectiva',placed:true,replaces:'example',
-  label:'Las figuras de Ducrot en un enunciado negativo',
-  object:{label:'Enunciado',text:'«La medida no es un privilegio».'},
-  subject:{role:'Sujeto hablante',text:'Ser empírico que produce el mensaje. El enunciado aislado no lo identifica.'},
-  speaker:{role:'Locutor (L)',text:'Figura responsable del enunciado: rechaza E1 y asume E2. Al negar «privilegio», disputa una manera de valorar la medida.'},
-  evoked:{role:'Enunciador evocado',text:'«La medida es un privilegio».',stance:'L lo rechaza'},
-  assumed:{role:'Enunciador asumido',text:'«La medida no es un privilegio».',stance:'L asume este rechazo'},
-  limit:'el enunciado aislado no identifica a quien habría sostenido esa perspectiva; el cotexto dirá si se responde a algo dicho o se previene una objeción.',
-  task:{label:'En la ficha 4',text:'Distingue cuándo puedes atribuir una perspectiva a alguien y cuándo solo puedes describir que se evoca.'},
-  source:'Ejemplo. Sujeto hablante («ser empírico»), locutor y enunciador: Ducrot (1984), en Calsamiglia y Tusón (2012, §5.2 · página 150 del archivo). Negación polifónica: Ducrot, en Caldiz (2014, página 5 del archivo).',
-  anchors:['La medida no es un privilegio','la medida es un privilegio','el sujeto hablante (ser empírico) produce el mensaje','el locutor es la figura responsable de enunciarlo','si se responde a algo dicho o se previene una objeción']
+  label:'Dos interpretaciones del premio en el discurso de Menchú',
+  object:{label:'Fragmento del discurso',text:'«Considero este Premio, no como un galardón hacia mí en lo personal, sino como una de las conquistas […]».'},
+  subject:{role:'Sujeto hablante',text:'Rigoberta Menchú Tum, la persona que pronuncia el discurso.'},
+  speaker:{role:'Locutor (L)',text:'La primera persona de «considero» muestra quién asume la valoración. Menchú presenta el premio como un reconocimiento de la lucha colectiva.'},
+  evoked:{role:'Enunciador evocado',text:'El premio se entiende como una distinción personal.',stance:'Menchú descarta esta lectura'},
+  assumed:{role:'Enunciador asumido',text:'El premio se entiende como una conquista de una lucha colectiva.',stance:'Menchú sostiene esta lectura'},
+  task:{label:'Cómo leer el cuadro',text:'E1 y E2 señalan dos perspectivas dentro del mismo enunciado. La expresión con «sino» indica cuál sostiene Menchú.'},
+  source:'Rigoberta Menchú Tum, discurso de aceptación del Nobel (1992), párrafo «Considero este Premio». Sujeto hablante («ser empírico»), locutor y enunciador: Ducrot (1984), en Calsamiglia y Tusón (2012, §5.2 · página 150 del archivo).',
+  anchors:['«Considero este Premio','el galardón personal y la conquista colectiva','«no como… sino como…»','qué interpretación sostiene']
  },
  'operaciones-analisis':{
   type:'matrix',planned:'s1-e2',topic:'Cuatro operaciones del análisis',placed:true,replaces:'example',
@@ -401,68 +400,68 @@ export const visualSchemas={
   anchors:['dos criterios de asignación','los considerandos exponen las razones','la institución invoca inclusión y equidad']
  },
  'verbos-cita':{
-  type:'contrast',planned:'s10-e1',topic:'Citar también encuadra',placed:true,replaces:'example',
-  label:'La misma proposición citada con dos verbos introductores',
-  question:'¿Qué cambia en la atribución cuando cambia el verbo introductor?',
+  type:'contrast',planned:'s10-e1',topic:'La voz de Davis en la respuesta de Márquez',placed:true,replaces:'example',
+  label:'Dos maneras de presentar lo que dijo la directora de un teatro',
+  question:'¿Cómo presenta cada verbo lo que dijo la directora?',
   columns:[
-   {label:'Con «aseguró»',text:'«El portavoz aseguró que la medida era necesaria».',marks:['aseguró'],note:'El verbo presenta la proposición como algo que el portavoz afirma.'},
-   {label:'Con «admitió»',text:'«El portavoz admitió que la medida era necesaria».',marks:['admitió'],note:'El verbo presenta la misma proposición como algo que el portavoz reconoce.'}
+   {label:'Con «aseguró»',text:'«La directora aseguró que se habían cancelado dos funciones».',marks:['aseguró'],note:'El verbo presenta la intervención como una afirmación firme.'},
+   {label:'Con «admitió»',text:'«La directora admitió que se habían cancelado dos funciones».',marks:['admitió'],note:'El verbo presenta la intervención como un reconocimiento, quizá ante un reclamo.'}
   ],
-  verdict:'La proposición atribuida se conserva; el verbo cambia su encuadre. «Aseguró» presenta una afirmación firme; «admitió», un reconocimiento que puede leerse como concesión. Quien cita construye así una posición para el portavoz; el cotexto permite precisar ante qué discusión.',
-  task:{label:'En la ficha 4',text:'Comprueba qué palabras sostienen tu atribución. Si el pasaje admite otra lectura, compara las marcas que apoyan cada una.'},
-  source:'Ejemplo. Verbo que anuncia la cita (verba dicendi) e indica el acto de habla atribuido: Calsamiglia y Tusón (2012, §5.2.1 · página 152 del archivo).',
-  anchors:['El portavoz aseguró que la medida era necesaria','El portavoz admitió que la medida era necesaria','quien refiere las palabras orienta la imagen del portavoz y de su posición','El cotexto permite precisar esa lectura','verbos introductores']
+  verdict:'Las dos versiones atribuyen a la directora la misma información. Quien escribe orienta la lectura al elegir el verbo con que presenta sus palabras.',
+  task:{label:'Qué cambia',text:'«Aseguró» y «admitió» muestran dos maneras de presentar la misma intervención.'},
+  source:'Ejemplo del curso. Verbos que anuncian la cita (verba dicendi), en Calsamiglia y Tusón (2012, §5.2.1 · página 152 del archivo).',
+  anchors:['La directora aseguró que se habían cancelado dos funciones','La directora admitió que se habían cancelado dos funciones','afirmación firme']
  },
  'genero-piezas':{
   type:'matrix',planned:'s11-e1',topic:'Género, secuencia y medio',placed:true,replaces:'example',
-  label:'Dos piezas sobre las mismas ayudas: qué comparten y qué las distingue',
-  object:{label:'Ejemplo',text:'Una resolución y un aviso de convocatoria pueden referirse a las mismas ayudas.'},
-  columns:['Tema','Modo','Acción que realiza'],
+  label:'Cómo se aprueban y se anuncian las mismas becas en la UNAE',
+  object:{label:'Caso UNAE',text:'Las dos piezas tratan de las becas de grado del primer semestre de 2023 y comparten el modo escrito.'},
+  columns:['Quién la emite','A quién se dirige','Qué hace'],
   rows:[
-   {head:'Resolución',cells:['Las ayudas.','Escritura.','Dispone: realiza una acción institucional. La autoridad establece qué se aprueba u ordena.']},
-   {head:'Aviso de convocatoria',cells:['Las mismas ayudas.','Escritura.','Orienta una acción de sus destinatarios: presenta a los estudiantes como posibles postulantes.']}
+   {head:'Resolución',cells:['Comité de Becas.','A las instancias encargadas de aplicar y publicar la decisión.','Aprueba las bases y el cronograma. Ordena publicar la decisión.']},
+   {head:'Aviso de convocatoria',cells:['Dirección de Bienestar Universitario.','A la comunidad estudiantil.','Informa de la decisión, indica las fechas de postulación y enlaza las bases.']}
   ],
-  verdict:'La resolución da forma a una decisión autorizada; el aviso la hace pertinente para quienes deben actuar. El género organiza esa relación entre institución y destinatarios. Compartir tema tampoco demuestra un vínculo entre sus versiones.',
-  task:{label:'En la ficha 5',text:'Identifica tu primera pieza por la acción que realiza y elige una comparación documentada o un experimento propio.'},
-  source:'Ejemplo. Géneros de cada esfera de actividad: Bajtín, en Calsamiglia y Tusón (2012, §9.1.2 · páginas 258–259 del archivo). Rasgos para describir un género: §9.1.4 · páginas 261–263 del archivo.',
-  anchors:['Una resolución y un aviso de convocatoria pueden referirse a las mismas ayudas','la resolución aprueba bases y cronograma; el aviso comunica la decisión y orienta la postulación','En las piezas UNAE enlazadas, la disposición de publicar y el aviso permiten estudiar ese vínculo documentado','Disponer realiza una acción institucional','un aviso escrito puede cambiar de género sin cambiar de medio']
+  verdict:'El cambio de género modifica la relación con el lector. Ante el aviso, un estudiante puede reconocerse como posible postulante y saber cuándo actuar.',
+  task:{label:'Cómo reconocer el género',text:'Fíjate en quién puede tomar la decisión y en qué parte del documento se orienta a quien debe actuar.'},
+  source:'UNAE, Resolución 001-UNAE-CBAEEE-002-2023, página 5, y aviso «Becas nuevas y renovación», 5 de mayo de 2023. Géneros discursivos: Bajtín, en Calsamiglia y Tusón (2012, §9.1.2 · páginas 258–259 del archivo; §9.1.4 · páginas 261–263 del archivo).',
+  anchors:['Comité de Becas','Dirección de Bienestar Universitario','las mismas ayudas','orientan la postulación','modo escrito']
  },
  'puente-faltante':{
   type:'argument',planned:'s12-e2',topic:'Un salto inferencial necesita un puente',placed:true,replaces:'example',
   label:'Una conclusión que descansa en una ley de paso implícita',
-  premise:{label:'Premisa · dato',text:'ambos avisos hablan de becas'},
-  conclusion:{label:'Conclusión',connector:'por eso',text:'uno deriva del otro'},
-  law:{label:'Ley de paso implícita, sin justificar',text:'si dos avisos comparten tema, uno deriva del otro',missing:true},
-  verdict:'Para investigar el vínculo hace falta otro dato: una cita, un enlace, una identificación de versión u otra fuente que documente el vínculo. En la semana 14, clase 1 el esquema se completa con garantía y reserva.',
-  limit:'la semejanza temática ofrece un punto de partida para comparar los avisos.',
+  premise:{label:'Premisa · dato',text:'ambos carteles anuncian el cierre del mismo parque'},
+  conclusion:{label:'Conclusión',connector:'por eso',text:'el segundo actualiza al primero'},
+  law:{label:'Ley de paso implícita, sin justificar',text:'si dos carteles anuncian el mismo cierre, el segundo actualiza al primero',missing:true},
+  verdict:'Para comprobar la actualización, busca una referencia al cartel anterior o un registro del cambio. En la UNAE, el número y el enlace del aviso permiten identificar la resolución que este comunica.',
+  limit:'el tema común permite comparar qué informa cada cartel.',
   task:{label:'En la revisión entre pares',text:'Busca en el desarrollo de tu compañero el dato, el criterio o la condición que sostiene cada paso.'},
   source:'Ejemplo. Premisa, ley de paso y conclusión: Plantin (1996: 38), en Calsamiglia y Tusón (2012, §10.3 · página 297 del archivo); pasos implícitos, página 298 del archivo.',
-  anchors:['Ambos avisos hablan de becas; por eso uno deriva del otro','La conclusión se apoya en una regla implícita que habría que justificar','una cita, un enlace, una identificación de versión u otra fuente que documente el vínculo','Una semejanza temática sirve para comparar las piezas']
+  anchors:['cierre del mismo parque','el segundo cartel actualiza al primero','La conclusión se apoya en una regla implícita','el número de la resolución y el enlace']
  },
  'evidencias-argumento':{
   type:'tree',planned:'s12-e1',topic:'De las evidencias al argumento parcial',placed:true,replaces:'example',
   label:'Un argumento que compara la carta y el aviso de aula',
   leaves:[{label:'Carta a la dirección',text:'«Propongo que la carrera publique ejemplos de uso de IA».'},{label:'Aviso para primer semestre · adaptación propia',text:'«Si estás en primer semestre, ¿qué ejemplos te ayudarían?».'}],
   operation:{label:'Relación explicada',text:'«Propongo que» presenta a la dirección una decisión por tomar. La pregunta directa invita a estudiantes de primer semestre a sugerir ejemplos.'},
-  top:{label:'Afirmación parcial',text:'El tema se mantiene. La carta pide una decisión a la dirección y el aviso invita a opinar a quienes usarían la guía.'},
+  top:{label:'Afirmación parcial',text:'La carta pide una decisión a la dirección. El aviso invita directamente a primer semestre a sugerir qué ejemplos le servirían, aunque ese público también pueda leer la carta.'},
   rejected:{label:'Excede los datos',text:'«Los estudiantes de primer semestre entendieron que se les pedía sugerir ejemplos».',note:'Para afirmarlo hacen falta respuestas de estudiantes de primer semestre que hayan leído el aviso.'},
-  limit:'dos evidencias necesitan una relación explicada; una lista de citas no constituye ese desarrollo.',
+  limit:'los pasajes permiten explicar a quién se dirige cada petición. Las respuestas de lectores servirían para estudiar su interpretación.',
   task:{label:'En el hito 3',text:'Explica qué muestra cada segmento, cómo se relacionan, qué objeción afecta a la conclusión y hasta dónde llega.'},
-  source:'Ejemplo retomado de la semana 11. Efectos y evidencias de lectura: apartado «Dibujar una relación no la demuestra» de la lectura integrada de «Teoría» y de la guía de la unidad 5. Procesos de lectura: Calsamiglia y Tusón (2012, §3.4.2 · páginas 83–85 del archivo).',
-  anchors:['Retomamos la carta y el aviso de la semana 11','Propongo que la carrera publique ejemplos de uso de IA','Si estás en primer semestre, ¿qué ejemplos te ayudarían?','la pregunta directa invita a estudiantes de primer semestre a sugerir ejemplos','cambian el destinatario y la acción que se le pide']
+  source:'Ejemplo retomado de la semana 11. Efectos y evidencias de lectura: apartado «Qué pueden mostrar las evidencias» de la lectura integrada de «Teoría» y de la guía de la unidad 5. Procesos de lectura: Calsamiglia y Tusón (2012, §3.4.2 · páginas 83–85 del archivo).',
+  anchors:['Retomamos la carta y el aviso de la semana 11','Propongo que la carrera publique ejemplos de uso de IA','Si estás en primer semestre, ¿qué ejemplos te ayudarían?','una pregunta directa invita a estudiantes de primer semestre','los estudiantes también pueden leer la carta']
  },
  'explicar-justificar':{
   type:'contrast',planned:'s13-e2',topic:'Explicar y justificar tienen preguntas distintas',placed:true,replaces:'example',
-  label:'Una frase que explica una causa y pide una decisión',
-  question:'¿Qué pregunta responde cada parte de «El retraso se produjo por un fallo del sistema; por tanto, debemos ampliar el plazo»?',
+  label:'Una explicación seguida de una propuesta',
+  question:'¿Qué pregunta contesta cada frase del aviso sobre el encuentro?',
   columns:[
-   {label:'Explicar · ¿por qué ocurrió?',text:'«El retraso se produjo por un fallo del sistema».',note:'Atribuye el retraso al sistema, desplazando la explicación desde la conducta de los solicitantes.'},
-   {label:'Justificar · ¿por qué aceptar la decisión?',text:'«Por tanto, debemos ampliar el plazo».',marks:['Por tanto'],note:'Convierte esa atribución en una razón para actuar: requiere un criterio sobre equidad, responsabilidades y condiciones del trámite.'}
+   {label:'Explicar · ¿por qué ocurrió?',text:'«El patio se inundó porque se tapó el desagüe».',marks:['porque'],note:'El desagüe tapado explica por qué se acumuló el agua.'},
+   {label:'Justificar · ¿por qué aceptar la propuesta?',text:'«Por eso, propongo trasladar el encuentro al salón».',marks:['Por eso'],note:'La inundación se presenta como razón para trasladar el encuentro.'}
   ],
-  verdict:'La frase justifica una ampliación a partir de cómo representa el retraso. Un criterio posible sería no perjudicar a quien sufrió un fallo ajeno; hay que declararlo y discutirlo. Comprender una causa no obliga a aceptar una medida.',
+  verdict:'La propuesta se sostiene si el salón está disponible y permite realizar el encuentro en condiciones adecuadas. Esa condición vincula la explicación con la decisión.',
   task:{label:'En la ficha 6',text:'Compara los dos tramos que ya elegiste. Explica qué cambia entre ellos y qué aporta ese cambio al texto.'},
   source:'Ejemplo. Explicación y argumentación: Calsamiglia y Tusón (2012, §10.4 · páginas 308–312 del archivo; §10.3 · páginas 295–300 del archivo).',
-  anchors:['El retraso se produjo por un fallo del sistema; por tanto, debemos ampliar el plazo','La causa atribuida al sistema representa el retraso como un problema ajeno al solicitante','el criterio de que ese fallo no debe perjudicar su acceso al trámite','comprender una causa no obliga a aceptar una medida','¿Qué premisa adicional conecta la explicación con la decisión?']
+  anchors:['El patio se inundó porque se tapó el desagüe','Por eso, propongo trasladar el encuentro al salón','de que el salón esté disponible','qué razón sostiene la propuesta']
  },
  'alcance-conclusion':{
   type:'scale',planned:'s15-e1',topic:'Contraejemplo y límite de evidencia',placed:true,replaces:'example',
@@ -482,13 +481,13 @@ export const visualSchemas={
   type:'revision',planned:'s10-e2',topic:'Revisar una atribución con marcas',placed:true,position:'after-example',
   label:'De la idea atribuida a Davis a la posición de Márquez',
   before:{label:'Primera lectura',text:'Atribuí a Davis el ejemplo del acceso al agua.'},
-  evidence:{label:'Al volver al texto',text:'«Dice ella» remite a Davis. En el siguiente párrafo, «yo creo» precede al ejemplo del agua.'},
-  after:{label:'Atribución revisada',text:'Márquez retoma una idea de Davis y usa el ejemplo del agua para explicar su propia posición.'},
-  reason:'El paso de «ella» a «yo» permite seguir qué idea atribuye Márquez a Davis y dónde asume su valoración.',
+  evidence:{label:'Al volver al texto',text:'«Dice ella» remite a Davis. Después, la expresión «yo creo» introduce lo que Márquez afirma antes de comparar las dos experiencias con el agua.'},
+  after:{label:'Atribución revisada',text:'Márquez expresa su acuerdo con la orientación que atribuye a Davis y desarrolla su argumento con el ejemplo del agua.'},
+  reason:'El paso de «ella» a «yo» ayuda a distinguir la idea atribuida, la coincidencia que expresa Márquez y el ejemplo propio con que la desarrolla.',
   limit:'la fuente para esta lectura es la respuesta publicada de Márquez.',
   task:{label:'En la ficha 4',text:'Comprueba la frase elegida con tu compañero. Puedes mantenerla si las palabras del pasaje la respaldan.'},
   source:'Entrevista a Francia Márquez, LatFem (2021), respuesta sobre la candidatura feminista, pasajes sobre Davis y el agua. Locutor y punto de vista: Calsamiglia y Tusón (2012, §5.2 · página 150 del archivo).',
-  anchors:['«dice ella»','«Y yo creo que hoy estoy en el mismo lugar»','«Dice ella» remite a Davis','Con «yo creo», Márquez toma posición','El ejemplo del agua concreta su argumento']
+  anchors:['«dice ella»','«Y yo creo que hoy estoy en el mismo lugar»','«Dice ella» remite a Davis','expresa su coincidencia','El ejemplo del agua']
  },
  'recorrido-consigna':{
   type:'path',planned:'s15-e2',topic:'Convertir el análisis en una enseñanza',placed:true,replaces:'example',

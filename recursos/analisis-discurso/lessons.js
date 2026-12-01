@@ -171,101 +171,127 @@ export const lessons={
  "4": [
   [
    "Personas y destinatarios",
-   "La persona gramatical ayuda a construir posiciones y pertenencias. Quien enuncia puede presentarse como «yo», «nosotros» o mediante el nombre de una institución. El [[persona|destinatario]] puede aparecer como «usted» o «los solicitantes». Pronombres, posesivos, terminaciones verbales y nombres permiten reconstruir esas relaciones. Para interpretar un «nosotros», lee las palabras que lo rodean e identifica con quién se agrupa quien habla. Para conocer la reacción del público hacen falta testimonios u otros registros de su recepción."
+   "La [[persona-gramatical|persona gramatical]] se marca en pronombres, posesivos y formas verbales. En «Te guardé un asiento», «guardé» señala a quien habla, aunque el «yo» quede implícito, y «te» señala a la persona a la que habla. Esa persona es el [[persona|destinatario]].",
+   [
+    "En «Vamos a revisar el recorrido», una guía puede incluir a su grupo. Si, frente al mismo grupo, dice «Nos turnamos para conducir el autobús», puede referirse solo al equipo que conduce. Para entender a quién incluye el plural, fíjate en la acción y en la situación.",
+    "Un mismo grupo puede ser nombrado o llamado a participar. En «Apreciables compatriotas guatemaltecos», Menchú se dirige a esas personas mediante un saludo. Cuando habla de los derechos de los pueblos indígenas, los menciona para vincular el premio con una lucha colectiva."
+   ]
   ],
   [
    "Responsabilidad y punto de vista",
-   "Ducrot, según Calsamiglia y Tusón, distingue sujeto hablante empírico —quien produce materialmente el mensaje—, locutor —figura responsable de enunciar— y enunciadores —voces o puntos de vista puestos en escena—. Estos últimos pueden existir sin corresponder a personas que pronunciaron esas palabras. Redactor, firmante y portavoz no equivalen automáticamente a esas categorías. La distinción permite analizar adhesiones y distancias, además de responsabilidades. En la lectura [[polifonia|polifónica]] del ejemplo «La medida no es un privilegio», se evoca y rechaza el punto de vista contrario: la negación defiende una manera de presentar la medida ante otra posible. Este ejemplo del curso se apoya en la lectura de Ducrot presentada por Caldiz. Reconstruir esos puntos de vista permite explicar qué representación se sostiene y cuál se discute.",
+   "La [[polifonia|polifonía]] permite explicar cómo se relacionan varias perspectivas dentro de lo que dice una sola persona. Para reconocerlas, identifica primero qué idea aparece y luego qué hace quien habla con ella. Puede sostenerla, rechazarla o presentarla para discutirla.",
    [
-    "Mencionar a un grupo lo hace presente en el discurso. Para atribuirle una opinión, busca las palabras que presentan esa idea como suya.",
-    "En «El comité pide una prórroga para las familias», quien pide la prórroga es el comité. En «Según las familias, el plazo es breve», la expresión «según las familias» les atribuye una valoración."
+    "Ducrot llama sujeto hablante a la persona real que produce las palabras. El locutor es quien responde por lo dicho dentro del enunciado. Los enunciadores son las figuras que representan los distintos puntos de vista que aparecen en sus palabras.",
+    "En una asamblea, alguien afirma «Cerrar antes la biblioteca no es una mejora. Nos deja sin un lugar para estudiar por la tarde». La primera frase trae a discusión la idea de que cerrar antes sería una mejora. Quien habla la rechaza y explica su motivo en la segunda frase."
    ]
   ],
   [
    "Citar también encuadra",
-   "El [[discurso-referido|discurso referido]] incorpora palabras o perspectivas ajenas a una nueva intervención. En una cita directa, palabras como «yo», «aquí» o «mañana» se entienden desde la situación de la persona citada. Quien recupera esas palabras elige el fragmento y cómo presentarlo a su público. En la indirecta, quien relata puede ajustar la persona y las referencias de tiempo o lugar. Verbos como «aseguró» o «admitió» presentan de manera diferente una misma afirmación. Elegir a quién citar y cómo introducir su voz también contribuye al [[ethos|ethos]], la imagen que quien habla construye de sí ante su público. En la ficha estudias cómo se presenta una voz en la entrevista publicada. Comprobar su formulación original requeriría consultar la fuente de esa voz."
-  ],
-  [
-   "Hablar desde una experiencia y en nombre de otros",
-   "Menchú interviene como lideresa indígena guatemalteca al recibir el Nobel de la Paz en 1992. Márquez habla como lideresa afrodescendiente colombiana en una entrevista de 2021, presentada entonces como candidata presidencial. El saludo de Menchú permite identificar a quienes se dirige en la ceremonia. En la entrevista, la pregunta de las periodistas sitúa la respuesta de Márquez ante el público de la publicación. Esas dos situaciones permiten estudiar qué lugar da cada oradora a un colectivo en una intervención concreta. En un reglamento, la distinción entre las normas citadas y la institución que toma la decisión permite analizar otra distribución de voces."
+   "El [[discurso-referido|discurso referido]] incorpora palabras o ideas de otra intervención. La [[atribucion|atribución]] indica a quién se presenta como fuente de esas palabras o ideas. El verbo que anuncia lo dicho y las palabras que lo rodean ayudan a entender cómo se presenta esa intervención ante otro público.",
+   [
+    "Cita directa. La bibliotecaria dijo: «Abriremos mañana». «Mañana» se entiende desde el día en que habló ella.",
+    "Cita indirecta. La bibliotecaria dijo que abrirían al día siguiente. Quien cuenta lo ocurrido adapta la forma verbal y la referencia de tiempo.",
+    "El [[ethos|ethos]] es la imagen que quien habla va construyendo ante su público. Con «Llevo quince años reparando estos instrumentos», una técnica presenta su experiencia como razón para que se tome en cuenta su diagnóstico."
+   ]
   ],
   [
    "Contrastar la atribución",
-   "Para contrastar una atribución, comprueba qué expresión introduce la voz y cómo continúa el pasaje. Si dos lecturas son posibles, compara las palabras en que se apoya cada una. Si una marca favorece claramente una lectura, explica cuál y por qué. Así puedes precisar quién asume una idea y cómo se sitúa ante ella."
+   "Para comprobar una [[atribucion|atribución]], lee la expresión que introduce la idea y también lo que viene después. En «Según la entrenadora, el horario era suficiente. A mi juicio, hizo falta una hora», «según la entrenadora» le atribuye la primera valoración. Con «a mi juicio», quien relata presenta su propia valoración. Si dos lecturas son posibles, compara sus pistas. Si una marca favorece claramente una lectura, explica cuál y por qué."
   ]
  ],
  "5": [
   [
    "El género es una práctica reconocible",
-   "Un [[genero|género discursivo]] relaciona tema, estilo y composición con esfera social, propósito y destinatario. Calsamiglia y Tusón recogen de Bajtín su estabilidad relativa y su transformación histórica. En el par UNAE, la resolución aprueba bases y cronograma desde una autoridad institucional; el aviso se dirige a estudiantes y destaca cuándo postular. La composición textual es el orden de las partes: la resolución presenta la autoridad, el bloque «RESUELVE», el artículo de aprobación y las disposiciones; el aviso abre con un saludo, comunica la resolución y destaca las fechas de postulación. El estilo comprende elecciones de formulación: «Aprobar» y «Notifíquese» expresan lo dispuesto; «ponemos en su conocimiento» presenta al emisor del aviso como quien comunica la decisión a la comunidad estudiantil. Son rasgos visibles en las transcripciones de ambas piezas. Su combinación con participantes y situación fundamenta la identificación del género. Esta composición textual se relaciona con la disposición visual estudiada en U2, pero describe cómo se ordena el contenido."
+   "Un [[genero|género discursivo]] es una manera reconocible de usar el lenguaje para actuar en una situación. Una crónica deportiva cuenta cómo se desarrolló un partido para quienes quieren saber qué ocurrió. Un reglamento deportivo establece las condiciones del juego para quienes participan. Ambos pueden tratar el mismo deporte. Para distinguirlos, fíjate en qué hace cada pieza, quién la emite y a quién se dirige.",
+   [
+    "El tema es aquello de lo que se habla. El estilo se reconoce en las expresiones elegidas. La composición textual es el orden de las partes. En una crónica, el marcador puede aparecer al comienzo y la jugada decisiva ocupar el tramo siguiente. Así, quien lee conoce el resultado y luego entiende cómo se llegó a él."
+   ]
   ],
   [
-   "Género y secuencia no son equivalentes",
-   "En este curso, los «tipos de texto» se estudian mediante la [[secuencia|secuencia textual]]: una unidad de organización interna con relaciones entre enunciados, tomada de Adam por Calsamiglia y Tusón. El género sitúa la pieza en una práctica social; las secuencias permiten reconocer cómo se desarrolla su contenido. Pueden sucederse, alternarse o insertarse unas en otras. El manual llama dominante a la de mayor presencia y envolvente a la que sirve de marco a otras. Un reglamento puede combinar razones, categorías y condiciones. Disponer es una acción institucional: su análisis exige observar cómo se organiza cada tramo. Estos cinco criterios permiten empezar la comparación de la ficha; los ejemplos breves son elaboraciones del curso.",
+   "Género y secuencia",
+   "Una [[secuencia|secuencia textual]] es un tramo que organiza el contenido de una manera reconocible. El género ayuda a explicar qué hace la pieza completa. La secuencia ayuda a explicar cómo funciona cada tramo. Una crónica puede narrar una jugada, describir la cancha e incluir una pregunta y su respuesta. En esta unidad, al hablar de tipos de texto, usamos las cinco secuencias de Adam para describir cómo se organiza el contenido.",
    [
-    "Narrativa: relaciona acontecimientos y participantes mediante un cambio. «La solicitud estaba incompleta; Ana añadió el certificado y quedó lista para la revisión» presenta una transformación, de incompleta a lista.",
-    "Descriptiva: identifica algo y selecciona sus propiedades o partes. «El formulario tiene tres apartados: datos, ingresos y documentos» organiza rasgos del formulario.",
-    "Argumentativa: sostiene una afirmación, interpretación o decisión mediante razones. «La solicitud cumple los requisitos; debe admitirse» conecta un dato con una conclusión mediante el criterio de admisión.",
-    "Explicativa: resuelve una dificultad de comprensión. «Acreditar tus ingresos, es decir, demostrarlos» aclara una expresión mediante otra más familiar.",
-    "Dialogal: relaciona contribuciones de participantes, como pregunta y respuesta. «¿Dónde entrego el formulario?» / «En secretaría» forma un intercambio porque la segunda intervención responde a la primera."
+    "Narrativa. «El equipo perdía. Marcó al final y empató». El segundo hecho cambia la situación inicial.",
+    "Descriptiva. «La cancha tenía piso de cemento y dos focos junto a cada arco». El tramo presenta propiedades del mismo lugar.",
+    "Argumentativa. «Conviene aplazar el partido. Con el piso mojado, aumenta el riesgo de caídas». La segunda frase da una razón para aceptar la propuesta.",
+    "Explicativa. «Se repitió el penal porque el arquero se adelantó antes del tiro». El tramo aclara por qué ocurrió algo.",
+    "Dialogal. «¿Quién pidió el cambio?» «La entrenadora». La segunda intervención responde a la primera."
    ]
   ],
   [
    "Modo, medio y soporte",
-   "Modo, medio y soporte explican cómo una pieza produce significado y circula. Sus fronteras dependen del marco: la semiótica social de Kress y van Leeuwen y la intermedialidad de Rajewsky estudian problemas relacionados con categorías distintas. En el par UNAE, interesa cómo la escritura pasa de aprobar bases a orientar la postulación. Estas distinciones amplían la comparación cuando los recursos o los medios intervienen en esa transformación.",
+   "Una entrevista de radio permite distinguir [[modo-medio-soporte|modo, medio y soporte]]. La voz hablada y la música son recursos que producen sentido. Son los modos presentes. La radio es el medio que organiza la producción y difusión de la entrevista. Un teléfono o un receptor de radio pueden ser los dispositivos por los que se escucha.",
    [
-    "Modo: recurso socialmente organizado para significar, como escritura, imagen, habla o gesto. La multimodalidad estudia su articulación. En un afiche, palabras, imagen y disposición espacial pueden coordinar una invitación: analizar su aporte conjunto explica la acción propuesta.",
-    "Medio: forma de producción y comunicación, como fotografía, cine o radio. Soporte: material o dispositivo, como papel o pantalla. Una plataforma organiza acceso y circulación. El enlace del aviso UNAE hace consultable la resolución dentro de la orientación a estudiantes.",
-    "Rajewsky distingue transposición —narración adaptada al cine—, combinación —cine con imagen móvil y música— y referencia intermedial —novela que evoca montaje cinematográfico—. Estas categorías sirven para piezas que relacionan medios de esas maneras. En la ruta común, la carta de la unidad 2 y su adaptación a un aviso se comparan por género, destinatario y formulación. La propuesta conserva su carácter de propuesta. Si continúas con una norma y su adaptación, distingue la autoridad del original de quien la explica. Una categoría intermedial resulta pertinente cuando la relación entre medios la justifica.",
-    "Reglamento y aviso pueden cambiar género, destinatario y propósito manteniendo la escritura. Pasar del papel a la pantalla cambia el soporte, sin probar por sí solo transposición. En UNAE, la transformación relevante lleva de la decisión autorizada a la acción esperada del estudiante."
+    "En un cartel, las palabras, la imagen y el espacio pueden trabajar juntas. Por ejemplo, una flecha junto a «Entrada» indica hacia dónde ir. El mismo diseño puede verse impreso en papel o en una pantalla.",
+    "Si una novela se adapta al cine, la historia se cuenta con recursos de otro medio. Esa relación se puede estudiar como [[intermedialidad|intermedialidad]]."
    ]
   ],
   [
    "Recontextualizar implica seleccionar",
-   "Una [[recontextualizacion|recontextualización]] selecciona material al llevarlo a otra situación. Al pasar tu carta a un aviso, puedes conservar lo que propones y cambiar la acción que esperas de quien lee. La carta abierta también llega al estudiantado, pero la petición de decidir se dirige a la carrera. En el aviso, la pregunta se dirige a estudiantes de primer semestre y les da la palabra para proponer ejemplos. El rótulo «Adaptación didáctica propia» identifica el aviso como una producción de clase. En el caso de la UNAE, el aviso enlaza la resolución y destaca fechas y bases para orientar la postulación. Ese enlace permite rastrear cómo una decisión institucional llegó a presentarse a posibles solicitantes."
+   "Una [[recontextualizacion|recontextualización]] ocurre cuando retomamos un mensaje en otra situación y ajustamos qué se dice, a quién se dirige o qué se espera de quien lo recibe. En la ficha 5, el paso de la carta al aviso permite observar ese cambio.",
+   [
+    "El informe de mantenimiento anuncia que el mercado cerrará el martes para reparar las tuberías. En el aviso, la administración empieza por la instrucción a los comerciantes. «Retiren los productos perecederos al cerrar el lunes. El martes repararemos las tuberías y el mercado estará cerrado». El aviso conserva la fecha y el motivo del cierre, y añade lo que necesitan hacer los comerciantes."
+   ]
   ],
   [
-   "Dibujar una relación no la demuestra",
-   "Relacionar piezas permite explicar cómo cambia una acción cuando pasa a otra situación. En UNAE, el aviso enlaza la resolución que aprueba bases y ordena publicarlas: ese vínculo documenta cómo la decisión se presenta a estudiantes como orientación para participar. El enlace, la autoría y las fechas permiten documentar la relación entre las piezas. El «Mapa de relaciones · opcional», dentro de la ficha 5, permite representar esos vínculos; las relaciones añadidas se reúnen en «Mi trabajo». Las propuestas propias conservan ese carácter; investigar recepción requiere evidencias del encuentro con lectores."
+   "Qué pueden mostrar las evidencias",
+   "Un argumento de análisis relaciona palabras concretas con una interpretación. Un cartel que dice «Acceso por la puerta norte» permite afirmar que se indica una entrada. Para saber si los visitantes la encontraron, se pueden observar sus recorridos o escuchar cómo entendieron el cartel.",
+   [
+    "Una [[objecion|objeción]] cuestiona algo que afirmas. El límite precisa hasta dónde llega tu explicación. Si alguien señala que el cartel estaba detrás de una columna, puedes mantener la afirmación sobre lo que dice y dejar abierta la pregunta sobre quién llegó a verlo."
+   ]
+  ],
+  [
+   "Cómo comprobar el vínculo entre dos piezas",
+   "Un [[salto-inferencial|salto inferencial]] ocurre cuando pasamos del dato a una conclusión sin el respaldo que esa conclusión requiere. Si dos carteles anuncian el cierre del mismo parque, podemos comparar qué información destaca cada uno. Para afirmar que el segundo actualiza al primero, podemos buscar una referencia a la versión anterior o un registro del cambio. El cuadro llama ley de paso a la regla que usaríamos para conectar el dato con esa conclusión.",
+   [
+    "En los documentos de la UNAE, el aviso identifica por número la resolución y la enlaza. Esa referencia permite afirmar que el aviso comunica lo decidido en esa resolución. Un registro de lectura o una respuesta de estudiantes servirían para estudiar cómo se entendió el aviso."
+   ]
   ]
- ],
+],
  "6": [
   [
    "Reconstruir organizaciones mixtas",
-   "Las cinco secuencias introducidas en U5 permiten ahora estudiar textos mixtos: cómo se delimitan los tramos, qué relaciones mantienen y qué aportan a la intervención completa. En el ejemplo del taller de lectura, narrar el cambio entre entregas aporta una razón para mantener el intercambio; describir grupo y materiales sitúa la propuesta. Una secuencia puede apoyar a otra: la narración ofrece datos para un argumento sin convertirse por ello en una secuencia argumentativa en cada una de sus frases. La segmentación se justifica con marcas y relaciones entre enunciados, junto con su función en el conjunto.",
+   "Un tramo es un conjunto de frases que cumple una función en el texto. Para delimitar una [[secuencia|secuencia]], identifica qué hacen juntas esas frases y qué cambia cuando empieza el siguiente tramo.",
    [
-    "Narración: en el taller, el paso de respuestas breves a escritos con más referencias constituye la transformación relatada. El orden temporal ayuda a reconstruirla, mientras la relación causal con la intervención docente queda por contrastar. En un trámite, relatar cómo una solicitud pasó de incompleta a admitida cuenta un caso ocurrido; indicar «primero complete el formulario y después envíelo» prescribe actuaciones futuras.",
-    "Descripción: el grupo funciona como anclaje —aquello que se describe— y su número de estudiantes y sus materiales, como aspectualización —propiedades seleccionadas—. Relacionar treinta estudiantes con quince ejemplares sitúa los recursos disponibles para compartir la lectura. Describir cómo funciona habitualmente un trámite presenta un proceso general; narrar qué le ocurrió a una solicitud construye una historia particular.",
-    "Explicación: localizar una expresión difícil y su aclaración permite reconocer qué conocimiento se construye. En la adaptación del trámite, «es decir, demostrarlos» aclara «acreditar tus ingresos». La organización se reconoce en esa relación entre dificultad y respuesta, aunque la pregunta no esté escrita.",
-    "Argumentación: en el taller, contrastar interpretaciones se ofrece como razón para mantener el intercambio. El análisis reconstruye el criterio que conecta esa razón con la propuesta y examina la objeción sobre sus resultados. Ese mismo trabajo permite sostener o discutir una afirmación o una interpretación.",
-    "Diálogo: una intervención adquiere sentido por su relación con las anteriores y siguientes. Si un relato incluye una pregunta y su respuesta, el intercambio queda insertado dentro de la narración. Se conserva su encadenamiento al recortarlo y se identifica si procede de un registro o de una representación escrita."
+    "El aviso de un ascensor puede contar qué ocurrió, describir el equipo o indicar cómo actuar. «Ayer se detuvo entre dos pisos» relata un hecho. «La cabina tiene dos puertas» describe una característica. «Pulsa el botón de alarma y espera» indica qué hacer. El orden de las acciones puede aparecer tanto en un relato como en una instrucción.",
+    "En la descripción, el [[descripcion-tramo|anclaje]] identifica aquello de lo que se habla. La aspectualización es la selección de sus partes o cualidades. En «La cabina tiene dos puertas», la cabina es el anclaje y las puertas son una de las partes seleccionadas.",
+    "Una narración puede dar razones para una propuesta. En el cuadro de esta clase, el relato cuenta qué cambió entre dos entregas. La descripción sitúa los recursos del grupo. La propuesta recoge esos tramos para explicar por qué vale la pena mantener el intercambio.",
+    "Una explicación puede aclarar algo dentro de otro tramo. Después de mencionar el botón de alarma, el aviso puede explicar cómo llega la llamada al personal del edificio.",
+    "Un diálogo puede quedar dentro de un relato. Si la noticia sobre el ascensor reproduce la pregunta de una vecina y la respuesta del técnico, el intercambio muestra cómo se resolvió su duda."
    ]
   ],
   [
    "Una afirmación necesita un puente",
-   "En [[argumentacion|argumentación]], empieza por identificar qué se sostiene, qué razón se ofrece y por qué esa razón apoya la conclusión. Puedes examinar el argumento de un autor o justificar tu propia lectura, incluso si el pasaje describe una situación. En el ejemplo, «Conviene declarar el uso de IA» cumple el papel de conclusión. La premisa es que declararlo informa al docente sobre la ayuda recibida. Calsamiglia y Tusón llaman ley de paso a la regla que las conecta. Aquí la regla expresa por qué conocer la ayuda es pertinente para evaluar la autoría. Un apoyo puede aportar datos para comprobar una premisa o servir de garantía si respalda la regla. Una objeción cuestiona un paso del razonamiento y una reserva delimita la aplicación de la regla. El [[topos|topos]], profundizado en el enfoque histórico-discursivo, designa una regla de conexión argumentativa. También argumentamos al interpretar un texto. En Márquez, por ejemplo, hay que explicar por qué la comparación de experiencias y la propuesta de alianza respaldan la lectura de una unidad basada en reconocer diferencias."
+   "Para sostener una conclusión, identifica la razón que se ofrece y el criterio que la hace pertinente. En el cuadro de esta clase, la [[ley-de-paso|ley de paso]] es ese criterio. La garantía lo respalda. La reserva indica una circunstancia en la que conviene limitar su aplicación.",
+   [
+    "Si se propone adelantar una función para que el público alcance el último autobús, comprobar su hora de salida ayuda a verificar la premisa. Una pauta de programación que toma en cuenta el regreso del público respalda el criterio. Son apoyos para partes distintas del argumento.",
+    "Una [[objecion|objeción]] cuestiona un dato, una conclusión o la relación entre ambos. Preguntar si el autobús mantiene el mismo horario ese día cuestiona la premisa. La regla que conecta una razón con su conclusión también se estudia como [[topos|topos]] en el enfoque histórico-discursivo."
+   ]
   ],
   [
    "Explicar, justificar y evaluar",
-   "La explicación aclara una dificultad: pasa de un asunto a un problema de comprensión y su resolución, con partes a veces implícitas. La justificación ofrece razones para aceptar una afirmación o práctica. En el ejemplo del curso, atribuir un retraso al sistema explica una causa; proponer ampliar el plazo necesita además un criterio. Si una falla ajena al solicitante debe permitir recuperar su oportunidad de participar, ese criterio fundamenta la ampliación. La secuencia convierte así una dificultad técnica en un asunto de responsabilidad y acceso. Los textos llamados expositivos presentan y organizan conocimiento. Aquí se estudia cómo una secuencia explicativa vuelve comprensible un asunto.",
+   "Una [[explicacion|explicación]] aclara algo que el lector necesita entender. Puede responder por qué ocurrió, qué significa una palabra o cómo funciona un proceso. Una justificación ofrece razones para aceptar una afirmación o una decisión. En un mismo escrito podemos encontrar ambas.",
    [
-    "Definir delimita un concepto mediante sus rasgos: «Acreditar significa demostrar que se cumple una condición». Clasificar distribuye casos según un criterio: separar los requisitos académicos de los económicos organiza las condiciones por su ámbito. La expresión «se define como» y la presentación de clases ayudan a reconocer esas operaciones.",
-    "Reformular vuelve comprensible una expresión anterior. En la adaptación propia «acreditar tus ingresos, es decir, demostrarlos», «acreditar» es la dificultad posible, «es decir» marca la reformulación y «demostrarlos» aclara la acción. El estudiante puede entender que debe aportar prueba de sus ingresos; los comprobantes exigidos se consultan en las bases. La aclaración transmite conocimiento sobre la condición sin explicar una causa.",
-    "Ejemplificar concreta una idea mediante un caso, como ilustrar un requisito académico con la matrícula vigente. Una analogía aclara por comparación con otro ámbito: comparar la regla de paso de un argumento con un puente ayuda a comprender que conecta razones y conclusión. «Por ejemplo» y «como» son pistas; la relación entre los enunciados permite decidir qué procedimiento realizan."
+    "Definir indica qué caracteriza un concepto. «Un humedal es una zona donde la presencia habitual de agua determina el suelo y los seres vivos que allí se desarrollan». Clasificar reúne casos según un criterio. Una guía puede agrupar humedales por el tipo de agua que predomina en ellos.",
+    "Reformular vuelve a decir algo de forma más clara. «El suelo está saturado, es decir, ya no puede absorber más agua». Ejemplificar ofrece un caso concreto. «Un manglar es un ejemplo de humedal».",
+    "Una analogía aclara un aspecto al compararlo con algo familiar. Comparar un suelo poroso con una esponja ayuda a imaginar cómo sus espacios pueden retener agua. La comparación se centra en esa propiedad."
    ]
   ],
   [
    "El diálogo hace algo con la evaluación",
-   "El [[dialogo|diálogo]] relaciona contribuciones que se interpretan con lo dicho antes y con la respuesta posterior. En el ejemplo construido, A presenta la inscripción en línea como accesible; B pregunta por quien carece de conexión y A ofrece atención presencial. Cada respuesta modifica lo que se está discutiendo. Calsamiglia y Tusón permiten delimitar esas contribuciones; Bolívar estudia cómo el diálogo articula texto, evaluación y cambio. Su enfoque entiende la evaluación como expresión de valores, sentimientos y emociones que interviene en las relaciones entre participantes y en la circulación o discusión de ideologías. Aquí se analiza cómo se valora el acceso al trámite.",
+   "En el [[dialogo|diálogo]], una intervención puede retomar lo dicho y cambiar lo que se discute. Adriana Bolívar llama evaluación a la forma en que los participantes expresan valores, sentimientos o juicios a medida que interactúan.",
    [
-    "Intervención: contribución de un participante a lo que se está tratando. Turno: ocasión en que toma la palabra; puede contener más de una contribución. Intercambio: conjunto de intervenciones relacionadas, como la pregunta de B y la respuesta de A. El episodio reúne las tres intervenciones alrededor del acceso. El manual también llama secuencia a ese episodio temático; este uso designa un nivel de la interacción, distinto de los cinco tipos de secuencia textual.",
-    "Evaluación: A valora la inscripción mediante «accesible» y ofrece como criterio que se complete en línea. B cuestiona que ese criterio incluya a quien carece de conexión. Se puede identificar quién valora, qué valora y bajo qué criterio, y examinar cómo responde el otro. Evaluar aquí es valorar el trámite, una operación distinta de calificar al estudiante.",
-    "Cambio: A pasa de sostener el acceso digital a ofrecer una alternativa presencial, con lugar y horario. Ese desplazamiento se observa entre las intervenciones del ejemplo; traslado y disponibilidad siguen siendo condiciones pertinentes. Bolívar estudia cambios discursivos y sociales en escalas más amplias: afirmar una transformación institucional o histórica requiere registros comparables a lo largo del tiempo y datos de sus prácticas. La escena didáctica permite analizar el cambio local representado."
+    "En un comedor, alguien dice «Atendemos rápido porque servimos por orden de llegada». Otra persona pregunta «¿Y si solo tenemos quince minutos?». La respuesta «Podemos reservar una franja» introduce una opción que antes no estaba sobre la mesa. La pregunta desplaza la valoración desde el orden de la fila hacia el tiempo del que dispone el usuario.",
+    "Un turno es la ocasión en que una persona toma la palabra. En ese turno puede aportar una o más contribuciones. Una pregunta y la respuesta que la retoma forman un intercambio. Los tres turnos del comedor forman aquí un episodio sobre el tiempo de atención."
    ]
   ],
   [
+   "Revisar una conclusión",
+   "Un contraejemplo muestra un caso que contradice una afirmación general. Un límite de evidencia precisa hasta dónde puedes sostener tu explicación. Si tu informe dice que todos los avisos del museo incluyen un horario, basta encontrar uno que solo indique cómo llegar para revisar el enunciado. Para saber cómo usaron esa información los visitantes, tendrías que consultar su experiencia."
+  ],
+  [
    "Transformar un análisis en enseñanza",
-   "Transformar el análisis en enseñanza exige mostrar cómo un segmento permite comprender una acción, representación o relación situada. La actividad ofrece problema, materiales y criterios para localizar, describir, interpretar y revisar, admitiendo discrepancias justificadas. Su prueba registra qué cambió en la consigna. El expediente integra un informe de 1800–2200 palabras, 2–4 documentos o episodios, 6–10 segmentos localizables, límites y referencias. Las fichas seleccionadas son anexos pertinentes: la exposición relaciona sus evidencias para explicar qué hacen los discursos en los casos estudiados."
+   "Una consigna de análisis ofrece un fragmento localizable y pide usar una expresión para explicar qué hace el texto. Si el lector identifica la expresión pero su respuesta se queda en describirla, revisa si la consigna también le pide relacionarla con la situación. Registra qué ajustaste a partir de lo que observaste en la prueba."
   ]
  ]
 };

@@ -308,89 +308,93 @@ export const classContent={
   }
 ],
  's9-e1':[
-  topic(1,'Personas y destinatarios se reconstruyen','Al hablar, alguien puede tomar posición, nombrar a un grupo y dirigirse a un público. Un «nosotros» puede incluir a quienes escuchan o remitir a un grupo más reducido. Para saber a quién incluye, lee también las palabras que lo rodean.',
-   ['Distingue a quien habla, a quienes aparecen en sus palabras y al público al que se dirige.','Persona gramatical y papel comunicativo no siempre coinciden: «los solicitantes» puede designar a los destinatarios, y una institución puede nombrarse a sí misma, como «esta comisión». La forma por sí sola no decide a quién incluye. Busca también nombres, posesivos y terminaciones verbales.'],
-   'Menchú, discurso del Nobel de la Paz, párrafo que empieza «Considero este Premio». Dos marcas del pasaje son «Considero» y «los derechos de los pueblos indígenas».','«Considero» muestra que Menchú asume la valoración en primera persona. Al contraponer el galardón personal y la conquista colectiva, Menchú invita al público de la ceremonia a reconocer en el premio la lucha de los pueblos indígenas.',
-   'En el pasaje de la entrevista que compara experiencias de mujeres, ¿qué palabras nombran a los grupos y qué diferencia destaca la hablante?','calsamiglia',0)
+  topic(1,'Personas y destinatarios se reconstruyen','En el discurso del Nobel, Rigoberta Menchú Tum habla ante el Comité, las autoridades, sus compatriotas y el resto del público de la ceremonia. El saludo y las palabras con que valora el premio permiten distinguir a quién se dirige y de quién habla.',
+   ['Quien habla. La forma «considero» está en primera persona. Menchú presenta la valoración del premio como suya.','A quién se dirige. El saludo nombra al Comité Nobel y a sus compatriotas guatemaltecos entre los destinatarios.','De quién habla. Al mencionar los derechos de los pueblos indígenas, Menchú presenta al público la lucha colectiva con la que vincula el premio.'],
+   'Del saludo a «Considero este Premio» · Discurso de aceptación del Nobel, 1992.','Menchú recibe el premio a título personal y usa su intervención ante ese público para dar al premio un sentido colectivo. En el cuadro puedes comparar cómo cambian las referencias a quien habla y a quien escucha en otras situaciones.',
+   '¿Qué marca permite identificar a quien habla y qué expresión identifica a las personas a las que se dirige?','calsamiglia',0)
  ],
  's9-e2':[
   {
     "block": 1,
     "title": "Responsabilidad y perspectiva",
-    "explanation": "En la distinción de Ducrot presentada por el manual, el sujeto hablante (ser empírico) produce el mensaje; el locutor es la figura responsable de enunciarlo; los enunciadores son figuras o voces a las que atribuye puntos de vista. No equivalen automáticamente a personas, redactores o firmantes.",
+    "explanation": "Menchú expresa la emoción de recibir el Nobel y después propone una manera de entenderlo ante su público. En el párrafo que comienza «Considero este Premio», contrapone el galardón personal y la conquista colectiva.",
     "points": [
-      "Para esta ficha usamos las definiciones de Ducrot presentadas por Calsamiglia y Tusón: permiten distinguir la responsabilidad de enunciar y los puntos de vista puestos en escena.",
-      "Negar una proposición puede evocar una perspectiva sin identificar un hablante empírico. Rechazar «privilegio», en el ejemplo, disputa la manera de presentar una medida.",
-      "Una persona puede nombrar a un colectivo, hablar en su nombre o reproducir palabras de uno de sus integrantes. En cada caso cambia quién asume la responsabilidad por lo dicho.",
-      "En el pasaje de la entrevista que compara experiencias, localiza cómo se nombra a cada grupo. Explica quién hace la comparación y qué aporta a la respuesta."
+      "Al decir «no como… sino como…», rechaza leer el premio como distinción exclusivamente personal y sostiene que reconoce una lucha colectiva. El cuadro separa esas dos perspectivas y muestra quién asume la segunda.",
+      "En el pasaje del agua, Márquez menciona a dos grupos y ella misma compara sus condiciones de vida. La comparación explica por qué el acceso al agua importa para su propuesta de unidad."
     ],
-    "example": "«La medida no es un privilegio».",
-    "reading": "En esta lectura polifónica de la negación, apoyada en Ducrot según Caldiz, el locutor (L) pone en escena dos puntos de vista: E1 afirma «la medida es un privilegio»; E2 rechaza esa afirmación. L se distancia de E1 y asume E2. Estos puntos de vista se reconstruyen a partir del enunciado. El sujeto hablante es quien produce materialmente el mensaje. El enunciado aislado no identifica a quien habría sostenido E1. El cotexto permite precisar si se responde a algo dicho o se previene una objeción.",
-    "prompt": "¿Podemos atribuir la perspectiva a alguien o solo describir que se evoca?",
+    "example": "«Considero este Premio, no como un galardón hacia mí en lo personal, sino como una de las conquistas […]».",
+    "reading": "La primera persona identifica a Menchú como quien valora el premio. La construcción con «sino» muestra qué interpretación sostiene ante su público.",
+    "prompt": "¿Qué interpretación del premio propone Menchú y qué palabras permiten reconocerla?",
     "source": "caldiz",
     "lesson": 1
   }
 ],
  's10-e1':[
-  topic(1,'Citar también encuadra','Quien incorpora una voz puede apoyarse en ella, discutirla o delimitar su propia posición. Los verbos introductores como «aseguró» o «admitió» y las frases que rodean la cita ayudan a interpretar esa relación.',
-   ['En la entrevista, el «techo de cristal» es una imagen de las barreras poco visibles que dificultan el acceso de las mujeres a puestos de poder.', 'En «La portavoz dijo: “Revisaremos el caso mañana”», la cita directa mantiene el «mañana» de la portavoz. En «La portavoz dijo que revisarían el caso al día siguiente», quien relata adapta la referencia al tiempo de su relato.','El [[ethos|ethos]] es la imagen que alguien construye de sí al hablar. En «Como delegada, transmito el acuerdo del curso», quien habla se presenta como portavoz del grupo y funda en ese papel su derecho a intervenir.'],
-   '«El portavoz aseguró que la medida era necesaria» / «El portavoz admitió que la medida era necesaria».','«Aseguró» presenta la intervención como afirmación firme; «admitió» la encuadra como reconocimiento de algo que podía ofrecer resistencia. Así, quien refiere las palabras orienta la imagen del portavoz y de su posición. El cotexto permite precisar esa lectura.',
-   '¿Qué cambia en la atribución cuando cambia el verbo introductor?','calsamiglia',2)
+  {
+    "block": 1,
+    "title": "La voz de Davis en la respuesta de Márquez",
+    "explanation": "En la entrevista de LatFem de 2021, las periodistas preguntan a Francia Márquez por su candidatura y por la posibilidad de construir unidad entre los feminismos. Márquez propone reconocer las diferencias que afectan a las mujeres y retoma una reflexión de Angela Davis para explicarlo.",
+    "points": [
+      "Qué idea recupera. Márquez presenta como de Davis una crítica a tomar el avance de una figura política como medida del avance de todas las mujeres. La imagen del «techo de cristal» nombra las barreras poco visibles para acceder a puestos de poder.",
+      "Qué aporta Márquez. Al decir que está en el mismo lugar, se reconoce en esa orientación. Luego compara la experiencia de mujeres de la capital que abren el grifo con la de mujeres de una zona rural cuyas hijas reciben agua con mercurio.",
+      "Para qué le sirve esa voz. Márquez se apoya en la reflexión que atribuye a Davis y, con la comparación del agua, sostiene que una lucha común necesita reconocer esas diferencias."
+    ],
+    "exampleSummary": "Otro ejemplo · Cómo cambia el sentido con «aseguró» y «admitió»",
+    "example": "«La directora aseguró que se habían cancelado dos funciones» / «La directora admitió que se habían cancelado dos funciones».",
+    "reading": "La información atribuida a la directora es la misma. «Aseguró» la presenta como una afirmación firme y «admitió» como un reconocimiento. El resto de la noticia ayudaría a entender ante qué preguntas o reclamos se produjo.",
+    "prompt": "¿Para qué le sirve a Márquez incorporar la reflexión que atribuye a Davis?",
+    "source": "calsamiglia",
+    "lesson": 2
+  }
  ],
  's10-e2':[
-  topic(1,'Revisar una atribución con marcas','Una atribución se puede revisar volviendo a las palabras de la entrevista. Si otro lector asigna una idea a una voz distinta, comparen la expresión que cada uno tomó como indicio y lo que se dice antes y después.',
-   ['Una cita puede autorizar una posición o convertirse en objeto de discusión; la relación se reconoce en su presentación.','Una revisión puede corregir a quién se atribuye una idea y, con ello, cambiar la interpretación de la posición del texto.'],
-   'En la entrevista de LatFem, Márquez introduce una idea de Davis y añade «dice ella». En el párrafo siguiente dice «Y yo creo que hoy estoy en el mismo lugar».','«Dice ella» remite a Davis. Con «yo creo», Márquez toma posición. El ejemplo del agua concreta su argumento: reconocer las distintas condiciones en las que viven las mujeres permite pensar una lucha compartida.',
+  topic(1,'Revisar una atribución con marcas','Cuando revises a quién se atribuye una idea, localiza la expresión que presenta su fuente. Lee también lo que viene después para reconocer dónde interviene quien relata o responde.',
+   ['En una entrevista publicada, las preguntas introducen el asunto y cada respuesta puede retomar palabras de otras personas. Las expresiones que introducen esas voces ayudan a seguir quién sostiene cada idea.'],
+   'En la entrevista de LatFem, Márquez presenta una idea de Davis y añade «dice ella». El párrafo siguiente empieza «Y yo creo que hoy estoy en el mismo lugar».','«Dice ella» remite a Davis. Con «yo creo», Márquez expresa su coincidencia con esa orientación. El ejemplo del agua muestra cómo desarrolla su propia postura sobre la unidad entre feminismos.',
    '¿Qué palabras indican que Márquez asume ahora la valoración?','marquez',4)
  ],
  's11-e1':[
   {
     "block": 1,
     "title": "Género, secuencia y medio",
-    "explanation": "El género relaciona tema, estilo y composición con una práctica y sus participantes. En UNAE, la resolución aprueba bases y cronograma; el aviso comunica la decisión y orienta la postulación. Para reconocerlos se examina la combinación de autoridad, destinatarios, formulación y partes del texto. La secuencia, tomada de Adam por el manual, describe su organización interna: un género puede combinar varios tipos de secuencia.",
+    "explanation": "En la UNAE, el Comité de Becas aprueba las bases y el cronograma en una resolución. La Dirección de Bienestar Universitario presenta esa decisión en un aviso dirigido al estudiantado. Las dos piezas tratan de las mismas ayudas y cada una hace algo distinto.",
     "points": [
-      "Composición textual: la resolución pasa de la autoridad y «RESUELVE» al artículo que aprueba las bases y a la orden de publicación. El aviso pasa del saludo a la comunidad estudiantil a la resolución enlazada y las fechas. Ese orden organiza lo que cada destinatario necesita conocer o hacer.",
-      "Estilo: «Aprobar» y «Notifíquese» formulan disposiciones; «ponemos en su conocimiento» presenta el acto de comunicar. Las transcripciones permiten relacionar esas elecciones con la autoridad que decide y la instancia que informa.",
-      "Para identificar secuencias, busca relaciones entre enunciados: cambio entre acontecimientos en la narración; objeto y propiedades en la descripción; razones y conclusión en la argumentación; dificultad y aclaración en la explicación; intervenciones que se responden en el diálogo. Los cinco ejemplos de la lectura previa muestran cómo reconocerlas.",
-      "Un reglamento puede justificar y disponer. Disponer realiza una acción institucional: no es automáticamente una de las cinco secuencias de Adam. Hay que examinar cómo se organiza cada tramo.",
-      "Modo: escritura, habla, imagen o gesto. Medio: forma de producción y comunicación, como cine o fotografía. Soporte: papel o pantalla. Una plataforma organiza circulación; un aviso escrito puede cambiar de género sin cambiar de medio. La intermedialidad amplía el análisis cuando la pieza relaciona medios; no es una etiqueta obligatoria para toda adaptación escrita."
+      "En la resolución, «Aprobar» y «Notifíquese» permiten reconocer a una autoridad que toma una decisión y dispone su publicación. En el aviso, el saludo sitúa a los estudiantes como destinatarios. Las fechas y el enlace a las bases orientan la postulación.",
+      "Su género se reconoce por la acción de cada pieza. Para estudiar una secuencia, mira cómo se relacionan las frases de un tramo. Por ejemplo, las razones que da un documento pueden sostener una decisión. Para reconocer su medio y su soporte, fíjate en cómo se difunde y dónde se lee."
     ],
-    "example": "Una resolución y un aviso de convocatoria pueden referirse a las mismas ayudas.",
-    "reading": "La resolución establece una decisión dentro de un procedimiento; la convocatoria presenta a sus destinatarios una oportunidad y las condiciones para actuar. En las piezas UNAE enlazadas, la disposición de publicar y el aviso permiten estudiar ese vínculo documentado. La relación entre géneros transforma el lugar del lector: de conocer una decisión a reconocerse como posible solicitante.",
-    "prompt": "¿Qué acción permite reconocer el género de cada pieza?",
+    "example": "La resolución aprueba bases y cronograma. El aviso comunica la decisión y orienta la postulación.",
+    "reading": "La resolución y el aviso comparten el tema y el modo escrito. Su propósito y su destinatario explican qué información aparece primero y qué palabras se usan.",
+    "prompt": "¿Qué palabras indican quién decide y cuáles indican qué puede hacer el lector?",
     "source": "calsamiglia",
     "lesson": 0
   }
 ],
  's11-e2':[
-  topic(1,'Recontextualizar implica seleccionar','Recontextualizar cambia la situación en que un contenido adquiere sentido: quién lo comunica, para quién y con qué propósito. La carta abierta pide una decisión a la dirección y también puede ser leída por el estudiantado. Al convertirla en aviso, quienes ya podían leer pasan a recibir una invitación directa a responder.',
-   ['La carrera tiene autoridad para decidir sobre la propuesta. Quien escribe el aviso puede solicitar ejemplos y presentar la idea como pendiente.', 'Resolución → convocatoria de la UNAE. El aviso enlaza la resolución que aprueba las bases y el cronograma. Puedes seguir una decisión publicada hasta su comunicación a los postulantes. Aquí el vínculo se comprueba en los documentos.', 'La selección muestra qué conocimientos se atribuyen al nuevo destinatario y qué respuesta se espera de él.'],
-   'La misma propuesta pasa de una carta abierta a un aviso para primer semestre.','«Propongo que» pide una decisión a la dirección. La pregunta «¿qué ejemplos te ayudarían?» invita al estudiante a intervenir. La propuesta sigue pendiente en las dos piezas.',
-   '¿Qué palabras muestran quién puede decidir y quién recibe la invitación a responder?','fairclough',3)
+  topic(1,'Recontextualizar implica seleccionar','Al pasar de una carta abierta a un aviso, cambia la acción que se espera del destinatario. Quien lee la carta como parte de la comunidad universitaria puede pasar a ser la persona a quien se dirige la pregunta del aviso.',
+   ['En la carta, el autor pide una decisión a la dirección. En el aviso, cuenta lo que propuso e invita al estudiantado de primer semestre a sugerir ejemplos. En ambas piezas, la decisión está pendiente.','Si adaptas una decisión ya aprobada, conserva a quién se atribuye y las condiciones que importan al lector. En el caso de la UNAE, el aviso enlaza la resolución del comité y destaca las fechas en que se puede postular.'],
+   'La misma propuesta pasa de una carta abierta a un aviso para primer semestre.','«Propongo que» pide una decisión a la dirección. «Propuse» informa de la petición. La pregunta «¿qué ejemplos te ayudarían?» invita al estudiante a responder.',
+   '¿Qué palabras indican quién puede decidir y quién puede responder?','fairclough',3)
  ],
  's12-e1':[
-  topic(1,'De las evidencias al argumento parcial','Un argumento de análisis explica una relación que las evidencias permiten ver. Retomamos la carta y el aviso de la semana 11 como ejemplo de una pregunta sobre el destinatario. Comparamos qué se pide y a quién en cada texto.',
-   ['Explica qué muestra cada segmento y cómo responde a la pregunta.','Añade una objeción pertinente y delimita qué parte de la conclusión afecta.'],
-   'En la carta, «Propongo que la carrera publique ejemplos de uso de IA». En el aviso de aula, «Si estás en primer semestre, ¿qué ejemplos te ayudarían?».','En la carta, «propongo que» presenta a la dirección una decisión por tomar. En el aviso, la pregunta directa invita a estudiantes de primer semestre a sugerir ejemplos. Las dos piezas mantienen el tema y muestran que cambian el destinatario y la acción que se le pide.',
-   '¿Qué relación sostiene este párrafo y qué conclusión excedería sus datos?','guia-5',4)
+  topic(1,'De las evidencias al argumento parcial','Un argumento parcial responde a una parte de la pregunta del expediente. La explicación une dos pasajes y dice qué permite ver su comparación.',
+   ['Retomamos la carta y el aviso de la semana 11. En la carta, «propongo que» presenta a la dirección una decisión por tomar. En el aviso, una pregunta directa invita a estudiantes de primer semestre a sugerir ejemplos.','Una objeción posible es que los estudiantes también pueden leer la carta. Pueden hacerlo. La afirmación más precisa es que el aviso les pide responder de manera directa. El límite aparece al hablar del efecto. Para saber cómo entendieron la pregunta, harían falta respuestas de quienes leyeron el aviso.'],
+   'En la carta, «Propongo que la carrera publique ejemplos de uso de IA». En el aviso de aula, «Si estás en primer semestre, ¿qué ejemplos te ayudarían?».','Los dos textos comparten el tema y se dirigen de manera directa a personas distintas. La carta pide a la dirección que publique ejemplos y el aviso pide al estudiantado que sugiera cuáles le ayudarían.',
+   '¿Qué relación sostienen estos pasajes y qué dato serviría para estudiar cómo leyeron el aviso?','guia-5',4)
  ],
  's12-e2':[
-  topic(1,'Un salto inferencial necesita un puente','Explicar cómo un discurso circula exige documentar relaciones entre piezas. Una referencia a la resolución o una disposición de publicar puede vincular la decisión con su convocatoria. Ese puente permite estudiar cómo una institución comunica lo decidido a posibles solicitantes.',
-   ['Para reconstruir la circulación, busca un vínculo documentado entre las versiones.','Una semejanza temática sirve para comparar las piezas.'],
-   '«Ambos avisos hablan de becas; por eso uno deriva del otro».','La conclusión se apoya en una regla implícita que habría que justificar. Busca una cita, un enlace, una identificación de versión u otra fuente que documente el vínculo.',
-   '¿Qué dato falta entre la observación y la conclusión?','guia-5',4)
+  topic(1,'Un salto inferencial necesita un puente','Para afirmar que una pieza retoma otra, busca la marca que las vincula. En el aviso de la UNAE, el número de la resolución y el enlace permiten identificar qué decisión comunica Bienestar Universitario.',
+   ['Fíjate en el paso entre lo que observas y lo que concluyes. Dos carteles sobre el cierre del mismo parque comparten tema. Una nota identificada como actualización de la primera versión aportaría evidencia de que uno modifica al otro.','Para revisar una comparación, distingue las palabras que sustentan lo que afirmas, la fuente del vínculo y los datos de lo que hizo el lector. Cada uno responde a una pregunta.'],
+   '«Ambos carteles hablan del cierre del parque, así que uno actualiza al otro».','La conclusión se apoya en una regla implícita. Para sostenerla, hace falta una referencia a la primera versión, un número compartido que identifique la misma comunicación o un registro del cambio.',
+   '¿Qué pista permitiría sostener que el segundo cartel actualiza al primero?','guia-5',5)
  ],
  's13-e1':[
   {
     "block": 1,
     "title": "Un texto puede combinar secuencias",
-    "explanation": "Narrar, describir, explicar, argumentar y dialogar contribuyen a construir una intervención. Una narración presenta un cambio como relevante; una descripción selecciona rasgos desde un punto de vista; un argumento sostiene una afirmación, interpretación o decisión. Retomamos los criterios de U5 para explicar cómo esas organizaciones se combinan y dónde empieza o termina cada tramo del género estudiado.",
+    "explanation": "En el ejemplo del taller de lectura, el texto cuenta un cambio, describe las condiciones del grupo y termina con una propuesta. El paso entre tramos se reconoce cuando cambia lo que hacen las frases.",
     "points": [
-      "En el taller, el relato une dificultad inicial, intervención docente y cambio posterior. El cambio en las entregas sostiene la segmentación narrativa; atribuirlo causalmente al intercambio requiere contraste.",
-      "La descripción toma al grupo y sus materiales como anclaje y selecciona número y propiedades. Relacionar estudiantes y ejemplares sitúa las condiciones de la práctica que se propone mantener.",
-      "En un trámite, «la solicitud estaba incompleta y luego fue admitida» relata una transformación particular. Describir su funcionamiento habitual presenta un proceso general; ordenar completar y enviar el formulario prescribe actuaciones. El orden temporal puede participar en las tres funciones: hay que identificar qué hace el tramo.",
-      "La propuesta de mantener el intercambio se apoya en el contraste de interpretaciones. La narración y la descripción preparan ese argumento; cada segmento conserva su organización y aporta a la función del conjunto.",
-      "Una aclaración puede insertarse en una descripción y un intercambio puede representarse dentro de un relato. Delimita la relación que justifica cada recorte; un conector, una fecha o unas comillas aisladas no deciden la clasificación."
+      "«En la siguiente entrega» ayuda a seguir el cambio en el tiempo. Cuando el texto indica cuántos estudiantes y ejemplares hay, pasa del relato a describir las condiciones del taller.",
+      "«Conviene mantener» introduce la propuesta. El relato aporta un resultado que vale la pena examinar y la descripción sitúa los recursos para llevarla a cabo. Para saber qué produjo el cambio en las entregas, habría que comparar qué hicieron los estudiantes y cómo cambiaron sus escritos."
     ],
     "example": "«En el primer taller de lectura, el grupo entregó respuestas muy breves. La docente incorporó un intercambio en parejas y, en la siguiente entrega, aparecieron más referencias al cuento. El curso reúne a treinta estudiantes y cuenta con quince ejemplares impresos, con márgenes amplios para anotar. Conviene mantener el intercambio para contrastar interpretaciones, pero habrá que comprobar quiénes participan y qué cambia en cada escrito antes de atribuirle la mejora».",
     "reading": "El relato selecciona una dificultad, una intervención docente y un cambio posterior. La descripción presenta las condiciones del grupo. Juntos preparan la propuesta de mantener el intercambio y construyen una imagen de docencia que interviene y revisa sus decisiones. El texto ofrece una justificación provisional; establecer una relación causal requiere contrastar los resultados. Cada tramo adquiere función en esa intervención completa.",
@@ -403,16 +407,14 @@ export const classContent={
   {
     "block": 1,
     "title": "Explicar y justificar tienen preguntas distintas",
-    "explanation": "La explicación aclara una dificultad: puede definir, clasificar, reformular, ejemplificar, usar analogías o relacionar causas. No se limita a lo causal. La justificación sostiene por qué aceptar una afirmación o una decisión. Pueden combinarse, pero comprender una causa no obliga a aceptar una medida.",
+    "explanation": "La primera frase del ejemplo explica por qué se inundó un patio. La segunda usa esa información para justificar el traslado de un encuentro. Cada una responde a una pregunta distinta.",
     "points": [
-      "Definir delimita qué significa un concepto; clasificar organiza casos según un criterio. Ejemplificar concreta una idea en un caso; la analogía la aclara mediante la comparación con otro ámbito.",
-      "Reformular aclara una expresión anterior. En «acreditar tus ingresos, es decir, demostrarlos», ejemplo de adaptación propia ya trabajado, «acreditar» puede plantear la dificultad, «es decir» señala la operación y «demostrarlos» aporta una formulación más familiar. Se entiende la necesidad de aportar prueba; las bases establecen los comprobantes.",
-      "Los textos llamados expositivos presentan y organizan conocimiento. La secuencia explicativa de Adam permite estudiar cómo se pasa de una dificultad a su aclaración.",
-      "Para explicar el retraso, muestra cómo se produjo a partir del fallo. Para justificar la ampliación del plazo, explicita el criterio que vincula el fallo con esa decisión."
+      "La frase con «porque» responde qué causó la inundación. La frase con «Por eso» propone una respuesta. La razón para trasladar el encuentro depende de que el salón esté disponible y permita realizarlo en condiciones adecuadas.",
+      "Un texto expositivo organiza conocimiento. Dentro de él, una secuencia explicativa ayuda a resolver una duda concreta. En la lectura previa, «es decir» enlaza un término con su reformulación."
     ],
-    "example": "«El retraso se produjo por un fallo del sistema; por tanto, debemos ampliar el plazo».",
-    "reading": "La causa atribuida al sistema representa el retraso como un problema ajeno al solicitante. Ampliar el plazo se vuelve defendible si se adopta el criterio de que ese fallo no debe perjudicar su acceso al trámite. El análisis hace explícito el valor que conecta la explicación con la decisión; comprobar el fallo y discutir el criterio son operaciones distintas.",
-    "prompt": "¿Qué premisa adicional conecta la explicación con la decisión?",
+    "example": "«El patio se inundó porque se tapó el desagüe. Por eso, propongo trasladar el encuentro al salón».",
+    "reading": "El desagüe tapado explica la inundación. Para justificar el traslado, se toma en cuenta que el salón permite realizar el encuentro en condiciones adecuadas.",
+    "prompt": "¿Qué pregunta responde cada frase y qué razón sostiene la propuesta?",
     "source": "calsamiglia",
     "lesson": 2
   }
@@ -423,13 +425,11 @@ export const classContent={
     "title": "El argumento necesita una regla de paso",
     "explanation": "Para justificar una lectura, empieza por tres preguntas. ¿Qué sostienes? ¿Qué palabras te llevan a pensarlo? ¿Por qué esas palabras respaldan tu lectura? Considera después una objeción que te obligue a precisar lo que afirmas.",
     "points": [
-      "Primero localiza la razón (premisa) y lo que se sostiene (conclusión). Pregúntate qué criterio permite pasar de una a la otra.",
-      "Para consultar el esquema completo, en el manual (Plantin y Toulmin), la ley de paso es la regla y la garantía, su apoyo. Una reserva indica cuándo limitar su aplicación. En Wodak, el topos funciona como regla de conexión.",
-      "En el ejemplo de la carta, la tesis es la conclusión y la razón aporta la premisa. El cuadro hace explícito el criterio que las conecta. Una objeción puede cuestionar esa conexión o el dato en que se apoya.",
-      "También se argumenta al analizar un texto: concluir que Márquez presenta una unidad basada en reconocer diferencias exige relacionar su comparación de experiencias con la propuesta final de alianza. Esas marcas sostienen una interpretación; el análisis debe explicar el vínculo y considerar una lectura alternativa."
+      "Para reconstruir el argumento del ejemplo, ubica la hora del último autobús y la propuesta de adelantar la función. La ley de paso conecta ambas. La garantía respalda esa regla y la reserva indica una circunstancia en que habría que reconsiderar su aplicación.",
+      "Al justificar tu lectura de un texto, usa la misma lógica. Márquez compara el acceso al agua en dos lugares y vincula el reconocimiento de esa diferencia con la posibilidad de actuar juntas. Ambas marcas respaldan la lectura de una unidad construida a partir de condiciones distintas."
     ],
-    "example": "«Conviene declarar el uso de IA porque así el docente sabe qué ayuda recibió el estudiante».",
-    "reading": "La tesis de la carta funciona aquí como conclusión. La razón aporta la premisa: declarar el uso informa al docente sobre la ayuda recibida. La regla de paso explica por qué eso cuenta a favor de la propuesta: conocer qué ayuda hubo es pertinente para evaluar la autoría. Un apoyo de la carta puede respaldar la premisa o, si justifica el criterio, servir de garantía de la regla. Una objeción puede cuestionar cuánto aclara la declaración; la reserva acota en qué casos se aplica la regla.",
+    "example": "«Conviene adelantar la función porque termina después de que sale el último autobús».",
+    "reading": "La regla de paso explica por qué el horario del autobús es pertinente para la propuesta. Parte del público depende de ese servicio para volver a casa. Si alguien señala que los sábados el último autobús sale más tarde, la objeción se comprueba revisando el horario de ese día.",
     "prompt": "¿Bajo qué condición dejaría de ser aceptable este paso?",
     "source": "wodak",
     "lesson": 1
@@ -439,15 +439,13 @@ export const classContent={
   {
     "block": 1,
     "title": "Una respuesta modifica la interacción",
-    "explanation": "El diálogo relaciona las contribuciones de los participantes: una respuesta retoma, reformula, objeta o evalúa lo anterior. Bolívar entiende la evaluación como expresión de valores, sentimientos y emociones y estudia cómo interviene en la relación entre participantes y en la circulación o discusión de ideologías. El ejemplo permite reconocer quién valora el trámite, con qué criterio y cómo la respuesta modifica esa valoración.",
+    "explanation": "Para analizar qué cambia en el diálogo ilustrado, sigue la palabra «accesible». La organización la usa para valorar la inscripción en línea. La estudiante introduce una condición que ese criterio deja fuera: disponer de conexión.",
     "points": [
-      "Una intervención es la contribución de un participante. El turno es la ocasión en que toma la palabra y puede incluir varias contribuciones. La pregunta de B y la respuesta final de A forman un intercambio; conservar la primera valoración de A permite entender qué cuestiona B. Las tres intervenciones forman aquí un episodio sobre el acceso.",
-      "«Accesible» expresa una valoración de A sobre la inscripción; completarla en línea es el criterio que ofrece. B introduce a quienes carecen de conexión y discute ese criterio. La evaluación concierne al trámite y a las condiciones de sus usuarios.",
-      "A pasa de presentar el canal digital como razón de accesibilidad a ofrecer atención presencial. Este cambio entre intervenciones puede observarse en el diálogo construido. Investigar cambio discursivo o social a mayor escala, como una transformación de la atención institucional, requiere comparar registros y prácticas en el tiempo.",
-      "Distingue interacción registrada de diálogo reconstruido dentro de un relato. En el manual, secuencia también designa un episodio temático de la interacción; aquí usamos episodio para diferenciar ese alcance de los cinco tipos de secuencia textual."
+      "La respuesta de la organización retoma la pregunta y ofrece un lugar y un horario de atención. El cambio que podemos ver está en lo que se ofrece y en el criterio con que se discute el acceso.",
+      "Si analizas una conversación registrada, identifica cuándo y cómo se produjo. La viñeta muestra una situación representada que permite ensayar esa lectura."
     ],
     "example": "A: «La inscripción al taller de lectura es accesible: se completa en línea». B: «¿Y cómo se inscribe quien no tiene conexión?». A: «Por eso ofrecemos un punto de atención en el campus, de ocho a doce».",
-    "reading": "B cuestiona que la conexión esté al alcance de todas las personas. A responde con una alternativa presencial y desplaza el foco hacia un lugar y un horario. Esa respuesta atiende la dificultad de conexión; quedan por examinar el traslado y la disponibilidad en ese horario antes de dar por resuelto el acceso. Para estudiar un cambio en la atención institucional, compara otros intercambios y prácticas a lo largo del tiempo.",
+    "reading": "La pregunta de B desplaza la discusión hacia quienes carecen de conexión. La respuesta de A ofrece atención presencial. Para estudiar si esa opción resulta accesible, examina el traslado y la disponibilidad en ese horario. Para estudiar un cambio en la atención institucional, compara otros intercambios y prácticas a lo largo del tiempo.",
     "prompt": "¿Qué modifica la respuesta y dónde se observa la modificación?",
     "source": "bolivar",
     "lesson": 3

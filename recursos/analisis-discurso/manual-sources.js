@@ -43,8 +43,8 @@ export const lessonManualSources={
  2:[['writing','emissionRoles','modalityTypes'],['implicit','implicatures','corpus'],['texture','writtenLanguage','argument'],['materiality'],['persons','modalityTypes'],['writing','processes','argument','persons']],
  3:[['context','deixis'],[],[],['research'],['research']],
  4:[['persons'],['voices'],['voices'],[],['voices']],
- 5:[['genres'],['sequences','narrative','description','explanation','argument','dialogue'],[],[],[]],
- 6:[['sequences','narrative','description','explanation','argument','dialogue'],['argument'],['explanation'],['dialogue'],['research']]
+ 5:[['genres'],['sequences','narrative','description','explanation','argument','dialogue'],[],[],[],['argument']],
+ 6:[['sequences','narrative','description','explanation','argument','dialogue'],['argument'],['explanation'],['dialogue'],['research'],[]]
 };
 export const classManualSources={
  's1-e1':['foundations'],'s1-e2':['foundations','cotext'],
@@ -64,7 +64,8 @@ export const conceptManualSources={
  representacion:['persons','modality'],tesis:['argument'],'razon-argumentativa':['argument'],'apoyo-argumentativo':['argument'],objecion:['argument'],
  paraverbal:['voice'],inferencia:['processes','implicit'],macroestructura:['texture'],contexto:['context','deixis'],
  reflexividad:['position'],persona:['persons'],polifonia:['voices'],'discurso-referido':['voices'],
- ethos:['ethos'],genero:['genres'],secuencia:['sequences'],argumentacion:['argument'],dialogo:['dialogue']
+ ethos:['ethos'],genero:['genres'],secuencia:['sequences'],argumentacion:['argument'],dialogo:['dialogue'],
+ 'descripcion-tramo':['description'],explicacion:['explanation'],'ley-de-paso':['argument']
 };
 export const manualSelection=keys=>[...new Set(keys||[])].map(key=>manualPassages[key]).filter(Boolean).join('; ');
 export const manualCitation=keys=>keys?.length?`Apoyo en Las cosas del decir, Calsamiglia y Tusón (2012): ${manualSelection(keys)}. Las páginas sin indicación de edición impresa corresponden al archivo consultado. Síntesis y ejemplos propios del curso; consulta opcional del manual.`:'';

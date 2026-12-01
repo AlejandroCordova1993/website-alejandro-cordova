@@ -697,7 +697,7 @@ export const sessions=[
     "unit": 4,
     "duration": 120,
     "title": "Dar voz y asumir responsabilidad",
-    "question": "¿Quién se responsabiliza de esta proposición?",
+    "question": "¿Qué interpretación del premio sostiene Menchú?",
     "resource": "marquez",
     "product": "Ficha 4: primer párrafo sobre las personas y los grupos de ambos textos.",
     "agenda": [
@@ -766,7 +766,7 @@ export const sessions=[
         "Guarda la explicación y conserva el localizador para revisar la atribución."
       ]
     ],
-    "preparation": "Relee «Citar también encuadra» y «Hablar desde una experiencia y en nombre de otros». Ten a mano tu primer párrafo y el pasaje de la voz citada."
+    "preparation": "Retoma tu primer párrafo y el pasaje en el que Márquez menciona a Davis. Lee «Citar también encuadra» en la teoría de esta clase."
   },
   {
     "id": "s10-e2",
@@ -927,7 +927,7 @@ export const sessions=[
         "Comprueba el guardado y completa «Referencias y atribuciones». Antes del próximo taller, amplía el desarrollo con las demás evidencias pertinentes."
       ]
     ],
-    "preparation": "Relee «Recontextualizar implica seleccionar» y «Dibujar una relación no la demuestra». Trae la pregunta de tu expediente y dos pasajes ya guardados que ayuden a responderla."
+    "preparation": "Retoma la pregunta de tu expediente y dos pasajes ya guardados que ayuden a responderla. Lee «Qué pueden mostrar las evidencias»."
   },
   {
     "id": "s12-e2",
@@ -971,7 +971,7 @@ export const sessions=[
         "Comprueba el guardado de la revisión de la ficha 5 y del hito 3. Completa las referencias utilizadas."
       ]
     ],
-    "preparation": "Trae la comparación de la ficha 5 y los dos o tres párrafos del expediente con sus pasajes de apoyo. Si usaste la misma comparación en el informe, basta una copia."
+    "preparation": "Lee «Cómo comprobar el vínculo entre dos piezas». Trae la comparación de la ficha 5 y los dos o tres párrafos del expediente con sus pasajes de apoyo. Si usaste la misma comparación en el informe, basta una copia."
   },
   {
     "id": "s13-e1",
@@ -1083,7 +1083,7 @@ export const sessions=[
         "Comprueba el guardado de ambos avances. Conserva la objeción y sus localizadores para revisar la conclusión."
       ]
     ],
-    "preparation": "Relee «Una afirmación necesita un puente» en «Teoría». Trae el pasaje y tu explicación de la semana 13. En clase examinarás cómo se sostiene esa lectura."
+    "preparation": "Lee «Una afirmación necesita un puente» en «Teoría». Retoma el pasaje y tu explicación de la semana 13. En clase examinarás cómo se sostiene esa lectura."
   },
   {
     "id": "s14-e2",
