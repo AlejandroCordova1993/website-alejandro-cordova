@@ -358,7 +358,7 @@ export const sessions=[
       [
         10,
         "Intercambiar borradores",
-        "Intercambia tu carta con un compañero. Lean primero en silencio, antes de que el autor explique su intención. Anota quién escribió la carta y quién la revisa."
+        "Intercambia tu carta con un compañero. Lean primero en silencio, antes de que el autor explique su intención. Anota quién escribió la carta y tu nombre como autor del análisis."
       ],
       [
         15,
@@ -373,7 +373,7 @@ export const sessions=[
       [
         10,
         "Cierre y continuidad",
-        "Conserva las expresiones señaladas y tu primera lectura. En la siguiente clase desarrollarás esos mismos comentarios."
+        "Conserva las expresiones señaladas y tu primera lectura. En la siguiente clase retomarás esas marcas para responder las cinco preguntas."
       ]
     ],
     "preparation": "Lee la explicación sobre conocimientos e inferencias en «Teoría». Trae tu carta completa para intercambiarla. Si trabajas en papel, lleva una copia o acuerda cómo conservar el borrador comentado."
@@ -402,7 +402,7 @@ export const sessions=[
       [
         30,
         "Analizar la carta del compañero",
-        "Responde las cinco preguntas de la ficha 2. Reúne las expresiones que te ayuden a justificar cada conclusión e indica en qué párrafos aparecen. Guarda tus respuestas en papel o en «Mi lectura de la carta del compañero». Entrega tu análisis al docente y comparte con el autor un comentario final que retome un hallazgo y las palabras que lo sustentan."
+        "Responde las cinco preguntas de la ficha 2. Reúne las expresiones que te ayuden a justificar cada conclusión e indica en qué párrafos aparecen. Elige dónde responder: en el PDF descargable, en tus hojas o en «Mi lectura de la carta del compañero». Entrega tu análisis al docente y comparte con el autor un comentario final que retome un hallazgo y las palabras que lo sustentan."
       ],
       [
         20,
@@ -417,7 +417,7 @@ export const sessions=[
       [
         10,
         "Cierre",
-        "Conserva tu análisis individual. Guarda también los que recibiste sobre la tuya: adjúntalos en papel o pégalos al inicio de «Tres decisiones de revisión», con el nombre del revisor. Continúa después tu revisión."
+        "Conserva tu análisis individual donde lo escribiste. Guarda el comentario que recibiste sobre tu carta, con el nombre del lector, junto a tus hojas o al inicio de «Tres decisiones de revisión». Continúa después tu revisión."
       ]
     ],
     "preparation": "Lee «Del significado local al global» en «Teoría». Retoma la carta del compañero, tu primera lectura y las expresiones señaladas."
@@ -470,7 +470,7 @@ export const sessions=[
       [
         10,
         "Recuperar el mismo trabajo",
-        "Reúne el borrador, los comentarios y la versión revisada. Comprueba que cada texto tenga autor y que los comentarios identifiquen al revisor."
+        "Reúne el borrador, los comentarios y la versión revisada. Comprueba que cada texto tenga autor y que el comentario recibido identifique a quien leyó tu carta."
       ],
       [
         25,
@@ -495,7 +495,7 @@ export const sessions=[
       [
         10,
         "Cierre",
-        "Comprueba que tengas el borrador, tu lectura de la carta del compañero, la carta final, los comentarios recibidos y las tres decisiones. Si trabajaste la presentación fuera de la web, conserva también ese formato. Marca la revisión terminada en el cuaderno o entrega tus hojas por el canal indicado. En la unidad 3, la lectura común será el pronunciamiento de Sarayaku."
+        "Comprueba que tengas el borrador, tu lectura de la carta del compañero, la carta final, los comentarios recibidos y las tres decisiones. Si trabajaste la presentación fuera de la web, conserva también ese formato. Entrega tu trabajo por el canal indicado en clase. Si ya entregaste tu análisis, basta con identificarlo. Si completaste toda la ficha en el cuaderno web, puedes marcar la revisión como terminada. En la unidad 3, la lectura común será el pronunciamiento de Sarayaku."
       ]
     ],
     "preparation": "Trae tu carta revisada, el borrador comentado y la decisión de presentación. Consulta «Teoría» para relacionar la revisión con la respuesta de tu lector."

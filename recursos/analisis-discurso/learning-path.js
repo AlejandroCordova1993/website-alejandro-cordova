@@ -3,8 +3,8 @@ import {projectSections} from './navigation.js';
 export const fichaPhaseLinks={
  's4-e1':['borrador','Empezar mi carta'],
  's4-e2':['borrador','Continuar mi borrador'],
- 's5-e1':['lectura','Comentar la carta del compañero'],
- 's5-e2':['lectura','Completar mis comentarios'],
+ 's5-e1':['lectura','Empezar mi análisis de la carta'],
+ 's5-e2':['lectura','Completar mi análisis individual'],
  's6-e1':['decisiones','Abrir «Tres decisiones de revisión»'],
  's6-e2':['revision','Completar la versión final'],
  's7-e1':['pasajes','Localizar los dos pasajes'],

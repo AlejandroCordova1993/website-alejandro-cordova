@@ -49,12 +49,12 @@ export const classWriting={
     "help": "Continúa «Borrador de mi carta» o las mismas hojas."
   },
   "s5-e1": {
-    "focus": "Lee la carta del compañero y identifica tema y tesis y marca las expresiones que vas a comentar.",
-    "help": "Escribe al margen o en «Mi lectura de la carta del compañero»."
+    "focus": "Identifica el tema y la tesis de la carta del compañero. Marca las expresiones que vas a analizar.",
+    "help": "Anota tu primera lectura en el PDF, en tus hojas o en «Mi lectura de la carta del compañero»."
   },
   "s5-e2": {
     "focus": "Completa tu análisis de la carta del compañero y empieza la revisión de tu propia carta.",
-    "help": "Conserva el borrador y trabaja en «Versión final de mi carta» o en otra hoja."
+    "help": "Termina las cinco respuestas donde empezaste tu análisis. Cuando recibas el comentario sobre tu propia carta, retoma tu borrador para revisarlo."
   },
   "s6-e1": {
     "focus": "Revisa el título, los párrafos y la jerarquía visual de la misma carta.",
