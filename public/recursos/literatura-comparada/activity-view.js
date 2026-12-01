@@ -1,11 +1,11 @@
-import {encounters,dayLabel} from './encounters.js?v=lc-8762fe2464bc';
-import {classHref} from './class-flow.js?v=lc-8762fe2464bc';
-import {activityAdvance,activityHref} from './activities.js?v=lc-8762fe2464bc';
-import {focusedComparison,focusedArgument} from './activity-workspace.js?v=lc-8762fe2464bc';
-import {fichaTitles} from './class-flow.js?v=lc-8762fe2464bc';
-import {essayStageLink} from './teaching.js?v=lc-8762fe2464bc';
-import {activityProducts} from './seminar.js?v=lc-8762fe2464bc';
-import {paperActivityGuide,paperActivityAdvance} from './paper-activities.js?v=lc-8762fe2464bc';
+import {encounters,dayLabel} from './encounters.js?v=lc-e29d4f59f4f6';
+import {classHref} from './class-flow.js?v=lc-e29d4f59f4f6';
+import {activityAdvance,activityHref} from './activities.js?v=lc-e29d4f59f4f6';
+import {focusedComparison,focusedArgument} from './activity-workspace.js?v=lc-e29d4f59f4f6';
+import {fichaTitles} from './class-flow.js?v=lc-e29d4f59f4f6';
+import {essayStageLink} from './teaching.js?v=lc-e29d4f59f4f6';
+import {activityProducts} from './seminar.js?v=lc-e29d4f59f4f6';
+import {paperActivityGuide,paperActivityAdvance} from './paper-activities.js?v=lc-e29d4f59f4f6';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 function essayLinksForActivity(key){

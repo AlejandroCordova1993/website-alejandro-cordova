@@ -1,6 +1,6 @@
-import {courseModules,taskNotes,optionalComparison} from './curriculum.js?v=lc-8762fe2464bc';
-import {resourceById} from './corpus.js?v=lc-8762fe2464bc';
-import {keyNames,fieldLabel,archivedKeys} from './state.js?v=lc-8762fe2464bc';
+import {courseModules,taskNotes,optionalComparison} from './curriculum.js?v=lc-e29d4f59f4f6';
+import {resourceById} from './corpus.js?v=lc-e29d4f59f4f6';
+import {keyNames,fieldLabel,archivedKeys} from './state.js?v=lc-e29d4f59f4f6';
 
 export const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function collectEvidence(state){
