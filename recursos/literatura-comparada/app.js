@@ -3,7 +3,7 @@ import {renderActivityPage,renderDigitalActivityPage,activityReviewHtml} from '.
 import {taskNotes,optionalComparison} from './curriculum.js?v=lc-91bb45b49093';
 import {encounters,dayLabel} from './encounters.js?v=lc-91bb45b49093';
 import {classHref,classFromHash,resumeHref,projectPhases,suggestedProjectPhase,workDestination,fichaTitles} from './class-flow.js?v=lc-91bb45b49093';
-import {renderClassPage} from './classroom-view.js?v=lc-91bb45b49093';
+import {renderClassPage} from './classroom-view.js?v=lc-446ada401113';
 import {weeks} from './schedule.js?v=lc-91bb45b49093';
 import {essayMilestones} from './journey.js?v=lc-91bb45b49093';
 import {collectEvidence,insertPassage,projectDesk,relationDiagram,deliveryHtml,deliveryChecklist,annexOptions,alertHtml,fichaChecklist,fichaHtml,activityProducts,activityChecklist,activityHtml,projectTextHtml} from './seminar.js?v=lc-91bb45b49093';
