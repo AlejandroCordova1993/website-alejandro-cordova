@@ -126,7 +126,7 @@
   <noscript>Activa JavaScript en tu navegador para responder el cuestionario y consultar las explicaciones.</noscript>
   <p class="hint" id="storageWarning" role="status" hidden>Tu navegador impide guardar el avance. Puedes completar la práctica, pero al recargar o cerrar esta pestaña perderás la ronda.</p>
   <section id="home" class="intro" aria-labelledby="title">
-    <p class="eyebrow">Unidades 1 y 2 · 40 preguntas</p>
+    <p class="eyebrow">Unidades 1 y 2 · <span id="itemCount">30</span> preguntas</p>
     <h1 id="title" tabindex="-1">Cuestionario de práctica</h1>
     <p class="lead">Repasa los conceptos de <em>Comparar y elegir</em> y <em>Voces y poder</em>. Ponlos en práctica con situaciones breves y un caso de análisis por semana.</p>
     <div class="mode-list">
@@ -144,7 +144,7 @@
   <div id="toolbar" class="toolbar" hidden><strong id="modeLabel"></strong><button id="modes" class="quiet" type="button">Cambiar de modo</button></div>
   <section id="quiz" hidden aria-label="Pregunta de práctica">
     <div class="progress-text"><span id="position"></span><span id="counter"></span></div>
-    <progress id="progress" max="40" value="0" aria-label="Preguntas respondidas"></progress>
+    <progress id="progress" value="0" aria-label="Preguntas respondidas"></progress>
     <form class="jump" id="jumpForm"><label for="jump">Elegir pregunta</label><select id="jump"></select><button type="submit" id="go" class="secondary">Ir</button></form>
     <article class="panel" aria-labelledby="prompt">
       <p class="eyebrow" id="context" tabindex="-1"></p>
@@ -198,31 +198,6 @@
   }
 }</script>
 <script type="application/json" id="items">[
-  {
-    "week": 1,
-    "topic": "Intercambio literario e historia de la disciplina",
-    "prompt": "¿Qué permite distinguir la historia de los intercambios literarios de la historia de la literatura comparada como disciplina?",
-    "options": [
-      {
-        "text": "La primera estudia textos en varias lenguas y la segunda comienza cuando se dispone de traducciones a una lengua común.",
-        "feedback": "Las traducciones ya intervienen en los intercambios que estudia la primera historia. La posibilidad de usar una lengua común no explica cuándo se reconoció la comparación como campo de enseñanza e investigación."
-      },
-      {
-        "text": "La primera comienza con la crítica universitaria y la segunda con la circulación de obras más allá de su lengua de origen.",
-        "feedback": "Aquí se invierten los indicios. Traducir o leer una obra en otro ámbito documenta circulación. Las cátedras y los debates sobre métodos aportan pruebas sobre el desarrollo de la disciplina."
-      },
-      {
-        "text": "Las obras ya circulaban entre tradiciones antes de que comparar literaturas se consolidara como campo de enseñanza e investigación.",
-        "feedback": "Hay dos cronologías que investigar. Una edición o una carta puede fechar un intercambio. Para seguir la institucionalización del campo hacen falta también programas de enseñanza, cátedras y debates sobre qué estudiar."
-      },
-      {
-        "text": "Las dos historias se inician con la primera comparación escrita entre tradiciones, aunque su incorporación a las aulas sea posterior.",
-        "feedback": "Una comparación temprana permite documentar una práctica intelectual. Convertirla en fecha fundacional de la disciplina exigiría mostrar cómo esa práctica llegó a sostener un campo de investigación compartido."
-      }
-    ],
-    "correct": 2,
-    "kind": "concepto"
-  },
   {
     "week": 1,
     "topic": "Escuela francesa y contacto documentado",
@@ -389,32 +364,6 @@
     "source": "Claudio Guillén, «Tres modelos de supranacionalidad» (1983), pp. 4–5. En la lectura del curso, Entre lo uno y lo diverso (1985), pp. 93–95.",
     "sourceUrl": "https://recursos.march.es/web/prensa/boletines/pdf/1983/n-122-enero-1983.pdf#page=3",
     "kind": "concepto"
-  },
-  {
-    "week": 2,
-    "topic": "Edición, traducción y localizador",
-    "case": "Vas a comentar con tus palabras un párrafo de «Padre contra madre», en la traducción de Pablo Rocca. Tu copia carece de páginas numeradas.",
-    "prompt": "¿Cómo indicarías qué pasaje comentas y en qué versión puede releerse?",
-    "options": [
-      {
-        "text": "Identificar la traducción de Rocca y tomar la página del mismo episodio en la edición portuguesa.",
-        "feedback": "La referencia mezcla dos ediciones. La ubicación en portugués puede servir como cotejo adicional si se identifica aparte, pero no localiza las palabras de la versión consultada."
-      },
-      {
-        "text": "Indicar la traducción y poner entre comillas tu propia formulación.",
-        "feedback": "Las comillas presentarían como palabras de Rocca lo que redactaste tú. Identifica tu formulación como paráfrasis."
-      },
-      {
-        "text": "Citar el título del cuento y remitir al capítulo del manual que comenta la esclavitud.",
-        "feedback": "El manual puede apoyar el contexto, pero esa referencia no permite encontrar el párrafo concreto ni precisar la versión que se analizó."
-      },
-      {
-        "text": "Indicar la versión de Rocca, el inicio del párrafo y que se trata de una paráfrasis.",
-        "feedback": "Esos datos permiten localizar el pasaje en una copia sin páginas numeradas. Indicar que es una paráfrasis distingue tus palabras de las del traductor."
-      }
-    ],
-    "correct": 3,
-    "kind": "aplicacion"
   },
   {
     "week": 2,
@@ -600,43 +549,6 @@
     "source": "John Guillory, Cultural Capital: The Problem of Literary Canon Formation (1993), prefacio y cap. 1. Dossier del curso «Valor, selección y consagración»."
   },
   {
-    "week": 3,
-    "topic": "Qué acredita una fuente institucional",
-    "case": "La RAE y la ASALE publican el Quijote con notas y estudios. Biblioteca Ayacucho y CLACSO ofrecen en línea una selección literaria. El grupo quiere saber qué se leyó en las aulas.",
-    "prompt": "¿Qué permiten afirmar esas dos intervenciones y qué habría que investigar?",
-    "options": [
-      {
-        "text": "La edición anotada documenta la enseñanza del Quijote con esos estudios. Queda por averiguar en cuántas aulas se utilizaron.",
-        "feedback": "La edición permite describir los apoyos que ofrece. Antes de contar aulas habría que documentar al menos un uso efectivo de esas notas o estudios en clase."
-      },
-      {
-        "text": "Las fuentes documentan edición y acceso. Para estudiar el uso escolar habría que cotejar programas y registros de clase.",
-        "feedback": "Las notas de la edición académica y el catálogo de Biblioteca Ayacucho en CLACSO muestran qué se puso a disposición de los lectores. Para averiguar qué se trabajó en clase serían pertinentes los programas y los registros de enseñanza."
-      },
-      {
-        "text": "El catálogo abierto acredita que la selección llegó a estudiantes con menos recursos. Falta averiguar cómo interpretaron sus lecturas.",
-        "feedback": "El acceso abierto ofrece la posibilidad de consultar las obras. Conocer quién las leyó o qué recursos tenían esos estudiantes requiere registros de uso o testimonios."
-      },
-      {
-        "text": "La edición y el catálogo documentan preferencias de los docentes. Falta comprobar si sus estudiantes compartieron esas preferencias.",
-        "feedback": "Las fuentes registran decisiones académicas y editoriales. Para conocer las preferencias de un docente harían falta indicios de sus elecciones o razones, por ejemplo una lista comentada de lecturas."
-      }
-    ],
-    "correct": 1,
-    "source": "Síntesis de las presentaciones de RAE/ASALE y de Biblioteca Ayacucho en CLACSO.",
-    "sources": [
-      {
-        "label": "Edición del Quijote",
-        "url": "https://www.asale.org/obras-academicas/ediciones-conmemorativas/el-quijote"
-      },
-      {
-        "label": "Catálogo de Biblioteca Ayacucho",
-        "url": "https://libreria.clacso.org/biblioteca_ayacucho/"
-      }
-    ],
-    "kind": "aplicacion"
-  },
-  {
     "week": 4,
     "topic": "Canon personal y canon crítico",
     "prompt": "¿Qué permite distinguir un canon personal de uno crítico cuando una misma persona propone los dos?",
@@ -754,32 +666,6 @@
     ]
   },
   {
-    "week": 4,
-    "topic": "Fundamentar una selección institucional",
-    "case": "Un club juvenil quiere enseñar a reconocer cambios de voz narrativa. Dos estudiantes proponen una novela en la que dos hermanas se alternan al narrar. Justifican su elección así: «Como la novela está en línea, los lectores distinguirán las voces».",
-    "prompt": "¿Qué revisión conectaría mejor la elección de la novela con el público y el propósito de lectura?",
-    "options": [
-      {
-        "text": "Mostrar un cambio de voz en un pasaje y explicar cómo el club podría acompañar a sus lectores para reconocerlo.",
-        "feedback": "La revisión relaciona un procedimiento de la obra, la experiencia que se quiere favorecer y el trabajo de mediación. El acceso en línea sigue siendo una condición material pertinente."
-      },
-      {
-        "text": "Investigar si la novela recibió premios y usar ese reconocimiento como respaldo del aprendizaje previsto en el club.",
-        "feedback": "Un premio documentaría un reconocimiento. Para explicar cómo podrían aprender los lectores a distinguir voces hay que señalar qué pueden observar y discutir en el texto."
-      },
-      {
-        "text": "Añadir el número de descargas y tomarlo como indicador de cuántos lectores reconocen las voces de las hermanas.",
-        "feedback": "Las descargas documentan acceso al archivo. Para saber cómo se interpretan los cambios de voz habría que observar o escuchar a los lectores."
-      },
-      {
-        "text": "Describir la relación entre las dos hermanas y usar su parentesco como justificación para leer la novela en el club.",
-        "feedback": "Caracterizar a los personajes ayuda a situar la historia. Queda pendiente mostrar qué señales ofrece la escritura y cómo trabajaría con ellas el público elegido."
-      }
-    ],
-    "correct": 0,
-    "kind": "aplicacion"
-  },
-  {
     "week": 5,
     "topic": "Centro y periferia editorial",
     "prompt": "Al estudiar la circulación literaria, ¿qué significa que un sello ocupe una posición periférica en un circuito editorial?",
@@ -825,7 +711,7 @@
       },
       {
         "text": "El cronista aparece arrodillado y el rótulo lo identifica como quien responde. La postura sugiere deferencia, y el rótulo, una reivindicación de su autoridad como cronista.",
-        "feedback": "La postura se puede señalar en la imagen y los turnos se pueden leer en el rótulo. La interpretación los pone en relación y distingue la autoridad del soberano del saber que el cronista reclama para sí."
+        "feedback": "La imagen muestra al cronista arrodillado y el rótulo indica quién responde. Como en la lectura de las escenas de tejido de Silvia Rivera Cusicanqui, puedes relacionar la postura y los gestos de las figuras con la distribución de la autoridad. Aquí esos indicios permiten leer a la vez deferencia ante el rey y una reivindicación del saber del cronista."
       }
     ],
     "correct": 3,
@@ -834,33 +720,6 @@
     ],
     "source": "Felipe Guamán Poma de Ayala, Nueva corónica y buen gobierno, ca. 1615. Biblioteca Real de Dinamarca, ms. GKS 2232 4º, lámina 961 [975].",
     "kind": "caso"
-  },
-  {
-    "week": 5,
-    "topic": "La imagen como argumento en Rivera Cusicanqui",
-    "prompt": "En la lectura de Silvia Rivera Cusicanqui, ¿cómo puede una imagen sostener un argumento sobre las relaciones de poder?",
-    "options": [
-      {
-        "text": "La disposición de las figuras y sus gestos permite interpretar quién impone una tarea, aunque el rótulo no lo diga.",
-        "feedback": "Rivera contrasta dos escenas de tejido. En una se valora la destreza de la tejedora. En la otra, un cura impone el trabajo. La comparación permite interpretar quién ejerce autoridad en cada escena."
-      },
-      {
-        "text": "La coincidencia de las figuras con los nombres del rótulo permite tomar la imagen como confirmación del relato escrito.",
-        "feedback": "Un rótulo ayuda a identificar a las figuras. Si la indagación se limitara a comprobar sus nombres, quedaría sin examinar qué dice la composición acerca de las relaciones entre ellas."
-      },
-      {
-        "text": "El carácter testimonial del dibujo permite pasar de la postura de las figuras a la reconstrucción del episodio tal como ocurrió.",
-        "feedback": "El dibujo da acceso a una representación situada. Identificar lo que el autor hace visible y demostrar que un acontecimiento ocurrió de ese modo requieren pruebas distintas."
-      },
-      {
-        "text": "La repetición de un mismo motivo en varias escenas permite asignar a ese motivo un sentido político estable en toda la obra.",
-        "feedback": "Seguir un motivo ayuda a comparar. En el ejemplo del tejido, el cambio de relación entre las figuras hace cambiar el sentido de una práctica que reaparece."
-      }
-    ],
-    "correct": 0,
-    "source": "Silvia Rivera Cusicanqui, Ch’ixinakax utxiwa (2010), sección «Sociología de la imagen», pp. 25–26.",
-    "kind": "concepto",
-    "sourceUrl": "https://tintalimon.com.ar/public/ndo9b7sk2k4fpf4v20uu7xvup6zb/pdf_978-987-25185-4-7.pdf#page=25"
   },
   {
     "week": 5,
@@ -889,34 +748,6 @@
     "kind": "concepto"
   },
   {
-    "week": 5,
-    "topic": "Heterogeneidad sociocultural",
-    "case": "Guamán Poma se presenta ante el rey español «como nieto del rrey del Pirú» al ofrecerle su conocimiento sobre el gobierno del Perú.",
-    "prompt": "¿Cómo orienta la heterogeneidad de Cornejo Polar la lectura de ese gesto?",
-    "options": [
-      {
-        "text": "La filiación declarada permite atribuir el pasaje a una tradición andina que se mantiene al margen del orden colonial.",
-        "feedback": "El cronista invoca esa filiación precisamente al dirigirse a una autoridad colonial. La relación con ese destinatario forma parte del sentido del pasaje."
-      },
-      {
-        "text": "El cronista reivindica un linaje andino para hacerse oír ante un destinatario cuya autoridad procede de otro orden político.",
-        "feedback": "La fórmula pone en relación el origen que el autor reclama y la autoridad ante la que habla. Permite preguntar cómo conviven esas posiciones dentro de la misma intervención."
-      },
-      {
-        "text": "El hecho de dirigirse al rey indica que el cronista y su destinatario comparten una misma tradición política.",
-        "feedback": "Reconocer al destinatario como autoridad no borra la diferencia entre esa autoridad y la filiación que el cronista invoca para sostener su palabra."
-      },
-      {
-        "text": "La filiación basta para verificar el linaje histórico del cronista y fijar su rango ante la Corona española.",
-        "feedback": "El pasaje documenta cómo se presenta el cronista. Probar un parentesco o su reconocimiento jurídico exigiría testimonios genealógicos o documentos de la Corona."
-      }
-    ],
-    "correct": 1,
-    "source": "Felipe Guamán Poma de Ayala, Nueva corónica y buen gobierno, comienzo de 962 [976]. Edición crítica de John V. Murra y Rolena Adorno, 1980, tomo III. El concepto procede de «El indigenismo y las literaturas heterogéneas» (Antonio Cornejo Polar, 1978).",
-    "sourceUrl": "https://permalink.kb.dk/permalink/2006/manus/253/esp/976/",
-    "kind": "aplicacion"
-  },
-  {
     "week": 6,
     "topic": "Oralitura y autoría",
     "prompt": "¿Qué relación entre memoria oral y escritura de autor expresa la oralitura en la poética de Fredy Chikangana?",
@@ -940,32 +771,6 @@
     ],
     "correct": 3,
     "source": "Brígido-Corachán y Domínguez (2019), pp. 84–85 (páginas 90–91 del visor de PDF).",
-    "kind": "concepto"
-  },
-  {
-    "week": 6,
-    "topic": "La disposición espacial del poema",
-    "prompt": "En un poema visual, ¿cómo puede cambiar la lectura si se reorganiza la posición de las palabras, aun cuando se conserven todas?",
-    "options": [
-      {
-        "text": "La nueva disposición conserva las asociaciones entre las palabras siempre que se mantenga su orden dentro de cada verso.",
-        "feedback": "La vecindad entre versos también importa. Dos expresiones situadas a la misma altura pueden sugerir una asociación que se pierde al separar o alinear los versos de otro modo."
-      },
-      {
-        "text": "Al desplazar las palabras cambian sus referentes lingüísticos, de modo que habría que traducir de nuevo las expresiones afectadas.",
-        "feedback": "Una nueva posición puede sugerir qué palabras leer juntas. Ese cambio en las relaciones de lectura no obliga a atribuir otro referente a cada palabra ni a cambiar de lengua."
-      },
-      {
-        "text": "La proximidad y el sentido del recorrido modifican las asociaciones que el lector puede establecer entre las palabras.",
-        "feedback": "En «Takina/Poema», seguir una rama de la V o cruzar a la otra acerca palabras diferentes. Una lectura espacial fundamenta la interpretación señalando qué expresiones pone en relación cada recorrido."
-      },
-      {
-        "text": "La forma gráfica fija la secuencia en que debe pronunciarse el poema y permite reconstruir los acentos de su ejecución oral.",
-        "feedback": "Una disposición puede sugerir ritmos o más de un recorrido. Para establecer cómo se pronunció el poema en una ejecución concreta se necesitarían, por ejemplo, testimonios o una grabación."
-      }
-    ],
-    "correct": 2,
-    "source": "Chikangana / Mallki, «Takina/Poema» (2010), pp. 60–61, reproducido en Brígido-Corachán y Domínguez (2019), p. 85 (página 91 del visor de PDF).",
     "kind": "concepto"
   },
   {
@@ -1058,8 +863,14 @@
     "correct": 1,
     "source": "Guamán Poma, Nueva corónica y buen gobierno, 962 [976], primeras intervenciones del autor. Transcripción de la edición de John V. Murra y Rolena Adorno, tomo III, 1980. Chikangana/Mallki, «Takina/Poema», en Brígido-Corachán y Domínguez (2019), p. 85.",
     "sources": [
-      {"label": "Guamán Poma, 962 [976]", "url": "https://permalink.kb.dk/permalink/2006/manus/253/esp/976/"},
-      {"label": "«Takina/Poema», página 91 del visor", "url": "https://alejandrocordova.com/recursos/literatura-comparada/materiales/world-literature-2019.pdf#page=91"}
+      {
+        "label": "Guamán Poma, 962 [976]",
+        "url": "https://permalink.kb.dk/permalink/2006/manus/253/esp/976/"
+      },
+      {
+        "label": "«Takina/Poema», página 91 del visor",
+        "url": "https://alejandrocordova.com/recursos/literatura-comparada/materiales/world-literature-2019.pdf#page=91"
+      }
     ],
     "kind": "aplicacion"
   },
@@ -1124,7 +935,7 @@
     "options": [
       {
         "text": "La primera sigue vínculos literarios que cruzan fronteras. La segunda examina cómo esos circuitos se multiplican e interconectan a escala mundial, con alcances desiguales.",
-        "feedback": "Un vínculo documentado entre Chile y Colombia permite seguir una circulación transnacional. Para situarlo en la globalización interesa qué redes más amplias lo hacen posible y quién tiene acceso a ellas."
+        "feedback": "El taller en Chile y la publicación en Colombia permiten seguir un circuito transnacional. Para situarlo en la globalización importa cómo se conecta con redes más amplias y quién puede participar en ellas. Publicar una obra en línea puede ampliar el acceso. Para saber si se leyó o se discutió en otros lugares, hacen falta reseñas, testimonios o registros de clubes de lectura."
       },
       {
         "text": "La primera describe el tránsito entre lenguas diferentes. La segunda comienza cuando una lengua compartida permite leer una obra en varios países.",
@@ -1183,34 +994,6 @@
     "kind": "caso"
   },
   {
-    "week": 7,
-    "topic": "Acceso y recepción",
-    "case": "Del primer poemario de Chikangana se imprimieron 100 ejemplares. El segundo se ofreció en descarga gratuita. Una estudiante sostiene que este último se discutió más en los clubes de lectura.",
-    "prompt": "¿Con qué evidencia podría poner a prueba esa afirmación sobre la recepción?",
-    "options": [
-      {
-        "text": "Las cifras de descarga del segundo poemario comparadas con la tirada inicial del primero.",
-        "feedback": "Los dos números describen operaciones diferentes. Además, obtener un ejemplar no permite saber si alguien lo discutió en un club."
-      },
-      {
-        "text": "La cantidad de clubes a los que la editorial ofreció cada poemario durante su promoción.",
-        "feedback": "El registro documentaría una oferta. Todavía habría que averiguar qué clubes aceptaron los títulos y llegaron a comentarlos."
-      },
-      {
-        "text": "Los prólogos y las notas de ambas ediciones, atendiendo a qué tipo de lectores se dirigen.",
-        "feedback": "Los paratextos ayudarían a reconstruir el público previsto. La afirmación se refiere a una práctica realizada por lectores concretos."
-      },
-      {
-        "text": "Actas o testimonios de clubes de una misma zona que permitan contar las discusiones de cada título en periodos comparables.",
-        "feedback": "Con esos documentos puedes contrastar las discusiones que dejaron huella y precisar qué clubes y qué periodo abarca tu conclusión. La descarga gratuita solo informa sobre una posibilidad de acceso."
-      }
-    ],
-    "correct": 3,
-    "source": "Anna M. Brígido-Corachán y César Domínguez, «Los mundos subalternos de la literatura mundial», 2019, p. 84 (página 90 en el visor de PDF).",
-    "sourceUrl": "https://alejandrocordova.com/recursos/literatura-comparada/materiales/world-literature-2019.pdf#page=90",
-    "kind": "aplicacion"
-  },
-  {
     "week": 8,
     "topic": "Apropiación, homogeneización y atribución",
     "prompt": "¿Qué distingue la apropiación, entendida como relación de poder, de la homogeneización y de un problema de atribución?",
@@ -1234,59 +1017,6 @@
     ],
     "correct": 2,
     "kind": "concepto"
-  },
-  {
-    "week": 8,
-    "topic": "Alcance de una comparación de voces",
-    "prompt": "¿Cómo se delimita una tesis comparativa sobre la autoridad de dos voces cuando la evidencia procede de dos pasajes?",
-    "options": [
-      {
-        "text": "Se contrasta un aspecto común, como quién puede atribuir un nombre, y se ajusta la conclusión a las marcas de cada pasaje.",
-        "feedback": "Un pronombre, un verbo o una atribución pueden sostener una diferencia entre dos maneras de hablar. Extender el hallazgo a otros textos o grupos exige ampliar y justificar el corpus."
-      },
-      {
-        "text": "Se parte de la posición social compartida por las voces y se leen sus diferencias de enunciación como variantes de una experiencia colectiva.",
-        "feedback": "La posición social puede orientar una pregunta. Por sí sola no demuestra que las voces compartan una experiencia ni explica qué autoridad reclama cada una en el texto."
-      },
-      {
-        "text": "Se establece primero cuál de los dos contextos históricos otorgó mayor autoridad a su población y se interpreta cada voz desde esa jerarquía.",
-        "feedback": "Comparar la autoridad de poblaciones enteras exige documentación histórica de otra escala. Los pasajes sí permiten investigar cómo se construye la autoridad de quienes hablan en ellos."
-      },
-      {
-        "text": "Se reconstruye el contacto entre ambas obras como condición para decidir si sus modos de dar la palabra admiten una comparación.",
-        "feedback": "Un contacto documentado permitiría investigar influencias. También puedes comparar procedimientos de enunciación de origen independiente si justificas el criterio y los cotejas en el texto."
-      }
-    ],
-    "correct": 0,
-    "kind": "concepto"
-  },
-  {
-    "week": 8,
-    "topic": "La función de «entonces»",
-    "case": "Al describir el cuerpo de un hombre en una calle de Guayaquil, el narrador de Esparza escribe: «[…] un reloj, una camisa y un pantalón de tela. Entonces no era un mendigo. Era un señor».",
-    "prompt": "¿Qué función cumple «entonces» en este pasaje?",
-    "options": [
-      {
-        "text": "Ordena dos hechos. Después de observar la ropa, el testigo presencia un cambio en la situación del hombre.",
-        "feedback": "Después de la descripción cambia el modo en que el testigo se refiere al hombre. El pasaje no narra que cambie la situación del desconocido."
-      },
-      {
-        "text": "Introduce una rectificación. El testigo reemplaza una descripción imprecisa de las prendas por una más detallada.",
-        "feedback": "El testigo enumera las prendas, descarta la categoría «mendigo» y propone «señor». Esas dos afirmaciones cambian su caracterización del hombre sin añadir detalles sobre la ropa."
-      },
-      {
-        "text": "Introduce una versión ajena. La descripción inicial pertenece al testigo y la clasificación corresponde a otro observador.",
-        "feedback": "El pasaje no indica que cambie la voz ni cita a otra persona. El testigo formula tanto la descripción como la clasificación."
-      },
-      {
-        "text": "Introduce una inferencia. El testigo usa los detalles de la ropa para asignar al desconocido una posición social.",
-        "feedback": "Aquí «entonces» puede leerse como «por eso». El testigo observa las prendas e infiere una categoría social. La ropa, por sí sola, no comprueba esa clasificación."
-      }
-    ],
-    "correct": 3,
-    "source": "Nicolás Esparza, «Un cadáver tirado en la esquina», en Ataúd en llamas, de Gabriela Ruiz Agila (2020), p. 43.",
-    "sourceUrl": "https://alejandrocordova.com/recursos/literatura-comparada/materiales/ruiz-agila-esparza-41-43.pdf#page=3",
-    "kind": "aplicacion"
   },
   {
     "week": 8,
@@ -1369,6 +1099,7 @@
   const items = JSON.parse(document.getElementById('items').textContent);
   const total = items.length;
   const byId = id => document.getElementById(id);
+  byId('itemCount').textContent = total;
   const byLetter = index => 'ABCD'[index];
   const mediaBank = JSON.parse(byId('mediaBank').textContent);
   const storageKey = 'literatura-comparada.practica.semanas-1-8.v2';

@@ -1,12 +1,12 @@
-import {activityByKey} from './activities.js?v=lc-e29d4f59f4f6';
-import {weeks,minimumContents} from './schedule.js?v=lc-e29d4f59f4f6';
-import {taskNotes,assessments,unitActivities} from './curriculum.js?v=lc-e29d4f59f4f6';
-import {weeklyReadings,essayMilestones} from './journey.js?v=lc-e29d4f59f4f6';
-import {resourceById} from './corpus.js?v=lc-e29d4f59f4f6';
-import {courseModules} from './curriculum.js?v=lc-e29d4f59f4f6';
-import {encounters,autonomousPlan,dayLabel} from './encounters.js?v=lc-e29d4f59f4f6';
-import {classHref,classReadingGroups,projectPhases} from './class-flow.js?v=lc-e29d4f59f4f6';
-import {toneHead} from './ui-icons.js?v=lc-e29d4f59f4f6';
+import {activityByKey} from './activities.js?v=lc-91bb45b49093';
+import {weeks,minimumContents} from './schedule.js?v=lc-91bb45b49093';
+import {taskNotes,assessments,unitActivities} from './curriculum.js?v=lc-91bb45b49093';
+import {weeklyReadings,essayMilestones} from './journey.js?v=lc-91bb45b49093';
+import {resourceById} from './corpus.js?v=lc-91bb45b49093';
+import {courseModules} from './curriculum.js?v=lc-91bb45b49093';
+import {encounters,autonomousPlan,dayLabel} from './encounters.js?v=lc-91bb45b49093';
+import {classHref,classReadingGroups,projectPhases} from './class-flow.js?v=lc-91bb45b49093';
+import {toneHead} from './ui-icons.js?v=lc-91bb45b49093';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function weekLabel(value){
  const text=Array.isArray(value)?value.join(' y '):String(value).replace('; retorno ',' y ').replace('; transversal','').replace('; anticipación ',' y ');

@@ -1,4 +1,4 @@
-import {paperActivityAdvance,paperActivityGuide} from './paper-activities.js?v=lc-e29d4f59f4f6';
+import {paperActivityAdvance,paperActivityGuide} from './paper-activities.js?v=lc-91bb45b49093';
 // Cada entrada reúne un trabajo completo. Las sesiones orientan sus avances,
 // sin crear productos, campos ni claves de almacenamiento adicionales.
 export const activities=[
