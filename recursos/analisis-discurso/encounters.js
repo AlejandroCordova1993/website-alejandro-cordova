@@ -353,7 +353,7 @@ export const sessions=[
     "title": "Escribir para un lector",
     "question": "¿Qué entiende el compañero y qué información aporta al leer?",
     "resource": "guia-2",
-    "product": "Primera lectura de la carta del compañero: propuesta comprendida y tres pasajes señalados.",
+    "product": "Primera lectura de la carta del compañero: tema, tesis y expresiones señaladas.",
     "agenda": [
       [
         10,
@@ -368,12 +368,12 @@ export const sessions=[
       [
         25,
         "Leer y señalar",
-        "Escribe en una frase la tesis que entiendes. Señala tres pasajes, uno por aspecto de la ficha 2. Busca quién habla y quién debe actuar, qué postura adopta quien firma ante la dirección y cómo una razón apoya la tesis. Marca las palabras en tu hoja o cópialas en «Mi lectura de la carta del compañero»."
+        "Anota el tema de la carta y la tesis que entiendes. Escoge expresiones para analizar la representación de los participantes, la postura del autor, las razones, la orientación ideológica y las relaciones de poder. Marca las palabras en tu hoja o cópialas en «Mi lectura de la carta del compañero»."
       ],
       [
         10,
         "Cierre y continuidad",
-        "Conserva los tres pasajes señalados y tu primera lectura. En la siguiente clase desarrollarás esos mismos comentarios."
+        "Conserva las expresiones señaladas y tu primera lectura. En la siguiente clase desarrollarás esos mismos comentarios."
       ]
     ],
     "preparation": "Lee la explicación sobre conocimientos e inferencias en «Teoría». Trae tu carta completa para intercambiarla. Si trabajas en papel, lleva una copia o acuerda cómo conservar el borrador comentado."
@@ -387,12 +387,12 @@ export const sessions=[
     "title": "Analizar la carta y revisar sus razones",
     "question": "¿Cómo sostiene el texto su posición y representa el problema?",
     "resource": "guia-2",
-    "product": "Tres comentarios sobre la carta del compañero y comienzo de la revisión propia.",
+    "product": "Análisis individual de la carta del compañero y comentario final al autor.",
     "agenda": [
       [
         10,
         "Retomar la primera lectura",
-        "Recupera la propuesta que entendiste y los tres pasajes que señalaste en la carta de tu compañero."
+        "Recupera el tema, la tesis y las expresiones que señalaste en la carta de tu compañero."
       ],
       [
         20,
@@ -401,8 +401,8 @@ export const sessions=[
       ],
       [
         30,
-        "Escribir tres comentarios",
-        "Retoma los mismos tres pasajes. Junto a cada cita, usa el concepto que corresponda para explicar qué entiendes al leer esas palabras. Por ejemplo, «debería» presenta una medida como recomendación a la dirección. Firma los comentarios al margen o en «Mi lectura de la carta del compañero» y compártelos con el autor."
+        "Analizar la carta del compañero",
+        "Responde las cinco preguntas de la ficha 2. Reúne las expresiones que te ayuden a justificar cada conclusión e indica en qué párrafos aparecen. Guarda tus respuestas en papel o en «Mi lectura de la carta del compañero». Entrega tu análisis al docente y comparte con el autor un comentario final que retome un hallazgo y las palabras que lo sustentan."
       ],
       [
         20,
@@ -417,10 +417,10 @@ export const sessions=[
       [
         10,
         "Cierre",
-        "Conserva tus comentarios sobre la carta del compañero. Guarda también los que recibiste sobre la tuya: adjúntalos en papel o pégalos al inicio de «Tres decisiones de revisión», con el nombre del revisor. Continúa después tu revisión."
+        "Conserva tu análisis individual. Guarda también los que recibiste sobre la tuya: adjúntalos en papel o pégalos al inicio de «Tres decisiones de revisión», con el nombre del revisor. Continúa después tu revisión."
       ]
     ],
-    "preparation": "Lee «Del significado local al global» en «Teoría». Retoma la carta del compañero, tu primera lectura y los tres pasajes señalados."
+    "preparation": "Lee «Del significado local al global» en «Teoría». Retoma la carta del compañero, tu primera lectura y las expresiones señaladas."
   },
   {
     "id": "s6-e1",

@@ -27,7 +27,7 @@ export const unitActivities={
  },
  2:{
    "material": "Tu carta y la de un compañero. Tema común: las condiciones para usar IA en los trabajos universitarios. La carta se dirige a la dirección de la carrera y está pensada también para la comunidad estudiantil. La presentación de UNESCO en español ofrece un apoyo para formular tu posición; el reglamento de becas sirve como ejemplo explicado en la teoría.",
-   "product": "Una carta abierta de 350–500 palabras, la lectura comentada de otra carta y una versión propia revisada con tres decisiones explicadas.",
+   "product": "Una carta abierta de 350–500 palabras, tu análisis individual del discurso de la carta de un compañero y una versión propia revisada con tres decisiones explicadas.",
    "steps": [
      [
        "Escribir · semana 4",
@@ -35,7 +35,7 @@ export const unitActivities={
      ],
      [
        "Leer al compañero · semana 5",
-       "Intercambien borradores y lean antes de conversar. En la primera clase, resume en una frase la tesis que entiendes y elige un pasaje de la carta para cada aspecto de abajo. En la segunda, comenta esos mismos pasajes. Cita las palabras, nombra el concepto que te ayuda a leerlas y explica qué te permiten entender. Entrega tus comentarios al autor y conserva una copia o una foto."
+       "Intercambien borradores y lean antes de conversar. En la primera clase, identifica el tema, resume la tesis y marca palabras o expresiones que orienten tu lectura. En la segunda clase responde las cinco preguntas con las palabras de la carta que sustenten tus interpretaciones. Entrega tu análisis individual al docente. Para cerrar, comparte con el autor un hallazgo y las palabras que te llevaron a esa lectura."
      ],
      [
        "Revisar · semanas 5 y 6",
@@ -45,14 +45,16 @@ export const unitActivities={
    "questionHelp": "Conserva aquí la pregunta que escribiste sobre el reglamento en el trabajo anterior.",
    "argumentHelp": "Conserva o consulta tu análisis anterior del reglamento.",
    "contextHelp": "Identifica el documento, su autor y versión. Para una carta, indica también a quién se dirige.",
-   "peerTopics": ["Quién habla y quién debe actuar", "Qué postura adopta quien firma", "Cómo se sostiene la tesis"],
+   "peerTopics": ["Quién habla y cómo representa a los participantes", "Qué postura adopta el autor", "Cómo se sostiene la tesis", "Qué orientación ideológica se puede sostener con la carta", "Qué relaciones de poder se pueden inferir"],
    "argumentSteps": [
-     "Observa la voz que construye la carta (enunciación) y a quién atribuye la acción (agencia). En «Como delegada, pido que la dirección publique los criterios», la autora habla como representante de su grupo. Le pide a la dirección que actúe.",
-     "Elige una expresión de modalidad o un acto de habla. En «La carrera debería permitir la revisión de borradores», «debería» presenta la medida como una recomendación. En «Me comprometo a explicar cómo usé la IA», quien firma asume personalmente una responsabilidad. Comenta la expresión que aparezca en tu pasaje.",
-     "Elige una razón y explica cómo apoya la tesis. Si el vínculo está implícito, señala qué palabras te permitieron inferirlo. En «Cada docente pide algo distinto. Acordemos una pauta común», el contraste entre «distinto» y «común» me lleva a entender que la pauta ayudaría a saber qué criterio se aplicará a mi trabajo."
+     "Observa cómo se presenta el autor (enunciación), cómo nombra y caracteriza a los participantes (representación discursiva) y a quién atribuye la acción (agencia). En «Como delegada, pido que la dirección publique los criterios», la autora habla como representante de su grupo. Le pide a la dirección que actúe.",
+     "Elige una expresión de modalidad o un acto de habla. En «La carrera debería permitir la revisión de borradores», «debería» presenta la medida como una recomendación. En «Me comprometo a explicar cómo usé la IA», quien escribe asume personalmente una responsabilidad. Apoya tu lectura en las palabras que te orientaron.",
+     "Elige una razón y explica cómo apoya la tesis. Si el vínculo está implícito, señala qué palabras te permitieron inferirlo. En «Cada docente pide algo distinto. Acordemos una pauta común», el contraste entre «distinto» y «común» me lleva a entender que la pauta ayudaría a saber qué criterio se aplicará a mi trabajo.",
+     "Elige las palabras o expresiones que necesites para explicar qué valores defiende la carta y qué presenta como justo o deseable. Si los indicios son insuficientes o contradictorios, explica por qué.",
+     "Identifica quién puede proponer, decidir, autorizar o cuestionar una medida y a quién afecta. Cita las expresiones que sustentan tu inferencia. Por ejemplo, «podemos sugerir cambios» y «el consejo tendrá la última palabra» distinguen la capacidad de proponer de la autoridad para decidir."
    ],
    "reviewFocus": "Explica tres decisiones de revisión de tu carta. Una recoge la prueba de presentación con el compañero.",
-   "rubric": [["Lectura de la carta del compañero. Los tres comentarios explican, con citas y conceptos de la unidad, quién habla y actúa, qué postura adopta quien firma y cómo una razón apoya la tesis.",4],["Carta situada: destinatario, tesis y dos razones que la sostienen",2],["Apoyo verificable, objeción y organización del sentido",2],["Tres decisiones justificadas con pasajes y conceptos. Una explica qué disposición probaste, qué identificó el lector y por qué la conservaste o la cambiaste.",2]],
+   "rubric": [["Análisis individual de la carta del compañero. Cinco respuestas de análisis, 3 puntos cada una. En cada respuesta se valora con 1 punto la selección y ubicación de las palabras pertinentes, con 1 punto la aplicación del concepto y con 1 punto la explicación de cómo esas palabras sustentan la conclusión. Puedes justificar por qué los indicios son insuficientes.",15],["Carta situada. Identifica el destinatario, formula una tesis y desarrolla dos razones que la sostienen.",2],["Apoyo y organización. Integra un apoyo verificable y responde a una objeción de modo que el lector pueda seguir la propuesta.",1],["Revisión de la carta propia. Justifica tres decisiones con pasajes, comentarios y conceptos. Una recoge la prueba de presentación.",2]],
    "aiHelp": "Durante la revisión puedes pedir a una IA dos comentarios sobre pasajes de tu carta usando esta rúbrica. Contrástalos con la lectura del compañero. En tus tres decisiones indica qué aceptas, adaptas o rechazas y por qué; si la usaste, anota la herramienta."
  },
  3:{

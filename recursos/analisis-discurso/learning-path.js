@@ -37,7 +37,7 @@ export const weeklyPath=[
  {title:'Oralidad: transcripción, voz y cuerpo',steps:['analizar','argumentar'],advance:'Observar la charla, iniciar su transcripción y añadir voz y cuerpo al mismo episodio de la ficha 1.'},
  {title:'Oralidad: argumentar y revisar',steps:['argumentar','revisar'],advance:'Completar y revisar la misma ficha 1 con una interpretación alternativa.'},
  {title:'Escribir y representar: plan y borrador',steps:['argumentar','analizar'],advance:'Planificar y redactar la misma carta abierta: posición, participantes, razones y propuesta.'},
- {title:'Escribir y representar: lectura entre pares',steps:['analizar','argumentar'],advance:'Comentar tres pasajes de la carta del compañero y revisar el contenido de la propia.'},
+ {title:'Escribir y representar: lectura entre pares',steps:['analizar','argumentar'],advance:'Analizar el discurso de la carta del compañero y revisar el contenido de la propia.'},
  {title:'Escribir y representar: revisión y decisiones',steps:['analizar','revisar'],advance:'Revisar la presentación de la carta, comprobar su lectura y explicar tres decisiones.'},
  {title:'Contexto: fuentes y elección del método',steps:['argumentar','analizar'],advance:'Iniciar el expediente con la pregunta y el corpus. En la ficha 3, localizar la apertura y el cierre del pronunciamiento de Sarayaku y explicarlos con la sentencia. Quien empezó con la carta continúa su análisis.',milestone:1},
  {title:'Contexto: límites y transferencia',steps:['revisar','assessment'],advance:'Revisar la ficha 3, precisar el método del expediente y aplicar el enfoque a un caso acotado.',milestone:2},

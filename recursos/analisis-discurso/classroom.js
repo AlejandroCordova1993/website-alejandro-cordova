@@ -49,11 +49,11 @@ export const classWriting={
     "help": "Continúa «Borrador de mi carta» o las mismas hojas."
   },
   "s5-e1": {
-    "focus": "Lee la carta del compañero y señala tres pasajes para comentar.",
+    "focus": "Lee la carta del compañero y identifica tema y tesis y marca las expresiones que vas a comentar.",
     "help": "Escribe al margen o en «Mi lectura de la carta del compañero»."
   },
   "s5-e2": {
-    "focus": "Completa los tres comentarios y empieza la revisión de tu propia carta.",
+    "focus": "Completa tu análisis de la carta del compañero y empieza la revisión de tu propia carta.",
     "help": "Conserva el borrador y trabaja en «Versión final de mi carta» o en otra hoja."
   },
   "s6-e1": {
