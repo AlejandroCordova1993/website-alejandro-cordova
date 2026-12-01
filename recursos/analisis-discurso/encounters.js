@@ -480,12 +480,12 @@ export const sessions=[
       [
         30,
         "Cerrar la carta",
-        "Ajusta la versión final según la lectura y la rúbrica. Decide qué posición sostienes tras la revisión y justifica las decisiones sobre la voz, las personas, las razones o la presentación."
+        "Ajusta la versión final según la lectura y la rúbrica. Comprueba que la carta sostenga tu posición y refleje lo que decidiste sobre la voz, las personas o las razones."
       ],
       [
         25,
-        "Explicar tres decisiones",
-        "Retoma los comentarios recibidos que ya guardaste. En tus hojas o en «Tres decisiones de revisión», cita el pasaje inicial y el final y explica el cambio o la conservación con un concepto del curso. Retoma la decisión visual que ya explicaste y completa las otras dos. Si usaste IA, identifica la herramienta, su sugerencia y tu decisión."
+        "Justificar las dos decisiones que faltan",
+        "Recupera los comentarios recibidos y la primera decisión en tus hojas o en «Tres decisiones de revisión». Añade debajo las decisiones 2 y 3. Indica qué entendió tu compañero y explica cada elección con un concepto del curso. Si cambiaste un pasaje, cita el antes y el después. Si lo conservaste, cítalo una vez. Si usaste IA, identifica la herramienta, su sugerencia y tu decisión."
       ],
       [
         20,
@@ -495,7 +495,7 @@ export const sessions=[
       [
         10,
         "Cierre",
-        "Conserva juntos carta final, borrador, comentarios recibidos y tres decisiones en la ficha 2. La lectura común de la unidad 3 será el pronunciamiento de Sarayaku. Si trabajaste la presentación fuera de la web, conserva también ese formato. Comprueba los cuatro campos del cuaderno y marca la revisión terminada, o entrega tus hojas por el canal indicado."
+        "Comprueba que tengas el borrador, tu lectura de la carta del compañero, la carta final, los comentarios recibidos y las tres decisiones. Si trabajaste la presentación fuera de la web, conserva también ese formato. Marca la revisión terminada en el cuaderno o entrega tus hojas por el canal indicado. En la unidad 3, la lectura común será el pronunciamiento de Sarayaku."
       ]
     ],
     "preparation": "Trae tu carta revisada, el borrador comentado y la decisión de presentación. Consulta «Teoría» para relacionar la revisión con la respuesta de tu lector."
