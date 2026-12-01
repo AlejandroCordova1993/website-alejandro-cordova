@@ -8,7 +8,9 @@ export const classContent={
   ...foundations.map(item=>({...item,block:0})),
   {block:0,title:'El concepto de discurso en cinco autores',explanation:'Estas perspectivas construyen problemas distintos: enunciación, diálogo, formación histórica del saber y relaciones entre discurso y sociedad. Las paráfrasis introductorias presentan el aporte específico de cada enfoque.',perspectives:true,points:[],source:'guia-fundamentos'},
   topic(2,'Observar antes de atribuir intención','Una descripción identifica una forma que otro lector puede comprobar. La interpretación propone qué permite entender esa forma en una situación. El motivo de quien escribe constituye una hipótesis adicional. La descripción también usa categorías: separar sus fundamentos ayuda a revisarlas, sin suponer una observación libre de teoría.',
-   ['Distingue palabras presentes, información recuperada y explicación propuesta.','La ausencia de un nombre no identifica por sí sola a quien quiso ocultarlo.'],
+   ['Distingue palabras presentes, información recuperada y explicación propuesta.',
+    'Una hipótesis es una explicación posible que se contrasta con datos. En otro aviso, «Se cerró el gimnasio», una hipótesis es que el encabezado ya nombra a quien decidió el cierre. Para comprobarla, lee el encabezado.',
+    'Otra hipótesis es que los avisos breves del polideportivo siguen un formato que destaca qué servicio se interrumpe en una sola línea. Para comprobarla, compara otros avisos del mismo lugar. Son dos explicaciones de la misma omisión y cada una orienta una búsqueda distinta.'],
    '«Se canceló la reunión».','La oración presenta la cancelación como un hecho pasado y coloca en primer plano la reunión afectada. Deja sin nombrar a quien canceló. Así organiza la representación del acontecimiento; el texto circundante permitirá saber si el responsable ya estaba identificado y explicar esa elección.',
    '¿Qué parte de nuestra afirmación puede verificar otro lector en la oración?','guia-2',4)
  ],
@@ -195,7 +197,7 @@ export const classContent={
       "La [[microestructura|microestructura]] se aprecia en los enlaces cercanos. En «Pedimos criterios comunes. Necesitamos conocerlos antes de escribir», el pronombre «los» remite a «criterios comunes». Esa referencia permite saber qué necesitan conocer los estudiantes.",
       "En el nivel intermedio o [[mesoestructura|mesoestructura]], interesa qué hacen juntas varias frases. Si un párrafo describe las dificultades que crean las indicaciones distintas y el siguiente propone un acuerdo, el primero explica el problema y el segundo presenta una respuesta.",
       "La [[macroestructura|macroestructura]] es la organización del significado global. En esta carta podría resumirse así: «Los estudiantes piden acordar criterios de uso de IA para saber cómo revisar sus trabajos». Una síntesis fiel conserva las condiciones que limitan la propuesta.",
-      "Generalizar consiste en reunir varios casos bajo una categoría. «Ortografía y puntuación» pueden resumirse como «aspectos de la escritura». Si la carta permite solo esos dos usos, conviene nombrarlos.",
+      "Usa las [[macrorreglas|macrorreglas]] de la lectura para decidir qué puedes abreviar. Si la carta autoriza únicamente revisar la ortografía y la puntuación, «aspectos de la escritura» ampliaría el permiso. Para comunicar bien la tesis, conserva los dos usos.",
       "En «La IA responde rápido. Por tanto, su respuesta es correcta», el conector enlaza las frases y el lector puede seguir la conclusión. Para sostenerla haría falta mostrar que la respuesta es correcta. La rapidez por sí sola aporta otra clase de información."
     ],
     "example": "Una carta dice «Propongo permitir IA para revisar borradores cuando podamos justificar los cambios». El compañero resume «Propone permitir la IA».",
@@ -211,7 +213,7 @@ export const classContent={
     "title": "La composición orienta la lectura",
     "explanation": "Imagina que alguien va al ensayo del coro y suele acudir a la sala habitual. Los dos avisos del cuadro comunican el mismo cambio de sala con las mismas palabras. Fíjate en dónde aparece «Esta vez ensayamos en el auditorio» en cada versión.",
     "points": [
-      "La posición indica por dónde puede empezar la lectura. En el primer aviso aparece arriba «Ensayo del coro». En el segundo, el cambio de sala ocupa ese lugar. En este contexto, verlo al principio puede ayudar a quien ya conoce la hora y busca dónde ir.",
+      "El título «Ensayo del coro» forma parte del [[paratexto|paratexto]] que presenta el aviso. La posición indica por dónde puede empezar la lectura. En el primer aviso aparece arriba «Ensayo del coro». En el segundo, el cambio de sala ocupa ese lugar. En este contexto, verlo al principio puede ayudar a quien ya conoce la hora y busca dónde ir.",
       "La prominencia es lo que hace que algo destaque a la vista, por ejemplo el tamaño y el grosor de las letras. El encuadre es lo que agrupa o separa la información. En el segundo aviso, un recuadro separa el nuevo lugar del resto.",
       "En tu carta ocurre algo parecido. Si destacas «Permitir la IA», llama la atención el permiso. Si destacas «Permitir la IA para revisar borradores», la condición también queda a la vista. El comentario de tu compañero te dirá qué reconoció al leer."
     ],
@@ -296,13 +298,13 @@ export const classContent={
   {
     "block": 0,
     "title": "Transferir una operación a un caso nuevo",
-    "explanation": "Transferir consiste en usar con otro caso una forma de analizar que ya conoces. En Sarayaku, el plural ayudaba a reconocer quién tomaba la palabra. En la conversación del café interesa cómo cambia la manera de dirigirse a otra persona.",
+    "explanation": "Transferir consiste en usar con otro caso una forma de analizar que ya conoces. En Sarayaku, el plural ayudaba a reconocer quién tomaba la palabra. En la conversación del café, «perdón» introduce una reparación en el modo de dirigirse a Cristina. En el aviso siguiente, la pregunta orienta la atención hacia otras palabras.",
     "points": [
-      "Una pregunta posible es «¿Cómo cambia el trato cuando el hablante pasa de “mi amor” a “Cristina”?». Las marcas son las dos formas que usa para dirigirse a ella. La palabra «perdón» señala que vuelve sobre lo que acaba de decir."
+      "Pregunta de análisis. ¿Qué cambio comunica el aviso y qué permite saber sobre su duración?"
     ],
-    "example": "«Bueno, mi amor, perdón, Cristina».",
-    "reading": "El hablante corrige su propia forma de dirigirse a Cristina. En el análisis de la conversación, ese ajuste se llama reparación. Cambia la expresión afectuosa por el nombre propio. La sonrisa de Cristina es la respuesta que se observa en la escena. Atribuirle una emoción precisa exigiría más información.",
-    "prompt": "¿Qué palabras del intercambio permiten identificar cómo cambia el trato?",
+    "example": "En la entrada principal de un edificio hay un cartel que dice «Desde el lunes, el ingreso será por la puerta lateral».",
+    "reading": "«Desde el lunes» fija el inicio y «por la puerta lateral» indica a los visitantes dónde entrar. El cambio podría ser temporal, por ejemplo, durante unas obras. Otra lectura es que la puerta lateral será la entrada habitual. El aviso permite fijar el comienzo y deja abierta la duración. Para distinguir ambas lecturas, buscaría el plazo del cambio en un comunicado de administración o en un aviso posterior.",
+    "prompt": "Señala qué marcas sostienen tu lectura y qué fuente te ayudaría a distinguirla de la alternativa.",
     "source": "guia-3",
     "lesson": 4
   }
@@ -410,7 +412,8 @@ export const classContent={
     "explanation": "La primera frase del ejemplo explica por qué se inundó un patio. La segunda usa esa información para justificar el traslado de un encuentro. Cada una responde a una pregunta distinta.",
     "points": [
       "La frase con «porque» responde qué causó la inundación. La frase con «Por eso» propone una respuesta. La razón para trasladar el encuentro depende de que el salón esté disponible y permita realizarlo en condiciones adecuadas.",
-      "Un texto expositivo organiza conocimiento. Dentro de él, una secuencia explicativa ayuda a resolver una duda concreta. En la lectura previa, «es decir» enlaza un término con su reformulación."
+      "Un texto expositivo organiza conocimiento. Dentro de él, una secuencia explicativa ayuda a resolver una duda concreta. En la lectura previa, «es decir» enlaza un término con su reformulación.",
+      "Otro paso posible va del relato a la descripción. «Ayer falló una tubería» cuenta qué pasó. «El piso del pasillo está húmedo y resbaladizo» describe la situación que dejó la avería. La descripción permite entender por qué el incidente todavía importa."
     ],
     "example": "«El patio se inundó porque se tapó el desagüe. Por eso, propongo trasladar el encuentro al salón».",
     "reading": "El desagüe tapado explica la inundación. Para justificar el traslado, se toma en cuenta que el salón permite realizar el encuentro en condiciones adecuadas.",

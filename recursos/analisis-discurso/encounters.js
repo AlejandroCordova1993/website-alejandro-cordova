@@ -186,7 +186,7 @@ export const sessions=[
         "En «Mi argumento» de la ficha 1, conserva una interpretación inicial, su alternativa y un límite. Anota qué necesitas comprobar para revisar esa lectura en la semana 3."
       ]
     ],
-    "preparation": "Lee «Tres planos de observación» en «Lectura para antes de clase», dentro de «Teoría», y repasa «La escena y la escena narrada». Ten a mano la pregunta y la transcripción guardadas en la ficha 1. En clase añadirás voz y cuerpo al mismo episodio."
+    "preparation": "Lee «Tres planos de observación» en «Teoría». Ten a mano la pregunta y la transcripción guardadas en la ficha 1. En clase añadirás voz y cuerpo al mismo episodio."
   },
   {
     "id": "s3-e1",
