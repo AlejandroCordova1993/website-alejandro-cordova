@@ -1,8 +1,8 @@
-import {weeks} from './schedule.js?v=lc-176497664d9d';
-import {unitActivities} from './curriculum.js?v=lc-176497664d9d';
-import {translationRows} from './corpus.js?v=lc-176497664d9d';
-import {activityTitle} from './teaching.js?v=lc-176497664d9d';
-import {encounterById,dayLabel} from './encounters.js?v=lc-176497664d9d';
+import {weeks} from './schedule.js?v=lc-0d1d16b63e80';
+import {unitActivities} from './curriculum.js?v=lc-0d1d16b63e80';
+import {translationRows} from './corpus.js?v=lc-0d1d16b63e80';
+import {activityTitle} from './teaching.js?v=lc-0d1d16b63e80';
+import {encounterById,dayLabel} from './encounters.js?v=lc-0d1d16b63e80';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // Teaching prompts are original syntheses. Texts and attributions are in Leer.
 const lessons={
