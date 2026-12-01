@@ -446,12 +446,12 @@ export const sessions=[
       [
         25,
         "Trabajo y contraste",
-        "Sobre la misma carta, prueba un cambio de tamaño, posición o agrupación en papel o en un editor como Word. Conserva las palabras y muéstralo al compañero. Pídele señalar qué encuentra primero. Decide qué disposición conservar a partir de lo que leyó."
+        "Sobre la misma carta, prueba un cambio de tamaño, posición o agrupación en papel o en un editor como Word. Conserva las palabras del título y del pasaje. Muestra al compañero las dos presentaciones y pregúntale qué vio primero y qué entendió que proponías. Decide cuál conservar a partir de lo que leyó."
       ],
       [
         10,
         "Cierre y continuidad",
-        "Conserva la carta con su presentación. En tus hojas o en «Tres decisiones de revisión», explica qué disposición probaste, qué identificó tu compañero y por qué la conservaste o la cambiaste. Es una de tus tres decisiones finales."
+        "Conserva la carta con su presentación. En tus hojas o en «Tres decisiones de revisión», anota qué probaste, qué vio y entendió tu compañero y por qué elegiste esa presentación. Es la primera de las tres decisiones de revisión."
       ]
     ],
     "preparation": "Lee «La página también orienta» en «Teoría». Trae tu carta revisada y el borrador con los comentarios del compañero. Para probar la presentación, ten la misma carta en papel o en un editor como Word."

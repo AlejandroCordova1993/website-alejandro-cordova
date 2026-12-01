@@ -215,7 +215,7 @@ export const classContent={
     "points": [
       "El título «Ensayo del coro» forma parte del [[paratexto|paratexto]] que presenta el aviso. La posición indica por dónde puede empezar la lectura. En el primer aviso aparece arriba «Ensayo del coro». En el segundo, el cambio de sala ocupa ese lugar. En este contexto, verlo al principio puede ayudar a quien ya conoce la hora y busca dónde ir.",
       "La prominencia es lo que hace que algo destaque a la vista, por ejemplo el tamaño y el grosor de las letras. El encuadre es lo que agrupa o separa la información. En el segundo aviso, un recuadro separa el nuevo lugar del resto.",
-      "En tu carta ocurre algo parecido. Si destacas «Permitir la IA», llama la atención el permiso. Si destacas «Permitir la IA para revisar borradores», la condición también queda a la vista. El comentario de tu compañero te dirá qué reconoció al leer."
+      "En tu carta, conserva las palabras del título y del pasaje. Si el pasaje dice «Propongo permitir la IA solo para revisar borradores», puedes destacar únicamente la propuesta en una presentación y destacar también la condición en la otra. Así puedes observar qué parte se lee primero y cómo se entiende el alcance de la propuesta."
     ],
     "example": "En el primer aviso, el nuevo lugar de ensayo aparece al pie. En el segundo, «Esta vez ensayamos en el auditorio» aparece al comienzo.",
     "reading": "Destacar el cambio de sala propone un recorrido de lectura. Lo que encontró primero una persona concreta se conoce al escuchar su respuesta.",
