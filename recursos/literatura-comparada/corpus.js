@@ -1,4 +1,4 @@
-import {reviseResources} from './corpus-v2.js?v=lc-eba250b2c109';
+import {reviseResources} from './corpus-v2.js?v=lc-176497664d9d';
 const uv1='https://www.uv.mx/bdh/files/2014/08/Libro-1-literatura-comparada.pdf';
 const uv2='https://www.uv.mx/bdh/files/2014/09/Libro-Literatura-comparada-II.pdf';
 const originalResources=[
