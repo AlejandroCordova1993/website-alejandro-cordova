@@ -132,7 +132,7 @@ export const sessions=[
         "Muestra tu evidencia guardada a un compañero. Pídele localizar el fragmento con tus tiempos y entender las marcas con tu leyenda. Para corregirla, abre la entrada guardada, pulsa «Editar evidencia» y, al terminar, «Guardar cambios». Conserva la pregunta y esta transcripción: en la siguiente clase añadirás observaciones de voz y cuerpo y escribirás la primera explicación."
       ]
     ],
-    "preparation": "Lee los tres apartados de «Lectura para antes de clase», dentro de «Teoría»: «Una realización situada», «La transcripción ya interpreta» y «La escena y la escena narrada». Verás la charla completa en clase. Ten disponible la ficha 1 para escribir y guardar el trabajo."
+    "preparation": "Lee los tres apartados de «Lectura para antes de clase», dentro de «Teoría»: «Una realización situada», «La transcripción ya interpreta» y «La escena y la escena narrada». Verás la charla completa en clase. Ten a mano tus hojas o el documento que usarás para la ficha 1."
   },
   {
     "id": "s2-e2",
@@ -1205,7 +1205,7 @@ export const sessions=[
         "Comprueba el guardado y el próximo turno. Ajusta el informe con las objeciones recibidas y prepara la entrega por el canal indicado."
       ]
     ],
-    "preparation": "Trae la microconsigna de 5 minutos que preparaste en «Actividad de enseñanza», en tus hojas o en el cuaderno web. Usa un fragmento del expediente y una pregunta que el lector pueda responder con él. Ejemplo con el aviso B: «¿Qué palabras nombran la acción y qué información falta para identificar quién la decidió?». Ten listo el «Guion de defensa» y confirma tu turno.",
+    "preparation": "Trae la microconsigna de 5 minutos que preparaste en el apartado «Actividad de enseñanza» de tu expediente. Usa un fragmento del expediente y una pregunta que el lector pueda responder con él. Ejemplo con el aviso B: «¿Qué palabras nombran la acción y qué información falta para identificar quién la decidió?». Ten listo el «Guion de defensa» y confirma tu turno.",
     "defensePlan": {
       "slots": 16,
       "slotMinutes": 4

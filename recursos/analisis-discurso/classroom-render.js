@@ -1,3 +1,4 @@
+import {createClassReading,sectionStart,sectionEnd} from './class-reading.js';
 import {units,unitById,course,evaluation,rubric,fichaCriteria,collaborationCriteria,transferCriteria} from './course.js';
 import {sessions,getSession} from './encounters.js';
 import {classContent} from './class-content.js';
@@ -20,7 +21,6 @@ import {leadSchemas,exampleSchemas,afterExampleSchemas,hasExampleSchema,topicIma
 
 const ficha4Phases=['pasajes','argumento','revision'];
 const ficha5Phases=['carta','aviso','revision'];
-const sectionEnd='</div></section>';
 
 function assessmentDetails(title,criteria,weightNote){
  return `<details class="ficha-guidance"><summary>${esc(title)} · 20 puntos</summary><p>Cada criterio vale hasta 4 puntos. ${esc(weightNote)}</p><ul>${criteria.map(([name,description])=>`<li><strong>${esc(name)}.</strong> ${esc(description)}</li>`).join('')}</ul></details>`;
@@ -28,11 +28,6 @@ function assessmentDetails(title,criteria,weightNote){
 const fichaAssessment=assessmentDetails('Cómo se evalúa esta ficha',fichaCriteria,'El promedio de las seis fichas vale el 35 % del curso.');
 const collaborationAssessment=assessmentDetails('Cómo se evalúa tu participación',collaborationCriteria,'Las notas del trabajo en pareja de la semana 12 y de la prueba en trío de la semana 15 se promedian. Ese promedio vale el 25 % del curso.');
 const transferAssessment=assessmentDetails('Cómo se evalúa el caso nuevo',transferCriteria,'Esta evaluación individual vale el 10 % del curso.');
-function sectionStart(kind,icon,title,number){
- const modifier=kind==='teoria'?' theory-section':kind==='actividad'?' activity-section':'';
- return `<section class="class-section${modifier}" data-class-section="${kind}" aria-labelledby="${icon}-title"><header class="class-section-head"><h2 id="${icon}-title"><span class="section-symbol">${uiIcon(icon)}</span><span class="section-title">${number}. ${title}${kind==='actividad'?'<span class="section-note">La práctica: ahora aplícalo tú</span>':''}</span></h2></header><div class="class-section-content">`;
-}
-
 // Shared field and document components keep the original notebook contracts intact.
 export function createClassroomRenderer({field,button,link,resourceCard,prose,referenceNotes,evidenceForm,evidenceList,agencyHtml,agencyContextsHtml,noticeHtml,perspectiveMap,relationForm,relationDiagram}){
  const questionModel=unit=>unit===5?`<p class="caption question-example"><strong>Para comparar la carta y el aviso</strong> ${esc(questionExamples[5])} Cuando tengas las dos piezas, cita una expresión de cada texto.</p>`:[3,4].includes(unit)?`<p class="caption question-example"><strong>Pregunta común</strong> ${esc(questionExamples[unit])}</p>`:`<p class="caption question-example"><strong>Ejemplo de pregunta:</strong> «${esc(questionExamples[unit])}». Adáptalo al fragmento que elegiste.</p>`;
@@ -57,37 +52,7 @@ export function createClassroomRenderer({field,button,link,resourceCard,prose,re
   return `<div class="class-index"><div class="page-heading"><h1>${unit?esc(shown.title):'Análisis del discurso'}</h1><p class="lead">Cada clase reúne la teoría, la actividad y sus recursos en la misma página.</p></div><section class="class-unit" aria-labelledby="class-unit-title"><p class="meta-label">Unidad ${shown.id} · Semanas ${shown.weeks[0]}–${shown.weeks[1]}</p><h2 id="class-unit-title">${esc(shown.title)}</h2>${action}${unit?`<ol class="class-list">${classes}</ol>`:''}</section><p class="course-index-note">Las seis unidades y sus 32 clases están en el índice del curso. ${button('show-index','Ir al índice del curso')}</p>${unit?link('#inicio','Volver al inicio'):''}<details class="course-information"><summary>Programa y evaluación</summary><p>${esc(course.institution)} · 32 horas de docencia, 16 de práctica y 48 autónomas.</p><p>El curso desarrolla seis fichas y un expediente final en cuatro hitos. Puedes trabajar en hojas o en el cuaderno web. Ambos formatos se revisan con los mismos criterios.</p><div class="table-wrap"><table><thead><tr><th scope="col">Componente</th><th scope="col">Evidencia</th><th scope="col">Peso</th></tr></thead><tbody>${evaluation.map(([name,weight,text])=>`<tr><th scope="row">${esc(name)}</th><td data-label="Evidencia">${esc(text)}</td><td data-label="Peso" class="numeric">${weight}%</td></tr>`).join('')}</tbody></table></div>${units.map(u=>`<h3>${esc(u.official)}</h3><ul>${u.minimums.map(([,name])=>`<li>${esc(name)}</li>`).join('')}</ul>`).join('')}</details></div>`;
  }
   const preparationFor=s=>s.preparation;
- // Sticky class bar: section shortcuts, a theory recap at hand during the activity and the save state.
- function classBar(s){
-  const topics=classContent[s.id]||[],firstSentence=text=>String(text||'').match(/^[\s\S]+?[.!?](?=\s|$)/)?.[0]||String(text||'');
-  const recap=topics.length?`<details class="class-recap"><summary>${uiIcon('recap')}<span class="recap-open-label">Repaso</span><span class="recap-close-label">Cerrar repaso</span></summary><div class="class-recap-panel"><p class="meta-label">Repaso de la teoría</p><ol>${topics.map(t=>`<li><strong>${esc(t.title)}.</strong> ${esc(firstSentence(t.explanation))}</li>`).join('')}</ol></div></details>`:'';
-  return `<nav class="class-bar" aria-label="Partes de la clase"><div class="class-bar-links">${[['teoria','theory','Teoría'],['actividad','activity','Actividad'],['recursos','resources','Recursos']].map(([tone,icon,label])=>button('focus-section',`${uiIcon(icon)}<span>${label}</span>`,`data-section-tone="${tone}" data-target="${icon}-title"`)).join('')}</div>${recap}<span class="class-bar-status" data-save-mirror aria-hidden="true"></span></nav>`;
- }
- // The class metadata controls initial visibility, so editing a sentence cannot hide its reading.
- function asksForGuide(s){return preparationReadingOpen.has(s.id);}
- const hasConcept=text=>/\[\[[a-z-]+/.test(String(text||''));
- const glossaryHint=`<p class="glossary-hint">${uiIcon('glossary')}<span>Las palabras con subrayado punteado abren su definición del glosario.</span></p>`;
- function topicExample(s,t){
-  const example=`${t.example&&!hasExampleSchema(s.id,t.title)?`<div class="theory-example"><p class="caption">Ejemplo</p><blockquote>${esc(t.example)}</blockquote><p>${esc(t.reading)}</p></div>`:''}${exampleSchemas(s.id,t.title)}${afterExampleSchemas(s.id,t.title)}`;
-  return t.exampleSummary?`<details class="theory-reading"><summary>${esc(t.exampleSummary)}</summary>${example}</details>`:example;
- }
- function theory(s){
-  const topics=classContent[s.id]||[];
-  const guide=(preparationLessons[s.id]||[]).map(i=>lessons[s.unit][i]).filter(Boolean);
-  const assigned=resourceById[s.resource]?.kind==='teoria'?resourceById[s.resource]:null;
-  return `${sectionStart('teoria','theory','Teoría',1)}${guide.length?`<details class="theory-reading"${asksForGuide(s,guide)?' open':''}><summary>Lectura para antes de clase</summary>${guide.some(([,text,points])=>[text,...(points||[])].some(hasConcept))?glossaryHint:''}${guide.map(([title,text,points])=>`<h3>${esc(title)}</h3><p>${prose(text)}</p>${points?.length?`<ul>${points.map(p=>`<li>${prose(p)}</li>`).join('')}</ul>`:''}${referenceNotes(lessonReferences[s.unit]?.[lessons[s.unit].findIndex(l=>l[0]===title)])}`).join('')}</details>`:''}${assigned&&s.week<15?`<div class="assigned-reading"><h3>Lectura para preparar esta clase</h3>${resourceCard(assigned,true)}</div>`:''}${topics.map(t=>`<article class="theory-topic"><h3>${esc(t.title)}</h3><p>${esc(t.explanation)}</p>${leadSchemas(s.id,t.title)}${t.notice&&!t.noticeBrief?noticeHtml(t.notice):''}${t.points?.length?`<ul>${t.points.map(p=>`<li>${prose(p)}</li>`).join('')}</ul>`:''}${t.perspectives?perspectiveMap()+`<details class="theory-reading"><summary>Explicación y ejemplo de cada autor</summary>${perspectives.map(p=>`<h4>${esc(p.author)}</h4><p>${esc(p.definition)}</p><p><strong>Ejemplo:</strong> ${esc(p.application)}</p><p class="caption">${esc(p.limit)}</p>`).join('')}</details>`:''}${t.cafeExample?cafeExampleHtml():''}${s.id==='s10-e2'?'':topicExample(s,t)}${topicImages(s.id,t.title)}${t.takeaway?`<p><strong>${esc(t.takeawayLabel||'Idea central')}:</strong> ${esc(t.takeaway)}</p>`:''}</article>`).join('')}${classManualSources[s.id]?.length?`<p class="caption manual-source">${esc(manualCitation(classManualSources[s.id]))}</p>`:''}${s.id==='s1-e2'?`<details class="theory-reading"><summary>Recordatorio para la actividad: Benveniste y Fairclough</summary>${perspectives.filter(p=>['Émile Benveniste','Norman Fairclough'].includes(p.author)).map(p=>`<h3>${esc(p.author)}</h3><p>${esc(p.summary)}</p>`).join('')}</details>`:''}${sectionEnd}`;
- }
- function compactResource(r){
-  if(resourceLanguage(r)[0]!=='es')return resourceCard(r,true);
-  const href=resourceHref(r);
-  return `<article class="compact-reference"><h3>${esc(r.author)} · ${esc(r.title)}</h3><p>${esc(r.selection)}</p>${href?`<a href="${esc(href)}" ${href.startsWith('https:')?'target="_blank" rel="noopener noreferrer"':''}>Consultar ${r.format==='pdf'?'PDF':'recurso'}<span class="sr-only">: ${esc(r.title)}</span></a>`:`<p class="caption">Consulta en ejemplar o biblioteca. La explicación del curso permite realizar la actividad.</p>`}</article>`;
- }
- function resourceSection(s){
-  const sources=[...new Set((classContent[s.id]||[]).flatMap(t=>t.perspectives?perspectives.map(p=>p.source):[t.source]).filter(Boolean))].map(id=>resourceById[id]).filter(r=>r&&!r.id.startsWith('guia')&&r.id!==s.resource).map(r=>referenceForClass(r,s));
-  const regulationSource=s.id==='s4-e1'?`<p class="consult-links">Fuente del ejemplo de obligación institucional · <a href="${esc(resourceHref(resourceById.becas))}" target="_blank" rel="noopener noreferrer">Reglamento de Becas de la UCE, artículos 1–3</a>.</p>`:'';
-  const writingSource=s.unit===2&&s.week===4?`<h3>Fuente para apoyar tu carta</h3>${compactResource(resourceById['unesco-ia'])}${regulationSource}`:'';
-  return `${sectionStart('recursos','resources','Recursos',3)}${writingSource}${s.unit===3&&!classWork(s).assessment?compactResource(resourceById[s.id==='s7-e1'?'sarayaku':'sentencia-sarayaku']):''}${sources.length?`<details class="resource-more"><summary>Para ampliar · ${sources.length} ${sources.length===1?'lectura opcional':'lecturas opcionales'}</summary>${sources.map(compactResource).join('')}</details>`:''}<p class="consult-links">Para repasar toda la unidad: <a href="#unidad/${s.unit}/observar">guía de la unidad</a></p>${sectionEnd}`;
- }
+ const {classBar,theory,resourceSection,topicExample}=createClassReading({button,resourceCard,prose,referenceNotes,noticeHtml,perspectiveMap},true);
  function diagnosis(s,state,editable){
   return `<div class="class-workspace" data-work-key="apertura"><h3>Tu trabajo · Diagnóstico inicial</h3>${workNotice(editable)}<p class="caption">Sin calificación. ${editable?'Tu texto se guarda al escribir en este navegador y aparece en «Mi trabajo». ':''}La misma lectura continúa en la segunda clase.</p>${field(state,'apertura','argument','Mi lectura inicial','Anota la diferencia observada, las palabras que la muestran, dos hipótesis y los datos que faltan.',5,editable)}${s.encounter===2?field(state,'apertura','revision','Mi lectura después del contraste','Explica qué hipótesis gana o pierde apoyo y qué mantienes o corriges.',5,editable)+field(state,'apertura','revisionReason','Qué cambió y qué evidencia falta','Identifica el dato o la objeción que afecta a tu lectura.',4,editable):''}</div>`;
  }
