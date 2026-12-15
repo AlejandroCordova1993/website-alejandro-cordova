@@ -40,7 +40,7 @@ export const visualSchemas={
   before:{label:'Primera lectura',text:'«La pausa expresa inseguridad».'},
   evidence:{label:'Palabras y pausa del ejemplo',text:'«La propuesta tiene dos ventajas: reduce el costo y acorta el plazo. [pausa] En cuanto a sus límites, requiere personal especializado».'},
   after:{label:'Lectura revisada',text:'La pausa coincide con el paso de las ventajas a los límites de la misma propuesta y puede ayudar a distinguir esas partes.'},
-  reason:'«Ventajas», «límites» y «en cuanto a» permiten reconocer el cambio de subtema. La pausa se sitúa en esa frontera en la realización propuesta para el ejemplo. Esa relación sostiene una función organizativa; respirar también puede contribuir a la pausa. La inseguridad requeriría otros indicios.',
+  reason:'Las palabras «ventajas», «límites» y «en cuanto a» marcan el paso de un subtema a otro, y la pausa cae justo en esa frontera. Esa coincidencia respalda una función organizadora —compatible con tomar aire—, mientras que hablar de inseguridad exigiría otros indicios.',
   task:{label:'En la ficha 1',text:'Conserva la primera lectura y explica qué dato justificó el cambio y qué evidencia falta todavía.'},
   source:'Ejemplo del curso: [pausa] indica la interrupción prevista en su realización. Prosodia: Calsamiglia y Tusón (2012, §2.8.1 · página 57 del archivo); organización temática: §2.8.4 · páginas 60–64 del archivo; transcripción: apéndice, §1.2 · páginas 358–361 del archivo.',
   anchors:['la pausa expresa inseguridad','La propuesta tiene dos ventajas','En cuanto a sus límites','cambio de subtema']
@@ -55,7 +55,7 @@ export const visualSchemas={
    {words:'les',label:'Destinatario',note:'remite a quienes participan.'},
    {words:'nuestra',label:'Pertenencia',note:'¿incluye a quienes escuchan? Lo decide la situación.'}
   ],
-  verdict:'Para identificar estas referencias necesitamos la situación de aula.',
+  verdict:'Estas referencias solo cobran sentido concreto dentro de la situación de aula en que se pronuncian.',
   task:{label:'Con la charla de Drexler',text:'Antes de transcribir, reconoce quién habla, a quién se dirige y en qué situación.'},
   source:'Ejemplo. Situación de enunciación: Calsamiglia y Tusón (2012, §2.1 · páginas 29–30 del archivo). Deixis de persona, posesivos incluidos, y de tiempo: §4.2.1 · páginas 117–122 del archivo.',
   anchors:['Hoy les propongo revisar nuestra primera explicación','construyen tiempo, destinatario y pertenencia']
@@ -101,7 +101,7 @@ export const visualSchemas={
   limit:'la forma por sí sola no decide a quién incluye: «la comisión» cambia de casilla según quién enuncia. El destinatario construido no identifica a todos los lectores reales.',
   task:{label:'En la ficha 4',text:'En los tres pasajes de la ficha, los nombres, posesivos y formas verbales ayudan a distinguir a quien habla, al público y a los grupos mencionados.'},
   source:'Formas de persona: Calsamiglia y Tusón (2012, §§5.1.1–5.1.4 · páginas 138–143 del archivo); receptor nombrado como «estudiante» o «usuario», página 139 del archivo; «nosotros» inclusivo y su ejemplo, página 141 del archivo; el locutor que se nombra a sí mismo, como «este departamento», página 143 del archivo. El cuadrante es síntesis del curso.',
-  anchors:['«considero» está en primera persona','El saludo nombra al Comité Nobel','De quién habla','a quien habla y a quien escucha']
+  anchors:['«considero» está en primera persona','el saludo nombra al Comité Nobel','De quién habla','a quien habla y a quien escucha']
  },
  'enfoques-matriz':{
   "type": "matrix",
@@ -112,7 +112,7 @@ export const visualSchemas={
   "label": "Tres perspectivas sobre el pronunciamiento de Sarayaku",
   "object": {
     "label": "El caso",
-    "text": "Sarayaku cuenta que recibió la notificación del fallo en un caso que seguía desde 2003. En el quinto párrafo anuncia ante la opinión pública que vigilará su cumplimiento."
+    "text": "Sarayaku cuenta que recibió la notificación del fallo en un caso que seguía desde 2003. En el pasaje de cierre anuncia ante la opinión pública que vigilará su cumplimiento."
   },
   "columns": [
     "Marca y lectura posible",
@@ -124,7 +124,7 @@ export const visualSchemas={
       "sub": "dialéctico-relacional",
       "cells": [
         "El pueblo lleva una decisión judicial al espacio público y expresa qué hará tras conocerla.",
-        "En la apertura, «nos» identifica a quién se comunicó el fallo. En el quinto párrafo, «estaremos» identifica a quienes anuncian su vigilancia. La firma del presidente enmarca esa declaración como voz del pueblo."
+        "En la apertura, «nos» identifica a quién se comunicó el fallo. En el pasaje de cierre, «estaremos» identifica a quienes anuncian su vigilancia. La firma del presidente enmarca esa declaración como voz del pueblo."
       ]
     },
     {
@@ -140,7 +140,7 @@ export const visualSchemas={
       "sub": "histórico-discursivo",
       "cells": [
         "El escrito presenta al pueblo como participante en un proceso y atribuye la victoria al esfuerzo colectivo.",
-        "En el párrafo 5, el pueblo reconoce su propio esfuerzo y nombra a personas y organizaciones solidarias. Esa elección presenta la victoria como un logro compartido."
+        "En el pasaje de cierre, el pueblo reconoce su propio esfuerzo y nombra a personas y organizaciones solidarias. Esa elección presenta la victoria como un logro compartido."
       ]
     }
   ],
@@ -149,7 +149,7 @@ export const visualSchemas={
     "label": "En la ficha 3",
     "text": "La pregunta sobre la voz colectiva puede resolverse siguiendo la primera persona del plural en los dos pasajes."
   },
-  "source": "Análisis docente del pronunciamiento de Sarayaku (25 de julio de 2012), párrafos 1 y 5. Fairclough (1992: 73–75), dimensiones, y en Wodak y Meyer (2003: 184–185), enfoque dialéctico-relacional; van Dijk (1999: 124–125), modelos de contexto y de acontecimiento; Wodak (2003: 113–115), estrategias discursivas; Pardo (2012: 48), panorama de enfoques.",
+  "source": "Análisis docente del pronunciamiento de Sarayaku (25 de julio de 2012), apertura y pasaje que comienza «Sarayaku manifiesta su satisfacción». Fairclough (1992: 73–75), dimensiones, y en Wodak y Meyer (2003: 184–185), enfoque dialéctico-relacional; van Dijk (1999: 124–125), modelos de contexto y de acontecimiento; Wodak (2003: 113–115), estrategias discursivas; Pardo (2012: 48), panorama de enfoques.",
   "anchors": [
     "seguía el caso desde 2003",
     "qué necesita saber el destinatario",
@@ -165,7 +165,7 @@ export const visualSchemas={
    {label:'Voz',events:[{start:1.3,end:2.1,text:'Pausa'}]},
    {label:'Cuerpo',events:[{start:1,end:2.4,text:'Mirada al público'}]}
   ],
-  verdict:'La transcripción de palabras permite examinar la formulación. El audio permitiría comprobar la pausa; el video, la mirada. Conservar intervalos permite estudiar su coordinación.',
+  verdict:'La transcripción de palabras permite analizar la formulación, pero comprobar la pausa exige el audio y verificar la mirada exige el video. Conservar intervalos exactos hace posible estudiar cómo se coordinan.',
   limit:'demostración inventada: los tiempos son ilustrativos, no una medición.',
   task:{label:'En la ficha 1',text:'Registra voz y cuerpo del mismo episodio con su intervalo, cuando sean observables.'},
   source:'Ejemplo. Mirada, entre los elementos cinésicos: Calsamiglia y Tusón (2012, §2.6.2 · páginas 50–52 del archivo). Pausas: §2.8.1 · página 57 del archivo.',
@@ -270,7 +270,7 @@ export const visualSchemas={
    {speaker:'B',text:'«¿Y cómo se inscribe quien no tiene conexión?».',move:'Cuestiona que la conexión esté al alcance de todas las personas.'},
    {speaker:'A',text:'«Por eso ofrecemos un punto de atención en el campus, de ocho a doce».',move:'Desplaza el foco hacia una alternativa presencial con horario limitado.'}
   ],
-  note:'A valora la inscripción como «accesible» porque se realiza en línea. B cuestiona ese criterio al introducir a quienes carecen de conexión. A responde con atención presencial: cambia la solución ofrecida y añade lugar y horario. Seguir las tres intervenciones permite ver qué valoración se discute y cómo se reajusta la respuesta.',
+  note:'A defiende que la inscripción es «accesible» porque se realiza en línea. Al preguntar por quienes no tienen conexión, B cuestiona ese criterio y obliga a reajustar la respuesta hacia un punto presencial con lugar y horario acotados. Seguir los tres turnos permite ver cómo se negocia una valoración en el intercambio.',
   limit:'para estudiar un cambio en la atención institucional, compara otros intercambios y prácticas a lo largo del tiempo.',
   task:{label:'En la ficha 6',text:'Puedes practicar con este diálogo representado. Al expediente lleva la objeción o la respuesta solo si ayuda a responder la pregunta del informe.'},
   source:'Ejemplo. Intervenciones e intercambios: Calsamiglia y Tusón (2012, §10.5 · páginas 319–323 del archivo). Diálogo, evaluación y escalas de cambio: Bolívar (2024: 99–100 / páginas 7–8 del archivo).',
@@ -362,13 +362,13 @@ export const visualSchemas={
   ],
   criteria:[
    {label:'Posición · dónde aparece el cambio de sala',values:['Al pie, después de la hora.','Al comienzo, antes del título.']},
-   {label:'Prominencia · qué destaca',values:['El título tiene mayor tamaño.','El lugar del ensayo gana tamaño y grosor.']},
+   {label:'Prominencia visual · qué destaca',values:['El título tiene mayor tamaño.','El lugar del ensayo gana tamaño y grosor.']},
    {label:'Encuadre · qué queda separado',values:['El lugar aparece junto a los demás datos.','Un recuadro separa el lugar del título y la hora.']}
   ],
-  verdict:'El primer aviso facilita reconocer de qué actividad se trata. El segundo da prioridad a la novedad que importa a quienes ya asisten al coro: esta vez deben ir al auditorio.',
+  verdict:'La primera disposición ayuda a reconocer enseguida de qué actividad se trata; la segunda prioriza la novedad que importa a quienes ya asisten al coro: esta vez deben acudir al auditorio.',
   task:{label:'En tu carta',text:'Si el permiso que propones depende de una condición, prueba qué ocurre al destacarlos juntos. El comentario del lector te ayudará a elegir la disposición.'},
   source:'Ejemplo del curso. Tipografía y diseño gráfico: Calsamiglia y Tusón (2012, §3.5 · página 86 del archivo). Valor informativo, prominencia y encuadre: Kress y van Leeuwen (2021: 181–182).',
-  anchors:['Esta vez ensayamos en el auditorio','La posición indica por dónde puede empezar la lectura','La prominencia es lo que hace que algo destaque','El encuadre es lo que agrupa o separa la información']
+  anchors:['Esta vez ensayamos en el auditorio','posición indica por dónde puede empezar la lectura','prominencia es lo que hace que algo destaque','encuadre es lo que agrupa o separa la información']
  },
  'diseno-lectura':{
   type:'contrast',planned:'s6-e2',topic:'Revisar la carta a partir de la lectura del compañero',placed:true,replaces:'example',
@@ -378,7 +378,7 @@ export const visualSchemas={
    {label:'Borrador de la autora',text:'«Los estudiantes exigimos criterios comunes».',marks:['Los estudiantes exigimos'],note:'El plural presenta la petición como una postura compartida.'},
    {label:'Comentario de su compañero',text:'«Entendí que hablabas por todo el curso. ¿Lo acordamos entre todos?».',note:'El lector identifica la voz colectiva y pregunta a quién representa.'}
   ],
-  verdict:'La autora escribe «Como estudiante, solicito criterios comunes». Mantiene lo que pide, cambia a una voz individual y puede explicar por qué: quiere responder por su propia postura.',
+  verdict:'La autora cambia el borrador por «Como estudiante, solicito criterios comunes». Así mantiene intacta la petición, adopta una voz individual y puede justificar el ajuste con claridad: firma sola y responde por su propia postura.',
   task:{label:'En tu carta',text:'La decisión de presentación ya cuenta. Al justificar las otras dos, relaciona el pasaje, el comentario que recibiste y la formulación que elegiste conservar o cambiar.'},
   source:'Ejemplo del curso. Marcas de persona y papeles de emisor y receptor: Calsamiglia y Tusón (2012, §5.1 · páginas 137–149 del archivo). La lectura como construcción de sentido: §3.4.2, páginas 83–84 del archivo.',
   anchors:['Los estudiantes exigimos criterios comunes','¿Lo acordamos entre todos?','Como estudiante, solicito criterios comunes','porque solo ella firma la carta']
@@ -407,7 +407,7 @@ export const visualSchemas={
    {label:'Con «aseguró»',text:'«La directora aseguró que se habían cancelado dos funciones».',marks:['aseguró'],note:'El verbo presenta la intervención como una afirmación firme.'},
    {label:'Con «admitió»',text:'«La directora admitió que se habían cancelado dos funciones».',marks:['admitió'],note:'El verbo presenta la intervención como un reconocimiento, quizá ante un reclamo.'}
   ],
-  verdict:'Las dos versiones atribuyen a la directora la misma información. Quien escribe orienta la lectura al elegir el verbo con que presenta sus palabras.',
+  verdict:'Ambas versiones atribuyen a la directora exactamente el mismo hecho, pero el verbo elegido orienta desde el comienzo cómo leerá el público su declaración.',
   task:{label:'Qué cambia',text:'«Aseguró» y «admitió» muestran dos maneras de presentar la misma intervención.'},
   source:'Ejemplo del curso. Verbos que anuncian la cita (verba dicendi), en Calsamiglia y Tusón (2012, §5.2.1 · página 152 del archivo).',
   anchors:['La directora aseguró que se habían cancelado dos funciones','La directora admitió que se habían cancelado dos funciones','afirmación firme']
@@ -448,7 +448,7 @@ export const visualSchemas={
   limit:'los pasajes permiten explicar a quién se dirige cada petición. Las respuestas de lectores servirían para estudiar su interpretación.',
   task:{label:'En el hito 3',text:'Explica qué muestra cada segmento, cómo se relacionan, qué objeción afecta a la conclusión y hasta dónde llega.'},
   source:'Ejemplo retomado de la semana 11. Efectos y evidencias de lectura: apartado «Qué pueden mostrar las evidencias» de la lectura integrada de «Teoría» y de la guía de la unidad 5. Procesos de lectura: Calsamiglia y Tusón (2012, §3.4.2 · páginas 83–85 del archivo).',
-  anchors:['Retomamos la carta y el aviso de la semana 11','Propongo que la carrera publique ejemplos de uso de IA','Si estás en primer semestre, ¿qué ejemplos te ayudarían?','una pregunta directa invita a estudiantes de primer semestre','los estudiantes también pueden leer la carta']
+  anchors:['Retomamos la carta y el aviso de la semana 11','Propongo que la carrera publique ejemplos de uso de IA','Si estás en primer semestre, ¿qué ejemplos te ayudarían?','Una pregunta directa invita a estudiantes de primer semestre','los estudiantes también pueden leer la carta']
  },
  'explicar-justificar':{
   type:'contrast',planned:'s13-e2',topic:'Explicar y justificar tienen preguntas distintas',placed:true,replaces:'example',
@@ -556,7 +556,7 @@ export const visualSchemas={
     },
     {
       "name": "La lengua como contexto",
-      "example": "Unas palabras ayudan a interpretar otras. En el quinto párrafo, «la sentencia» remite a la decisión de la Corte presentada al comienzo. Ese entorno de palabras es el cotexto."
+      "example": "Unas palabras ayudan a interpretar otras. En el pasaje de cierre, «la sentencia» remite a la decisión de la Corte presentada al comienzo. Ese entorno de palabras es el cotexto."
     },
     {
       "name": "Contexto extrasituacional",

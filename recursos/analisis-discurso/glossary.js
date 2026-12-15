@@ -1,246 +1,752 @@
 export const glossary={
- paratexto:{term:'Paratexto',author:'Gérard Genette, Paratexts, introducción. Aplicación del curso a cartas y avisos.',definition:'Conjunto de elementos que acompañan un escrito, lo presentan a sus lectores y orientan la forma de leerlo. Un título puede anticipar el tema. El nombre del autor, una firma o una nota pueden aportar otras pistas sobre el escrito.',operation:'Señala el elemento y explica qué permite empezar a entender del texto. Después observa cómo su ubicación o su tipografía orientan esa primera lectura.',limit:'La función de presentar el escrito y el diseño que hace visible esa presentación son dos aspectos del análisis.'},
- macrorreglas:{term:'Macrorreglas textuales',author:'Teun A. van Dijk y Walter Kintsch, Strategies of Discourse Comprehension (1983), §6.1, pp. 190–191.',definition:'Operaciones que relacionan las afirmaciones locales con el significado global del discurso. La supresión omite información prescindible. La generalización reúne elementos bajo una categoría común. La construcción integra varias afirmaciones en una que expresa el hecho global.',operation:'Resume el pasaje. Comprueba qué palabras sostienen tu síntesis y conserva las condiciones que delimitan la idea principal.',limit:'En textos extensos se pueden reconstruir varias macroproposiciones, en distintos niveles de la organización global.'},
- 'reparacion-conversacional':{term:'Reparación en la conversación',author:'Análisis de la conversación',definition:'Procedimiento con que los participantes tratan una dificultad al hablar, escuchar o entender. Quien habla puede corregirse o responder a una petición de aclaración.',operation:'Localiza la expresión que origina la dificultad y las palabras con las que se intenta resolver.',limit:'Una reparación puede consistir en aclarar o repetir algo que otra persona no oyó.'},
- pronunciamiento:{term:'Pronunciamiento',author:'Uso en la unidad 3 · Pueblo Originario Kichwa de Sarayaku, 25 de julio de 2012',definition:'Texto o intervención en que una persona o un colectivo da a conocer su posición ante un asunto de interés público.',operation:'Identifica quién toma la palabra, ante quién lo hace y qué posición expresa sobre el asunto.',limit:'La firma ayuda a reconocer en qué calidad interviene quien suscribe el texto.'},
- 'marca-discursiva':{term:'Marca observable',author:'Vocabulario de trabajo del curso',definition:'Palabra, forma gramatical u otro rasgo que se puede señalar en un pasaje y que sirve de apoyo a una interpretación.',operation:'Localiza el detalle exacto y explica qué permite entender en ese pasaje.',limit:'Su interpretación depende de las palabras que lo acompañan y de quién habla en esa situación.'},
- 'categoria-analisis':{term:'Categoría de análisis',author:'Vocabulario de trabajo del curso',definition:'Concepto que permite reconocer y explicar un rasgo del discurso en función de una pregunta.',operation:'Si la pregunta es quién habla en nombre de un grupo, busca las formas de persona en el pasaje.',limit:'La pregunta orienta la elección. Para estudiar cuándo ocurre algo serían más útiles las referencias temporales.'},
- clausula:{term:'Cláusula',author:'Gramática del español · uso en el análisis del discurso',definition:'Unidad en la que se dice algo de alguien o de algo, normalmente mediante un verbo. Puede constituir una oración por sí sola o combinarse con otras cláusulas.',operation:'Busca qué acción, situación o estado se expresa y a qué personas o cosas se refiere.',limit:'Una misma oración puede reunir varias cláusulas. Algunas dejan implícito al participante porque la situación permite reconocerlo.'},
- nominalizacion:{term:'Nominalización',author:'RAE y ASALE, Nueva gramática de la lengua española, §§12.10–12.12. Uso discursivo en Fairclough (1992, pp. 178–179).',definition:'Recurso que permite expresar mediante un sustantivo una acción, un estado o una cualidad. Por ejemplo, el verbo «reparar» da lugar al sustantivo «reparación».',operation:'Compara la formulación con verbo y la formulación con sustantivo. Observa qué queda en primer plano y si se sigue nombrando a quien actúa.',limit:'También se puede mencionar al responsable junto al sustantivo, como en «la reparación del puente por los vecinos».'},
- 'referencia-textual':{term:'Referencia',author:'Calsamiglia y Tusón, Las cosas del decir, §8.2.2',definition:'Relación por la que una expresión permite identificar una persona, un objeto o una idea. En un texto, un pronombre puede retomar algo que ya se nombró.',operation:'Prueba a sustituir el pronombre por la expresión a la que remite y comprueba el sentido.',limit:'A veces el referente se identifica por la situación. Para entender «esa calle», puede hacer falta mirar cuál señala quien habla.'},
- 'recurrencia-lexica':{term:'Recurrencia léxica',author:'Calsamiglia y Tusón, Las cosas del decir, §8.2.1',definition:'Reaparición de una palabra o de vocabulario relacionado que mantiene reconocible un asunto a lo largo de un texto.',operation:'Localiza las palabras que permiten seguir hablando del mismo asunto y comprueba si conservan o cambian la manera de nombrarlo.',limit:'Para interpretar la repetición importa qué se afirma cada vez sobre ese asunto.'},
- conector:{term:'Conector',author:'Calsamiglia y Tusón, Las cosas del decir, §8.2.4',definition:'Palabra o expresión que indica cómo interpretar la relación entre dos partes del discurso. Puede señalar, entre otras relaciones, una consecuencia, una suma o un contraste.',operation:'Identifica qué ideas enlaza y qué relación propone «por eso», «además» o «sin embargo».',limit:'El lector puede valorar por separado si las razones que preceden al conector sostienen la conclusión.'},
- microestructura:{term:'Microestructura textual',author:'Lingüística del texto · relaciones de significado local en van Dijk',definition:'Organización local del significado. Se observa en lo que afirma cada enunciado y en cómo se entiende su relación con los que tiene cerca.',operation:'Lee dos enunciados seguidos. Precisa qué información recupera el segundo y qué añade.',limit:'La conexión también puede ser implícita. Las palabras y lo que sabemos de la situación ayudan a reconstruirla.'},
- mesoestructura:{term:'Mesoestructura o nivel intermedio',author:'Jean-Michel Adam, Le paragraphe : unité transphrastique et palier d’analyse textuelle (2015), esquema 1, p. 8.',definition:'Nivel en el que varias frases forman un pasaje con una función reconocible, como presentar un problema, justificar una medida o responder a una objeción.',operation:'Localiza dónde cambia lo que hace el texto. Explica qué aportan, juntas, las frases de cada pasaje.',limit:'Los párrafos dan pistas de esa organización. Una razón puede desarrollarse en más de un párrafo, y un párrafo puede contener más de un movimiento.'},
- discurso:{term:'Discurso',author:'Síntesis de trabajo del curso; Calsamiglia y Tusón, cap. 1',definition:'Lenguaje en uso situado, mediante el cual se producen sentidos, acciones y relaciones. Incluye realizaciones orales y escritas y su articulación con otros modos, como imagen y gesto.',operation:'Relaciona un segmento con participantes, destinatarios, género y condiciones pertinentes. Justifica qué permite sostener esa relación.',limit:'Es un punto de partida operativo. Las tradiciones teóricas difieren en el objeto, la escala y el sentido del término.'},
- 'analisis-discurso':{term:'Análisis del discurso (AD)',author:'Campo interdisciplinario; diversas tradiciones lingüísticas y sociales',definition:'Investiga cómo textos e interacciones situados producen e interpretan sentidos y acciones, relacionando formas observables y condiciones de uso mediante categorías explícitas.',operation:'Delimita pregunta y corpus; describe marcas; documenta contexto; argumenta y contrasta una explicación.',limit:'Los enfoques críticos del discurso estudian especialmente poder, ideología y desigualdad; no agotan todo el campo ni eximen de justificar con evidencia.'},
- enunciado:{term:'Enunciado',author:'Distinción operativa a partir de Benveniste y Calsamiglia y Tusón',definition:'Lo dicho o escrito como producto de una realización situada. Enunciación designa el acto de producción, no ese producto.',operation:'Conserva las palabras e identifica la situación necesaria para interpretar sus referencias.',limit:'No equipares automáticamente oración gramatical, enunciado y texto. El alcance de cada unidad depende del marco y del problema.'},
- enunciacion:{term:'Enunciación',author:'Benveniste; desarrollos recogidos por Calsamiglia y Tusón',definition:'Puesta en funcionamiento de recursos lingüísticos desde una situación y una relación entre participantes. Sus marcas permiten investigar posiciones, aquí/ahora y destinatarios.',operation:'Reconstruye quién habla o escribe, a quién se dirige y qué marcas sostienen esa relación.',limit:'La identificación del emisor empírico no agota la posición construida por el texto.'},
+ // ── Unidad 0 · Fundamentos y método ──────────────────────────────────────
+ discurso:{
+  unit:0,
+  term:'Discurso',
+  author:'Síntesis de trabajo del curso; Calsamiglia y Tusón, cap. 1',
+  definition:'Uso situado del lenguaje mediante el cual las personas construyen significados, realizan acciones y sostienen o transforman relaciones sociales. Comprende realizaciones orales y escritas y su articulación con otros recursos semióticos, como la imagen, la voz y el gesto.',
+  operation:'Vincula un fragmento concreto con quién lo produce, a quién se dirige, en qué género circula y qué condiciones institucionales o sociales permiten interpretarlo.',
+  limit:'Cada tradición teórica (enunciativa, dialógica, arqueológica, crítica o sociocognitiva) recorta el discurso desde un problema distinto; conviene explicitar desde qué enfoque se analiza.'
+ },
+ 'analisis-discurso':{
+  unit:0,
+  term:'Análisis del discurso (AD)',
+  author:'Campo interdisciplinario; tradiciones lingüísticas y sociales',
+  definition:'Disciplina que estudia cómo los textos y las interacciones producen sentido y acción social, relacionando marcas observables del lenguaje con las condiciones de producción, circulación e interpretación mediante categorías explícitas.',
+  operation:'Formula una pregunta analítica, delimita un corpus verificable, describe las marcas pertinentes, documenta el contexto necesario y contrasta tu explicación frente a una lectura alternativa.',
+  limit:'El análisis crítico del discurso (ACD) pone especial énfasis en el poder, la ideología y la desigualdad, pero comparte con todo AD la exigencia de justificar cada interpretación con evidencia verificable.'
+ },
+ enunciado:{
+  unit:0,
+  term:'Enunciado',
+  author:'Benveniste; Calsamiglia y Tusón, cap. 1 y §5.1',
+  definition:'Producto verbal concreto —oral o escrito— resultante de usar la lengua en una situación determinada. A diferencia de la oración, que se describe como unidad abstracta de la gramática, el enunciado adquiere sentido pleno al situar quién habla, a quién se dirige, dónde y cuándo.',
+  operation:'Cita o transcribe las palabras exactas y distingue qué significado aportan sus formas lingüísticas y qué información requiere conocer la situación en que se pronunciaron o publicaron.',
+  limit:'Oración, enunciado y texto pertenecen a planos distintos: una misma oración puede producir enunciados diferentes según quién la emita y en qué circunstancias.'
+ },
+ enunciacion:{
+  unit:0,
+  term:'Enunciación',
+  author:'Émile Benveniste; Calsamiglia y Tusón, §5.1',
+  definition:'Acto individual o institucional de poner en funcionamiento la lengua para dirigirse a otro en una situación concreta. Al enunciar, quien habla o escribe se instituye como sujeto del decir («yo»), configura un interlocutor («tú») y fija coordenadas de tiempo («ahora») y espacio («aquí»).',
+  operation:'Identifica las huellas del acto de decir —pronombres, tiempos verbales, saludos, firmas o marcas deícticas— para reconstruir desde qué posición se habla y cómo se configura al destinatario.',
+  limit:'Enunciación designa el acto de producir el discurso; enunciado designa lo dicho. Además, la figura de quien habla construida por el texto no siempre coincide con la persona física que lo redacta.'
+ },
+ multimodalidad:{
+  unit:0,
+  term:'Multimodalidad',
+  author:'Semiótica social; Kress y van Leeuwen',
+  definition:'Articulación de distintos modos semióticos —como escritura, voz, imagen, gesto, tipografía o distribución espacial— dentro de una misma pieza o interacción para construir significado de forma conjunta.',
+  operation:'Describe qué aporta cada modo por separado (qué dicen las palabras, qué muestra la imagen o qué marca la voz) y explica qué sentido emerge de su coordinación o contraste.',
+  limit:'Analizar un texto multimodal no consiste en comentar la imagen como mero adorno del texto escrito, sino en explicar cómo ambos modos se refuerzan, precisan o tensionan.'
+ },
+ dialogismo:{
+  unit:0,
+  term:'Dialogismo',
+  author:'Mijaíl Bajtín, Estética de la creación verbal',
+  definition:'Principio según el cual ningún enunciado nace en el vacío: toda intervención responde de algún modo a discursos anteriores —retomándolos, matizándolos o discutiéndolos— y se orienta hacia la respuesta prevista de sus destinatarios.',
+  operation:'Identifica a qué afirmaciones, normas o debates previos responde un fragmento y qué tipo de reacción (aceptación, reclamo, aclaración) anticipa en su destinatario.',
+  limit:'Dialogismo, polifonía e intertextualidad son conceptos afines pero no intercambiables: el dialogismo describe la orientación constitutiva de todo enunciado hacia otros discursos; la polifonía (Ducrot) analiza puntos de vista dentro de un mismo enunciado; la intertextualidad rastrea vínculos observables entre textos concretos.'
+ },
+ cotexto:{
+  unit:0,
+  term:'Cotexto',
+  author:'Calsamiglia y Tusón, §§4.2 y 8.2.2',
+  definition:'Entorno verbal inmediato de un fragmento: los enunciados, párrafos o turnos que aparecen antes y después dentro del mismo texto o intercambio y que permiten resolver referencias y precisar el sentido.',
+  operation:'Revisa lo dicho inmediatamente antes y después del pasaje analizado para comprobar si un referente, un responsable omitido o un matiz se recupera dentro del propio texto.',
+  limit:'En la presentación de Calsamiglia y Tusón, el cotexto forma parte del contexto en sentido amplio. Distinguirlo del contexto situacional e institucional ayuda a precisar si un dato proviene del mismo documento o de una fuente externa.'
+ },
  corpus:{
+  unit:0,
   term:'Corpus',
   author:'Calsamiglia y Tusón, apéndice, §4',
-  definition:'Conjunto de textos o registros seleccionados para responder una pregunta de análisis. La pregunta orienta qué materiales incluir y qué partes examinar. Una unidad de análisis es el segmento que se estudia, como una disposición de un reglamento o un intercambio de una conversación.',
-  operation:'Identifica cada documento, su versión y su procedencia. Explica qué aporta a tu pregunta y localiza el fragmento que analizarás dentro del documento completo.',
-  limit:'Para un trabajo de curso puede bastar una muestra pequeña bien situada. La cantidad y el tipo de materiales se justifican por lo que se quiere investigar.'
+  definition:'Conjunto delimitado de textos, documentos o registros seleccionados con criterios explícitos para responder una pregunta de investigación. Dentro del corpus, una unidad de análisis es el segmento específico que se examina en detalle, como una cláusula normativa o un intercambio oral.',
+  operation:'Identifica cada pieza del corpus (autoría, fecha, versión y procedencia), justifica por qué permite responder tu pregunta y ubica exactamente el segmento que vas a analizar.',
+  limit:'Un corpus pequeño pero bien situado puede sostener un análisis riguroso, siempre que las conclusiones se mantengan dentro del alcance real de las piezas examinadas.'
  },
- representacion:{
-  term:'Representación discursiva',
-  author:'Síntesis del curso a partir de Fairclough y Calsamiglia y Tusón',
-  definition:'Manera de presentar personas, grupos, acontecimientos y relaciones mediante elecciones del discurso. Al nombrar, atribuir acciones y cualidades, o destacar ciertos aspectos, un texto construye una perspectiva sobre su asunto.',
-  operation:'Señala cómo se nombra a un grupo, qué se dice de él y qué papel se le asigna. Relaciona esas elecciones con quien escribe, su destinatario y la situación.',
-  limit:'Una representación se estudia en pasajes concretos y puede compararse con otras formas de presentar el mismo asunto.'
+ 'marca-discursiva':{
+  unit:0,
+  term:'Marca observable',
+  author:'Vocabulario metodológico del curso',
+  definition:'Elemento verificable del discurso —una palabra, una forma verbal, un conector, una pausa o una disposición gráfica— que cualquier lector u oyente puede localizar en el corpus y emplear como base empírica de una interpretación.',
+  operation:'Cita o describe con precisión el rasgo localizado (con su página, párrafo o intervalo) antes de proponer qué función cumple en esa situación.',
+  limit:'Una marca por sí sola no fija un significado único ni demuestra intenciones privadas; su valor analítico depende del cotexto, del género y de la categoría teórica con que se interpreta.'
  },
- tesis:{
-  term:'Tesis',
-  author:'Síntesis del curso; Calsamiglia y Tusón, §10.3',
-  definition:'Posición discutible que un texto argumentativo busca sostener mediante razones. El tema nombra el asunto; la tesis afirma algo sobre él y permite reconocer qué defiende el autor.',
-  operation:'Formula la posición en una oración y comprueba qué razones ofrece el texto para sostenerla.',
-  limit:'La tesis puede aparecer explícita o reconstruirse a partir de varios pasajes. En la carta del curso se expresa de forma clara para que otro lector pueda discutirla.'
+ 'categoria-analisis':{
+  unit:0,
+  term:'Categoría de análisis',
+  author:'Vocabulario metodológico del curso',
+  definition:'Concepto teórico —como modalidad deóntica, polifonía, nominalización o topos— que permite clasificar marcas observables y explicar qué función cumplen en relación con una pregunta de investigación.',
+  operation:'Elige categorías pertinentes para tu pregunta: si investigas quién asume una obligación, recurre a agencia y modalidad; si investigas cómo se incorporan voces ajenas, recurre a atribución y discurso referido.',
+  limit:'Aplicar muchas etiquetas sin subordinarlas a la pregunta debilita el análisis; pocas categorías bien articuladas producen explicaciones más sólidas.'
  },
- 'razon-argumentativa':{
-  term:'Razón argumentativa',
-  author:'Síntesis del curso; Calsamiglia y Tusón, §10.3',
-  definition:'Afirmación que se ofrece para justificar una posición. Su fuerza depende de cómo se conecta con la tesis y de qué respaldo recibe en esa situación.',
-  operation:'Identifica qué afirma la razón y explica por qué favorecería aceptar la tesis. Comprueba el vínculo entre ambas.',
-  limit:'Un mismo dato puede apoyar conclusiones distintas según los supuestos que conecten la razón con la propuesta.'
- },
- 'apoyo-argumentativo':{
-  term:'Apoyo de una razón',
-  author:'Síntesis didáctica del curso; Calsamiglia y Tusón, §10.3',
-  definition:'Dato, fuente, ejemplo o experiencia identificada que permite valorar una razón. «Apoyo» reúne aquí distintas formas de fundamentar; en cada caso se explica qué aporta y de dónde procede.',
-  operation:'Identifica la fuente o el caso, conserva el pasaje pertinente y explica qué parte de tu razón ayuda a sostener.',
-  limit:'Una orientación institucional aporta un criterio; un estudio puede aportar resultados. Presenta cada apoyo según el tipo de fundamento que ofrece.'
- },
- objecion:{
-  term:'Objeción',
-  author:'Síntesis del curso; Calsamiglia y Tusón, §10.3',
-  definition:'Dificultad o razón que cuestiona una tesis, uno de sus apoyos o su alcance. Responder permite defender la propuesta, precisar sus condiciones o modificarla.',
-  operation:'Expón una dificultad que un lector podría sostener y responde indicando qué parte de tu propuesta se mantiene o cambia.',
-  limit:'La objeción debe tratar un problema pertinente para la posición debatida y representarse de una manera que permita discutirlo.'
- },
+
+ // ── Unidad 1 · Oralidad ──────────────────────────────────────────────────
  'acto-habla':{
+  unit:1,
   term:'Acto de habla',
-  author:'Austin y Searle, según Calsamiglia y Tusón, §7.2.2',
-  definition:'Acción que realizamos al usar el lenguaje en una situación, como pedir, prometer o agradecer. Austin distingue tres planos: el acto locutivo consiste en decir algo con un significado; el ilocutivo es la acción realizada al decirlo; el perlocutivo es el efecto producido en quien escucha o lee, en sus ideas, emociones o acciones.',
+  author:'Austin y Searle, en Calsamiglia y Tusón, §7.2.2',
+  definition:'Acción social que se ejecuta al producir un enunciado en una situación pertinente, como solicitar, prometer, declarar o agradecer. Austin distingue tres dimensiones simultáneas: el acto locutivo (emitir palabras con sentido y referencia), el ilocutivo (la acción que se realiza al decirlas) y el perlocutivo (los efectos que provoca en el interlocutor).',
   classification:{
    title:'Los cinco tipos de actos ilocutivos según Searle',
    items:[
-    ['Asertivos','Quien habla presenta algo como verdadero. «En el borrador cité la guía de la UNESCO».'],
-    ['Directivos','Se pide, recomienda u ordena que otra persona haga algo. «Solicito que la dirección publique los criterios de uso de IA».'],
-    ['Compromisorios','Quien habla se compromete a una acción futura. «Me comprometo a indicar cómo usé la IA en mi borrador».'],
-    ['Expresivos','Se manifiesta una actitud o un sentimiento. «Agradezco sus comentarios sobre la carta».'],
-    ['Declarativos','Una persona con la autoridad necesaria cambia una situación al pronunciar ciertas palabras en el contexto adecuado. Al abrir la reunión, quien la preside dice «Declaro abierta la sesión».']
+    ['Asertivos','Comprometen al hablante con la verdad de lo afirmado: «El reglamento reserva el 65 % de las becas para excelencia académica».'],
+    ['Directivos','Intentan que el destinatario realice una acción (pedir, recomendar, ordenar): «Solicito que la dirección publique los criterios de uso de IA».'],
+    ['Compromisorios','Obligan al propio hablante a una actuación futura: «Me comprometo a documentar las revisiones hechas en mi borrador».'],
+    ['Expresivos','Manifiestan una actitud o estado ante un hecho: «Agradecemos el respaldo de las organizaciones solidarias».'],
+    ['Declarativos','Modifican un estado institucional al enunciarse con la autoridad y el procedimiento adecuados: «Se aprueba el cronograma de postulación».']
    ]
   },
-  operation:'Conserva las palabras, identifica qué acción realizan en ese intercambio y busca qué respuesta o efecto se puede observar.',
-  limit:'La acción comunicativa se interpreta con la situación y las intervenciones próximas. Los efectos se investigan mediante las respuestas y actuaciones de los participantes.'
+  operation:'Conserva la formulación literal, identifica qué acción ilocutiva realiza en su género y comprueba en la continuación del intercambio si existe evidencia de algún efecto perlocutivo.',
+  limit:'Una misma forma gramatical puede realizar actos distintos según la situación (una pregunta puede funcionar como petición); además, comprender una petición no equivale a aceptarla ni a cumplirla.'
  },
  deixis:{
+  unit:1,
   term:'Deixis',
   author:'Calsamiglia y Tusón, §4.2.1',
-  definition:'Relación por la que expresiones como «yo», «aquí» y «mañana» señalan personas, lugares o momentos desde la situación en que se enuncian. Para saber a quién, dónde o cuándo se refieren, debemos situar quién habla y desde dónde y cuándo lo hace.',
-  operation:'Localiza la expresión y anota qué dato de la situación permite identificar su referente.',
-  limit:'Al cambiar de hablante, lugar o momento, una misma expresión puede señalar un referente diferente.'
+  definition:'Mecanismo por el cual expresiones como «yo», «nosotros», «aquí», «hoy» o «el próximo semestre» remiten a personas, lugares o momentos únicamente desde las coordenadas de la enunciación.',
+  operation:'Localiza la expresión deíctica y documenta el dato de la situación (quién habla, fecha de emisión, lugar o destinatario) que permite fijar su referente.',
+  limit:'Al cambiar el hablante, la fecha o el soporte en que circula un texto, el mismo deíctico cambia de referente o exige aclaración contextual.'
  },
- cotexto:{
-  term:'Cotexto',
-  author:'Calsamiglia y Tusón, §§4.2 y 8.2.2',
-  definition:'Entorno verbal de un fragmento: las palabras y los enunciados que aparecen antes y después. Ayuda a recuperar referencias y a comprender cómo se relaciona ese fragmento con el resto del discurso.',
-  operation:'Lee o escucha los tramos próximos y señala qué palabras ayudan a interpretar el fragmento que analizas.',
-  limit:'En el marco del curso, el cotexto forma parte del contexto, junto con la situación, los conocimientos pertinentes y otros indicios.'
+ 'cambio-turno':{
+  unit:1,
+  term:'Cambio de turno (heteroselección y autoselección)',
+  author:'Análisis de la conversación; Calsamiglia y Tusón, §2.2',
+  definition:'Organización mediante la cual los participantes de una interacción oral regulan quién toma la palabra en los lugares apropiados para la transición. En la heteroselección, quien habla designa al siguiente hablante (por ejemplo, con un nombre o una pregunta dirigida); en la autoselección, otro participante interviene sin haber sido designado.',
+  operation:'Observa cómo concluye una intervención y cómo comienza la siguiente: identifica si hubo pregunta, mirada, pausa o interrupción, y qué posibilidades reales de intervenir permite el género.',
+  limit:'La duración de un turno no demuestra por sí sola dominación: en una conferencia o exposición docente los turnos largos son propios del género y se evalúan junto con las ocasiones abiertas o negadas de respuesta.'
  },
- paraverbal:{term:'Recursos paraverbales y prosodia',author:'Calsamiglia y Tusón, §§2.7–2.8.1',definition:'Los recursos paraverbales comprenden la calidad de la voz y vocalizaciones como la risa y el suspiro. La prosodia organiza el habla mediante la entonación, el acento, las duraciones y las pausas. En un mismo tramo puedes observar cómo se coordinan estos recursos con las palabras.',operation:'Describe qué cambia en la voz, en qué momento y con qué palabras coincide. Compara ese tramo con los que lo rodean.',limit:'El tipo de interacción orienta la interpretación. Una pausa en una exposición y una pausa antes de responder pueden cumplir funciones diferentes.'},
+ 'reparacion-conversacional':{
+  unit:1,
+  term:'Reparación en la conversación',
+  author:'Análisis de la conversación; Schegloff, Jefferson y Sacks',
+  definition:'Procedimiento mediante el cual los participantes detectan y tratan un problema al hablar, escuchar o interpretar en el curso de una interacción, ya sea reformulando sus propias palabras (autorreparación) o solicitando aclaración al interlocutor.',
+  operation:'Localiza el fragmento que origina la dificultad, la señal que inicia el ajuste («perdón», «es decir», una pausa) y la reformulación resultante.',
+  limit:'Una reparación no indica necesariamente inseguridad psicológica: suele cumplir una función interactiva de precisión, cortesía o reajuste de la relación con el destinatario.'
+ },
+ paraverbal:{
+  unit:1,
+  term:'Recursos paraverbales y prosodia',
+  author:'Calsamiglia y Tusón, §§2.7–2.8.1',
+  definition:'Los recursos paraverbales comprenden la calidad vocal (timbre) y vocalizaciones como la risa o el suspiro. La prosodia organiza la dimensión melódica y rítmica del habla mediante entonación, acentuación, duración y pausas. Ambos planos operan coordinados con las palabras y el cuerpo.',
+  operation:'Describe el cambio audible en su intervalo exacto (qué varía y sobre qué palabras ocurre) y relaciónalo con el cotexto y el género antes de atribuirle una función.',
+  limit:'El mismo rasgo cumple funciones distintas según el género y la secuencia: una pausa puede delimitar subtemas, preparar una cita o responder simplemente a la respiración.'
+ },
  'nivel-tonal':{
+  unit:1,
   term:'Nivel o altura tonal',
-  author:'Fonética del habla y modelo de Brazil aplicado por Adriana M. Caldiz (2014)',
-  definition:'La altura tonal es lo grave o aguda que se oye la voz en un momento. Su correlato acústico principal es la frecuencia fundamental (F0), que indica cuántas veces vibran los pliegues vocales por segundo en un tramo sonoro. Se mide en hercios (Hz). Caldiz habla de nivel tonal para distinguir alturas relativamente bajas, medias y altas.',
-  operation:'Compara la altura de dos tramos próximos de la misma voz. Describe cuál suena más agudo y dónde se oye el cambio.',
-  limit:'Las etiquetas alto, medio y bajo se interpretan en relación con el registro de quien habla.'
+  author:'Fonética del habla y modelo de Brazil, aplicado por Caldiz (2014)',
+  definition:'Percepción de cuán grave o aguda suena la voz en un momento dado. Su correlato acústico principal es la frecuencia fundamental (F0), medida en hercios (Hz), que indica cuántas veces vibran los pliegues vocales por segundo. Caldiz emplea la noción de nivel tonal (alto, medio o bajo) para comparar la altura relativa entre tramos sucesivos de una misma voz.',
+  operation:'Compara la altura con la que termina un tramo y aquella con la que arranca el tramo siguiente en el mismo hablante, en lugar de juzgar una palabra aislada.',
+  limit:'Los niveles alto, medio y bajo son relativos al rango habitual de cada hablante; no deben confundirse con hablar más fuerte o más suave (intensidad).'
  },
  'contorno-entonativo':{
+  unit:1,
   term:'Contorno entonativo',
-  author:'Estebas Vilaplana y Prieto (2008) y Adriana M. Caldiz (2014)',
-  definition:'Es la trayectoria de la altura tonal mientras se pronuncia un tramo. Puede subir, bajar, mantenerse o combinar movimientos. En el modelo de Brazil que aplica Caldiz, «tono» se refiere a ese movimiento.',
-  operation:'Sigue la melodía dentro del tramo y describe en qué dirección cambia. Después compara la altura con la que arranca el siguiente tramo.',
-  limit:'En estudios de entonación, «tono» también puede nombrar una altura como alta o baja. El sentido depende del modelo que se esté leyendo.'
+  author:'Estebas Vilaplana y Prieto (2008); Adriana M. Caldiz (2014)',
+  definition:'Es la trayectoria de la altura tonal a lo largo de un tramo hablado: puede ascender, descender, mantenerse sostenida o combinar direcciones. En el modelo de Brazil que aplica Caldiz, el término «tono» designa precisamente este movimiento melódico.',
+  operation:'Sigue la dirección de la curva melódica dentro de cada unidad tonal y observa si cierra descendiendo, queda en suspenso o enlaza con un arranque más agudo en el tramo siguiente.',
+  limit:'En otras tradiciones fonológicas, «tono» puede aludir a una altura fija y no a un movimiento; conviene precisar siempre desde qué modelo se emplea el término.'
  },
  intensidad:{
-  term:'Intensidad de la voz',
+  unit:1,
+  term:'Intensidad vocal',
   author:'Fonética acústica y estudios de prosodia del español',
-  definition:'Es una medida acústica vinculada con lo fuerte o suave que se oye un sonido. La altura tonal describe otra propiedad, lo grave o agudo que se oye.',
-  operation:'Si una palabra suena más fuerte que las vecinas, localízala y describe ese cambio. Usa el audio para comparar tramos grabados en condiciones similares.',
-  limit:'La distancia al micrófono y el nivel de grabación influyen en la intensidad registrada.'
+  definition:'Propiedad acústica vinculada con la percepción de mayor o menor fuerza (volumen) con que se produce un sonido. Es independiente de la altura tonal, que corresponde a lo grave o agudo de la voz.',
+  operation:'Localiza si una palabra o sílaba se pronuncia apreciablemente más fuerte o más suave que las adyacentes, comparando tramos grabados en condiciones similares.',
+  limit:'La distancia al micrófono, el ruido ambiente y el ajuste automático de grabación afectan la intensidad registrada; en clase conviene verificarlo por contraste local.'
  },
  prominencia:{
+  unit:1,
   term:'Prominencia prosódica',
-  author:'Llisterri y colaboradores (2016) y Adriana M. Caldiz (2014)',
-  definition:'Es el destaque perceptible de una sílaba respecto de las cercanas. Pueden contribuir su duración, la altura o el movimiento melódico y la intensidad. En la transcripción del taller, «énfasis» es una forma práctica de anotar el destaque que percibes.',
-  operation:'Escucha qué sílaba destaca, ubícala y describe qué rasgo has oído, como mayor duración o una subida de la melodía.',
-  limit:'El peso de cada pista varía con la palabra y con el lugar que ocupa dentro del enunciado.'
+  author:'Llisterri et al. (2016); Adriana M. Caldiz (2014)',
+  definition:'Destaque perceptible de una sílaba o palabra respecto de las cercanas en el habla oral, producido mediante la combinación de duración, altura o movimiento melódico e intensidad. En la transcripción de aula puede anotarse inicialmente como «énfasis» indicando qué rasgo audible lo produce.',
+  operation:'Identifica la sílaba destacada, describe qué pista auditiva percibes (alargamiento, subida melódica o mayor fuerza) y analiza qué contraste informativo señala en el cotexto.',
+  limit:'No confundir con la prominencia visual (Kress y van Leeuwen, Unidad 2), que refiere al peso gráfico con que un elemento destaca en una página o imagen.'
  },
  'unidad-tonal':{
+  unit:1,
   term:'Unidad tonal',
-  author:'Modelo de Brazil aplicado por Adriana M. Caldiz (2014)',
-  definition:'Es un tramo que se oye como un grupo melódico. En el modelo que usa Caldiz, el movimiento principal del grupo se asocia con una sílaba destacada que se llama núcleo. El grupo puede tener una palabra o varias.',
-  operation:'Escucha dónde se concentra el movimiento melódico y dónde comienza un nuevo grupo. Usa la continuidad de la voz y las pausas como pistas.',
-  limit:'En el ejemplo 18 de Caldiz, «bueno» forma un grupo y «hasta el momento» inicia otro.'
+  author:'Modelo de Brazil, aplicado por Adriana M. Caldiz (2014)',
+  definition:'Segmento del habla que se percibe como un grupo melódico coherente, articulado en torno a una sílaba prominente llamada núcleo donde se concentra el movimiento entonativo principal. Puede abarcar desde una sola palabra hasta varias.',
+  operation:'Escucha dónde se agrupa el movimiento melódico y dónde se produce un corte o reinicio tonal, apoyándote en pausas y cambios de nivel entre grupos.',
+  limit:'Los límites de una unidad tonal no coinciden automáticamente con los signos de puntuación de una transcripción escrita o de un subtítulo.'
  },
  'marcador-discursivo':{
+  unit:1,
   term:'Marcador discursivo',
-  author:'Adriana M. Caldiz (2014)',
-  definition:'Palabra o expresión que orienta cómo se enlaza o se entiende una intervención. «Bueno» puede señalar que se retoma un tema o que se pasa a otro punto.',
-  operation:'Lee o escucha lo que viene antes y después. Explica qué relación ayuda a reconocer el marcador en ese lugar.',
-  limit:'El uso se reconoce en contexto. «Bueno» funciona como adjetivo cuando describe una cualidad del café.'
+  author:'Martín Zorraquino y Portolés; Adriana M. Caldiz (2014)',
+  definition:'Expresión lingüística —como «bueno», «entonces», «en cambio» o «por tanto»— que no aporta contenido referencial al hecho narrado, sino que orienta cómo se encadenan o interpretan las intervenciones dentro del discurso.',
+  operation:'Compara lo dicho antes y después del marcador (y, en oralidad, su realización prosódica) para establecer si abre un tema, retoma uno anterior, matiza o cierra un segmento.',
+  limit:'Muchas formas funcionan como marcadores solo en determinados contextos: «bueno» actúa como marcador en «Bueno, pasemos al punto siguiente», pero como adjetivo en «un argumento bueno».'
  },
- agencia:{term:'Agencia y representación',author:'Fairclough; tradición sistémico-funcional',definition:'Problema de cómo los procesos y sus participantes se expresan, recuperan u omiten, y de cómo se relaciona esa descripción con actores y prácticas sociales.',operation:'Identifica proceso, participantes expresados, cotexto y alternativas de formulación.',limit:'Omitir un agente gramatical no demuestra automáticamente ocultamiento de responsabilidad social.'},
+ cortesia:{
+  unit:1,
+  term:'Cortesía verbal e imagen social',
+  author:'Brown y Levinson (1987); Escandell Vidal (1996); Calsamiglia y Tusón, §6.3',
+  definition:'Conjunto de estrategias lingüísticas que regulan la relación interpersonal y protegen la imagen social de los participantes: la imagen positiva (deseo de estima y pertenencia) y la imagen negativa (deseo de autonomía y no imposición). Ante actos potencialmente amenazadores de la imagen —como pedir, criticar o rechazar—, quien habla suele emplear atenuadores, formulaciones indirectas o compensaciones.',
+  operation:'Identifica qué acto podría afectar la autonomía o estima del destinatario y observa qué marcas (preguntas indirectas, condicionales, fórmulas de tratamiento o disculpas) atenúan la imposición o construyen cercanía.',
+  limit:'La cortesía pragmática no se reduce a buenos modales escolares ni opera igual en todas las culturas: depende de la distancia social, la relación de poder y la gravedad del acto en cada situación.'
+ },
+
+ // ── Unidad 2 · Escritura ─────────────────────────────────────────────────
+ clausula:{
+  unit:2,
+  term:'Cláusula',
+  author:'Gramática del español y lingüística sistémico-funcional',
+  definition:'Unidad gramatical articulada alrededor de un verbo (o predicado) que representa un proceso —acción, estado o relación— junto con sus participantes y circunstancias. Una oración puede constar de una sola cláusula o combinar varias.',
+  operation:'Identifica el proceso expresado por el verbo y enumera qué participantes aparecen explícitos (quién actúa, a quién afecta) y cuáles quedan implícitos.',
+  limit:'Analizar por cláusulas es clave en el análisis discursivo porque una misma oración compleja puede distribuir agencias y responsabilidades distintas en cada cláusula.'
+ },
+ agencia:{
+  unit:2,
+  term:'Agencia',
+  author:'Fairclough (1992); lingüística sistémico-funcional',
+  definition:'Capacidad de acción atribuida a una persona, grupo o institución dentro de una cláusula. Estudiar la agencia permite observar quién aparece como agente responsable de un proceso, quién queda en posición de paciente o afectado, y qué recursos sintácticos borran o desplazan al responsable.',
+  operation:'Contrasta la cláusula original con formulaciones alternativas (activa, pasiva con agente, pasiva refleja con «se» o nominalización) para precisar qué actores ganan o pierden visibilidad.',
+  limit:'Omitir al agente gramatical no demuestra automáticamente una intención de encubrimiento: el responsable puede haberse mencionado en el cotexto o quedar presupuesto por la convención del género.'
+ },
+ nominalizacion:{
+  unit:2,
+  term:'Nominalización',
+  author:'RAE y ASALE, Nueva gramática (§§12.10–12.12); Fairclough (1992, pp. 178–179)',
+  definition:'Procedimiento morfosintáctico que convierte un proceso expresado por un verbo en un sustantivo (por ejemplo, «suspender» → «la suspensión»; «revisar» → «la revisión»). Al presentar una acción como entidad ya constituida, permite omitir el tiempo verbal y a quien la ejecuta.',
+  operation:'Reescribe la nominalización en forma verbal para comprobar qué participantes y circunstancias desaparecen al sustantivar el proceso y qué efecto produce esa condensación.',
+  limit:'La nominalización también cumple funciones legítimas de síntesis y progresión temática en textos académicos y normativos, y puede acompañarse explícitamente del agente («la revisión de las solicitudes por la comisión»).'
+ },
  modalidad:{
+  unit:2,
   term:'Modalidad',
-  author:'Calsamiglia y Tusón, §6.4.1',
-  definition:'La modalidad expresa la posición de quien habla o escribe ante lo que comunica. Aquí interesan dos tipos: la modalidad epistémica presenta algo como cierto, probable o posible según el conocimiento disponible; la modalidad deóntica expresa obligaciones, permisos o prohibiciones.',
-  operation:'Localiza la expresión, como «es posible que» o «se deberá». Explica qué grado de certeza presenta o qué acción regula, quién sostiene esa posición y a quién afecta.',
-  limit:'La situación y el resto del texto ayudan a interpretar la expresión. En «puede entrar», por ejemplo, el contexto aclara si alguien tiene permiso o capacidad para hacerlo.'
+  author:'Calsamiglia y Tusón, §6.4 (especialmente §§6.4.1–6.4.2)',
+  definition:'Expresión gramatical y léxica de la posición que adopta quien habla o escribe frente a lo que enuncia. En el curso distinguimos tres planos: la modalidad deóntica regula acciones mediante obligaciones, permisos, recomendaciones o prohibiciones; la modalidad epistémica gradúa el nivel de certeza o probabilidad sobre un hecho; y la modalidad valorativa (o apreciativa) expresa juicios o actitudes mediante léxico axiológico («lamentable», «arbitrario», «por suerte»).',
+  operation:'Localiza verbos modales, perífrasis, adverbios o adjetivos evaluativos («se deberá», «debería», «es posible que», «injusto») y determina si regulan una conducta (deóntica), gradúan la certeza (epistémica) o valoran el hecho (valorativa), señalando quién ejerce esa posición.',
+  limit:'Formas como «puede» o «debe» son polivalentes: el cotexto y la situación aclaran si expresan permiso (deóntica), capacidad o probabilidad (epistémica).'
  },
- inferencia:{term:'Inferencia',author:'Brown y Yule; Escandell Vidal',definition:'Proceso por el que el lector u oyente obtiene una interpretación a partir de lo expresado y de conocimientos o supuestos pertinentes. Permite, por ejemplo, resolver referencias o reconstruir implícitos. Presuposición e implicatura son problemas específicos: no equivalen a cualquier inferencia.',operation:'Distingue marca textual, conocimiento aportado y conclusión. Explica una alternativa.',limit:'Intención atribuida, significado inferido y efecto sobre el público son afirmaciones distintas.'},
+ representacion:{
+  unit:2,
+  term:'Representación discursiva',
+  author:'Fairclough; Calsamiglia y Tusón',
+  definition:'Modo particular en que un discurso construye a personas, grupos, procesos y conflictos mediante selecciones léxicas, sintácticas y enunciativas. Ningún texto refleja un hecho de manera neutra: al nombrar, clasificar y asignar acciones, fija una perspectiva.',
+  operation:'Releva cómo se denomina a cada actor social, qué verbos y atributos se le asocian y desde qué posición enunciativa se establece esa caracterización; luego contrástala con otras formas posibles de presentarlo.',
+  limit:'La representación se analiza siempre en pasajes concretos y comparables; describir cómo un texto representa a un grupo no basta por sí solo para medir qué efecto produjo en sus lectores.'
+ },
+ tesis:{
+  unit:2,
+  term:'Tesis',
+  author:'Calsamiglia y Tusón, §10.3',
+  definition:'Afirmación o propuesta discutible que un texto argumentativo busca hacer aceptable ante un destinatario mediante razones. Mientras el tema delimita el asunto general, la tesis fija una toma de posición concreta y verificable sobre ese asunto.',
+  operation:'Formula la posición central en una proposición completa —incluyendo sus condiciones de alcance— y comprueba qué argumentos del texto se subordinan a defenderla.',
+  limit:'En la Unidad 6, la tesis que defiende un argumento se analiza estructuralmente como la conclusión a la que conducen una premisa y una ley de paso.'
+ },
+ 'razon-argumentativa':{
+  unit:2,
+  term:'Razón argumentativa',
+  author:'Calsamiglia y Tusón, §10.3',
+  definition:'Proposición que se presenta a favor de una tesis para justificar por qué conviene aceptarla. Su pertinencia depende de que exista un criterio reconocible que la conecte con la conclusión defendida.',
+  operation:'Aísla la razón ofrecida y explícita el puente lógico que la une con la tesis; verifica luego si cuenta con respaldo verificable.',
+  limit:'En el esquema de Plantin y Toulmin de la Unidad 6, la razón ocupa el lugar de la premisa (o dato), mientras que el criterio que la une a la conclusión se analiza como ley de paso o topos.'
+ },
+ 'apoyo-argumentativo':{
+  unit:2,
+  term:'Apoyo argumentativo',
+  author:'Síntesis didáctica del curso; Calsamiglia y Tusón, §10.3',
+  definition:'Dato empírico, fuente documentada, norma o caso concreto que respalda una razón para que el destinatario pueda evaluarla críticamente.',
+  operation:'Identifica la fuente del apoyo, verifica qué afirma exactamente y explica qué parte específica de la razón ayuda a fundamentar.',
+  limit:'Un documento normativo aporta un criterio institucional y un estudio empírico aporta evidencia sobre resultados; en la Unidad 6 distinguirás además entre verificar el dato (premisa) y respaldar la regla de inferencia (garantía).'
+ },
+ objecion:{
+  unit:2,
+  term:'Objeción',
+  author:'Calsamiglia y Tusón, §10.3',
+  definition:'Razón, dificultad o contraejemplo que cuestiona la verdad de un dato, la pertinencia de una razón o el alcance de una tesis. Anticipar y responder objeciones fortalece la argumentación y delimita sus condiciones.',
+  operation:'Formula la objeción en su versión más sólida —no caricaturizada— y determina si obliga a refutarla, restringir la tesis con una condición o reformular la propuesta.',
+  limit:'Una objeción puede atacar puntos distintos del razonamiento: la veracidad de la premisa, la validez de la ley de paso o la presencia de una excepción (reserva).'
+ },
+ inferencia:{
+  unit:2,
+  term:'Inferencia',
+  author:'Brown y Yule (1983); Escandell Vidal (1996)',
+  definition:'Operación interpretativa por la cual quien lee o escucha deriva información no expresada literalmente combinando las marcas del texto con conocimientos situacionales, institucionales o del mundo.',
+  operation:'Separa explícitamente qué palabras constan en el texto, qué conocimiento previo aporta el lector y qué conclusión se deriva; luego examina si existe una inferencia alternativa plausible.',
+  limit:'Presuposición e implicatura son mecanismos inferenciales específicos con propiedades distintas; no toda inferencia libre del lector está autorizada por el texto.'
+ },
  presuposicion:{
+  unit:2,
   term:'Presuposición',
-  author:'Calsamiglia y Tusón, §7.2.1; Brown y Yule',
-  definition:'Información presentada como ya aceptada o compartida al comunicar algo. Algunas expresiones la activan: «volvió a entregar» presenta una entrega anterior como dada por supuesta. El análisis permite reconocer qué conocimiento se atribuye al destinatario.',
-  operation:'Identifica qué se da por supuesto y qué expresión o dato del intercambio lo sostiene. En casos como «volvió a», compara la afirmación y su negación para ver qué supuesto se mantiene.',
-  limit:'Los participantes pueden aceptar, cuestionar o corregir lo presupuesto. Su respuesta ayuda a conocer si comparten esa información.'
+  author:'Calsamiglia y Tusón, §7.2.1; Brown y Yule (1983)',
+  definition:'Información de fondo que un enunciado presenta como ya conocida o aceptada por los participantes y que suele activarse mediante detonantes léxicos o sintácticos (como «volver a», «nuevamente», «mantener» o descripciones definidas).',
+  operation:'Identifica la expresión activadora y aplica la prueba de la negación: si al negar el enunciado principal el supuesto se mantiene en pie, se trata de una presuposición.',
+  limit:'Que un discurso presente una información como dada no prueba que sea verdadera ni compartida; el destinatario puede cuestionar o rechazar explícitamente ese punto de partida.'
  },
  implicatura:{
+  unit:2,
   term:'Implicatura conversacional',
-  author:'Grice, según Calsamiglia y Tusón, §7.2.3, y Escandell Vidal',
-  definition:'Contenido que se comunica de manera indirecta y se reconstruye a partir de lo dicho, el contexto y las expectativas de cooperación, como aportar información pertinente y suficiente. Es una inferencia sobre lo que se comunica en ese intercambio.',
-  operation:'Escribe por separado lo que se dice y lo que se sugiere. Explica qué datos del intercambio permiten llegar a esa interpretación.',
-  limit:'La continuación del intercambio puede confirmar, ajustar o retirar una implicatura. Esa posibilidad de retirarla se llama cancelabilidad.'
+  author:'Grice, en Calsamiglia y Tusón, §7.2.3, y Escandell Vidal (1996)',
+  definition:'Significado comunicado indirectamente que el interlocutor reconstruye al cruzar lo dicho literalmente con el contexto y las expectativas de cooperación comunicativa (como ofrecer información pertinente y suficiente).',
+  operation:'Formula por separado lo dicho literalmente y lo sugerido en esa situación, explicando qué expectativa cooperativa permite derivar la interpretación indirecta.',
+  limit:'A diferencia de lo dicho literalmente, una implicatura es cancelable: una aclaración posterior puede retirarla sin contradecir la afirmación inicial.'
  },
- macroestructura:{term:'Macroestructura',author:'Teun A. van Dijk, Texto y contexto',definition:'Organización del significado global de un texto. Al reconstruirla se relacionan las ideas principales y se reconoce qué afirma el conjunto sobre su tema.',operation:'Formula en una frase qué sostiene el texto. Vuelve a los pasajes que justifican esa lectura y comprueba qué condiciones hay que conservar.',limit:'La síntesis depende de qué información sea esencial para comprender el texto. Un resumen demasiado amplio puede cambiar lo que se propuso.'},
- composicion:{term:'Composición visual',author:'Kress y van Leeuwen, Reading Images, 3.ª edición',definition:'Organización de los elementos de una página o imagen para proponer relaciones y un recorrido de lectura. La prominencia hace destacar un elemento por tamaño, contraste o posición. El encuadre lo agrupa con otros o lo separa mediante espacios, líneas o recuadros. El valor informativo es el papel que adquiere por su ubicación dentro de una composición y sus convenciones de lectura.',operation:'Señala qué destaca, qué queda agrupado y cómo se relaciona con el resto. Explica qué lectura propone esa organización y contrástala con lo que un lector efectivamente reconoce.',limit:'El sentido de una posición depende de convenciones y del conjunto. Encontrar un título y comprender todas sus condiciones son resultados distintos.'},
- contexto:{term:'Contexto',author:'Calsamiglia y Tusón, cap. 4; formulaciones distintas en van Dijk, Fairclough y Wodak',definition:'Condiciones, conocimientos e indicios con los que se produce e interpreta una actividad discursiva. Incluye el entorno verbal y dimensiones situacionales y socioculturales. Los participantes pueden crear, mantener o cambiar ese contexto con su actuación; cada enfoque explica de manera distinta esa relación.',operation:'Localiza una marca del fragmento, explica qué información contextual permite interpretarla y documenta cómo la conoces. Distingue ese dato de una hipótesis sobre los conocimientos de los participantes.',limit:'No mezcles contexto formal idealizado de 1980 con modelos contextuales posteriores ni infieras una mente desde una palabra.'},
- practica:{term:'Práctica discursiva',author:'Norman Fairclough',definition:'Dimensión de producción, distribución y consumo de textos en relación con prácticas sociales. Se investiga junto a las elecciones textuales y condiciones institucionales.',operation:'Busca datos pertinentes sobre producción y circulación que permitan relacionar el documento con la práctica.',limit:'Tres dimensiones no son tres listas independientes. Un texto no demuestra por sí solo todo su circuito de recepción.'},
- triangulacion:{term:'Triangulación',author:'Enfoque histórico-discursivo; Wodak y Meyer',definition:'Relación entre fuentes, procedimientos o perspectivas que ayuda a contrastar una explicación y sus límites.',operation:'Explica qué dificultad resuelve cada fuente y qué diferencia revela su contraste.',limit:'Acumular enlaces o etiquetas sin función no hace más rigurosa una investigación.'},
- reflexividad:{term:'Reflexividad',author:'Wodak y Meyer; debates latinoamericanos',definition:'Examen de la posición del investigador, sus decisiones y la manera en que produce representaciones de su objeto.',operation:'Explica selección, categorías, relación con el corpus y lo que tu evidencia no permite afirmar.',limit:'Declarar una posición no reemplaza justificar la interpretación ni exime de considerar contraejemplos.'},
- 'persona-gramatical':{term:'Persona gramatical',author:'Calsamiglia y Tusón, Las cosas del decir, §5.1',definition:'Distinción entre la primera persona, como «yo» o «nosotros», la segunda, como «tú», y la tercera, como «ella» o «ellos». Se marca en pronombres, posesivos y formas verbales.',operation:'Localiza la forma y averigua a quién se refiere en esa situación.',limit:'«Usted» y «ustedes» se dirigen al interlocutor y se combinan con verbos en tercera persona, como «usted decide».'},
- persona:{term:'Persona y destinatario',author:'Enunciación; Calsamiglia y Tusón',definition:'El destinatario es la persona o el grupo a quien se dirige una intervención. Un saludo, una pregunta o una petición pueden mostrar a quién se dirige quien habla o escribe.',operation:'Busca cómo se llama a quien recibe el mensaje y distingue su papel del de las personas de las que se habla.',limit:'Un escrito puede nombrar a un público concreto y, al publicarse, llegar también a otros lectores.'},
- polifonia:{term:'Polifonía',author:'Ducrot; formulaciones examinadas en Calsamiglia y Tusón y Caldiz',definition:'Relación entre los puntos de vista que aparecen en un enunciado. Para Ducrot, el sujeto hablante produce las palabras, el locutor responde por lo dicho y los enunciadores representan las distintas perspectivas del enunciado.',operation:'Señala qué idea se trae a la discusión y qué hace el locutor con ella. Puede respaldarla, rechazarla o considerarla como una posibilidad.',limit:'Una perspectiva puede aparecer como idea en discusión. Para atribuirla a una persona, busca una expresión que la identifique.'},
- atribucion:{term:'Atribución',author:'Calsamiglia y Tusón, Las cosas del decir, §5.2.1',definition:'Manera de indicar a quién presenta el texto como fuente de unas palabras o de una idea.',operation:'Busca expresiones como «según Ana» o «Ana dijo». Lee la frase siguiente para reconocer dónde vuelve a intervenir quien relata.',limit:'Si necesitas comprobar las palabras exactas de la persona citada, consulta su intervención original.'},
- 'discurso-referido':{term:'Discurso referido',author:'Calsamiglia y Tusón (2012); Gallucci (2016)',definition:'Representación de palabras o perspectivas atribuidas. La cita directa presenta otra situación de enunciación con sus propias referencias; la indirecta integra lo referido en la sintaxis y referencias del relato. Ambas seleccionan y encuadran.',operation:'Señala responsable atribuido, verbo introductor, selección y cotexto.',limit:'Una cita directa de un relato no acredita por sí sola literalidad histórica ni adhesión del locutor.'},
- ethos:{term:'Ethos',author:'Tradición retórica, según Calsamiglia y Tusón (2012), §6.4.3',definition:'Imagen de quien habla que se construye en la intervención y en relaciones discursivas concretas.',operation:'Describe marcas que construyen autoridad, experiencia, cercanía o distancia.',limit:'La imagen discursiva no es un diagnóstico de personalidad o sinceridad.'},
- genero:{term:'Género discursivo',author:'Bajtín, según Calsamiglia y Tusón, Las cosas del decir, §9.1',definition:'Forma reconocible de usar el lenguaje para actuar en una situación. El propósito, los destinatarios y la manera de organizar el contenido ayudan a identificarla.',operation:'Identifica quién produce la pieza, a quién se dirige y qué acción realiza.',limit:'Los géneros se transforman con las prácticas. Una entrevista puede circular por radio o por escrito y conservar el intercambio de preguntas y respuestas.'},
- secuencia:{term:'Secuencia textual',author:'Adam, según la presentación de Calsamiglia y Tusón',definition:'Tramo de un texto que organiza el contenido de una manera reconocible. Adam distingue cinco prototipos: narrativo, descriptivo, explicativo, argumentativo y dialogal.',operation:'Lee las frases juntas y explica qué hacen como conjunto. Por ejemplo, observa si una da la causa de un hecho o la razón de una propuesta.',limit:'Dentro de un mismo género pueden aparecer varias secuencias y una puede quedar incluida dentro de otra.'},
- 'modo-medio-soporte':{term:'Modo, medio y soporte',author:'Distinción de trabajo del curso · semiótica social e intermedialidad',definition:'Modo es un recurso para comunicar, como la escritura o la imagen. Medio es una forma de producir y difundir una pieza, como la radio o el cine. Soporte es el material o dispositivo donde se registra o recibe, como el papel o una pantalla.',operation:'Distingue qué recursos producen sentido, cómo circula la pieza y a través de qué material o dispositivo se recibe.',limit:'Un cambio en el soporte puede conservar los mismos recursos, como cuando un cartel impreso se muestra también en pantalla.'},
- recontextualizacion:{term:'Recontextualización',author:'Fairclough; enfoques críticos del discurso',definition:'Proceso de llevar palabras, ideas u otros recursos a una situación nueva. Allí pueden cumplir otra función, dirigirse a otro público o adquirir otro sentido.',operation:'Compara lo que se conserva y lo que se reformula. Señala qué cambia para el destinatario.',limit:'Si estudias una relación entre documentos publicados, localiza la cita, el enlace o el registro que los vincula.'},
- 'salto-inferencial':{term:'Salto inferencial',author:'Uso en la unidad 5 · Calsamiglia y Tusón, Las cosas del decir, §10.3',definition:'Paso de un dato a una conclusión que requiere una razón o una evidencia adicional.',operation:'Identifica el dato, la conclusión y el paso que habría que justificar para pasar de uno a otra.',limit:'El dato puede respaldar una conclusión más acotada mientras se comprueba la afirmación más amplia.'},
- intermedialidad:{term:'Intermedialidad',author:'Irina O. Rajewsky',definition:'Relaciones entre medios: transposición transforma un producto a otro medio; combinación reúne medios en un producto; referencia evoca otro medio mediante recursos del propio. La adaptación de una novela al cine, cine con música y una novela que evoca el montaje son casos diferentes.',operation:'Justifica qué operación ocurre y qué rasgos de los productos la sostienen.',limit:'Modo, medio y soporte no son sinónimos. Una captura o un guion no equivale automáticamente a un video realizado.'},
- 'descripcion-tramo':{term:'Anclaje y aspectualización',author:'Adam, según Calsamiglia y Tusón, §10.2',definition:'En una descripción, el anclaje identifica aquello que se describe. La aspectualización selecciona las partes o cualidades que se van a presentar.',operation:'Identifica de qué se habla y qué rasgos se han elegido para presentarlo.',limit:'Los rasgos elegidos dependen del propósito y del destinatario.'},
- explicacion:{term:'Explicación',author:'Calsamiglia y Tusón, §10.4',definition:'Organización que ayuda a comprender una palabra, un hecho o un proceso. Puede usar una causa, una definición, una reformulación o un ejemplo, según la duda que deba aclarar.',operation:'Identifica qué pregunta podría tener el lector y qué palabras ayudan a resolverla.',limit:'En un mismo texto, una explicación puede aportar una razón para una propuesta.'},
- 'ley-de-paso':{term:'Ley de paso, garantía y reserva',author:'Plantin y Toulmin, según Calsamiglia y Tusón, §10.3',definition:'La ley de paso indica por qué una razón apoya una conclusión. La garantía ofrece respaldo a ese criterio. La reserva señala una excepción o una condición que limita su aplicación.',operation:'Escribe el dato, la conclusión y el criterio que los conecta. Examina qué apoya ese criterio y en qué caso cambiaría tu conclusión.',limit:'Para comprobar el dato y respaldar la regla, puedes necesitar evidencias diferentes.'},
- argumentacion:{term:'Argumentación',author:'Calsamiglia y Tusón, §10.3; profundización con Wodak y Bolívar',definition:'Relación entre razones, premisas y conclusiones que orienta una posición y puede ser discutida por otros.',operation:'Identifica la razón, la conclusión y el criterio que las conecta. Distingue el argumento que presenta el texto del que tú usas para explicar cómo lo lees.',limit:'El contexto permite reconocer por qué una razón resulta pertinente para quien escribe y para su público.'},
- topos:{term:'Topos',author:'Wodak, enfoque histórico-discursivo',definition:'Regla de conexión que permite pasar de una premisa a una conclusión bajo ciertas condiciones. En el esquema de esta clase ocupa el lugar de la ley de paso. El respaldo que sostiene esa regla se presenta por separado como garantía, siguiendo la terminología del manual.',operation:'Formula la conexión completa y prueba un caso en que deje de sostenerse.',limit:'Una palabra frecuente, un tema o una etiqueta no constituyen por sí solos un topos. Las traducciones y los marcos pueden usar garantía de otra manera; aquí distinguimos la regla y su respaldo.'},
- dialogo:{term:'Diálogo',author:'Calsamiglia y Tusón, §10.5; método interaccional de Adriana Bolívar',definition:'Organización en la que las intervenciones se relacionan: una pregunta abre la posibilidad de una respuesta y una propuesta puede ser aceptada, discutida o reformulada. Una intervención es una contribución de un participante; un intercambio reúne contribuciones vinculadas por lo que hacen, como preguntar y responder. El turno es la oportunidad de tomar o mantener la palabra. Un relato también puede representar estas relaciones.',operation:'Conserva juntas la intervención y su respuesta. Explica qué retoma la segunda, qué acción realiza y qué cambia respecto de la primera. Si hay una valoración, identifica quién valora qué y con qué criterio.',limit:'Una respuesta permite examinar una interpretación situada. Investigar cambios sociales o históricos exige más registros y contexto que un solo intercambio.'}
+ cohesion:{
+  unit:2,
+  term:'Cohesión',
+  author:'Halliday y Hasan; Calsamiglia y Tusón, §8.2',
+  definition:'Conjunto de mecanismos lingüísticos observables en la superficie textual —como la referencia anafórica, la recurrencia léxica, la elipsis y los conectores— que señalan cómo se enlazan entre sí las oraciones y los párrafos.',
+  operation:'Rastrea pronombres, repeticiones, sinónimos y conectores para reconstruir la red de enlaces que mantiene unido un pasaje.',
+  limit:'La cohesión facilita la comprensión, pero no garantiza por sí sola la coherencia: un texto puede acumular conectores bien formados y resultar contradictorio o incoherente en su contenido.'
+ },
+ coherencia:{
+  unit:2,
+  term:'Coherencia',
+  author:'van Dijk; Calsamiglia y Tusón, §8.1',
+  definition:'Propiedad semántica y pragmática que permite a quien lee construir un sentido unitario del texto, integrando la continuidad temática, la progresión informativa y su relación con la situación comunicativa.',
+  operation:'Comprueba si las ideas locales convergen hacia una macroestructura reconocible, si las transiciones entre pasajes tienen lógica y si las conclusiones se sostienen con las premisas ofrecidas.',
+  limit:'La coherencia no reside únicamente en las marcas gramaticales (cohesión), sino en la interacción entre la organización del texto y los conocimientos pertinentes del lector.'
+ },
+ 'referencia-textual':{
+  unit:2,
+  term:'Referencia textual (anáfora)',
+  author:'Calsamiglia y Tusón, §8.2.2',
+  definition:'Relación cohesiva mediante la cual una expresión —como un pronombre, un demostrativo o una frase nominal— remite a un elemento mencionado previamente en el cotexto (anáfora) o anticipado después (catáfora).',
+  operation:'Localiza el elemento que retoma la referencia, comprueba con exactitud a qué antecedente remite y verifica si existe ambigüedad o cambio en la manera de categorizarlo.',
+  limit:'Cuando la expresión señala un objeto presente en la escena física y no en el texto previo («esa resolución» dicha señalando un documento), opera como deixis situacional y no como referencia endofórica.'
+ },
+ 'recurrencia-lexica':{
+  unit:2,
+  term:'Recurrencia léxica',
+  author:'Calsamiglia y Tusón, §8.2.1',
+  definition:'Mecanismo cohesivo que mantiene activo un referente o eje temático mediante la repetición de palabras, el uso de sinónimos, hiperónimos o términos pertenecientes a un mismo campo semántico.',
+  operation:'Subraya la cadena de expresiones que designan un mismo tema o actor a lo largo del texto y observa si esa cadena conserva un tono neutro o desplaza su valoración.',
+  limit:'Reiterar o sustituir un término no es un rasgo meramente estilístico: pasar de «estudiantes» a «usuarios» o «solicitantes» modifica la representación discursiva del grupo.'
+ },
+ conector:{
+  unit:2,
+  term:'Conector discursivo',
+  author:'Calsamiglia y Tusón, §8.2.4',
+  definition:'Expresión que explicita la relación lógico-semántica propuesta entre dos enunciados o segmentos, como adición («además»), contraste («sin embargo»), causa («porque») o consecuencia («por tanto»).',
+  operation:'Delimita las dos unidades enlazadas e identifica qué relación exige el conector; luego evalúa si el contenido de ambas unidades sostiene realmente esa relación.',
+  limit:'Un conector orienta la interpretación, pero no valida automáticamente el razonamiento: escribir «por tanto» entre dos afirmaciones inconexas crea cohesión superficial sin validez argumentativa.'
+ },
+ 'progresion-tematica':{
+  unit:2,
+  term:'Progresión temática (tema y rema)',
+  author:'Escuela de Praga; Calsamiglia y Tusón, §8.2.3',
+  definition:'Organización informativa que sostiene la continuidad y el avance de un texto articulando el tema (información conocida o punto de partida) y el rema (información nueva). Puede avanzar de modo lineal (el rema se convierte en el tema siguiente), de tema constante (un mismo referente recibe nuevos remas) o mediante temas derivados de un hipertema.',
+  operation:'Identifica en un párrafo qué dato retoma cada oración como punto de partida y qué información nueva introduce; comprueba si los saltos temáticos obligan al lector a suplir conexiones implícitas.',
+  limit:'La progresión temática interactúa con el orden de palabras y el propósito retórico: adelantar un dato nuevo al comienzo de una cláusula también puede servir para darle relieve argumentativo.'
+ },
+ microestructura:{
+  unit:2,
+  term:'Microestructura textual',
+  author:'van Dijk, Texto y contexto; Calsamiglia y Tusón, §8.1',
+  definition:'Nivel local de organización semántica de un texto, constituido por cada proposición y por las relaciones inmediatas (referencia, causalidad, contraste) que la conectan con las proposiciones vecinas.',
+  operation:'Analiza pares de enunciados contiguos para precisar qué información se retoma como conocida y qué información nueva se introduce.',
+  limit:'Las relaciones microestructurales pueden ser explícitas mediante conectores o implícitas, caso en el que el lector las reconstruye por inferencia.'
+ },
+ mesoestructura:{
+  unit:2,
+  term:'Mesoestructura (nivel intermedio)',
+  author:'Jean-Michel Adam (2015), esquema 1, p. 8',
+  definition:'Nivel intermedio entre la oración y el texto global, donde varias cláusulas o párrafos se agrupan formando bloques funcionales reconocibles —como plantear un problema, fundamentar una propuesta o responder a una objeción.',
+  operation:'Marca los puntos donde cambia la función comunicativa del texto y describe qué papel cumple cada bloque dentro de la arquitectura general del documento.',
+  limit:'La mesoestructura señala la escala de análisis (bloques intermedios), mientras que la secuencia textual (Unidad 5 y 6) clasifica el tipo de organización interna de cada bloque (narrativa, descriptiva, explicativa, argumentativa o dialogal).'
+ },
+ macroestructura:{
+  unit:2,
+  term:'Macroestructura textual',
+  author:'Teun A. van Dijk; Calsamiglia y Tusón, §8.1.2',
+  definition:'Organización semántica global que da coherencia de conjunto a un texto y permite formular de qué trata y qué sostiene en una o varias macroproposiciones jerarquizadas.',
+  operation:'Reconstruye la tesis o idea global del documento y vuelve a los pasajes clave para comprobar que tu síntesis conserva las condiciones que delimitan su alcance.',
+  limit:'Resumir sin atender a las restricciones del texto distorsiona la macroestructura: omitir una condición («solo para revisar borradores») convierte una propuesta acotada en una afirmación general.'
+ },
+ macrorreglas:{
+  unit:2,
+  term:'Macrorreglas textuales',
+  author:'Teun A. van Dijk y Walter Kintsch (1983), §6.1, pp. 190–191',
+  definition:'Operaciones cognitivo-semánticas que permiten pasar de la microestructura local a la macroestructura global. Van Dijk y Kintsch distinguen tres: supresión (omitir detalles prescindibles), generalización (reunir varios casos bajo una categoría común) y construcción o integración (condensar una secuencia de acciones en la proposición global que las engloba).',
+  operation:'Al sintetizar un documento, identifica qué información suprimiste, qué términos generalizaste y qué acciones integraste, verificando que no desaparezca ninguna condición relevante.',
+  limit:'Las macrorreglas no son mecánicas: dependen del propósito de lectura y pueden generar varios niveles sucesivos de macroproposiciones en textos extensos.'
+ },
+ paratexto:{
+  unit:2,
+  term:'Paratexto',
+  author:'Gérard Genette, Paratexts; aplicación a géneros académicos e institucionales',
+  definition:'Conjunto de elementos verbales y gráficos que rodean el cuerpo principal de un texto —título, subtítulo, encabezado, firma, fecha, notas o epígrafes— y orientan cómo debe leerse, quién responde por él y a qué género pertenece.',
+  operation:'Examina qué expectativas activa cada elemento paratextual (por ejemplo, si el título acota el alcance de la tesis o si la firma respalda una voz individual o institucional).',
+  limit:'Conviene distinguir la función enunciativa del paratexto (presentar y situar el texto) de su tratamiento visual (tamaño, contraste y ubicación), que se analiza mediante la composición.'
+ },
+ composicion:{
+  unit:2,
+  term:'Composición visual',
+  author:'Kress y van Leeuwen, Reading Images (2021, 3.ª ed., pp. 181–182)',
+  definition:'Organización espacial de los elementos de una página o imagen para proponer jerarquías y recorridos de lectura mediante tres principios: valor informativo (sentido asociado a la ubicación), prominencia visual (peso perceptivo) y encuadre (recursos que agrupan o separan bloques).',
+  operation:'Analiza qué elemento ocupa la posición de apertura, cuál destaca por tamaño o contraste y qué bloques quedan unidos o separados; luego contrasta esa propuesta con lo que un lector identifica primero.',
+  limit:'No confundir con la «composición textual» de Bajtín (Unidad 5), que refiere a la estructura de partes propia de un género discursivo. Además, una disposición visual propone un recorrido, pero no garantiza cómo leerá cada persona.'
+ },
+ 'prominencia-visual':{
+  unit:2,
+  term:'Prominencia visual',
+  author:'Kress y van Leeuwen, Reading Images (2021, 3.ª ed., pp. 181–182)',
+  definition:'Grado en que un elemento de una página o composición gráfica atrae la atención del lector por encima de otros mediante tamaño, grosor tipográfico, contraste cromático, ubicación o espacio en blanco circundante.',
+  operation:'Identifica qué dato adquiere mayor jerarquía visual en un aviso o carta y evalúa si esa jerarquía coincide con la información decisiva para el destinatario.',
+  limit:'No confundir con la prominencia prosódica (Unidad 1), que refiere al destaque audible de una sílaba en el habla oral.'
+ },
+
+ // ── Unidad 3 · Contexto y ACD ────────────────────────────────────────────
+ contexto:{
+  unit:3,
+  term:'Contexto discursivo',
+  author:'Calsamiglia y Tusón, cap. 4; Goodwin y Duranti (1992); van Dijk; Fairclough',
+  definition:'Conjunto de condiciones situacionales, lingüísticas (cotexto), institucionales, históricas y sociocognitivas desde las cuales se produce e interpreta un discurso. Lejos de ser un marco inmóvil, los participantes también lo sostienen o redefinen con sus intervenciones.',
+  operation:'Vincula una marca concreta del fragmento con el dato contextual que la ilumina, documenta la fuente de ese dato y explica qué cambia en la interpretación al incorporarlo.',
+  limit:'Contextualizar no significa añadir antecedentes históricos generales sin relación con el texto: cada dato contextual debe responder a una dificultad interpretativa precisa.'
+ },
+ 'modelo-contexto':{
+  unit:3,
+  term:'Modelo de contexto y modelo de acontecimiento',
+  author:'Teun A. van Dijk (1999, pp. 124–125; 2003, pp. 160–167)',
+  definition:'En el enfoque sociocognitivo de van Dijk, ambos modelos son representaciones mentales subjetivas de la memoria episódica que actúan como interfaz entre discurso y sociedad. El modelo de contexto controla la dimensión pragmática (papeles, propósitos, destinatarios, estilo y conocimientos relevantes de la situación comunicativa); el modelo de acontecimiento controla la dimensión semántica (cómo representa e interpreta cada participante los hechos de los que habla el discurso).',
+  operation:'Observa qué informaciones presupone, explicita u omite el texto (fechas, siglas, apelaciones a distintos destinatarios) como indicios del modelo contextual previsto y de la representación selectiva de los hechos.',
+  limit:'Los indicios textuales permiten formular hipótesis sobre el destinatario construido por el texto; conocer el modelo mental efectivo de un lector real requiere recoger sus propias respuestas.'
+ },
+ practica:{
+  unit:3,
+  term:'Práctica discursiva y práctica social',
+  author:'Norman Fairclough (1992, pp. 73–75)',
+  definition:'En el modelo tridimensional de Fairclough, el discurso se analiza simultáneamente como texto, como práctica discursiva y como práctica social. El plano textual examina las elecciones lingüísticas; la práctica discursiva estudia cómo se producen, circulan e interpretan los textos; y la práctica social analiza las relaciones institucionales, ideológicas y de poder con las que el discurso mantiene una influencia mutua.',
+  operation:'Relaciona las elecciones textuales con quién produce el documento, a través de qué circuito circula y qué relación institucional o norma social sostiene, aplica o cuestiona.',
+  limit:'Las tres dimensiones no son compartimentos aislados ni una secuencia rígida: el análisis vuelve de los datos institucionales al texto, y un único documento no basta para dar por demostrada su recepción.'
+ },
+ 'nominacion-predicacion':{
+  unit:3,
+  term:'Nominación y predicación',
+  author:'Ruth Wodak, enfoque histórico-discursivo (2003, pp. 113–115)',
+  definition:'Dos estrategias discursivas clave en el enfoque histórico-discursivo de Wodak: la nominación estudia cómo se nombra y clasifica a los actores sociales, procesos o acontecimientos; la predicación examina qué rasgos, cualidades, valores o acciones se les atribuyen positiva o negativamente.',
+  operation:'Extrae las expresiones que designan a cada actor del corpus y los adjetivos, verbos o atributos asociados a él, para identificar cómo se construye pertenencia, mérito o responsabilidad.',
+  limit:'En el enfoque de Wodak, nominación y predicación se analizan en articulación con la argumentación (topoi), el perspectivismo y el contexto histórico documentado.'
+ },
+ 'poder-discursivo':{
+  unit:3,
+  term:'Poder en el discurso',
+  author:'Fairclough; van Dijk; Wodak (Análisis Crítico del Discurso)',
+  definition:'Distribución asimétrica de recursos y autoridad que determina quién puede tomar la palabra en un ámbito, fijar clasificaciones legítimas, imponer obligaciones o definir qué cuenta como problema público.',
+  operation:'Analiza qué actores aparecen facultados para decidir, exigir, autorizar o evaluar, a quiénes afectan esas decisiones y qué recursos discursivos (modalidad deóntica, género institucional, voz colectiva) sostienen o disputan esa asimetría.',
+  limit:'El poder social no se reduce al lenguaje ni se deduce de una sola palabra: requiere conectar las marcas textuales con las atribuciones institucionales y los marcos normativos documentados.'
+ },
+ legitimacion:{
+  unit:3,
+  term:'Legitimación',
+  author:'van Leeuwen; Fairclough; Wodak (ACD)',
+  definition:'Proceso discursivo mediante el cual una institución, un colectivo o un hablante justifica una decisión, norma o postura apelando a autoridades, valores compartidos, criterios jurídicos o consecuencias deseables para que sea aceptada como válida.',
+  operation:'Identifica qué medida o posición se busca respaldar y señala a qué fuente de autoridad (ley, derechos, criterio técnico, mérito o bien común) recurre el texto para justificarla.',
+  limit:'Reconocer una estrategia de legitimación no implica calificarla automáticamente de engañosa: tanto las normas institucionales como las reivindicaciones sociales emplean procedimientos de legitimación.'
+ },
+ ideologia:{
+  unit:3,
+  term:'Ideología',
+  author:'Teun A. van Dijk (2003, pp. 154 y 167–170; 2012); Norman Fairclough (1992)',
+  definition:'Representaciones sociales básicas compartidas por un grupo que organizan su imagen de pertenencia, sus normas, valores, conocimientos grupales y actitudes frente a conflictos sociales (van Dijk), así como las significaciones que contribuyen a reproducir o impugnar relaciones de poder y hegemonía (Fairclough). En el discurso suele manifestarse mediante la polarización entre «nosotros» y «ellos»: autopresentación positiva y presentación negativa del otro.',
+  operation:'Rastrea en los pasajes qué presupuestos, selecciones léxicas polarizadas, omisiones estratégicas y principios generales se aplican a un caso concreto, y contrástalos con perspectivas alternativas en el mismo debate.',
+  limit:'Un único fragmento documenta una postura pública situada, no el sistema completo de creencias de un grupo; además, la ideología no es patrimonio exclusivo de las élites, pues también existen ideologías de resistencia.'
+ },
+ hegemonia:{
+  unit:3,
+  term:'Hegemonía',
+  author:'Antonio Gramsci; Norman Fairclough (1992, pp. 91–96)',
+  definition:'Dirección política, institucional y cultural que se sostiene principalmente mediante la construcción de consenso y la naturalización de ciertos valores como «sentido común», más que por la coacción directa. Para Fairclough, el discurso es un terreno decisivo donde esa hegemonía se reproduce, se negocia o se disputa.',
+  operation:'Examina qué definiciones, principios o jerarquías presenta un texto como evidentes o universales y qué voces, intereses o alternativas quedan desplazadas o impugnadas.',
+  limit:'La hegemonía nunca es total ni permanente: siempre convive con tensiones y contradiscursos, y analizarla en un texto particular exige enlazar las marcas lingüísticas con luchas sociales documentadas.'
+ },
+ intertextualidad:{
+  unit:3,
+  term:'Intertextualidad',
+  author:'Kristeva; Fairclough (1992); Calsamiglia y Tusón',
+  definition:'Relación verificable por la cual un texto incorpora, cita, parafrasea, responde o transforma otro texto concreto (por ejemplo, un comunicado que retoma una sentencia judicial o un aviso que remite a una resolución).',
+  operation:'Identifica el texto de referencia, señala qué elementos se conservan, omiten o reinterpretan en el nuevo texto y explica qué función cumple ese vínculo en la nueva situación.',
+  limit:'Una semejanza temática entre dos documentos no prueba intertextualidad: para afirmar un vínculo entre piezas hace falta una marca explícita (cita, número de resolución, enlace) o un registro verificable.'
+ },
+ interdiscursividad:{
+  unit:3,
+  term:'Interdiscursividad',
+  author:'Norman Fairclough (1992); Ruth Wodak (2003)',
+  definition:'Articulación o mezcla de distintos discursos, registros o géneros dentro de un mismo texto —por ejemplo, cruzar vocabulario jurídico con un llamado político o una tradición comunitaria— como realización situada de los órdenes del discurso disponibles en una época.',
+  operation:'Identifica qué campos discursivos confluyen en un mismo pasaje (jurídico, empresarial, pedagógico, comunitario) y explica qué autoridad o alianza busca construir su combinación.',
+  limit:'Mientras la intertextualidad rastrea vínculos verificables con textos concretos, la interdiscursividad estudia la combinación de convenciones, registros y repertorios discursivos más amplios.'
+ },
+ triangulacion:{
+  unit:3,
+  term:'Triangulación',
+  author:'Ruth Wodak, enfoque histórico-discursivo (Wodak y Meyer, 2003, p. 104)',
+  definition:'Contraste sistemático entre distintas fuentes, niveles de contexto, datos o perspectivas teóricas con el propósito de poner a prueba una interpretación y delimitar su alcance.',
+  operation:'Explica qué duda interpretativa no resuelve por sí solo el texto principal, qué aporta la segunda fuente (por ejemplo, una sentencia o una norma) y qué matiz introduce su comparación.',
+  limit:'Acumular fuentes sin función analítica no constituye triangulación; cada fuente debe cumplir un papel explícito frente a la pregunta de investigación.'
+ },
+ reflexividad:{
+  unit:3,
+  term:'Reflexividad',
+  author:'Wodak y Meyer; Calsamiglia y Tusón, apéndice, punto 8',
+  definition:'Examen crítico de las propias decisiones de investigación —selección del corpus, recorte de segmentos, elección de categorías y posición del analista— para hacer visible cómo inciden en la explicación producida y someterlas a revisión.',
+  operation:'Justifica por qué recortaste esos pasajes y no otros, declara qué alternativas consideraste y delimita explícitamente lo que tus datos no permiten sostener.',
+  limit:'Declarar una postura personal no sustituye la demostración con evidencias ni exime de revisar la hipótesis ante contraejemplos.'
+ },
+ pronunciamiento:{
+  unit:3,
+  term:'Pronunciamiento público',
+  author:'Género analizado en la Unidad 3 · caso Sarayaku (2012)',
+  definition:'Género discursivo mediante el cual un colectivo, organización o autoridad fija y difunde públicamente su postura ante un acontecimiento o decisión de interés general.',
+  operation:'Identifica en nombre de quién se emite, a qué públicos se dirige (locales, nacionales o internacionales), qué hecho retoma y qué compromiso o exigencia anuncia.',
+  limit:'Un pronunciamiento documenta la posición pública asumida por el colectivo en esa coyuntura, no las opiniones individuales de todos sus integrantes ni el desenlace posterior de los hechos.'
+ },
+
+ // ── Unidad 4 · Voces y polifonía ─────────────────────────────────────────
+ 'persona-gramatical':{
+  unit:4,
+  term:'Persona gramatical',
+  author:'Calsamiglia y Tusón, §5.1',
+  definition:'Categoría gramatical que codifica en pronombres, posesivos y desinencias verbales las posiciones de la primera persona (quien enuncia: «yo», «nosotros»), la segunda (el interlocutor: «tú», «vosotros») y la tercera (aquello o aquellos de quienes se habla: «ella», «ellos»).',
+  operation:'Localiza las marcas de persona en el fragmento y determina a qué referente concreto remite cada una, especialmente en usos del «nosotros» inclusivo o exclusivo y en el uso de tercera persona para auto-referirse («la dirección resuelve»).',
+  limit:'La morfología gramatical no coincide siempre con el papel enunciativo: «usted» y «ustedes» interpelan al destinatario (segunda persona enunciativa) pero concuerdan con verbos en tercera persona.'
+ },
+ persona:{
+  unit:4,
+  term:'Destinatario y participantes del discurso',
+  author:'Teoría de la enunciación; Calsamiglia y Tusón, §5.1',
+  definition:'Persona o colectivo al que se dirige deliberadamente un enunciado, reconocible en vocativos, saludos, peticiones o preguntas. Se distingue tanto de los actores de quienes se habla como de otros receptores que leen o escuchan el mensaje de manera indirecta.',
+  operation:'Distingue tres posiciones en el pasaje: quién enuncia, a quién interpela directamente y de qué personas o grupos habla.',
+  limit:'El destinatario construido por el texto no agota el público empírico: una carta abierta dirigida a una autoridad busca también ser leída e interpretada por la comunidad estudiantil.'
+ },
+ polifonia:{
+  unit:4,
+  term:'Polifonía enunciativa',
+  author:'Oswald Ducrot (1984); Calsamiglia y Tusón, §5.2; Caldiz',
+  definition:'Presencia y articulación de múltiples puntos de vista dentro de un mismo enunciado. Para Ducrot, el sujeto hablante produce las palabras, el locutor responde por lo dicho y los enunciadores representan las distintas perspectivas puestas en escena —que el locutor puede asumir, matizar o rechazar.',
+  operation:'Distingue quién emite el texto, qué puntos de vista aparecen evocados (por ejemplo, mediante una negación «no como… sino como…», una concesión o una ironía) y qué postura adopta el locutor frente a cada uno.',
+  limit:'Un enunciador es una perspectiva discursiva, no necesariamente una persona citable con nombre propio; atribuir un punto de vista a un autor concreto exige una marca de atribución verificable.'
+ },
+ atribucion:{
+  unit:4,
+  term:'Atribución de voces',
+  author:'Calsamiglia y Tusón, §5.2.1',
+  definition:'Procedimiento mediante el cual un discurso señala explícitamente a quién presenta como origen de unas palabras, de una idea o de una valoración (por ejemplo, «según…», «dice ella», «la Corte dispuso que…»).',
+  operation:'Delimita dónde comienza la atribución, qué marca la introduce y en qué expresión retoma la palabra quien relata o responde para evaluar o desarrollar esa idea.',
+  limit:'La atribución indica a quién adjudica la fuente el texto analizado; verificar la fidelidad literal respecto de lo dicho originalmente requiere cotejar la fuente primaria.'
+ },
+ 'discurso-referido':{
+  unit:4,
+  term:'Discurso referido',
+  author:'Calsamiglia y Tusón (2012, §§5.2.1–5.2.2); Gallucci (2016)',
+  definition:'Incorporación y representación de palabras o pensamientos atribuidos a otra situación de enunciación dentro de un discurso actual. Además de la cita directa (que conserva las coordenadas deícticas originales) y la cita indirecta (que las integra en la sintaxis del relator), comprende el discurso indirecto libre y las comillas de distanciamiento o islotes textuales, con los que el locutor marca reserva o ironía ante un término ajeno.',
+  operation:'Identifica la modalidad de cita (directa, indirecta, indirecta libre o islote entrecomillado), el verbo introductor («afirmó», «admitió», «denunció»), el recorte seleccionado y la función argumentativa que cumple en el nuevo cotexto.',
+  limit:'Incluso la cita directa entrecomillada es una recontextualización: no garantiza por sí sola literalidad histórica ni implica que el locutor suscriba lo citado.'
+ },
+ ethos:{
+  unit:4,
+  term:'Ethos discursivo',
+  author:'Tradición retórica; Maingueneau; Calsamiglia y Tusón (2012, §6.4.3)',
+  definition:'Imagen de sí mismo —de autoridad, rigor, cercanía, experiencia o legitimidad colectiva— que quien habla o escribe construye a través de su manera de enunciar, elegir vocabulario, citar y dirigirse a su público.',
+  operation:'Releva las marcas de persona, modalidad, registro y referencias experienciales que configuran la credibilidad o posición del locutor ante su audiencia.',
+  limit:'El ethos es una construcción discursiva observable en el texto y en la escena de enunciación; no autoriza diagnósticos psicológicos sobre la sinceridad o personalidad privada del emisor.'
+ },
+
+ // ── Unidad 5 · Géneros y circulación ─────────────────────────────────────
+ genero:{
+  unit:5,
+  term:'Género discursivo',
+  author:'Mijaíl Bajtín; Calsamiglia y Tusón, §9.1',
+  definition:'Tipo relativamente estable de enunciado vinculado a una esfera de actividad social (académica, jurídica, periodística, comunitaria) que orienta su propósito comunicativo, la relación entre participantes y tres rasgos articulados: tema, estilo y composición textual.',
+  operation:'Determina en qué esfera institucional circula la pieza, qué acción social cumple, quién está legitimado para emitirla y cómo esos factores condicionan su estructura y su léxico.',
+  limit:'Los géneros no son moldes rígidos: evolucionan con las prácticas y soportes, y un mismo género suele combinar distintas secuencias textuales en su interior.'
+ },
+ secuencia:{
+  unit:5,
+  term:'Secuencia textual',
+  author:'Jean-Michel Adam; Calsamiglia y Tusón, §9.2.2',
+  definition:'Unidad de organización interna del texto que responde a cinco prototipos funcionales: narrativo (transformación de hechos en el tiempo), descriptivo (partes o rasgos de un objeto), explicativo (aclaración de causas o conceptos), argumentativo (defensa razonada de una postura) y dialogal (intercambio de intervenciones).',
+  operation:'Segmenta el texto según dónde cambia lo que hacen juntas las frases, clasifica cada secuencia con marcas verificables y analiza cómo una secuencia queda subordinada a otra dominante.',
+  limit:'Género y secuencia pertenecen a niveles distintos: el género nombra la práctica social completa (carta abierta, resolución, entrevista); la secuencia describe cómo se organiza internamente cada tramo.'
+ },
+ 'modo-medio-soporte':{
+  unit:5,
+  term:'Modo, medio y soporte',
+  author:'Semiótica social e intermedialidad (Kress; Rajewsky)',
+  definition:'Distinción operativa entre tres dimensiones materiales del discurso. El modo es el recurso semiótico que produce sentido (escritura, voz, imagen fija, gesto); el medio es el dispositivo técnico y cultural de producción y difusión (prensa, radio, cine, web); y el soporte es la superficie física o pantalla donde se fija o recibe el mensaje (papel, cartelera, teléfono).',
+  operation:'Al comparar dos piezas, precisa exactamente cuál de las tres dimensiones cambió y analiza si ese cambio transforma las condiciones de lectura y participación.',
+  limit:'Cambiar de soporte (por ejemplo, leer en pantalla el PDF de un cartel impreso) no implica necesariamente cambiar de modo ni de género.'
+ },
+ recontextualizacion:{
+  unit:5,
+  term:'Recontextualización',
+  author:'Basil Bernstein; Norman Fairclough (1992); enfoques críticos del discurso',
+  definition:'Traslado de enunciados, decisiones o prácticas desde su esfera social de origen hacia un nuevo género, institución o destinatario. Lejos de ser una mera adaptación de formato, reordena qué voces quedan autorizadas, qué criterios de legitimidad prevalecen y qué conflictos o fundamentos se conservan, reformulan u omiten.',
+  operation:'Coloca en paralelo la pieza de origen y la pieza derivada para registrar qué información se conserva, qué se omite o simplifica, cómo se desplazan los criterios de autoridad y qué acción se espera del nuevo destinatario.',
+  limit:'Para sostener que un documento recontextualiza a otro en un corpus real, documenta la huella verificable del vínculo (cita, número de resolución, enlace) o declara explícitamente si se trata de una adaptación propia.'
+ },
+ 'salto-inferencial':{
+  unit:5,
+  term:'Salto inferencial',
+  author:'Análisis de la argumentación; Calsamiglia y Tusón, §10.3',
+  definition:'Paso de una observación o dato a una conclusión más amplia sin explicitar ni respaldar el criterio o la evidencia adicional que autorizaría esa inferencia.',
+  operation:'Escribe en línea recta el dato observable, la conclusión propuesta y la regla implícita que falta justificar; luego acota la conclusión o identifica qué evidencia faltaría buscar.',
+  limit:'Detectar un salto inferencial no invalida el dato inicial: suele bastar con ajustar el alcance de la conclusión a lo que el corpus efectivamente permite demostrar.'
+ },
+ intermedialidad:{
+  unit:5,
+  term:'Intermedialidad',
+  author:'Irina O. Rajewsky (2005)',
+  definition:'Conjunto de relaciones entre medios distintos que Rajewsky agrupa en tres fenómenos. Incluye la transposición medial (adaptar una obra de un medio a otro, como novela a cine), la combinación de medios (articular varios medios en una misma pieza) y la referencia intermedial (evocar recursos de otro medio usando solo los propios).',
+  operation:'Identifica qué medios intervienen en las piezas comparadas y justifica cuál de las tres operaciones ocurre con rasgos observables de los productos.',
+  limit:'No debe confundirse con la simple digitalización de un texto ni con la multimodalidad interna de un mismo documento escrito; en el curso opera como horizonte de ampliación para corpus audiovisuales o transmediales.'
+ },
+
+ // ── Unidad 6 · Organización y diálogo ────────────────────────────────────
+ narracion:{
+  unit:6,
+  term:'Secuencia narrativa',
+  author:'Jean-Michel Adam (1992); Calsamiglia y Tusón, §10.1',
+  definition:'Modo de organización textual que relata una transformación de hechos en el tiempo articulando cinco constituyentes (temporalidad, unidad temática, transformación, unidad de acción y causalidad) en un esquema canónico: orientación o situación inicial, complicación, acción, resolución, situación final y evaluación o coda.',
+  operation:'Delimita la situación inicial, identifica qué complicación altera ese estado, rastrea las acciones y tiempos verbales que producen el cambio y señala dónde aparece la evaluación que orienta el sentido del relato.',
+  limit:'En textos académicos, periodísticos o institucionales, una narración rara vez aparece aislada: suele subordinarse a una secuencia argumentativa o explicativa como caso ejemplar o evidencia empírica.'
+ },
+ 'descripcion-tramo':{
+  unit:6,
+  term:'Secuencia descriptiva (anclaje, aspectualización y puesta en relación)',
+  author:'Jean-Michel Adam; Calsamiglia y Tusón, §10.2',
+  definition:'Modo de organización textual que representa objetos, escenarios o situaciones mediante tres procedimientos articulados: el anclaje descriptivo nombra y fija el objeto tema; la aspectualización selecciona sus partes, cualidades o propiedades; y la puesta en relación lo sitúa en el espacio y el tiempo o lo vincula con otros referentes mediante comparaciones o metáforas.',
+  operation:'Identifica el objeto anclado, registra qué propiedades y relaciones espacio-temporales o comparativas se eligen destacar (y cuáles se omiten) y analiza cómo ese recorte prepara la secuencia dominante.',
+  limit:'En géneros argumentativos o institucionales, describir nunca es puramente neutro: seleccionar ciertos rasgos de un grupo o recurso prepara la justificación posterior.'
+ },
+ explicacion:{
+  unit:6,
+  term:'Secuencia explicativa',
+  author:'Calsamiglia y Tusón, §10.4',
+  definition:'Organización discursiva orientada a hacer comprensible un concepto, fenómeno o causa que plantea una duda al destinatario, mediante procedimientos como la definición, la clasificación, la reformulación, la ejemplificación y la analogía.',
+  operation:'Identifica qué pregunta de comprensión («¿qué es?», «¿por qué ocurrió?», «¿cómo funciona?») responde el pasaje y qué procedimiento explicativo emplea.',
+  limit:'Conviene distinguir explicar de justificar: explicar una causa física o histórica no equivale por sí solo a justificar moral o normativamente una decisión.'
+ },
+ 'ley-de-paso':{
+  unit:6,
+  term:'Ley de paso, garantía y reserva',
+  author:'Plantin (1996) y Toulmin (1958), según Calsamiglia y Tusón, §10.3',
+  definition:'Componentes que permiten reconstruir la arquitectura interna de un argumento. La ley de paso explicita la regla que autoriza pasar de una premisa a una conclusión; la garantía aporta el respaldo normativo, empírico o conceptual que sostiene esa regla; y la reserva delimita la excepción o condición que restringe su aplicación.',
+  operation:'Descompone el razonamiento en cuatro líneas —premisa, conclusión, ley de paso y garantía— y formula al menos una reserva o contraejemplo que muestre dónde deja de aplicarse.',
+  limit:'En otras traducciones de Toulmin se llama «garantía» a la regla (warrant) y «respaldo» a su soporte (backing). Siguiendo a Calsamiglia y Tusón, aquí reservamos «ley de paso» para la regla y «garantía» para su respaldo.'
+ },
+ argumentacion:{
+  unit:6,
+  term:'Argumentación',
+  author:'Calsamiglia y Tusón, §10.3; Wodak; Bolívar',
+  definition:'Práctica discursiva que articula premisas, criterios inferenciales (leyes de paso o topoi) y conclusiones con el fin de orientar la adhesión de un público ante un asunto controvertido, abriéndolo a la discusión y la objeción.',
+  operation:'Distingue siempre dos planos: el argumento que construye el texto analizado y el argumento analítico con el que tú justificas tu propia interpretación a partir de evidencias.',
+  limit:'La fuerza de un argumento depende tanto de su coherencia interna como de su pertinencia situacional: una razón convincente en un ámbito normativo puede ser insuficiente en una discusión pedagógica.'
+ },
+ topos:{
+  unit:6,
+  term:'Topos',
+  author:'Ruth Wodak, enfoque histórico-discursivo (Wodak y Meyer, 2003, p. 115)',
+  definition:'Regla de conclusión compartida o presupuesta en un debate social que conecta una premisa con una conclusión bajo la forma condicional «si X, entonces conviene/debe hacerse Y». En el análisis argumentativo del curso ocupa el lugar funcional de la ley de paso.',
+  operation:'Reconstruye la proposición condicional completa que sostiene el salto de los datos a la conclusión del texto y ponla a prueba buscando condiciones en las que deje de sostenerse.',
+  limit:'Un topos nunca es una palabra suelta ni un simple tema recurrente: exige reconstruir una regla inferencial completa que vincula premisa y conclusión.'
+ },
+ dialogo:{
+  unit:6,
+  term:'Diálogo y evaluación interaccional',
+  author:'Calsamiglia y Tusón, §10.5; Adriana Bolívar (2024)',
+  definition:'Organización discursiva en la que las intervenciones se condicionan mutuamente: un turno abre expectativas que la respuesta acepta, reformula, cuestiona o desplaza. En el enfoque interaccional de Adriana Bolívar, la evaluación observa cómo los participantes expresan criterios, juicios o afectos a lo largo del intercambio y reajustan el foco de la discusión.',
+  operation:'Analiza conjuntamente la intervención inicial y su respuesta (intercambio) para describir qué retoma la segunda, qué valoración introduce y cómo transforma la interacción.',
+  limit:'Un diálogo representado en una viñeta o relato sirve para ensayar categorías, pero estudiar cambios efectivos en una práctica institucional exige comparar intercambios reales registrados a lo largo del tiempo.'
+ }
 };
+
 export const examples={
- paratexto:'En el aviso del coro, «Ensayo del coro» es el título que presenta el asunto. La frase que indica el auditorio comunica el cambio de lugar. Dar más tamaño a esa frase la destaca dentro de la composición.',
- macrorreglas:'Si el club compró cinco guitarras, todas están prestadas y se abrió una lista de espera, podemos construir la síntesis «El club abrió una lista de espera porque todas sus guitarras están prestadas». La cantidad puede quedar fuera si interesa explicar la razón de la lista.',
- 'reparacion-conversacional':'En «El jueves… perdón, el viernes», «perdón» anuncia que el hablante revisa su propia formulación. «El viernes» reemplaza la primera fecha.',
- pronunciamiento:'Al recibir la notificación del fallo, Sarayaku comunica públicamente cómo valora la decisión y qué defenderá a partir de ella.',
- 'marca-discursiva':'En el primer párrafo de Sarayaku, «nos» señala al pueblo como quien recibe la comunicación de la Corte. El verbo «seguimos» lo presenta también como participante en el proceso.',
- 'categoria-analisis':'La primera persona del plural permite relacionar «nos» al comienzo del pronunciamiento con «estaremos» en el quinto párrafo. Las dos formas remiten al pueblo que habla.',
- clausula:'«La vecina llamó cuando llegó el autobús» contiene dos cláusulas. «La vecina llamó» dice qué hizo ella y «cuando llegó el autobús» sitúa esa llamada en el tiempo.',
- nominalizacion:'«El municipio cerró la vía» identifica quién actuó. En «El cierre de la vía duró una hora», el sustantivo «cierre» permite hablar de la duración. Para identificar al responsable hay que buscarlo en otra parte del texto.',
- 'referencia-textual':'«Julia encontró unas llaves y las dejó en recepción». «Las» se refiere a las llaves que acaba de encontrar.',
- 'recurrencia-lexica':'«La biblioteca abre los sábados. La biblioteca del barrio también prestará libros en vacaciones». La repetición de «biblioteca» permite seguir el asunto mientras cambia la información.',
- conector:'«El ascensor está en reparación. Por eso, la reunión será en la planta baja». «Por eso» presenta el cambio de lugar como consecuencia de la reparación.',
- microestructura:'«Salió el último autobús. Lo vimos doblar la esquina». «Lo» recupera el autobús y la segunda frase cuenta qué observaron los hablantes.',
- mesoestructura:'En una noticia sobre el cierre de una vía, un primer pasaje relata la caída de un árbol. El siguiente explica por dónde circularán los autobuses. Cada pasaje cumple una función dentro de la noticia.',
- discurso:'Un aviso «Se cierra la matrícula» puede estudiarse por su formulación, quién lo publica, a quién se dirige y cómo interviene en una práctica institucional. Para estudiar la respuesta de sus lectores, necesitamos observar sus actuaciones.',
- 'analisis-discurso':'Comparar dos avisos exige justificar qué cambia en sus formas y condiciones. Para afirmar que uno excluyó a ciertos lectores se necesitan datos adicionales sobre acceso o recepción.',
- enunciado:'En «Mañana retomamos la discusión», las palabras son el enunciado; producirlo ante un grupo al cerrar una clase es un acto de enunciación. «Mañana» requiere esa referencia temporal.',
- enunciacion:'En «Les propongo discutir aquí esta decisión», identifica quién construye el yo, a qué destinatarios remite les y cómo se define aquí.',
- corpus:'En la unidad 2, las cartas, sus versiones y los comentarios forman un corpus de aula. Una carta es un documento; su párrafo sobre responsabilidades puede ser una unidad de análisis. El reglamento aporta otro ejemplo: los artículos 1–3 son el recorte y la disposición de reparto del artículo 3, una unidad. Las cosas del decir aporta conceptos para estudiarlos: es una fuente teórica.',
- representacion:'«Los estudiantes exigimos» presenta una voz colectiva que formula una demanda. «Como estudiante, propongo» sitúa una iniciativa individual. El cambio modifica la posición desde la que el autor se dirige a la autoridad y a sus compañeros.',
- tesis:'Tema: uso de IA en trabajos universitarios. Tesis: «La carrera debería permitir IA para revisar borradores cuando el estudiante pueda justificar los cambios». La segunda formulación toma posición y delimita una condición.',
- 'razon-argumentativa':'Para defender que se explique la revisión, el autor ofrece esta razón: «Comparar la versión inicial y la final permite mostrar qué decisiones de escritura tomó el estudiante». La razón conecta la explicación de cambios con un criterio de aprendizaje.',
- 'apoyo-argumentativo':'La guía de UNESCO sobre IA propone un enfoque educativo centrado en las personas. Una carta puede usar ese criterio para defender que el estudiante decida y justifique sus revisiones. Debe identificar la fuente y explicar esa conexión.',
- objecion:'Tesis: permitir IA para revisar borradores. Objeción: el estudiante puede aceptar cambios que no comprende. Respuesta: conservar el borrador y explicar tres decisiones permite examinar qué criterio aplicó al revisar.',
- 'acto-habla':'Una persona dice «Te pido que cierres la puerta». Emitir esas palabras con su significado es el plano locutivo; hacer una petición es el ilocutivo. Si el interlocutor cierra la puerta a raíz de la petición, esa acción permite observar un efecto perlocutivo.',
- deixis:'Cristina dice «Mañana iremos a tomar café juntos». «Mañana» señala el día siguiente al momento en que ella habla. Al decir la misma frase otro día, cambia la fecha señalada.',
- cotexto:'En «Ana presentó una solicitud. La revisó la comisión», «la» recupera «una solicitud», mencionada en el enunciado anterior. Ese tramo anterior es parte del cotexto.',
- paraverbal:'Compara el mismo enunciado leído con una pausa antes de «sin embargo» y sin esa pausa. Describe la diferencia audible antes de proponer su función.',
- 'nivel-tonal':'Una misma persona dice «bueno» y empieza «hasta el momento» con una voz más aguda. El segundo tramo arranca en un nivel más alto.',
- 'contorno-entonativo':'Una persona puede decir «bueno» bajando la voz desde un punto agudo. La altura de partida es alta y el contorno es descendente.',
- intensidad:'Imagina la misma nota cantada suave y luego fuerte. La altura se mantiene y cambia la intensidad.',
- prominencia:'En «esta es mi propuesta», alargar la primera sílaba de «esta» puede hacerla destacar incluso con un volumen parecido al de las sílabas vecinas.',
- 'unidad-tonal':'En una realización, «bueno» se oye como un grupo completo y «hasta el momento» empieza otro con un nuevo arranque melódico.',
- 'marcador-discursivo':'En «Bueno, volvamos al primer punto», «bueno» anuncia que se retoma un asunto anterior.',
- agencia:'Contrasta «La dirección suspendió las becas» con «Se suspendieron las becas». El cambio observable es la expresión del agente; los motivos necesitan otras fuentes.',
- modalidad:'En el artículo 3 del reglamento de becas de la UCE, «se deberá destinar» obliga a la institución a respetar el reparto indicado. En una carta estudiantil, «La dirección debería acordar criterios» recomienda una medida. Ambas formulaciones tienen valor deóntico. «Es posible que la dirección ya haya acordado criterios» tiene valor epistémico. Quien escribe expresa incertidumbre sobre lo ocurrido.',
- inferencia:'«Llegó tarde otra vez» presenta una llegada tardía anterior como dada por supuesta: una presuposición. Que el hablante esté molesto es otra inferencia que depende del contexto y puede no sostenerse.',
- presuposicion:'«Ana volvió a entregar el formulario» presupone una entrega anterior. «Ana no volvió a entregarlo» normalmente mantiene ese supuesto. En ambos casos, el hecho de la entrega anterior se presenta como información de fondo.',
- implicatura:'Al informar sobre las entregas del curso, «Algunos grupos entregaron» puede sugerir que otros faltan. La continuación «algunos; de hecho, todos» retira esa sugerencia. Se conserva la afirmación inicial y se cancela la implicatura «no todos».',
- macroestructura:'Un boletín anuncia el cierre de una calle, explica la reparación de una tubería y señala un desvío. «El municipio desvía el tránsito mientras repara la tubería» reúne la decisión y su motivo.',
- composicion:'Los dos avisos del coro anuncian el mismo ensayo. Uno destaca el nombre de la actividad y el otro, que esta vez será en el auditorio. La lectura de un integrante permite comprobar qué dato encontró primero.',
- contexto:'Para explicar una instrucción de aula, observa el turno previo y las reglas de la actividad; no basta añadir una historia general de la institución.',
- practica:'Una convocatoria y su publicación en una red pueden investigarse como productos relacionados. Fecha, autoría y registro de publicación permiten documentar el vínculo.',
- triangulacion:'Contrasta una instrucción escrita, la interacción registrada durante su aplicación y la explicación del docente; señala qué aporta y qué no demuestra cada fuente.',
- reflexividad:'Si seleccionas solo intervenciones polémicas, explica cómo ese criterio modifica lo que puede afirmarse sobre el conjunto de una clase.',
- 'persona-gramatical':'En «Te guardé un asiento», la terminación de «guardé» indica primera persona. El pronombre «te» señala a la persona a la que habla quien reservó el asiento.',
- persona:'En «Vecinas y vecinos, la brigada pasará el jueves», el saludo identifica a los destinatarios y la brigada es el grupo del que se habla.',
- polifonia:'En una reunión, alguien dice «Cambiar de sala no resuelve el problema: el equipo sigue dañado». La frase trae a discusión la idea de que la mudanza resolvería el problema. Quien habla la rechaza y da su razón.',
- atribucion:'En «Según la entrenadora, el horario era suficiente. A mi juicio, hizo falta una hora», la primera idea se atribuye a la entrenadora y la segunda la presenta como propia quien habla.',
- 'discurso-referido':'Compara «La portavoz dijo: “Revisaremos el caso mañana”» con «La portavoz dijo que revisarían el caso al día siguiente». Observa el cambio de referencias. Por separado, sustituye «dijo» por «prometió» para examinar cómo se caracteriza la intervención.',
- ethos:'En «Durante mis años de docencia…», investiga cómo se presenta experiencia como apoyo para una intervención; eso no acredita por sí solo la afirmación posterior.',
- genero:'Una reseña de cine orienta a quien decide ver una película. Un programa de cine indica cuándo y dónde se proyecta. Cada pieza puede hablar de la misma película y responder a una necesidad distinta.',
- secuencia:'En una noticia sobre una inundación, un tramo relata cómo subió el agua durante la noche. Otro explica por qué se desbordó el río. Las dos secuencias cumplen funciones distintas dentro de la noticia.',
- 'modo-medio-soporte':'Un cartel impreso combina texto y flechas. Si se muestra en la pantalla de la entrada, mantiene sus recursos y su propósito de orientar. Cambia el soporte.',
- recontextualizacion:'El informe de mantenimiento indica cuándo se repararán las tuberías del mercado. El aviso a comerciantes conserva el día de la reparación y coloca al principio lo que necesitan hacer antes del cierre.',
- 'salto-inferencial':'Dos carteles anuncian el cierre de un parque. Eso permite reconocer un tema común. Si uno dice que actualiza al aviso fechado el lunes, esa referencia permite explicar qué relación existe entre ellos.',
- intermedialidad:'Al convertir una escena escrita en una representación audiovisual, explica qué se transpone y qué decisiones de voz, imagen y montaje se incorporan.',
- 'descripcion-tramo':'En «La cabina tiene dos puertas», se describe la cabina. Las puertas son la parte elegida para informar cómo es el ascensor.',
- explicacion:'«Se repitió el penal porque el arquero se adelantó antes del tiro» responde por qué se repitió la jugada.',
- 'ley-de-paso':'Se propone adelantar una función para que el público alcance el último autobús. La regla relaciona el horario con la posibilidad de volver a casa. Una pauta de accesibilidad respalda ese criterio. Un autobús adicional sería una razón para reconsiderar el cambio.',
- argumentacion:'En «Conviene adelantar la función porque termina después de que sale el último autobús», el horario aporta una razón. La propuesta se sostiene si programar la función más temprano permite que el público regrese en ese servicio.',
- topos:'En «Si una medida impide participar a sus destinatarios, debe revisarse», explicita la regla que conecta impedimento y revisión; prueba sus condiciones y excepciones.',
- dialogo:'A: «No entendí el criterio». B: «Veamos dos ejemplos». Examina cómo la respuesta convierte una dificultad declarada en una nueva actividad.'
+ // Unidad 0
+ discurso:'Un aviso institucional «Desde mañana, la biblioteca atenderá solo a estudiantes con matrícula vigente» funciona como discurso cuando se analizan sus palabras junto con quién lo emite, dónde se coloca y a qué normas universitarias responde.',
+ 'analisis-discurso':'Comparar tres versiones de un aviso sobre becas exige describir qué cambia en la formulación del agente, documentar el contexto institucional y contrastar hipótesis antes de proponer una explicación.',
+ enunciado:'La oración «Mañana retomamos la discusión» solo se convierte en un enunciado interpretable cuando sabemos qué docente la pronuncia, ante qué curso y en qué fecha exacta.',
+ enunciacion:'En «Les propongo revisar aquí esta cláusula», las marcas «propongo», «les» y «aquí» construyen la posición de quien habla, el destinatario interpelado y el espacio compartido de la enunciación.',
+ multimodalidad:'En un cartel universitario de convocatoria, la tipografía destacada de las fechas, la flecha de dirección y el texto normativo trabajan juntos para orientar la acción del estudiante.',
+ dialogismo:'Una carta estudiantil que propone «permitir la IA únicamente para revisar borradores» dialoga con temores previos sobre el plagio y anticipa las posibles objeciones de la dirección de carrera.',
+ cotexto:'En «El comité adoptó la medida. Se suspendieron las becas», la primera oración aporta el cotexto que permite recuperar quién tomó la decisión omitida en la segunda.',
+ corpus:'En la Unidad 3, el pronunciamiento de Sarayaku constituye el documento objeto de análisis (con sus pasajes de apertura y cierre como unidades de análisis), mientras que la sentencia de la Corte actúa como fuente contextual.',
+ 'marca-discursiva':'En el pronunciamiento de Sarayaku, el pronombre «nos» en la apertura y el futuro «estaremos» en el cierre son marcas observables que sostienen el análisis de la voz colectiva.',
+ 'categoria-analisis':'La categoría «modalidad deóntica» permite comparar «se deberá destinar» en un reglamento universitario con «la dirección debería acordar» en una carta estudiantil.',
+
+ // Unidad 1
+ 'acto-habla':'En «Solicito que la dirección publique los criterios de uso de IA», el plano locutivo es el contenido proposicional; el ilocutivo es una petición (directivo); la eventual publicación de los criterios sería un efecto perlocutivo verificable.',
+ deixis:'En una charla de TED o en un aviso pegado en una puerta, expresiones como «hoy», «aquí» o «nuestra propuesta» cambian de referente según quién habla y cuándo se produce la intervención.',
+ 'cambio-turno':'Durante un seminario universitario, cuando la docente pregunta «¿Qué opina el grupo 2?» opera una heteroselección; si otra estudiante pide la palabra tras una pausa para matizar, ocurre una autoselección.',
+ 'reparacion-conversacional':'En el diálogo del café, «Bueno, mi amor, perdón, Cristina» muestra una autorreparación inmediata que corrige el tratamiento y reajusta la relación enunciativa.',
+ paraverbal:'Al citar las palabras de otro hablante en una conferencia oral, cambiar el timbre de la voz e introducir una pausa breve antes de la cita ayuda a diferenciar las dos voces en la escucha.',
+ 'nivel-tonal':'En el ejemplo 18 analizado por Caldiz, la hablante pronuncia «bueno» en un registro más bajo y arranca «hasta el momento» en un nivel tonal más alto, marcando el paso a un nuevo bloque informativo.',
+ 'contorno-entonativo':'Una misma palabra como «bueno» puede realizarse con un contorno descendente para cerrar una idea o con un contorno sostenido/ascendente para mantener abierto el turno.',
+ intensidad:'Al exponer una tesis, pronunciar con mayor volumen una negación («NO es un permiso ilimitado») modifica la intensidad sin alterar necesariamente la altura tonal.',
+ prominencia:'En «ESTA es la propuesta que defendemos», alargar la primera sílaba de «esta» y elevar ligeramente su altura la vuelve prosódicamente prominente para contrastarla con otras opciones previas.',
+ 'unidad-tonal':'En «Bueno / hasta el momento hemos revisado dos criterios», el marcador «bueno» conforma una unidad tonal propia y el resto inicia un segundo grupo melódico.',
+ 'marcador-discursivo':'En una exposición académica, «Bueno, pasemos ahora al segundo criterio» usa «bueno» como marcador de transición temática, no como adjetivo calificativo.',
+ cortesia:'Preguntar «¿Podrías repetir el último criterio de la rúbrica?» o escribir «Como estudiante, propongo que la dirección acuerde criterios» recurre a atenuadores y formas indirectas para suavizar un acto directivo y cuidar la imagen del interlocutor.',
+
+ // Unidad 2
+ clausula:'La oración «La dirección publicó las bases cuando el comité aprobó el cronograma» reúne dos cláusulas: cada una tiene su propio verbo («publicó», «aprobó») y su propio agente («la dirección», «el comité»).',
+ agencia:'Comparar «La dirección suspendió las becas» con «Se suspendieron las becas» muestra cómo la segunda cláusula desplaza al agente y pone en primer plano el resultado administrativo.',
+ nominalizacion:'Al pasar de «La comisión revisó las solicitudes» a «La revisión de las solicitudes tomó dos días», el sustantivo «revisión» condensa la acción y permite hablar de su duración sin nombrar al agente.',
+ modalidad:'En el Reglamento de Becas de la UCE, «se deberá destinar» expresa obligación (modalidad deóntica); en una carta abierta, «es posible que ya exista un borrador» marca incertidumbre (epistémica), y calificar una regla como «arbitraria» o «lamentable» expresa modalidad valorativa.',
+ representacion:'Nombrar al estudiantado como «quienes buscan atajos con IA» o como «quienes necesitan criterios claros de revisión» construye representaciones opuestas del mismo colectivo.',
+ tesis:'Tema: uso de IA en trabajos universitarios. Tesis: «La carrera debería autorizar el uso de IA únicamente para revisar borradores, siempre que el estudiante conserve las versiones y justifique sus decisiones».',
+ 'razon-argumentativa':'Para sostener la revisión documentada, la razón «contrastar el borrador inicial con la versión final hace visible el criterio de escritura del estudiante» conecta directamente la medida con un objetivo formativo.',
+ 'apoyo-argumentativo':'Citar la guía de la UNESCO sobre un uso educativo de la IA centrado en las personas ofrece un criterio institucional verificable para fundamentar que la decisión editorial permanezca en quien aprende.',
+ objecion:'Ante la tesis de permitir IA en borradores, una objeción seria es que el estudiante podría aceptar cambios sin comprenderlos; exigir tres decisiones justificadas responde acotando el procedimiento.',
+ inferencia:'Al leer «La dirección acordó revisar los criterios el próximo semestre», inferimos que los criterios actuales no satisfacen plenamente la situación, aunque habrá que comprobar qué aspectos concretos se modificarán.',
+ presuposicion:'En «Adjunte nuevamente el certificado», el adverbio «nuevamente» presupone una entrega anterior; incluso en «No hace falta adjuntar nuevamente el certificado» ese supuesto permanece activo.',
+ implicatura:'En una clase, «Algunos grupos entregaron el borrador» suele implicar conversacionalmente que otros aún faltan; añadir «de hecho, entregaron todos» cancela esa implicatura sin contradecir lo dicho.',
+ cohesion:'En «Pedimos criterios comunes sobre IA. Necesitamos conocerlos antes de redactar; por eso proponemos publicarlos al inicio del semestre», el pronombre «los» y el conector «por eso» enlazan cohesivamente las tres cláusulas.',
+ coherencia:'Una carta que defiende prohibir toda IA en el primer párrafo y pide capacitar en su uso evaluativo en el segundo carece de coherencia global aunque enlace ambos párrafos con conectores correctos.',
+ 'referencia-textual':'En «La comisión analizó la propuesta estudiantil y la incorporó al acta», el pronombre «la» recupera anafóricamente «la propuesta estudiantil».',
+ 'recurrencia-lexica':'Reiterar «criterios comunes», «pautas compartidas» y «lineamientos de evaluación» a lo largo de una carta mantiene la continuidad temática mientras desarrolla distintos aspectos del problema.',
+ conector:'En «La IA redacta con rapidez; sin embargo, no asume responsabilidad académica por las fuentes», «sin embargo» introduce un contraargumento que orienta la conclusión hacia la supervisión humana.',
+ 'progresion-tematica':'En «La facultad aprobó el protocolo de becas. Ese protocolo fija dos criterios de asignación», el rema de la primera oración («el protocolo») pasa a funcionar como tema de la segunda, creando una progresión lineal.',
+ microestructura:'En «El comité aprobó las bases el 4 de mayo. Al día siguiente, Bienestar Universitario las difundió», la referencia temporal («al día siguiente») y el pronombre («las») articulan la relación local entre ambas proposiciones.',
+ mesoestructura:'En una carta abierta, un primer bloque delimita el problema de criterios dispares entre asignaturas, el segundo presenta y respalda la propuesta, y el tercero responde a una objeción.',
+ macroestructura:'Una síntesis fiel de la carta modelo —«Propone permitir IA solo en la revisión de borradores, bajo justificación documentada del estudiante»— captura la macroestructura sin perder la condición restrictiva.',
+ macrorreglas:'Al resumir una carta sobre IA, suprimir la anécdota inicial, generalizar «ortografía, puntuación y cohesión» como «revisión formal de borradores» y construir «documentar el proceso» a partir de entregar borrador y explicar tres cambios son aplicaciones de las tres macrorreglas.',
+ paratexto:'El título «Propuesta para regular la revisión de borradores con IA» acota desde el paratexto el alcance de la carta con mayor precisión que un título genérico como «Sobre la inteligencia artificial».',
+ composicion:'En dos avisos con idénticas palabras, colocar «Esta vez ensayamos en el auditorio» en la parte superior y dentro de un recuadro reordena el valor informativo, la prominencia visual y el encuadre frente a dejarlo al pie.',
+ 'prominencia-visual':'Destacar en negrita y mayor cuerpo tanto la propuesta como su condición («solo para revisar borradores») impide que el lector capte únicamente el permiso y pase por alto la restricción.',
+
+ // Unidad 3
+ contexto:'Para interpretar «estaremos atentos» al cierre del pronunciamiento de Sarayaku, el cotexto señala la vigilancia sobre la sentencia y el punto 3 del fallo de la Corte documenta el deber estatal de consulta previa.',
+ 'modelo-contexto':'Al nombrar a la Corte Interamericana y situar el inicio del litigio en 2003, el pronunciamiento de Sarayaku se ajusta a un modelo de contexto con lectores internacionales; en la petición sobre Microsoft analizada por van Dijk (2003), el texto distingue a los «Conciudadanos» llamados a firmar de las autoridades llamadas a decidir.',
+ practica:'En el caso Sarayaku, el texto combina marcas de primera persona plural; la práctica discursiva traslada una sentencia judicial al espacio de la opinión pública; y la práctica social se inscribe en la defensa territorial frente a proyectos extractivos.',
+ 'nominacion-predicacion':'En el pronunciamiento de Sarayaku, denominar a los aliados como «personas y organizaciones solidarias» (nominación y predicación positiva) encuadra la sentencia como un triunfo colectivo y no meramente procesal.',
+ 'poder-discursivo':'En el Reglamento de Becas de la UCE, el Consejo Universitario ejerce autoridad normativa («se deberá destinar»), mientras que una carta estudiantil se sitúa desde la petición («propongo que la dirección acuerde»).',
+ legitimacion:'Al invocar «inclusión y equidad» en los considerandos del reglamento de becas, la institución legitima el reparto posterior del artículo 3 mediante principios educativos compartidos.',
+ ideologia:'En la petición sobre Microsoft analizada por van Dijk (2003), principios de una ideología neoliberal organizan la polarización entre «genios creativos» y «funcionarios ávidos de poder»; en el reglamento de becas de la UCE, la tensión entre «excelencia académica» y «vulnerabilidad» expresa criterios en disputa sobre mérito y equidad.',
+ hegemonia:'Presentar la libre competencia empresarial como sinónimo natural de «libertad individual» en la petición analizada por van Dijk (2003) busca consolidar como sentido común un principio ideológico discutible.',
+ intertextualidad:'El aviso de la UNAE cita explícitamente el número de la Resolución 001-UNAE-CBAEEE-002-2023 y enlaza el documento, estableciendo una relación intertextual verificable.',
+ interdiscursividad:'En el pronunciamiento de Sarayaku conviven el discurso jurídico internacional («sentencia», «notificación») y el discurso comunitario-político de defensa territorial; en la petición sobre Microsoft (van Dijk, 2003), la petición legal se cruza con el manifiesto de libre mercado.',
+ triangulacion:'Cruzar los pasajes de apertura y cierre del pronunciamiento de Sarayaku con el punto 3 resolutivo de la sentencia de la Corte permite precisar qué obligación concreta respalda el compromiso de vigilancia del pueblo.',
+ reflexividad:'Si en una carta sobre IA seleccionaras únicamente las frases críticas hacia la tecnología, explicar ese recorte y revisar si existen matices favorables en otros párrafos constituye un ejercicio de reflexividad.',
+ pronunciamiento:'El 25 de julio de 2012, el Pueblo Originario Kichwa de Sarayaku emite un pronunciamiento público para fijar su lectura política y jurídica de la sentencia notificada ese mismo día.',
+
+ // Unidad 4
+ 'persona-gramatical':'En el discurso del Nobel, la desinencia de «considero» marca primera persona singular y presenta la valoración del premio como asumida directamente por Rigoberta Menchú.',
+ persona:'En el saludo «Apreciables compatriotas guatemaltecos», Menchú configura a sus compatriotas como destinatarios directos, mientras los «pueblos indígenas» aparecen como colectivo referido con el que vincula el significado del premio.',
+ polifonia:'En «Considero este Premio, no como un galardón hacia mí en lo personal, sino como una de las conquistas…», el locutor evoca una lectura individualista (E1) para rechazarla y asume en su lugar la interpretación colectiva (E2).',
+ atribucion:'En la entrevista de LatFem, «dice ella» atribuye a Angela Davis la crítica al techo de cristal, mientras «Y yo creo que hoy estoy en el mismo lugar» marca el regreso a la postura propia de Francia Márquez.',
+ 'discurso-referido':'Comparar «La directora aseguró que se cancelaron dos funciones» con «admitió» muestra el encuadre del verbo introductor; escribir «con el pretexto de “proteger al público”» (ejemplo analizado por van Dijk, 2003, p. 156) emplea comillas de distanciamiento para poner en duda la finalidad declarada.',
+ ethos:'Al contrastar la experiencia de mujeres urbanas y rurales en torno al agua contaminada con mercurio, Francia Márquez construye un ethos arraigado en la experiencia territorial para discutir el alcance del feminismo.',
+
+ // Unidad 5
+ genero:'Una resolución del Comité de Becas de la UNAE y el aviso estudiantil que la difunde tratan el mismo programa, pero pertenecen a géneros distintos por su emisor legitimado, su propósito (aprobar vs. convocar) y su estructura.',
+ secuencia:'En un informe sobre un taller de lectura, un primer tramo narra el cambio entre dos entregas, el segundo describe las condiciones del aula y el tercero argumenta por qué conviene mantener la estrategia.',
+ 'modo-medio-soporte':'Una convocatoria difundida en la web institucional combina modo escrito y diseño gráfico dentro de un medio digital, y puede recibirse en distintos soportes (pantalla de computador, teléfono o impresión en cartelera).',
+ recontextualizacion:'Al transformar la propuesta de una carta dirigida a la dirección en un aviso para estudiantes de primer semestre, el pedido normativo pasa a segundo plano y cobra protagonismo la invitación a sugerir ejemplos.',
+ 'salto-inferencial':'Afirmar que un segundo comunicado «actualiza» al primero únicamente porque ambos anuncian el cierre del mismo servicio constituye un salto inferencial si falta una fecha de revisión, un número de versión o una referencia explícita.',
+ intermedialidad:'Adaptar una crónica escrita a un pódcast documental supone una transposición medial, mientras incorporar entrevistas en audio y gráficos interactivos dentro de un reportaje web ilustra una combinación de medios.',
+
+ // Unidad 6
+ narracion:'En el informe de taller de la Unidad 6, las «respuestas muy breves» fijan la situación inicial, la incorporación del intercambio en parejas actúa como acción transformadora y el aumento de referencias al cuento marca la resolución que prepara la propuesta.',
+ 'descripcion-tramo':'En «El curso reúne a treinta estudiantes y cuenta con quince ejemplares impresos, con márgenes amplios para anotar», el curso es el anclaje y los recursos materiales son los aspectos seleccionados para sustentar el trabajo en parejas.',
+ explicacion:'En «El patio se inundó porque se tapó el desagüe», el segmento causal explica el origen de un hecho; en «La rúbrica es analítica, es decir, desglosa cada criterio por separado», la reformulación aclara un concepto técnico.',
+ 'ley-de-paso':'Ante la premisa de que la función termina después del último autobús y la conclusión de adelantarla, la ley de paso vincula horario y retorno en transporte público; la garantía es la pauta institucional de accesibilidad; la reserva es que exista transporte alternativo.',
+ argumentacion:'Al analizar una entrevista, distingue el argumento de Francia Márquez sobre las desigualdades materiales del argumento analítico con el que tú justificas esa lectura citando sus expresiones.',
+ topos:'En una discusión institucional, el razonamiento puede apoyarse en el topos «si una medida impide la participación de sus destinatarios en igualdad de condiciones, debe revisarse», cuyas excepciones conviene examinar.',
+ dialogo:'Cuando una organización afirma que la inscripción en línea es «accesible» y una estudiante pregunta «¿Y cómo se inscribe quien no tiene conexión?», la respuesta obliga a reajustar la evaluación y proponer atención presencial.'
 };

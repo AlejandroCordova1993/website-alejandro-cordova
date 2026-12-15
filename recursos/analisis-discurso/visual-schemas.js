@@ -106,14 +106,18 @@ const renderers={
  voices:s=>`${objectHtml(s.object)}<div class="vs-voices"><p class="vs-subject"><strong>${esc(s.subject.role)}:</strong> ${esc(s.subject.text)}</p><section class="vs-enunciation" aria-label="Escena del enunciado"><p class="vs-scene-label">Escena del enunciado</p><div class="vs-locutor"><p class="vs-card-label">${esc(s.speaker.role)}</p><p class="vs-card-text">${esc(s.speaker.text)}</p></div><p class="vs-viewpoints-label">Puntos de vista puestos en escena por L</p><div class="vs-voices-row">${[s.evoked,s.assumed].map((v,i)=>`<div class="vs-card ${i?'is-assumed':'is-evoked'}"><p class="vs-card-label">E${i+1} · ${esc(v.role)}</p><p class="vs-example">${esc(v.text)}</p><p class="vs-stance">${esc(v.stance)}</p></div>`).join('')}</div></section></div>`
 };
 
+const kindByType=Object.fromEntries(schemaTypes.map(t=>[t.type,t.name]));
+
 export function schemaHtml(id){
  const s=visualSchemas[id],render=s&&renderers[s.type];
  if(!render)return '';
  const task=s.task?`<p class="schema-task"><strong>${esc(s.task.label)}.</strong> ${esc(s.task.text)}</p>`:'';
- const caption=`<figcaption class="caption">${s.limit?`<span class="schema-limit">Límite: ${esc(s.limit)}</span> `:''}${esc(s.source)}${s.comic?`<span class="comic-credit">${esc(s.comic.credit)}</span>`:''}</figcaption>`;
+ const caption=`<figcaption class="caption">${s.limit?`<span class="schema-limit"><strong>Límite:</strong> ${esc(s.limit)}</span>`:''}<span class="schema-source">${esc(s.source)}</span>${s.comic?`<span class="comic-credit">${esc(s.comic.credit)}</span>`:''}</figcaption>`;
  // A theory model says whose model it is, so it is not read as one of the course's examples.
  const model=s.model?`<p class="vs-model">${esc(s.model)}</p>`:'';
- return `<figure class="visual-schema vs-${s.type}${s.type==='path'?' path-schema':''}" data-schema="${esc(id)}" aria-label="${esc(s.label)}">${model}${render(s)}${task}${caption}</figure>`;
+ const kind=kindByType[s.type]||'Esquema';
+ const title=s.label?`<p class="vs-title">${s.model?'':`<span class="vs-kind">${esc(kind)}</span> `}${esc(s.label)}</p>`:'';
+ return `<figure class="visual-schema vs-${s.type}${s.type==='path'?' path-schema':''}" data-schema="${esc(id)}" aria-label="${esc(s.label)}">${model}${title}${render(s)}${task}${caption}</figure>`;
 }
 
 // Placement comes from the data: a `placed` schema belongs to the class and topic it names. One that

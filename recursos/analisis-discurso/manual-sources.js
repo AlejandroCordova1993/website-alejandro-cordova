@@ -14,6 +14,7 @@ export const manualPassages={
  corpus:'apéndice, §4, establecimiento de un corpus · páginas 368–370',
  writtenLanguage:'§3.6, organización lingüístico-textual del escrito · páginas 91–98',
  processes:'§3.4 · páginas 80–85',
+ politeness:'§6.3, la cortesía · páginas 162–174',
  modality:'§6.4 · páginas 175–183',
  ethos:'§6.4.3, ethos y fiabilidad del locutor · página impresa 172 / página 183 del archivo',
  implicit:'cap. 7, interpretación mediante inferencias · páginas 184–187; §7.2.1 · páginas 191–192',
@@ -23,6 +24,7 @@ export const manualPassages={
  intentions:'cap. 7, intención e interpretación, metas y productos · páginas 184–190',
  materiality:'§3.5 · páginas 85–90',
  texture:'coherencia, §8.1 · páginas 222–230; cohesión: repeticiones, §8.2.1 · páginas 231–232; anáfora, §8.2.2 · páginas 237–238; conectores, §8.2.4 · página 246',
+ thematicProgression:'§8.2.2, elipsis · páginas 238–241; §8.2.3, la progresión temática · páginas 241–245',
  context:'§4.2 · páginas 108–116; §4.3 · páginas 127–133',
  deixis:'§4.2.1 · páginas 117–126',
  cotext:'cotexto en §4.2 · página 110 y §8.2.2 · página 238',
@@ -39,19 +41,19 @@ export const manualPassages={
  position:'apéndice, punto 8: quien investiga explicita sus puntos de vista y se somete a autocrítica · página 356'
 };
 export const lessonManualSources={
- 1:[['oral','speechActs','intentions','linguistic'],['body','voice','linguistic','oralVariation'],['transcription'],['voices','context','argument','ethos'],['oral','transcription','linguistic'],['voice','voices','linguistic']],
- 2:[['writing','emissionRoles','modalityTypes'],['implicit','implicatures','corpus'],['texture','writtenLanguage','argument'],['materiality'],['persons','modalityTypes'],['writing','processes','argument','persons']],
+ 1:[['oral','speechActs','intentions','linguistic','politeness'],['body','voice','linguistic','oralVariation','politeness'],['transcription'],['voices','context','argument','ethos'],['oral','transcription','linguistic'],['voice','voices','linguistic']],
+ 2:[['writing','emissionRoles','modalityTypes','modality','politeness'],['processes','implicit','implicatures','corpus'],['texture','thematicProgression','writtenLanguage','argument'],['materiality'],['persons','modalityTypes'],['writing','processes','argument','persons']],
  3:[['context','deixis'],[],[],['research'],['research']],
- 4:[['persons'],['voices'],['voices'],[],['voices']],
+ 4:[['persons'],['voices'],['voices'],[]],
  5:[['genres'],['sequences','narrative','description','explanation','argument','dialogue'],[],[],[],['argument']],
- 6:[['sequences','narrative','description','explanation','argument','dialogue'],['argument'],['explanation'],['dialogue'],['research'],[]]
+ 6:[['sequences','narrative','description','explanation','argument','dialogue'],['explanation'],['argument'],['dialogue'],['research'],[]]
 };
 export const classManualSources={
  's1-e1':['foundations'],'s1-e2':['foundations','cotext'],
- 's2-e1':['oral','deixis','transcription','speechActs','intentions','context','linguistic'],'s2-e2':['body','voice','linguistic','oral','oralVariation','argument'],
+ 's2-e1':['oral','deixis','transcription','speechActs','intentions','context','linguistic','politeness'],'s2-e2':['body','voice','linguistic','oral','oralVariation','argument','politeness'],
  's3-e1':['voice','voices','linguistic','transcription'],'s3-e2':['transcription','linguistic','voice'],
- 's4-e1':['writing','emissionRoles','modalityTypes','processes','argument'],'s4-e2':['persons','speechActs'],
- 's5-e1':['implicit','implicatures','corpus'],'s5-e2':['implicit','texture','writtenLanguage','argument'],'s6-e1':['materiality'],'s6-e2':['materiality','processes','intentions','persons'],
+ 's4-e1':['writing','emissionRoles','modalityTypes','modality','politeness','processes','argument'],'s4-e2':['persons','speechActs'],
+ 's5-e1':['processes','implicit','implicatures','corpus'],'s5-e2':['implicit','texture','thematicProgression','writtenLanguage','argument'],'s6-e1':['materiality'],'s6-e2':['materiality','processes','intentions','persons'],
  's7-e1':['context','deixis'],'s7-e2':['context','deixis'],'s8-e1':['research'],
  's9-e1':['persons'],'s9-e2':['voices'],'s10-e1':['voices'],'s10-e2':['voices'],
  's11-e1':['genres','sequences','narrative','description','explanation','argument','dialogue'],
@@ -60,12 +62,14 @@ export const classManualSources={
 };
 export const conceptManualSources={
  discurso:['foundations'],'analisis-discurso':['foundations'],enunciado:['foundations'],enunciacion:['foundations','deixis'],
- 'acto-habla':['speechActs','speechActTypes'],deixis:['deixis'],cotexto:['cotext'],corpus:['corpus'],modalidad:['modalityTypes'],presuposicion:['implicit'],implicatura:['implicatures'],
+ multimodalidad:['foundations','materiality'],dialogismo:['voices','genres'],
+ 'acto-habla':['speechActs','speechActTypes'],deixis:['deixis'],cotexto:['cotext'],corpus:['corpus'],cortesia:['politeness'],modalidad:['modalityTypes','modality'],presuposicion:['implicit'],implicatura:['implicatures'],
+ 'cambio-turno':['dialogue'],cohesion:['texture','thematicProgression'],coherencia:['texture'],'progresion-tematica':['thematicProgression'],'prominencia-visual':['materiality'],
  representacion:['persons','modality'],tesis:['argument'],'razon-argumentativa':['argument'],'apoyo-argumentativo':['argument'],objecion:['argument'],
  paraverbal:['voice'],inferencia:['processes','implicit'],macroestructura:['texture'],contexto:['context','deixis'],
  reflexividad:['position'],persona:['persons'],polifonia:['voices'],'discurso-referido':['voices'],
  ethos:['ethos'],genero:['genres'],secuencia:['sequences'],argumentacion:['argument'],dialogo:['dialogue'],
- 'descripcion-tramo':['description'],explicacion:['explanation'],'ley-de-paso':['argument']
+ 'descripcion-tramo':['description'],narracion:['narrative'],explicacion:['explanation'],'ley-de-paso':['argument']
 };
 export const manualSelection=keys=>[...new Set(keys||[])].map(key=>manualPassages[key]).filter(Boolean).join('; ');
 export const manualCitation=keys=>keys?.length?`Apoyo en Las cosas del decir, Calsamiglia y Tusón (2012): ${manualSelection(keys)}. Las páginas sin indicación de edición impresa corresponden al archivo consultado. Síntesis y ejemplos propios del curso; consulta opcional del manual.`:'';

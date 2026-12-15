@@ -1,5 +1,25 @@
 import {unitActivities} from './activities.js';
-export const course={title:'Análisis del discurso',subtitle:'Perspectivas críticas · Laboratorio de análisis',teacher:'Alejandro Córdova',institution:'Universidad Central del Ecuador',level:'Formación docente · Nivel avanzado',hours:{contact:32,practice:16,autonomous:48},projectWords:[1800,2200]};
+export const course={
+ title:'Análisis del discurso',
+ code:'FLP06PEC07',
+ subtitle:'Perspectivas críticas · Laboratorio de análisis',
+ teacher:'Alejandro Córdova',
+ institution:'Universidad Central del Ecuador',
+ faculty:'Facultad de Filosofía, Letras y Ciencias de la Educación',
+ career:'Pedagogía de la Lengua y la Literatura',
+ level:'Sexto semestre · Formación docente',
+ hours:{contact:32,practice:16,autonomous:48},
+ projectWords:[1800,2200],
+ outcomes:[
+  'Analiza la configuración discursiva a través de la cual se expresan los diferentes grupos culturales en un contexto específico de manera crítica.',
+  'Reconoce la interacción de la intención-interpretación de las distintas prácticas discursivas de forma argumentada.'
+ ],
+ capabilities:[
+  ['C1','Domina los contenidos específicos de la asignatura de Lengua y Literatura y utiliza la lengua como medio de expresión y transformación social.'],
+  ['C2','Produce textos orales y escritos con coherencia y cohesión para develar la realidad social a través de actividades de investigación y difusión.'],
+  ['C10','Expresa un pensamiento crítico con respecto a las posturas teóricas y socioculturales hegemónicas.']
+ ]
+};
 export const units=[
  {id:1,title:'Hablar y tomar la palabra',official:'El discurso oral',weeks:[1,3],question:'¿Cómo se construye una intervención y quién puede intervenir?',intro:'Comenzamos con discurso, análisis del discurso y un diagnóstico. Después analizamos una realización oral situada: participantes, turnos, palabras, pausas y cuerpo. Una transcripción es una decisión metodológica; conserva algunas dimensiones y deja fuera otras.',resources:['guia-fundamentos','guia-1','drexler','caldiz','calsamiglia','pastene'],concepts:['discurso','analisis-discurso','enunciado','enunciacion','paraverbal','polifonia'],minimums:[['U1.1','Enunciación oral'],['U1.2','Elementos no verbales'],['U1.3','Elementos paraverbales'],['U1.4','Características lingüístico-textuales']],prompts:['¿Qué destinatarios hay en la escena y en su publicación?','¿Qué decisión de transcripción afecta tu lectura?','¿El gesto se observó o se atribuyó a partir de las palabras?'],alerts:['Una conversación narrada no es una grabación de aquella conversación.','Un turno largo puede relacionarse con el género; su longitud no demuestra por sí sola dominación.','El subtítulo no registra automáticamente prosodia, reparación o gesto.']},
  {id:2,title:'Escribir y representar',official:'El discurso escrito',weeks:[4,6],question:'¿Cómo construimos una posición y representamos a otras personas al escribir?',intro:'Escribimos una carta abierta, analizamos la de un compañero y revisamos la propia. Estudiamos desde qué voz hablamos, cómo nombramos a las personas y qué responsabilidades, conocimientos y acciones les atribuimos. Las razones y la organización visual orientan la lectura.',resources:['guia-2','unesco-ia','becas','agencia','calsamiglia','escandell','van-dijk','kress'],concepts:['agencia','modalidad','inferencia','macroestructura','composicion'],minimums:[['U2.1','Enunciación escrita'],['U2.2','Aspectos psicológicos de escritura y lectura'],['U2.3','Elementos no verbales del escrito'],['U2.4','Características lingüístico-textuales']],prompts:['Señala la posición que defiende la carta y a quién pide actuar.','Relaciona una forma de nombrar a un grupo con el papel que le atribuye el texto.','Explica una decisión de revisión a partir de la lectura del compañero.'],alerts:['Cada comentario se apoya en palabras concretas del escrito.','El lector puede reconocer la posición del autor y sostener otra.','Una voz colectiva necesita explicar a quiénes incluye.']},

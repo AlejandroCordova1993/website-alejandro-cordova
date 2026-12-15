@@ -3,36 +3,36 @@ import {esc} from './export.js';
 // One explanatory example in class 1·2. The dialogue is shared; the visual readings differ.
 export const cafeExample={
  title:'Un café, dos versiones',
- introduction:'Las dos escenas conservan las mismas palabras. El entorno, los gestos y los símbolos del dibujo orientan de manera diferente nuestra interpretación de la relación entre los personajes.',
+ introduction:'Las dos historietas repiten exactamente las mismas palabras. Sin embargo, el escenario, los gestos y los signos gráficos del dibujo orientan de manera muy distinta nuestra lectura sobre la relación entre ambos personajes.',
  transcript:[
   {speaker:'Cristina · hablante 1',text:'Mañana iremos a tomar café juntos.'},
   {speaker:'Hablante 2 · respuesta a Cristina',text:'Bueno, mi amor, perdón, Cristina.'},
   {speaker:'Hablante 2 · pensamiento representado',text:'Uy, no, ¿por qué le dije «mi amor»?'}
  ],
- concepts:'«Mañana iremos a tomar café juntos» es un enunciado. Su enunciación es el acto de Cristina al decirlo a su interlocutor en esa situación. Esa intervención forma parte del cotexto de la respuesta «Bueno, mi amor, perdón, Cristina»: son palabras anteriores que ayudan a interpretarla. Cada cómic completo es un texto multimodal, porque organiza palabras e imágenes en una unidad comunicativa.',
- reference:'«Mañana» se interpreta desde el momento en que habla Cristina. «Iremos» incluye a quien habla; «juntos» y la escena permiten entender que se refiere a los dos personajes. Cuando responde el segundo hablante, él ocupa la posición de locutor y Cristina la de destinataria.',
+ concepts:'La frase «Mañana iremos a tomar café juntos» es un enunciado; el acto de Cristina al dirigírsela a su interlocutor es su enunciación. Esa primera intervención funciona además como cotexto de la respuesta «Bueno, mi amor, perdón, Cristina», porque ayuda a entender a qué reacciona el segundo hablante. Cada historieta completa constituye un texto multimodal, ya que combina palabras e imágenes en una sola unidad de sentido.',
+ reference:'Para interpretar «mañana» necesitamos saber cuándo habla Cristina. La forma verbal «iremos» la incluye a ella, mientras «juntos» y la escena muestran que invita a su interlocutor. En el turno siguiente los papeles se invierten: el segundo personaje asume la posición de locutor y Cristina pasa a ser su destinataria.',
  versions:[
   {
    number:1,file:'img/cafe-version-1.webp',width:1448,height:1086,
    alt:'Cómic de cuatro viñetas en un café. Cristina propone tomar café juntos; el otro personaje la llama «mi amor», se corrige y después se pregunta por qué lo dijo. En la última viñeta, ella sonríe con la cabeza apoyada en la mano y aparece un corazón.',
-   caption:'La mirada, la postura y el corazón de la última viñeta orientan hacia una lectura afectiva.',
+   caption:'La mirada, la postura relajada y el corazón de la última viñeta orientan hacia una lectura afectiva.',
    interpretation:[
-    'La invitación de Cristina presenta un encuentro futuro y una acción compartida. La respuesta «mi amor» introduce un tratamiento afectivo dirigido a ella. Con «perdón, Cristina», el hablante corrige ese tratamiento y reajusta su manera de dirigirse a la misma destinataria.',
-    'La sonrisa, la postura y el corazón dibujado favorecen una interpretación de complicidad afectiva. La enunciación permite examinar cómo se presenta esa relación mediante el lenguaje; el dibujo aporta indicios adicionales. Esta interpretación sigue abierta: el tratamiento y la sonrisa pueden adquirir otros sentidos según la historia de la relación.'
+    'Cristina propone verse al día siguiente para tomar un café. Al responder, al otro personaje se le escapa un trato afectivo («mi amor») y se corrige enseguida («perdón, Cristina») para volver al nombre de pila y reajustar la distancia con su interlocutora.',
+    'La sonrisa, la postura y el corazón dibujado inclinan la escena hacia una lectura de complicidad afectiva. Mientras las marcas de enunciación muestran cómo se negocia el trato mediante las palabras, el dibujo aporta pistas decisivas sobre la reacción. Aun así, la interpretación queda abierta: una sola secuencia no revela toda la historia de la relación.'
    ]
   },
   {
    number:2,file:'img/cafe-version-2.webp',width:1448,height:1086,
    alt:'Cómic de cuatro viñetas con el mismo diálogo y el mismo pensamiento. Los personajes llevan credenciales y sostienen tazas con mensajes de trabajo. En la última viñeta, Cristina se ríe con los ojos cerrados y una mano cerca de la boca.',
-   caption:'Las credenciales, los carteles y las tazas sugieren un ambiente laboral; la última viñeta muestra a Cristina riéndose.',
+   caption:'Las credenciales, los carteles y las tazas sitúan un ambiente laboral; al final, Cristina se ríe del desliz.',
    interpretation:[
-    'La referencia a «mañana» y la acción compartida se mantienen. Aquí los elementos del ambiente laboral permiten leer la invitación como un plan entre compañeros. «Mi amor» puede interpretarse como un desliz en el tratamiento; «perdón, Cristina» muestra que el hablante vuelve sobre sus palabras e intenta ajustar cómo se dirige a ella.',
-    'La risa dibujada orienta la respuesta hacia el humor ante la equivocación. Esta versión favorece una lectura de confianza entre compañeros. Para precisar el sentido de la risa necesitaríamos conocer su relación y cómo continúa el intercambio: podría incluir diversión, complicidad u otros matices.'
+    'Aunque el diálogo no cambia una sola letra, las credenciales y los objetos de oficina convierten la invitación en un plan entre compañeros de trabajo. En ese entorno, «mi amor» se lee como un lapsus en el trato cotidiano, seguido de una corrección rápida («perdón, Cristina») para restablecer el registro laboral.',
+    'La risa de la última viñeta desplaza la escena hacia el humor y sugiere confianza entre colegas. Precisar el matiz exacto de esa risa —si expresa solo diversión, cercanía o cierta complicidad— exigiría conocer cómo continúa la conversación y cuál es su vínculo previo.'
    ]
   }
  ],
- innerDialogue:'En la viñeta 3 de ambas versiones, el personaje se pregunta por su propia intervención. Benveniste entiende el monólogo como diálogo interiorizado: el sujeto ocupa las posiciones de quien habla y de quien escucha. Aquí el hablante se convierte en destinatario de sí mismo y evalúa lo que acaba de decir. El globo de pensamiento permite al lector conocer esa pregunta interior; Cristina no la escucha.',
- comparison:'Al comparar las versiones, cambian el entorno y varios recursos visuales, además del gesto final. Conviene señalar cuáles sostienen cada interpretación.',
+ innerDialogue:'En la tercera viñeta de ambas versiones, el personaje se pregunta en silencio por lo que acaba de decir. Benveniste describe el monólogo precisamente como un diálogo interiorizado: una misma persona ocupa a la vez la posición de locutor y de destinatario para evaluar sus propias palabras. El globo de pensamiento nos permite leer ese comentario interior, aunque Cristina no lo escuche.',
+ comparison:'Al contrastar ambas versiones, el cambio no está en el diálogo, sino en el escenario y los gestos. Identificar qué rasgo visual respalda cada hipótesis evita atribuir significados sin apoyo observable.',
  source:'Benveniste, «El aparato formal de la enunciación», en Problemas de lingüística general II. páginas 2–3 del archivo: locutor, destinatario, persona y tiempo; página 4 del archivo: diálogo y monólogo. Interpretaciones elaboradas para el curso.',
  sourceUrl:'https://semioticaderedes-carlon.com/wp-content/uploads/2024/03/El-aparato-formal-de-la-enunciaci%C3%B3n-Benveniste.pdf#page=4',
  credit:'Imágenes aportadas por el docente · generadas con IA.'

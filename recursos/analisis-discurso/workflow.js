@@ -6,7 +6,11 @@ export const unitCorpusIds={1:['drexler'],2:['becas'],3:['sarayaku'],4:['menchu'
 export const ownNotice={id:'aviso-propio',title:'Mi aviso para primer semestre',source:'Adaptación didáctica propia · Aviso'};
 export const unitSequence=unit=>sessions.filter(s=>s.unit===unit&&!(unit===1&&s.week===1)).sort((a,b)=>a.week-b.week||a.encounter-b.encounter);
 export function newEvidenceSource(unit,evidence,section=null){
- if(unit===3)return null;
+ if(unit===3){
+  const previous=evidence.findLast(e=>e.unit===3);
+  if(!previous||previous.resource==='sarayaku')return null;
+  return {resource:previous.resource||'',source:previous.source,mode:previous.mode};
+ }
  if(unit===4){
   const records=evidence.filter(e=>e.unit===4);
   const last=records.at(-1);

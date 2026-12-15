@@ -298,7 +298,7 @@ export const sessions=[
         "Lee tu tesis a un compañero y comprueba que se entienda la propuesta. Conserva el plan en el mismo borrador para continuar la carta."
       ]
     ],
-    "preparation": "En esta unidad escribirás una carta abierta a la dirección de la carrera sobre las condiciones para usar inteligencia artificial (IA) en los trabajos universitarios. Lee «Escribir una posición y representar a otros». En esta primera clase elegirás qué proponer y con qué dos razones defenderlo."
+    "preparation": "En esta unidad escribirás una carta abierta a la dirección de la carrera sobre las condiciones para usar inteligencia artificial (IA) en los trabajos universitarios. Lee «Escribir una posición y representar a otros» y «La escritura organiza una acción» en «Teoría». En esta primera clase elegirás qué proponer y con qué dos razones defenderlo."
   },
   {
     "id": "s4-e2",
@@ -342,7 +342,7 @@ export const sessions=[
         "Conserva el borrador completo, con tu nombre y la fuente utilizada. En la próxima clase lo leerá un compañero."
       ]
     ],
-    "preparation": "Trae el plan de tu carta. Lee «Agencia y representación de participantes» y el contraste de formulaciones en «Teoría». Ten disponible la fuente en español de «Recursos» para apoyar una razón."
+    "preparation": "Trae el plan de tu carta. Lee «Personas y responsabilidades en la escritura» en «Teoría» y revisa el contraste de formulaciones de la clase. Ten disponible la fuente en español de «Recursos» para apoyar una razón."
   },
   {
     "id": "s5-e1",

@@ -1,7 +1,7 @@
 import {unitById} from './course.js';
 import {getSession} from './encounters.js';
 import {publicPage,publicRoute,publicSidebar} from './public-course.js';
-import {conceptHtml,libraryResults} from './render.js';
+import {conceptHtml,glossaryResults,libraryResults} from './render.js';
 import {isAuthorView,setAuthorMode} from './visual-schemas.js';
 
 const $=selector=>document.querySelector(selector);
@@ -89,12 +89,22 @@ function refreshLibrary(){
  $('#library-results').innerHTML=libraryResults(Object.fromEntries(new FormData(form)));
 }
 
-document.addEventListener('input',event=>{if(event.target.id==='library-query')refreshLibrary();});
-document.addEventListener('change',event=>{if(event.target.matches('#library-filters select'))refreshLibrary();});
+function refreshGlossary(){
+ const form=$('#glossary-filters');
+ $('#glossary-results').innerHTML=glossaryResults(Object.fromEntries(new FormData(form)));
+}
+
+document.addEventListener('input',event=>{
+ if(event.target.id==='library-query')refreshLibrary();
+ if(event.target.id==='glossary-query')refreshGlossary();
+});
+document.addEventListener('change',event=>{
+ if(event.target.matches('#library-filters select'))refreshLibrary();
+ if(event.target.matches('#glossary-filters select'))refreshGlossary();
+});
 document.addEventListener('submit',event=>{
- if(event.target.getAttribute('id')!=='library-filters')return;
- event.preventDefault();
- refreshLibrary();
+ if(event.target.getAttribute('id')==='library-filters'){event.preventDefault();refreshLibrary();return;}
+ if(event.target.getAttribute('id')==='glossary-filters'){event.preventDefault();refreshGlossary();}
 });
 
 document.addEventListener('click',event=>{
@@ -116,8 +126,16 @@ document.addEventListener('click',event=>{
    summary?.focus({preventScroll:true});
    break;
   }
-  case 'focus-section':focusSection(control.dataset.target);break;
+  case 'focus-section':closeRecap();focusSection(control.dataset.target);break;
+  case 'close-recap':closeRecap(true);break;
   case 'close-dialog':control.closest('dialog')?.close();break;
+  case 'glossary-clear':{
+   const form=$('#glossary-filters');
+   for(const name of ['query','unit'])form.elements.namedItem(name).value='';
+   refreshGlossary();
+   form.elements.namedItem('query').focus();
+   break;
+  }
   case 'library-clear':{
    const form=$('#library-filters');
    const names=control.dataset.filter==='all'?['query','unit','kind','scope']:['scope'];
