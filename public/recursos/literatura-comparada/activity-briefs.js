@@ -1,6 +1,6 @@
 // Brief instructions for the remaining course. Existing note keys and products
 // stay in class-flow/session-learning; weeks 1 and 2 keep their current wording.
-import {paperSessionGuides} from './paper-activities.js?v=lc-91bb45b49093';
+import {paperSessionGuides} from './paper-activities.js?v=lc-69cd586a0ccf';
 const briefs={
  "3/1":{...paperSessionGuides["3/1"],hint:"Formen el equipo e inicien sus dos selecciones."},
  "3/2":{...paperSessionGuides["3/2"],hint:"Distingue la disponibilidad del texto de las ayudas para aprender a interpretarlo."},
@@ -128,63 +128,58 @@ const briefs={
  },
  '10/1':{
   steps:[
-   'Lee el dossier y los recortes de los prólogos de Avellaneda y Cervantes.',
-   'Escribe un registro de cada prólogo: autor, fecha, medio, pasaje con localizador y criterio con el que valora la obra.',
-   'Distingue posición histórica documentada, operaciones de lectura propuestas por el texto y respuesta personal. Puedes recuperar Carrington o Bierce para explicar la diferencia.',
-   'En clase, examina el caso Tess del manual: indica qué permite conocer ese relato mediado y qué evidencia falta. No se exige leer la novela.'
+   'Lee en el material local los dos finales de Casa de muñecas (1879 y 1880, I1–I2) y la carta de Ibsen a Nationaltidende (I3).',
+   'Registra qué expectativa histórica motivó el cambio de 1880 (Jauss) y qué operación distinta pide cada cierre al espectador implícito (Iser).',
+   'Examina en aula el caso Tess del manual (pp. 120–122) como relato mediado y sepáralo de tu respuesta personal.'
   ],
-  result:'Dos registros de recepción para preparar la ficha 4. Hoy no necesitas ajustarlos a 250–350 palabras; redactarás la ficha en la sesión 2.',
-  label:'Mis registros de Avellaneda y Cervantes',
-  hint:'Un párrafo por prólogo: identificación, pasaje, valoración y alcance. Distingue el testimonio del autor del prólogo de tu propia lectura.',
-  check:'Los dos prólogos no representan por sí solos a todo el público ni permiten reconstruir toda la recepción.'
+  result:'Registros de Ibsen (I1–I3) listos para preparar la ficha 4 en la sesión 2.',
+  label:'Mis registros de Ibsen (1879–1880)',
+  hint:'Separa horizonte histórico (Jauss), operación escénica (Iser) y reacción personal.',
+  check:'Los documentos de 1880 no prueban por sí solos la opinión de todo el público europeo.'
  },
  '10/2':{
   steps:[
-   'Consulta tu preparación y elige un pasaje de cada prólogo.',
-   'Redacta 250–350 palabras que comparen sus criterios de valoración. Identifica autor, fecha, medio y localizador de cada testimonio.',
-   'Distingue testimonio histórico, lector implícito y respuesta personal; recupera Carrington o Bierce solo si ayuda a explicarlo.',
-   'Delimita lo que permiten concluir esas fuentes. Registra una decisión de revisión y prepara la ficha para entregar.'
+   'Recupera tus registros de I1, I2 e I3 (o de la alternativa Avellaneda/Cervantes).',
+   'Redacta a mano 250–350 palabras (Sin IA) contrastando los dos finales y la carta de Ibsen con localizadores exactos.',
+   'Distingue horizonte histórico, espectador implícito y respuesta personal, y declara el límite de las fuentes (Eco).'
   ],
-  result:'Una ficha 4 de 250–350 palabras. Entrega la ficha revisada en papel al inicio de la primera clase de la semana 11. Conserva la preparación en tu cuaderno.',
-  label:'Mi ficha 4 · Recepción y límites',
-  hint:'Compara las valoraciones de los prólogos y atribúyelas a sus autores. Explica qué puedes concluir y qué requeriría otros documentos.',
-  check:'Una posición documentada no equivale al horizonte de todo un público; el lector implícito tampoco es una persona histórica.'
+  result:'Una ficha 4 de 250–350 palabras. Entrégala revisada en papel al inicio de la primera clase de la semana 11.',
+  label:'Mi ficha 4 · Ibsen y recepción',
+  hint:'Contrasta I1, I2 e I3 separando horizonte histórico, escena y opinión personal.',
+  check:'No atribuyas la presión de unos teatros alemanes a todo el público del siglo XIX.'
  },
  '11/1':{
   steps:[
-   'Lee completas las versiones identificadas de Casal y Díez-Canedo. En tu cuaderno, registra qué escena y observador imaginas; después coteja los segmentos franceses de la tabla con guía docente.',
-   'Compara los cuatro lugares de la tabla y elige tres diferencias que puedas localizar.',
-   'Para cada diferencia, anota versión, palabras, localizador, relación con el pasaje y efecto posible. Señala qué falta comprobar.',
-   'Distingue lo que sostienes desde el castellano de lo que requiere apoyo del francés. Conserva esas dudas para el comentario.'
+   'Lee en el material local el original de Baudelaire y las versiones de Díez-Canedo y Casal; anota tu primera impresión.',
+   'Elige tres de los cuatro lugares de la tabla y copia palabras exactas, relación con la frase y posible efecto.',
+   'Formula una duda concreta sobre el francés para comprobarla con guía docente.'
   ],
-  result:'Observación inicial y tres diferencias preparadas para el comentario. El texto final de 400–500 palabras se desarrolla en la sesión 2.',
+  result:'Primera impresión, tres diferencias y una duda en el cuaderno; preparan el comentario de 350–450 palabras.',
   label:'Mis tres diferencias para el comentario',
-  hint:'Un registro por diferencia: versiones, palabras, localizador, relación con el pasaje, efecto y duda. Hoy no redactas todavía el comentario completo.',
-  check:'Explica un cambio de sentido o construcción; preferir una versión porque suena más natural no basta.'
+  hint:'Copia palabras exactas de ambas versiones y comprueba su función en la oración completa.',
+  check:'Explica un cambio de sentido o ritmo; preferir una versión por gusto no basta.'
  },
  '11/2':{
   steps:[
-   'Recupera la observación inicial y comprueba las tres diferencias en los testimonios del taller.',
-   'Redacta 400–500 palabras: explica cada diferencia con su localizador, relación con el pasaje y efecto en escena, ritmo o posición del observador.',
-   'Integra una duda para el cotejo del francés. Delimita cualquier afirmación sobre la intención o el proyecto histórico de un traductor.',
-   'Revisa qué cambió en la escena o el observador que imaginabas. Completa el comentario durante el trabajo autónomo y prepara el texto manuscrito para entregar.'
+   'Comprueba tus tres diferencias en el material local del taller.',
+   'Redacta a mano 350–450 palabras (Sin IA): localizadores, efectos en escena, ritmo u observador y tu duda sobre el francés.',
+   'Revisa qué cambió en tu primera impresión sin atribuir intenciones no documentadas al traductor.'
   ],
-  result:'Comentario de traducción de 400–500 palabras, con tres diferencias y una duda fundamentada. Entrégalo revisado en papel al inicio de la primera clase de la semana 12. Conserva la preparación en tu cuaderno.',
+  result:'Comentario de traducción de 350–450 palabras. Entrégalo revisado en papel al inicio de la primera clase de la semana 12.',
   label:'Mi comentario de traducción',
-  hint:'Explica las tres diferencias dentro del conjunto del poema. Incluye localizadores, efectos y la duda que necesitas contrastar con el francés.',
-  check:'No conviertas toda diferencia en error; fundamenta el efecto en el segmento y en el conjunto.'
+  hint:'Desarrolla las tres diferencias con localizadores, efectos y tu duda sobre el francés.',
+  check:'Fundamenta cada efecto en la frase completa; no conviertas toda variante en error.'
  },
  '12/1':{
   steps:[
-   'Elige un pasaje ya leído y dos enfoques: análisis formal y narrativo, hermenéutica contextual o recepción histórica.',
-   'Escribe un párrafo por enfoque: objeto o pregunta, procedimiento, evidencia, contexto y límite. Si falta una fuente, identifica cuál necesitarías.',
-   'Formula y compara sus conclusiones: explica si se complementan o entran en tensión. Examina también qué prueba falta en la afirmación simulada de Teoría.',
-   'Abre el hito del ensayo y organiza allí tu tesis y las evidencias que la sostendrán.'
+   'Lee «Judith Shakespeare» de Virginia Woolf (J1–J5) en el material local.',
+   'Aplica dos enfoques (formal/retórico y hermenéutico-materialista) en un párrafo cada uno, citando localizadores J1–J5.',
+   'Audita la explicación generada por IA del material (Nivel 3): corrige sus tres fallos con J1–J5 y traslada una decisión al ensayo.'
   ],
-  result:'Matriz de dos enfoques con conclusiones comparadas y revisión de la afirmación simulada. Es práctica para el ensayo; no añade una ficha ni exige conseguir fuentes inexistentes.',
-  label:'Mi matriz de dos métodos',
-  hint:'Un párrafo por enfoque, seguido de la comparación de resultados. El enfoque debe cambiar la pregunta o la prueba, no solo el nombre.',
-  check:'Si una conclusión exige documentos que no tienes, explica qué falta y qué no puedes demostrar.'
+  result:'Matriz de dos métodos + auditoría crítica de IA en tu cuaderno; práctica para el ensayo, sin ficha adicional.',
+  label:'Mi matriz de métodos y auditoría de IA',
+  hint:'Un párrafo por enfoque + corrección documentada de los tres errores de la IA.',
+  check:'Distingue ficción especulativa de biografía real y respalda cada corrección con J1–J5.'
  },
  '12/2':{
   steps:[
@@ -200,63 +195,58 @@ const briefs={
  },
  '13/1':{
   steps:[
-   'Recupera Goethe y el caso América Latina–India de Ortiz Wallner trabajado en clase. Identifica las fuentes de los intercambios descritos.',
-   'Elige una relación del mapa de la semana 7 y examínala con dos criterios de escala, por ejemplo, lengua y edición.',
-   'Debajo del comentario inicial, añade qué cambia al usar esos criterios y qué mediador interviene. Conserva las notas anteriores.',
-   'Indica qué vínculo revisarás en la sesión 2 y qué dato necesitas precisar.'
+   'Contrasta Goethe (1827), Borges («El escritor argentino y la tradición») y Ortiz Wallner (pp. 132–135).',
+   'Definan dos criterios de escala (por ejemplo, lugar de edición y lengua/traducción) sobre dos obras elegidas.',
+   'Si existe mapa de S7, elijan qué vínculos revisarán; si comienzan en S13, registren mediadores y fuentes reales.'
   ],
-  result:'Notas para revisar la cartografía de la semana 7. Se trabaja sobre el mismo mapa; hoy no se entrega una cartografía nueva.',
-  label:'Mis criterios de escala para revisar el mapa',
-  hint:'Añade a la preparación anterior: vínculo elegido, dos criterios de escala, mediador y dato por comprobar.',
-  check:'Distingue dónde se produce una obra, a qué ámbito se la adscribe y por dónde circula realmente.'
+  result:'Criterios de escala y fuentes verificables listos para cerrar la cartografía grupal en la sesión 2.',
+  label:'Mis criterios de escala para la cartografía',
+  hint:'Distingue dónde se escribe una obra, dónde se edita y qué circulación documentan las fuentes.',
+  check:'Verifica cada dato en fuente real (Nivel 2) antes de incorporarlo al mapa.'
  },
  '13/2':{
   steps:[
-   'Consulten el mapa y el comentario inicial conservado. Revisen también cualquier texto anterior antes de editarlo.',
-   'Corrijan los vínculos que necesiten precisión de mediador, fecha, medio o evidencia. Señalen los cambios en el mapa en papel.',
-   'Redacten el comentario final: criterio de escala, una tensión de circulación y alcance de las fuentes. Mantengan el comentario inicial en la preparación.',
-   'Registren qué cambió y qué conexiones siguen siendo propuestas. Identifiquen a los integrantes y preparen la versión común en papel.'
+   'Completen el mapa grupal en papel o esquema visual rotulando cada flecha comprobada con su fuente exacta.',
+   'Marquen las hipótesis pendientes como «por investigar» indicando qué documento las comprobaría.',
+   'Redacten un comentario breve explicando los dos criterios de escala, una asimetría documentada y los límites de sus fuentes.'
   ],
-  result:'Cartografía grupal revisada, comentario y fuentes. Entreguen un mapa y comentario por grupo; el proceso iniciado en la semana 7 recibe una sola calificación.',
-  label:'Mi cartografía: versión revisada',
-  hint:'Explica escala, tensión de circulación y alcance de las fuentes. Conserven el comentario inicial para poder explicar los cambios de la versión revisada.',
-  check:'Comprueben que las relaciones documentadas tienen fuente y las propuestas siguen identificadas como tales.'
+  result:'Cartografía grupal única con mapa, comentario de escalas y fuentes. Una sola entrega y calificación.',
+  label:'Mi cartografía final',
+  hint:'Explica dos criterios de escala, una asimetría documentada y el alcance de las fuentes.',
+  check:'Todo vínculo documentado debe llevar fuente verificable.'
  },
  '14/1':{
   steps:[
-   'Lee los recortes del capítulo IX de Cervantes, Borges y la selección de Genette indicada.',
-   'En el pasaje A identifica la cadena de mediadores ficticios y localiza las palabras sobre la historia.',
-   'En el pasaje B separa la cita del Quijote del comentario del narrador. Registra sus localizadores y quién dice cada cosa.',
-   'Propón qué cambia al atribuir esas palabras a otra voz o época. Explica una diferencia temporal o de posición cultural.'
+   'Lee Cervantes (A1–B2), Montalvo (M1–M2), «Pierre Menard» de Borges y Genette (cap. I).',
+   'Distingue mediadores ficticios, imitación estilística (Montalvo) y cita/comentario del narrador (Borges).',
+   'Elige modalidad analítica (A) o micro-recreación con justificación crítica (B) para tu Ficha 5.'
   ],
-  result:'Pasajes y respuesta provisional para la ficha 5. Hoy preparas la comparación; el argumento de 250–350 palabras se escribe en la sesión 2.',
-  label:'Mi comparación inicial de Cervantes y Borges',
-  hint:'Distingue cita, comentario y mediadores ficticios. Explica qué cambia en la lectura de las palabras al cambiar su atribución.',
-  check:'Las nacionalidades no prueban circulación; la ficción de Menard no demuestra una influencia histórica del presente sobre Cervantes.'
+  result:'Pasajes, categorías de Genette y modalidad elegida; redactarás la ficha 5 en la sesión 2.',
+  label:'Mi comparación inicial Cervantes / Montalvo / Borges',
+  hint:'Separa cita, comentario e imitación estilística en el eje España–Ecuador–Argentina.',
+  check:'La relectura posterior no demuestra influencia histórica inversa sobre Cervantes.'
  },
  '14/2':{
   steps:[
-   'Recupera las citas, los comentarios y los mediadores registrados en la sesión anterior.',
-   'Redacta 250–350 palabras sobre el cambio de atribución y contexto, relacionando evidencia de Cervantes y Borges.',
-   'Sitúa el diálogo entre los ámbitos español y argentino y explica la diferencia pertinente. Integra una lectura rival y tu respuesta apoyada en un pasaje.',
-   'Delimita la conclusión. En la revisión, explica qué precisas o mantienes; prepara la ficha para entregar.'
+   'Recupera tus pasajes y categorías de Genette de la sesión anterior.',
+   'Redacta a mano 250–350 palabras (Sin IA): Modalidad A (análisis Cervantes–Montalvo–Borges con objeción) o Modalidad B (micro-recreación ~120 palabras + ~150 de justificación crítica).',
+   'Revisa localizadores, contexto y límite antes de entregar.'
   ],
-  result:'Una ficha 5 de 250–350 palabras. Revisa y entrega la ficha escrita a mano antes de la siguiente semana, como indique el docente. Conserva la preparación en tu cuaderno.',
-  label:'Mi ficha 5 · Cervantes / Borges',
-  hint:'Relaciona cita, atribución y contexto. Incluye la diferencia y responde una objeción dentro del mismo argumento.',
-  check:'Explica qué transforma la lectura posterior sin convertir nacionalidad en explicación automática ni afirmar contactos no documentados.'
+  result:'Una ficha 5 de 250–350 palabras (analítica o micro-recreación C9). Entrégala revisada en papel antes de la semana 15.',
+  label:'Mi ficha 5 · Cervantes / Montalvo / Borges',
+  hint:'Aplica Genette con pasajes localizados y límite explícito.',
+  check:'Conserva diferencias históricas y declara la operación transtextual con precisión.'
  },
  '15/1':{
   steps:[
-   'Recupera pasajes ya trabajados de Palacio y Machado sobre violencia y deshumanización; no necesitas otra lectura autónoma.',
-   'Organiza la matriz en cinco apartados: tema, situación o motivo, procedimiento, contexto y variación explicada. Incluye evidencia localizada de ambos relatos, una diferencia y un límite.',
-   'Después, abre la extensión intermedial. Compara Esparza/Ruiz Agila con una secuencia del cortometraje: explica cómo palabra, imagen y sonido construyen ausencia. Escribe el ejercicio en tu cuaderno.',
-   'Retoma el borrador del ensayo e identifica un ajuste que estas comparaciones permitan realizar.'
+   'Compara a Sófocles y José Watanabe en cuatro apartados. Examina el motivo del duelo, la voz de Ismene y la relación entre poesía y teatro, la variación histórica y un límite de la comparación.',
+   'Observa Historia de un oso y compáralo con Ataúd en llamas (pp. 41–43) distinguiendo recursos verbales, visuales y sonoros (Rajewsky).',
+   'Anota un ajuste concreto para pulir tu borrador digital del ensayo.'
   ],
-  result:'Matriz tematológica, contraste entre medios y ajuste para el ensayo. Son ejercicios de práctica que conservas en tu cuaderno; no añaden otra ficha evaluada.',
-  label:'Mi matriz tematológica · Palacio / Machado',
-  hint:'Usa cinco apartados, no necesitas dibujar una tabla. Explica la variación con pasajes, forma y contexto; conserva un límite de la comparación.',
-  check:'No fuerces motivos idénticos ni presentes la relación entre crónica y cine como adaptación o influencia sin documentación.'
+  result:'Matriz tematológica Sófocles–Watanabe y contraste entre medios en tu cuaderno; no añaden otra ficha evaluada.',
+  label:'Mi matriz tematológica · Sófocles / Watanabe',
+  hint:'Cuatro puntos claros para Sófocles–Watanabe y contraste de recursos entre crónica y corto.',
+  check:'No igualar Atenas, Perú, Guayaquil y Chile ni afirmar adaptación entre crónica y corto.'
  },
  '15/2':{
   steps:[

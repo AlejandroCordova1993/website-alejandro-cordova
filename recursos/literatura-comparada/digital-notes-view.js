@@ -1,8 +1,8 @@
 // Optional digital records remain separate from the handwriting class route.
-import {activityByKey} from './activities.js?v=lc-91bb45b49093';
-import {fichaTitles} from './class-flow.js?v=lc-91bb45b49093';
-import {activityProducts} from './seminar.js?v=lc-91bb45b49093';
-import {archivedKeys,keyNames,fieldLabel,fieldNames,hasWork} from './state.js?v=lc-91bb45b49093';
+import {activityByKey} from './activities.js?v=lc-69cd586a0ccf';
+import {fichaTitles} from './class-flow.js?v=lc-69cd586a0ccf';
+import {activityProducts} from './seminar.js?v=lc-69cd586a0ccf';
+import {archivedKeys,keyNames,fieldLabel,fieldNames,hasWork} from './state.js?v=lc-69cd586a0ccf';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const title=key=>activityByKey[key]?.title||fichaTitles[key]||keyNames[key]||key;
 export function renderSavedNotebook(state,{header,button,toneHead,relationsView,saveLabel}){

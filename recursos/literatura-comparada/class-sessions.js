@@ -1,8 +1,8 @@
-import {weeks} from './schedule.js?v=lc-91bb45b49093';
-import {unitActivities} from './curriculum.js?v=lc-91bb45b49093';
-import {translationRows} from './corpus.js?v=lc-91bb45b49093';
-import {activityTitle} from './teaching.js?v=lc-91bb45b49093';
-import {encounterById,dayLabel} from './encounters.js?v=lc-91bb45b49093';
+import {weeks} from './schedule.js?v=lc-69cd586a0ccf';
+import {unitActivities} from './curriculum.js?v=lc-69cd586a0ccf';
+import {translationRows} from './corpus.js?v=lc-69cd586a0ccf';
+import {activityTitle} from './teaching.js?v=lc-69cd586a0ccf';
+import {encounterById,dayLabel} from './encounters.js?v=lc-69cd586a0ccf';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // Teaching prompts are original syntheses. Texts and attributions are in Leer.
 const lessons={
@@ -53,36 +53,36 @@ const lessons={
   ['Carrington / Bierce: poner a prueba la interpretación','En Carrington examina desde cuándo se acepta lo extraordinario y cómo se juzga la violencia; en Bierce, qué cambia al releer el tiempo y la información. Explica qué mantienes, precisas o cambias. Conserva las diferencias de narrador, tiempo, verosimilitud y contexto.','Ejercicio de la semana 9; la ficha 4 tiene su propio espacio en la semana 10.']
  ],
  10:[
-  ['Jauss: horizonte de expectativas','Reconstruye convenciones, géneros y valoraciones que documentos fechados permiten atribuir a lectores históricos.','Dos prólogos de 1614 y 1615: testigos situados de una polémica; no representan a todos los lectores.'],
-  ['Iser: lector implícito e indeterminación','Estudia operaciones que la organización del texto propone al lector: anticipar, conectar información y revisar.','Analiza un indicio de Carrington o Bierce; distingue el papel textual de tu reacción personal.'],
-  ['Eco: límites de la interpretación','Contrasta explicaciones rivales mediante coherencia y evidencias. Indica qué dato debilitaría la lectura que sostienes.','Dossier local de recepción; síntesis docente con referencias.'],
-  ['Dos documentos y el caso Tess','Coteja los recortes de Avellaneda y Cervantes con autor, fecha, medio y localizador. Después discute el relato mediado de Tess del manual.','Ficha 4: 250–350 palabras. Distingue documento histórico, lector textual y respuesta personal.']
+  ['Jauss: horizonte de expectativas en teatro','Reconstruye qué convenciones morales y teatrales chocaron con el portazo de Casa de muñecas (1879) y motivaron el final alemán (1880).','Dos finales (I1–I2) y carta a Nationaltidende (I3); alternativa en Biblioteca: Avellaneda/Cervantes.'],
+  ['Iser: espectador implícito e indeterminación','Estudia qué operaciones propone cada cierre escénico: el silencio del portazo fuera de escena frente al regreso junto a los hijos.','Distingue la estructura escénica del texto de tu reacción personal.'],
+  ['Eco: límites de la interpretación','Contrasta explicaciones rivales mediante coherencia y evidencias. Indica qué dato debilitaría tu afirmación sobre el público de 1880.','Dossier local de recepción; síntesis docente con referencias.'],
+  ['Ibsen y el caso Tess','Coteja I1–I3 con sus fechas y contexto teatral; después discute el relato mediado de Tess (manual, pp. 120–122).','Ficha 4 (Nivel 1 · Sin IA): 250–350 palabras. Entrega al inicio de la semana 11.']
  ],
  11:[
-  ['Un puerto, dos traducciones','Coteja Le Port con Casal y Díez-Canedo en tres lugares. Explica efectos de léxico, ritmo, temporalidad o posición del observador.','Lectura 8 min · Cotejo 15 min · Discusión 7 min · Inicio del comentario 10 min.'],
+  ['Un puerto, dos traducciones','Coteja Le Port (1869) con Casal y Díez-Canedo en el material local. Explica efectos de léxico, ritmo, temporalidad o posición del observador.','Lectura 8 min · Cotejo 15 min · Discusión 7 min · Inicio del comentario 10 min.'],
   ...translationRows.map(row=>({title:row.question,html:`<div class="class-pair class-translations"><section><h3>Francés</h3><p lang="fr">${esc(row.original)}</p></section><section><h3>Julián del Casal</h3><p>${esc(row.casal)}</p></section><section><h3>Enrique Díez-Canedo</h3><p>${esc(row.diez)}</p></section></div>`,detail:'Declara qué sostienes en español y qué necesita control del francés.'})),
-  ['Comentario de traducción','Organiza tres decisiones, sus efectos y los límites de tu cotejo. Identifica traductores y versiones.','400–500 palabras; manual, pp. 133–136, hasta antes de Transducción.']
+  ['Comentario de traducción','Organiza tres decisiones, sus efectos y una duda concreta sobre el francés. Identifica traductores y versiones.','350–450 palabras (Nivel 1 · Sin IA); manual, pp. 133–136, hasta antes de Transducción.']
  ],
  12:[
-  ['Métodos con objetos y evidencias diferentes','Sitúa análisis formal y narrativo, hermenéutica contextual y recepción. Elige dos: pregunta, procedimiento, evidencia y límite.','Matriz de métodos aplicada a pasajes ya leídos.'],
-  ['Comparar los resultados','Explica qué descubre cada enfoque y qué no puede demostrar. Evalúa una interpretación automática o sin fuentes con evidencias localizables.','Mantén la relación entre objetos como problema comparativo.'],
-  ['Primera jornada de microclases','Cada grupo propone una comparación realizada por el público y discute sus respuestas.','12 min de actividad + 8 de discusión. Preparar también el esquema del ensayo.']
+  ['Métodos contemporáneos y porosidad de géneros','Lee «Judith Shakespeare» (Virginia Woolf, Una habitación propia, cap. 3, J1–J5) desde dos enfoques: formal/retórico y hermenéutico-materialista.','Observa cómo Woolf cruza ensayo argumentativo y ficción especulativa.'],
+  ['Auditoría crítica de IA (Nivel 3)','Revisa el texto simulado de IA incluido en el material local: identifica tres fallos concretos (estatuto ficcional, generalización abusiva y cita inexacta) con J1–J5.','Única actividad de Nivel 3 del curso; cada corrección exige localizador.'],
+  ['Primera jornada de microclases','Cada grupo propone una comparación realizada por el público y discute sus respuestas.','12 min de actividad + 8 min de discusión. Consolidar también el esquema del ensayo.']
  ],
  13:[
-  ['Weltliteratur en su contexto','Lee la conversación del 31 de enero de 1827: apertura al intercambio y persistencia de jerarquías de valoración.','Selección española local de Goethe/Eckermann; traducción didáctica mediada por el francés.'],
-  ['Escalas que debemos definir','Explica los criterios de lo local, nacional y continental. Distingue lugar de producción y circulación documentada.','Una obra puede estudiarse en varias escalas; indica qué cambia al elegirlas.'],
+  ['Weltliteratur y tradición desde América Latina','Contrasta la conversación de Goethe y Eckermann (1827) con «El escritor argentino y la tradición» de Borges (1951).','Apertura al intercambio, jerarquías clásicas e irreverencia latinoamericana.'],
+  ['Escalas que debemos definir','Define criterios claros para lo local, nacional, continental y mundial. Distingue lugar de escritura, lugar de edición y circulación documentada.','Una obra puede estudiarse en varias escalas; indica qué cambia al elegirlas.'],
   ['Circulación Sur–Sur','El caso América Latina–India permite examinar mediadores y transformaciones del testimonio.','Ortiz Wallner, pp. 132–135, lectura guiada de 20–25 min.'],
-  ['Revisar la misma cartografía','Recupera los registros de la semana 7. Justifica escalas, tensiones y cambios con fuentes.','Una sola cartografía grupal; inicia también la lectura de Borges.']
+  ['Cartografía grupal (S7 → S13 o nueva en S13)','Si el equipo hizo el mapa en S7, revísalo con dos escalas; si inicia en S13, constrúyelo completo con fuentes verificables (Nivel 2).','Una sola cartografía grupal; inicia también la lectura de «Pierre Menard».']
  ],
  14:[
-  ['Genette: precisar la relación','Distingue presencia de un texto en otro, paratexto, comentario y transformación. Localiza qué relación demuestra cada pasaje.','Palimpsestos, capítulo I, pp. 9–17.'],
-  ['Las mismas palabras, otro contexto','Coteja el capítulo IX del Quijote con Pierre Menard. Distingue mediadores, atribución y comentario del narrador.','La lectura retrospectiva no demuestra influencia histórica inversa.'],
-  ['Intertextualidad entre escalas','Explica el diálogo entre España y Argentina y su inscripción transcontinental con indicios precisos.','Ficha 5: 250–350 palabras.']
+  ['Genette: precisar la relación','Distingue cita (intertextualidad), comentario (metatextualidad) e imitación/transformación (hipertextualidad).','Palimpsestos, capítulo I, pp. 9–17.'],
+  ['Cervantes, Montalvo y Borges','Contrasta los mediadores del Quijote (I, IX, A1–B2), la imitación estilística ecuatoriana de Juan Montalvo (M1–M2) y el cuento–ensayo «Pierre Menard».','La relectura posterior no demuestra influencia histórica inversa.'],
+  ['Ficha 5: analizar o recrear (C9)','Elige Modalidad A (análisis comparado) o Modalidad B (micro-recreación de ~120 palabras + ~150 palabras de justificación con Genette).','Ficha 5 (Nivel 1 · Sin IA): 250–350 palabras; España–Ecuador–Argentina.']
  ],
  15:[
-  ['Tematología entre literaturas','Compara violencia y deshumanización en Palacio–Machado. Distingue tema, motivos, recursos formales y variación histórica.','Matriz tematológica: pasaje, procedimiento, contexto y límite.'],
-  ['Una extensión entre medios','Coteja Ataúd en llamas e Historia de un oso: ausencia y memoria mediante testimonio, escritura, imagen y sonido.','El cortometraje no adapta la crónica; delimita la comparación.'],
-  ['Microclases y ensayo','Segunda jornada de microclases y revisión del borrador: tesis, evidencias, objeción y consigna didáctica.','Sesión 1: tematología, extensión intermedial y borrador. Sesión 2: microclases y revisión del ensayo.']
+  ['Tematología y teatro: Sófocles ↔ José Watanabe','Compara el motivo del cuerpo insepulto y el derecho al duelo en Sófocles (vv. 446–460) y la versión poético-teatral de Watanabe (2000).','Voz de Ismene, porosidad poesía/teatro y variación histórica.'],
+  ['Una extensión entre medios','Coteja Ataúd en llamas (pp. 41–43) e Historia de un oso (2014): duelo y ausencia en crónica epistolar y cine animado sin diálogos (Rajewsky).','El cortometraje no adapta la crónica; delimita la comparación.'],
+  ['Microclases y revisión del ensayo','Segunda jornada de microclases y revisión del borrador: tesis, evidencias, objeción y consigna didáctica.','Sesión 1: tematología, extensión intermedial y borrador. Sesión 2: microclases y revisión del ensayo.']
  ],
  16:[
   ['Defender una relación','Presenta tesis, evidencia decisiva y límite del contraste. Responde una pregunta vinculada con tu método o interpretación.','Defensa individual: 4 min de exposición + 1 min para responder una pregunta del docente.'],

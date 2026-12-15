@@ -1,204 +1,467 @@
 // Síntesis y aplicaciones docentes. Reutilizan los productos acordados.
 // Kowii es un apoyo breve de lectura en aula; no añade un objeto a la ficha 3.
-// Cada bloque desarrolla una operación que ya exige la planificación aprobada.
-import {workedExampleHtml} from './reading-examples.js?v=lc-91bb45b49093';
+// Cada bloque desarrolla una operación del Programa Analítico sin regalar las respuestas al estudiante.
+import {workedExampleHtml} from './reading-examples.js?v=lc-69cd586a0ccf';
+import {diagramHtml} from './course-aids.js?v=lc-69cd586a0ccf';
+import {prose,plainText} from './glossary.js?v=lc-69cd586a0ccf';
+import {uiIcon} from './ui-icons.js?v=lc-69cd586a0ccf';
+
 const local=(label,href,field)=>({label,href,...(field?{field}:{})});
 const sources={
- canon:local('Dossier de canon: fundamentos y fuentes','./materiales/canon.html?v=lc-91bb45b49093'),
+ canon:local('Dossier de canon: fundamentos y fuentes','./materiales/canon.html?v=lc-69cd586a0ccf'),
  repertorio:local('Even-Zohar · El sistema literario, § 2.5 (visor 14)','https://www.tau.ac.il/~itamarez/works/papers/trabajos/EZ-sistema_literario.pdf#page=14'),
- oralitura:local('Brígido-Corachán y Domínguez · estudio, pp. 76–98 (inicio en visor 82)','./materiales/world-literature-2019.pdf?v=lc-91bb45b49093#page=82'),
- hermeneutica:local('Dossier de hermenéutica: Gadamer, explicación y fuentes','./materiales/hermeneutica.html?v=lc-91bb45b49093'),
- recepcion:local('Dossier de recepción: Jauss, Iser y Eco','./materiales/recepcion.html?v=lc-91bb45b49093'),
- documentos:local('Prólogos de Avellaneda y Cervantes: recortes identificados','./materiales/recepcion-documentos.html?v=lc-91bb45b49093'),
+ oralitura:local('Brígido-Corachán y Domínguez · estudio, pp. 76–98 (inicio en visor 82)','./materiales/world-literature-2019.pdf?v=lc-69cd586a0ccf#page=82'),
+ hermeneutica:local('Dossier de hermenéutica: Gadamer, explicación y fuentes','./materiales/hermeneutica.html?v=lc-69cd586a0ccf'),
+ recepcion:local('Dossier de recepción: Jauss, Iser y Eco','./materiales/recepcion.html?v=lc-69cd586a0ccf'),
+ ibsen:local('Ibsen · Casa de muñecas: dos finales y carta (1879–1880)','./materiales/ibsen.html?v=lc-69cd586a0ccf'),
+ documentos:local('Alternativa histórica: prólogos de Avellaneda y Cervantes (1614–1615)','./materiales/recepcion-documentos.html?v=lc-69cd586a0ccf'),
+ puerto:local('Baudelaire, Casal y Díez-Canedo · textos del taller de traducción','./materiales/el-puerto.html?v=lc-69cd586a0ccf'),
+ woolf:local('Virginia Woolf · Judith Shakespeare y auditoría de IA (Semana 12)','./materiales/woolf-judith.html?v=lc-69cd586a0ccf'),
+ montalvo:local('Juan Montalvo · Capítulos que se le olvidaron a Cervantes (recorte)','./materiales/montalvo.html?v=lc-69cd586a0ccf'),
+ antigona:local('Sófocles y José Watanabe · Antígona (teatro, poesía y duelo)','./materiales/antigona.html?v=lc-69cd586a0ccf'),
  menard:local('Borges · «Pierre Menard, autor del Quijote», cuento completo','https://ciudadseva.com/texto/pierre-menard-autor-del-quijote/'),
  rajewsky:local('Rajewsky · Intermedialidad, intertextualidad y remediación (traducción española)','https://www.vivomatografias.com/index.php/vmfs/article/download/278/314#page=9'),
- goethe:local('Goethe / Eckermann · selección y mediación de la traducción','./materiales/goethe.html?v=lc-91bb45b49093'),
- palacio:local('Palacio · cuento del corpus, pp. 25–42; pasajes del comentario, pp. 26–37','https://www.funcionjudicial.gob.ec/resources/pdf/publicaciones/unhombremuertoapuntapies.pdf#page=26'),
- ataud:local('Ruiz Agila / Esparza · selección ligera, pp. 41–43 originales (visor 1–3)','./materiales/ruiz-agila-esparza-41-43.pdf?v=lc-91bb45b49093#page=1'),
- kowii:local('Kowii · apartado sobre rimanakuy, p. 8 (página 9 del visor)','./materiales/kowii-2012.pdf?v=lc-91bb45b49093#page=9'),
+ goethe:local('Goethe / Eckermann · selección y mediación de la traducción','./materiales/goethe.html?v=lc-69cd586a0ccf'),
+ palacio:local('Palacio · cuento del corpus, pp. 25–42','https://www.funcionjudicial.gob.ec/resources/pdf/publicaciones/unhombremuertoapuntapies.pdf#page=25'),
+ ataud:local('Ruiz Agila / Esparza · selección ligera, pp. 41–43 originales (visor 1–3)','./materiales/ruiz-agila-esparza-41-43.pdf?v=lc-69cd586a0ccf#page=1'),
+ kowii:local('Kowii · apartado sobre rimanakuy, p. 8 (página 9 del visor)','./materiales/kowii-2012.pdf?v=lc-69cd586a0ccf#page=9'),
  candido:local('Antonio Candido · Dialética da malandragem, RIEB 8 (1970), pp. 67–89. Fuente crítica en portugués para preparación docente.','https://revistas.usp.br/rieb/en/article/view/69638'),
  wellek:local('René Wellek · Comparative Literature Today (1965), pp. 329–330. Aclaración posterior a su intervención de 1958; preparación docente.','https://komparativistika.uz/storage/article_files/files/14.%20Wellek-ComparativeLiteratureToday-1965.pdf#page=6')
 };
+
 export const theoryNotes={
- 1:{title:'Una disciplina, varias maneras de construir el problema',paragraphs:[
- 'Comparar obras es una práctica anterior a la literatura comparada como disciplina universitaria. Su institucionalización europea en el siglo XIX se relaciona con la construcción de literaturas nacionales y con el estudio de sus intercambios. Por eso, la frontera entre literaturas no es un dato inocente: depende de lenguas, instituciones y relatos históricos que también debemos examinar.',
- 'Las denominaciones francesa y estadounidense orientan una historia de debates, no dos métodos cerrados. El énfasis en contactos documentados pregunta por intermediarios y transmisión; la comparación formal e interartística puede construir una relación sin postular influencia. En 1958, Wellek cuestionó que rastrear fuentes bastara para comprender una obra. Esa crítica no vuelve innecesarios los documentos: obliga a explicar también la organización y el sentido del texto. Su aclaración de 1965 rechaza representar una posición estadounidense uniforme o excluir la historia.',
- 'Comparar dentro de una misma lengua también puede ser pertinente. Compartir español no implica compartir instituciones, públicos ni relaciones de poder. Tampoco una nación equivale a una tradición homogénea: en Ecuador coexisten lenguas y prácticas literarias que no pueden reducirse al castellano. La frontera que importa depende del problema construido; dos pasaportes distintos no justifican por sí solos una comparación.',
- 'Nuestra perspectiva latinoamericana interroga quién representa, quién interpreta y por qué vías circula la palabra. Palacio y Ruiz Agila permiten construir preguntas desde Ecuador en diálogo con otros espacios, sin convertir la procedencia en explicación automática. Cornejo Polar y Santiago aportan intervenciones diferentes; no forman una tercera escuela uniforme.'
- ],exampleTitle:'Un mismo par, tres preguntas',example:[
- 'Ante Cervantes y Borges, una investigación de contacto pregunta qué edición o traducción pudo leer Borges: necesita documentos y no se resuelve solo con semejanzas. Un análisis textual localiza las palabras citadas del Quijote y estudia el comentario del narrador de «Pierre Menard». Una pregunta por posiciones culturales examina cómo una obra argentina interviene en la lectura de un texto español consagrado.',
- 'La tercera pregunta no demuestra por sí sola una posición periférica: habría que precisar el circuito editorial o crítico. Las tres pueden combinarse, pero cada afirmación necesita su propia evidencia. Es un ejemplo de operaciones comparativas, no una atribución de estos análisis a todos los autores de una escuela.'
- ],application:'En tu diagnóstico, formula una pregunta y decide si puedes responderla con pasajes o si requiere documentos de circulación. Conserva lo que todavía no puedes demostrar.',limit:'Una coincidencia temática no prueba contacto, y una procedencia latinoamericana no determina automáticamente la posición de una obra.',sources:[local('Antes de comparar · historia, referentes y perspectivas','#introduccion'),sources.wellek]},
- 2:{title:'Palacio: cómo una conjetura adquiere autoridad',paragraphs:[
- 'Una relación entre forma e historia se argumenta mostrando una operación del relato: quién puede hablar, qué se admite como prueba y cómo se distribuye el juicio. El contexto no es un decorado añadido después ni una causa que permita deducir la obra de antemano. La crítica de Antonio Candido ofrece una referencia para investigar cómo una dinámica social participa en la organización literaria; su análisis de una novela brasileña no se traslada automáticamente a Palacio.',
- 'Este comentario propone una lectura discutible de Un hombre muerto a puntapiés. Sigue el paso de un indicio a una hipótesis y de una objeción a una conclusión delimitada. Úsalo para comprender el razonamiento de la ficha, no como un argumento para copiar.'
- ],exampleTitle:'Una demostración sobre pasajes del cuento',example:[
- 'Pregunta: ¿cómo se transforma una investigación de la violencia en una nueva forma de ejercerla sobre la víctima?'
- ],walkthrough:[
- {title:'Observar el procedimiento',text:'La noticia deja sin identificar a los agresores, pero clasifica al muerto como vicioso (pp. 26–27). El narrador amplifica esa palabra y decide qué quiere comprobar antes de reunir pruebas (pp. 29–30). Más adelante atribuye nombre, edad y procedencia mediante una enumeración presentada como conclusión lógica (pp. 34–35). La forma de enumerar produce una apariencia de certeza que sus apoyos no sostienen.'},
- {title:'Construir una explicación',text:'Puede proponerse que el cuento representa una producción de autoridad: una interpretación adquiere apariencia de saber autorizado. El juicio moral de la noticia orienta la pesquisa privada y la escena reconstruida, aunque el investigador no dispone de pruebas de todo lo que cuenta. El cambio de relato periodístico a comentario y reconstrucción hace visible esa operación. Aquí lo social participa en la forma de conocer y narrar; no basta decir que la obra refleja una sociedad prejuiciosa.'},
- {title:'Contrastar una lectura alternativa',text:'Otra lectura podría considerar la torpeza lógica como un juego cómico sobre el investigador aficionado. Tiene apoyo en la pipa y en sus vacilaciones sobre el método (pp. 28–29). Para discutirla hay que explicar qué añade la selección insistente del supuesto vicio y qué ocurre cuando descarta la versión de la víctima (p. 35). La comicidad y el juicio sobre la violencia pueden coexistir. Si la tesis afirma que el humor vuelve imposible toda crítica de la agresión, un pasaje que permita reconocer a la vez comicidad y crueldad plantea una objeción. Hay que identificar ese pasaje, explicar la dificultad y responder precisando la tesis.'},
- {title:'Delimitar la conclusión y comparar',text:'Los pasajes permiten argumentar que la reconstrucción está dirigida por una clasificación previa; no prueban que la escena inventada ocurriera fuera de esa voz. Para describir prácticas efectivas de la prensa o la policía de la época necesitaríamos un archivo histórico. En Machado, recupera el párrafo que presenta la captura como oficio y examina las razones que ofrece esa voz. La guía de ambos relatos permite ensayar esa comparación; puedes discutirla con otros pasajes. Explica una diferencia formal o contextual sin convertir el contexto de un cuento en el del otro.'}
- ],application:'Prepara la ficha 1 con pasajes de ambos relatos, localizadores y una diferencia formal o contextual. Puedes sostener, matizar o discutir este ejemplo si explicas qué evidencia cambia tu conclusión.',limit:'La voz del narrador no equivale al autor. Un relato permite estudiar una representación de instituciones; no demuestra por sí solo cómo actuaban todas ellas.',sources:[sources.palacio,sources.candido]},
- 3:{title:'De interpretar los cuentos a justificar su elección',paragraphs:[
- 'Ya comparaste Palacio y Machado. Ahora usarás lo observado para explicar qué valoras en su escritura y por qué los elegirías como lector o para un público institucional. Argumentar un valor literario consiste aquí en mostrar cómo está construido un pasaje, qué experiencia de lectura produce y por qué la consideras significativa. Algo característico de la obra no tiene que ser exclusivo de ella. El canon reúne obras que adquieren autoridad en una comunidad; estudiar su canonización exige reconstruir reconocimiento y transmisión a lo largo del tiempo. A/B son selecciones escolares para un público y un propósito: por sí solas no prueban una canonización.',
- 'Bloom defiende un valor estético que no se agota en razones sociales o morales. Vincula la originalidad con la extrañeza, el efecto de una obra que transforma las formas habituales de leer y escribir, y con su relación con los precursores, las obras anteriores con las que dialoga. Reconoce condiciones sociales de lectura, pero discute que ellas expliquen por completo el valor. Describir un recurso es un primer paso; para defender su originalidad hay que contrastarlo con una tradición.',
- 'Para Bourdieu, el campo literario es un espacio de relaciones entre escritores, críticos, editores e instituciones que disputan posiciones y criterios de valor. La consagración es el reconocimiento de una obra como referencia legítima: hay que estudiar qué agentes intervienen y cómo se sostiene ese reconocimiento. Guillory investiga la distribución educativa de competencias de lectura y escritura. Sus preguntas se cruzan: Bourdieu también estudia formación de lectores y Guillory considera los juicios de valor. Ambos conceden a las condiciones sociales un peso explicativo distinto del que les da Bloom.'
- ],exampleTitle:'Palacio: observar, explicar el efecto y valorar',example:[
- 'Procedimiento del pasaje. En las pp. 34–35, el narrador llama «lógicas conclusiones» a su enumeración, pero atribuye un nombre a Ramírez por la forma de su nariz. La razón que ofrece no demuestra el nombre. Presentar una conjetura como deducción es el procedimiento narrativo que organiza ese pasaje.',
- 'Efecto y valoración. El contraste entre tono seguro y razonamiento absurdo puede hacernos desconfiar del investigador. Ahí se produce ironía: advertimos una distancia entre la certeza que declara y lo que su relato permite creer. Podemos valorar que el cuento nos haga experimentar cómo se fabrica una supuesta verdad sobre la víctima. Explicar esa relación entre forma y experiencia fundamenta un juicio literario; decir solo que trata sobre prejuicios no lo desarrolla. Es una lectura discutible, no una valoración de Palacio hecha por Bloom.',
- 'Información de la edición. Su página legal (página 6 del visor de PDF) identifica al Consejo de la Judicatura y declara distribución gratuita. Esos datos documentan una intervención institucional. Esa publicación no demuestra por sí sola una consagración duradera.'
- ],application:'El pasaje permite fundamentar una valoración de la escritura; la página legal documenta quién publica y cómo distribuye. Son dos fuentes para afirmaciones diferentes sobre la obra.',limit:'Puedes discutir el efecto y la valoración del ejemplo si explicas tus razones con el pasaje. Valorar un recurso no demuestra que Palacio lo haya inventado ni agota el valor de la obra.',sources:[local('Dossier · Bloom, Bourdieu y Guillory: explicaciones, ediciones y pasajes','./materiales/canon.html?v=lc-91bb45b49093#fundamentos'),local('Palacio · procedimiento del narrador, pp. 34–35','https://www.funcionjudicial.gob.ec/resources/pdf/publicaciones/unhombremuertoapuntapies.pdf#page=34'),local('Palacio · página legal de la edición de 2013 (página 6 del visor de PDF)','https://www.funcionjudicial.gob.ec/resources/pdf/publicaciones/unhombremuertoapuntapies.pdf#page=6')]},
- 4:{title:'Elegir obras para lectores y ámbitos distintos',paragraphs:[
- 'Los ámbitos personal, escolar, crítico y editorial permiten distinguir quién selecciona y con qué función. Las listas A y B son selecciones escolares que expresan criterios distintos. En este trabajo, institucional indica una selección propuesta para una entidad con un público y un propósito: por ejemplo, una biblioteca, un colegio o una editorial. Puede reunir criterios escolares, críticos y editoriales; no constituye un quinto tipo excluyente.',
- 'Un criterio de selección explica por qué eliges un texto: por su pertinencia para un objetivo, un valor argumentado o sus condiciones de acceso. Un criterio de comparación indica qué dimensión relacionas entre los objetos. Puedes elegir dos cuentos porque están disponibles y compararlos por la construcción de sus narradores; son razones con funciones distintas.',
- 'Para Even-Zohar, el repertorio comprende materiales, reglas y modelos disponibles para producir y comprender literatura. Incluye convenciones de escritura y de lectura, que no tienen por qué coincidir. Una convención es una posibilidad reconocible que puede reutilizarse y transformarse: por ejemplo, construir una voz narrativa cuya versión requiere examen.',
- 'La valoración de la obra, las condiciones de acceso y las necesidades del público aportan razones para una selección institucional. Una biblioteca puede buscar ampliar experiencias de lectura y una editorial puede proponer una colección con un criterio explícito. La enseñanza es otro ámbito posible. Estos ejemplos permiten comparar razones; el trabajo no pide diseñar una clase ni una consigna docente.'
- ],exampleTitle:'Una obra, distintas razones para elegirla',example:[
- 'En Palacio, el narrador presenta conjeturas como conclusiones (pp. 34–35). Al contrastarlas con sus apoyos, podemos desconfiar de su aparente certeza: ese es el efecto que explicamos. Podemos valorar cómo esa forma de narrar hace visible la fabricación de una supuesta verdad sobre la víctima. Ese juicio sobre la escritura puede fundamentar una elección personal o institucional. La relación entre procedimiento y efecto sostiene la valoración; el público y el propósito explican por qué se incluye la obra en una selección concreta.',
- 'Una lectora puede conservar el cuento por la experiencia de desconfiar de una voz aparentemente segura. Una biblioteca podría proponerlo para un club interesado en discutir cómo se construye una verdad; una colección editorial podría incluirlo por su transformación del relato de investigación. Son decisiones propuestas, no datos sobre instituciones reales. La misma obra permanece, pero cambian las razones de elección.'
- ],application:'Comparar criterios de selección permite explicar por qué un corpus reúne ciertas obras. El análisis de un pasaje fundamenta una valoración; el público y el propósito sitúan la elección. El repertorio comprende las convenciones y modelos disponibles de escritura y lectura, no solo los títulos de una lista.',limit:'Nombrar una convención no demuestra que sea dominante. Una selección institucional necesita razones propias; C/D permiten contrastar prácticas documentadas, no certificar tu propuesta.',sources:[local('Dossier · ámbitos del canon y criterios de selección','./materiales/canon.html?v=lc-91bb45b49093#tipos'),local('Dossier · repertorio y documentos C/D','./materiales/canon.html?v=lc-91bb45b49093#repertorio'),sources.repertorio,local('Palacio · pp. 34–35, pasaje ya trabajado','https://www.funcionjudicial.gob.ec/resources/pdf/publicaciones/unhombremuertoapuntapies.pdf#page=34')]},
- 5:{title:'La autoridad del rey y la del cronista',paragraphs:[
- 'La subalternidad plantea una pregunta por el poder. ¿En qué condiciones puede alguien intervenir en las decisiones que le afectan y conseguir que su palabra cuente ante quienes deciden? En una crónica dirigida al rey conviene distinguir la capacidad de escribir una propuesta de gobierno de la autoridad para ponerla en práctica.',
- 'Lo canónico y lo no canónico dependen de qué obras una comunidad reconoce como referentes a lo largo del tiempo. Miguel Rocha Vivas incluyó «Takina/Poema», de Fredy Chikangana, en una antología multilingüe de literatura indígena contemporánea en Colombia. Una escuela podría elegir ese mismo poema para una lectura bilingüe y dejarlo fuera de un ciclo de teatro. Cada decisión responde a un propósito. Para saber si el poema forma parte de un canon escolar habría que examinar su presencia sostenida en programas, manuales o antologías escolares.',
- 'Hablar de periferia editorial exige situar una obra respecto de quienes concentran los recursos de edición y difusión. La subalternidad, en cambio, plantea la cuestión de quién puede intervenir en decisiones que afectan su vida. Una obra puede ganar prestigio mientras persisten las desigualdades que describe.',
- 'Cornejo Polar llamó heterogéneas a literaturas en las que la escritura, el mundo representado y el público remiten a universos socioculturales en tensión. Su estudio del indigenismo plantea una pregunta que podemos trasladar a esta crónica andina. ¿Cómo se presenta ante un monarca español un saber sobre el gobierno del Perú cuya autoridad el propio cronista reivindica?'
- ],exampleTitle:'Dos lecturas de la autoridad en los dibujos de Guamán Poma',example:[
- 'Silvia Rivera Cusicanqui pone en relación dos imágenes del tejido. En una, la pericia de la tejedora recibe reconocimiento en el orden andino. En la otra, un cura impone el trabajo. El cambio en quién dispone de ese trabajo permite a Rivera leer en la serie una crítica de la dominación colonial (pp. 25–26).',
- 'Podemos aplicar esa forma de leer a otra imagen, la audiencia real de la lámina 961 [975]. Guamán Poma se dibuja de rodillas ante el rey sentado. El rótulo asigna al rey las preguntas y al autor las respuestas. Mientras la postura reconoce la jerarquía de la Corona, el reparto de la palabra sitúa al monarca en la posición de quien necesita saber. Cabe leer la escena como una reivindicación del conocimiento del cronista.'
- ],application:'En el mapa de voces, la posición de cada figura y su turno de palabra permiten explicar dos formas de autoridad dentro de una misma escena.',limit:'El manuscrito muestra cómo Guamán Poma quiso dirigirse al rey. Saber si el monarca lo leyó requiere un testimonio de recepción.',sources:[local('Rivera Cusicanqui · Sociología de la imagen, pp. 19–26 (ejemplo del tejido, pp. 25–26)','https://tintalimon.com.ar/public/ndo9b7sk2k4fpf4v20uu7xvup6zb/pdf_978-987-25185-4-7.pdf#page=25'),local('Guamán Poma · audiencia real, 961 [975]','https://permalink.kb.dk/permalink/2006/manus/253/esp/975/'),local('Cornejo Polar · El indigenismo y las literaturas heterogéneas (1978), ficha bibliográfica','https://rcllletras.unmsm.edu.pe/index.php/content/es/article/view/160'),local('Quijano · Colonialidad del poder, eurocentrismo y América Latina, referencia para el docente','https://biblioteca-repositorio.clacso.edu.ar/items/7f3ecb3e-ebe8-40f9-a505-2de073fb0a49'),local('Brígido-Corachán y Domínguez · inclusión de «Takina/Poema» en la antología de Rocha Vivas, p. 84 (página 90 del visor de PDF)','./materiales/world-literature-2019.pdf?v=lc-91bb45b49093#page=90')]},
- 6:{title:'La oralitura de Chikangana en la página',paragraphs:[
- 'Fredy Chikangana, también llamado Wiñay Mallki, escribe desde la memoria oral yanakuna y elige cómo recrearla en el poema. En una entrevista publicada en 2025 explica que escribir también en español le permite conversar con otras sociedades sobre el mundo que habita su pueblo. Aquí la elección de lengua forma parte de la relación que un poeta busca establecer con sus lectores.',
- 'Brígido-Corachán y Domínguez observan que los poemarios presentan primero el ruma simi y luego el castellano. En la p. 85, relacionan la trayectoria poética de Chikangana en castellano con su práctica de autotraducción al ruma simi. Conviene distinguir la historia que reconstruye el estudio del orden que cada lector puede observar en la edición.'
- ],exampleTitle:'Dos recorridos por «Takina/Poema»',example:[
- 'En la versión castellana de la p. 85, al bajar por el lado izquierdo de la figura aparecen «un hilo», «una aguja» y «una mano». Ese recorrido sugiere el gesto de tejer. Si seguimos la línea desde «una mano» hasta «tu cuerpo», la mano queda en relación con alguien a quien se dirige el poema. La disposición cambia qué palabras leemos juntas y, con ello, el vínculo que podemos interpretar.',
- 'El posesivo «tu» introduce una segunda persona cuya identidad queda abierta. En la crónica, el rótulo y el dibujo permiten reconocer al rey al que se dirige el autor. Comparar cómo se construye el destinatario en cada obra permite explicar una diferencia entre un poema contemporáneo y una crónica que interviene en una discusión colonial sobre el gobierno.'
- ],application:'Para la ficha 3 puedes desarrollar esta lectura u otra que se sostenga en un detalle localizado de cada obra.',limit:'La página permite estudiar la disposición de ambas versiones. Una afirmación sobre el sentido de una palabra en ruma simi requiere conocimiento de la lengua o una fuente lingüística identificable.',sources:[local('Brígido-Corachán y Domínguez · estudio, pp. 84–87 (páginas 90–93 del visor de PDF)','./materiales/world-literature-2019.pdf?v=lc-91bb45b49093#page=90'),sources.kowii,local('Juan Diego López Fernández · entrevista a Fredy Chikangana sobre oralitura, memoria y educación (2025), apoyo docente','https://revistas.udea.edu.co/index.php/elc/article/view/359811')],extra:{title:'La escucha en el rimanakuy según Ariruma Kowii',paragraphs:[
- 'En la p. 8 de su ensayo, el escritor kichwa ecuatoriano Ariruma Kowii describe cómo, durante un trabajo compartido, se habla, se escucha y se aprende al mismo tiempo. Cada participante aporta su experiencia. El rimanakuy permite pensar la escucha como una manera de intervenir en la construcción del conocimiento.',
- 'Desde esa reflexión podemos preguntar qué lugar ofrece un texto a quien recibe la palabra. En la audiencia dibujada, hasta el rey ocupa por un momento el lugar de quien escucha. Este cruce de lecturas parte de una pregunta que aporta Kowii. La crónica y el poema se interpretan a partir de sus propios pasajes.'
- ]}},
- 7:{title:'La voz en el poema documental y en la correspondencia',paragraphs:[
- 'Diosce Martínez escribe poesía trans documental a partir de historias que mujeres trans de Quilicura compartieron con ella. En «Miriam Fredes», la escritura en verso da ritmo a una experiencia contada en primera persona. Para entender quién habla, importa distinguir la historia de Miriam, la voz que dice «yo» en el poema y el trabajo de la poeta que firma la obra.',
- 'En Ataúd en llamas, Gabriela Ruiz Agila reúne correspondencia del Guayaquil de la pandemia. La pieza de Nicolás Esparza conserva las marcas de un intercambio personal. El lector del libro puede oír una petición íntima que en la correspondencia iba dirigida a otra persona. El encabezado, el orden de los episodios y la nota final orientan esa lectura.'
- ],exampleTitle:'Quién nombra y quién cuenta en Martínez y Esparza',example:[],walkthrough:[
- {title:'Localizar una organización temporal',text:'La pieza pasa de un recuerdo del terremoto a otras experiencias de encierro, violencia policial y cuarentena; después narra el encuentro con un cadáver (p. 42). En el cierre imagina un relato futuro y vuelve a una despedida íntima (p. 43). Esa secuencia permite examinar cómo el miedo público se enlaza con la fragilidad de los afectos, en lugar de reducir la pieza a información sobre una emergencia.'},
- {title:'Distinguir experiencia, inferencia y comprobación',text:'En la p. 43, la ropa del cadáver motiva una clasificación social. También aparecen una duración observada, una versión atribuida a los periódicos y una explicación de por qué se retiró el cuerpo. Son enunciados de alcance distinto: el testimonio documenta cómo la voz vive y explica la escena; confirmar la versión de prensa o la causa de una intervención requiere otras fuentes.'},
- {title:'Interpretar una mediación identificada',text:'El encabezado atribuye la voz y la nota final sitúa la última frase en el intercambio entre escritor y cronista (pp. 41–43). Podemos proponer que la despedida modifica nuestra relación con la escena pública anterior. No demuestra una intención editorial única: otra lectura podría destacar ante todo la continuidad de una conversación afectiva. Discute ambas atendiendo al orden y a la nota.'}
- ],application:'En los registros y la comparación que ya estás preparando, explica un procedimiento localizado de esta pieza y distingue qué procede de la voz testimonial, del paratexto y de tu interpretación.',limit:'Una experiencia situada no representa a toda Guayaquil. La referencia a una institución o a una noticia no convierte su contenido en un hecho ya corroborado.',sources:[sources.ataud,local('Martínez · muestra del corpus para el contraste','https://circulodepoesia.com/2021/03/senorita-primavera-poesia-trans-documental-de-diosce-martinez/')],extra:{title:'De una voz a un circuito compartido',paragraphs:[
- 'La cartografía puede explicar tanto las desigualdades de acceso como las conexiones construidas por escritores, cronista, editoriales y medios. El libro acredita la coedición y sus participantes; el estudio de oralitura documenta otra red. Una colaboración no elimina las asimetrías: precisa qué relación está registrada y qué condiciones de decisión o recepción quedan por investigar.'
- ]}},
- 9:{title:'Revisar una lectura es también revisar desde dónde preguntamos',paragraphs:[
- 'La historicidad de la comprensión en Gadamer no se reduce a corregir un error después de conocer un desenlace. Comprendemos desde lenguajes, tradiciones y preguntas heredadas que orientan lo que nos resulta evidente. El encuentro con el texto puede volver discutibles esas anticipaciones y transformar la pregunta inicial.',
- 'El círculo hermenéutico describe un movimiento de ida y vuelta. Entiendes un detalle desde la idea que te haces del relato entero, y ese detalle puede obligarte a revisar esa idea. En Bierce, el final lleva a releer el sonido del reloj. En el primer párrafo de Carrington, la narradora cuenta con naturalidad que ella y la hiena se enseñan sus lenguas. Esa forma de narrar vuelve verosímil el intercambio dentro del cuento. La relectura puede cambiar también la pregunta que haces, por ejemplo, al pasar de juzgar si la escena parece real a preguntar por qué aceptas el punto de vista de quien la cuenta.'
- ],exampleTitle:'Bierce: del indicio temporal a una pregunta sobre el juicio',example:[
- 'En el episodio del reloj (página 3 del PDF), los tictacs parecen cada vez más espaciados y violentos para Farquhar. El final obliga a releer la duración de la fuga y a distinguir experiencia narrada y acontecimientos. Este cotejo sostiene una afirmación sobre el tiempo del relato.',
- 'Un segundo paso pregunta por qué tu atención al peligro del protagonista pudo desplazar la información sobre su posición social y sus adhesiones. No se presupone que todos sientan empatía: compara tu registro inicial con el pasaje y explica qué marco de valoración se vuelve discutible. Para generalizar sobre lectores históricos harían falta documentos de recepción.',
- 'Recupera ahora el problema de Palacio: ¿aceptaste como hecho una afirmación del narrador o reconociste su carácter conjetural? No hace falta cambiar de opinión para revisar: puedes mantener una interpretación después de distinguir con más precisión las voces y los apoyos que la sostienen.'
- ],application:'En la revisión conserva dos niveles: qué relación entre pasajes cambia y qué presupuesto propio reconoces al releer. Si mantienes tu interpretación, explica la prueba que atravesó. Para comparar los contextos representados, localiza las normas sociales del baile en Carrington y la situación bélica o la posición social del protagonista en Bierce. Explica una diferencia con pasajes de ambos cuentos; este ejercicio no requiere investigación histórica externa.',limit:'La sorpresa narrativa no agota la hermenéutica; una reacción personal tampoco demuestra cómo leyó una época.',sources:[sources.hermeneutica,local('Carrington · cuento del corpus','https://ciudadseva.com/texto/la-debutante/'),local('Bierce · episodio del reloj, página 3 del PDF','https://web.seducoahuila.gob.mx/biblioweb/upload/ElincidentePuenteBuho.pdf#page=3')]},
- 10:{title:'De una respuesta individual a una historia de la valoración',paragraphs:[
- 'La recepción estudia encuentros situados entre obras y lectores. Un horizonte de expectativas se reconstruye atendiendo a convenciones, géneros y relaciones con obras anteriores; no es una encuesta retrospectiva de gustos. Una obra puede modificar expectativas, y nuevas situaciones de lectura pueden modificar su valoración.',
- 'Para investigar ese cambio necesitas comparar documentos y precisar qué se transforma: criterio de originalidad, legitimidad de una continuación, público al que se dirige una edición u otra dimensión. El lector implícito corresponde, en cambio, a operaciones propuestas por el texto. La respuesta personal registra lo que tú hiciste al leer.'
- ],exampleTitle:'Una disputa por la ganancia y por el sentido de la continuación',example:[
- 'En su prólogo de 1614, Avellaneda presenta la nueva continuación como una competencia por la ganancia y atribuye a ambas obras la finalidad de combatir los libros de caballerías. En 1615 Cervantes declara que la amenaza económica le importa poco. Son dos intervenciones situadas que permiten preguntar qué esperaba cada autor de una continuación y cómo buscaba legitimarla.',
- 'El caso Tess muestra cómo llega una respuesta histórica hasta nosotros. En las pp. 120–122 del manual, I. A. Richards recuerda el aplauso de su clase en Pekín y resume las explicaciones que sus estudiantes dieron por escrito. Los autores del manual interpretan ese relato. Distingue la reacción que Richards recuerda, lo que atribuye a las respuestas y la interpretación de quienes presentan el caso.'
- ],application:'En la ficha 4 indica si cada afirmación trata de un testigo histórico, de una operación textual o de tu respuesta. Usa el tipo de evidencia correspondiente.',limit:'No confundas dos posiciones de una polémica con una historia completa de la recepción.',sources:[sources.recepcion,sources.documentos]},
- 11:{title:'Del cotejo a la explicación de un efecto',paragraphs:[
- 'Cotejar consiste en poner en relación segmentos equivalentes de testimonios identificados. El comentario empieza después de registrar la diferencia: debe explicar qué posibilidad de sentido abre o debilita en su contexto. No basta con enumerar sinónimos ni con premiar la versión que suena más natural.',
- 'Trabaja con cuatro pasos: forma observable → relación con el pasaje → efecto interpretativo propuesto → límite de la conclusión. Distingue lo que permite el castellano, lo que compruebas en los segmentos franceses con guía docente y lo que requeriría investigar la historia de la traducción.'
- ],exampleTitle:'«No tiene» y «ya no tiene»',example:[
- 'En los testimonios del taller, Casal presenta «no tiene» y Díez-Canedo «ya no tiene» frente a «n’a plus». El segundo enunciado hace explícito un contraste entre un estado anterior y el presente. El francés y Díez-Canedo marcan que el observador ha dejado de sentir curiosidad y ambición. El observador aún disfruta al contemplar el puerto.',
- 'Casal también conserva «todavía» para quienes parten y regresan. El conjunto sostiene el contraste entre el observador y los viajeros incluso cuando el cambio temporal se marca de otro modo. Atribuir esa diferencia a una intención del traductor o a un programa modernista exigiría fuentes históricas adicionales.'
- ],application:'Desarrolla este procedimiento con tres diferencias de tu elección. En cada caso añade el localizador y un elemento del poema que confirme o limite el efecto propuesto.',limit:'Una diferencia puede discutirse como decisión situada sin que todas las soluciones sean equivalentes. Si afirmas un error, precisa qué relación lingüística o textual se pierde y con qué apoyo lo compruebas.',sources:[local('Testimonios y cuatro lugares del cotejo','#actividad/3-traduccion','recurso-baudelaire'),local('Baudelaire · facsímil del original, p. 120','https://fr.wikisource.org/wiki/Page:Baudelaire_-_Petits_po%C3%A8mes_en_prose_1868.djvu/128')]},
- 12:{title:'El método cambia la pregunta y la evidencia',paragraphs:[
- 'Los enfoques de la matriz son agrupaciones de trabajo, no una clasificación exhaustiva de la teoría literaria. Comparten operaciones de lectura, pero no demuestran lo mismo. Elegir un método implica delimitar objeto, pregunta, procedimiento, evidencia y alcance de la respuesta.',
- 'Interdisciplinariedad e intermedialidad nombran dimensiones distintas que pueden combinarse. La primera relaciona preguntas y herramientas de disciplinas, como historia y crítica literaria; la segunda examina relaciones y operaciones entre medios. Una lectura de cine puede movilizar ambas. En Palacio o Ruiz Agila, una contextualización histórica debe mostrar qué relación explica en la composición o en la voz y qué documento la sostiene; no basta con añadir información sobre la época.'
- ],exampleTitle:'Un pasaje de Bierce, dos análisis y una investigación distinta',example:[
- 'Análisis formal y narrativo: pregunta cómo se produce la duración experimentada. Delimita el episodio del reloj, describe la reiteración del sonido y contrástala con el cierre. Resultado: la disposición del relato organiza una experiencia temporal que debe distinguirse de la secuencia de acontecimientos.',
- 'En una lectura hermenéutica contextual puedes preguntar por qué tomaste la fuga como un hecho. Si estabas familiarizado con relatos de evasión, quizá interpretaste la sucesión de obstáculos como el recorrido de una fuga efectiva. Al releer el reloj y el final, puedes explicar cómo esa convención orientó tu interpretación y qué indicios te llevaron a precisarla. Esa conclusión se refiere a una lectura situada.',
- 'Para investigar la recepción histórica del episodio, formula una pregunta sobre un público identificable y señala qué reseña, carta u otro testimonio podría responderla. Si conservas el pasaje de Bierce y careces de esa fuente, registra la pregunta abierta como resultado de ese enfoque. Los prólogos de la semana 10 permiten documentar intervenciones en la recepción del Quijote al trabajar con un pasaje de ese corpus.'
- ],application:'Aplica dos enfoques a un pasaje ya leído. Explica qué conclusión autoriza cada evidencia disponible. Cuando falte una fuente, registra la pregunta que queda abierta y el documento necesario. Al comparar los resultados, distingue lo que pudiste sostener y lo que queda por investigar. Afirmación simulada para revisar: «Los dos relatos representan violencia; por eso uno influyó en el otro». Señala el salto entre dato y conclusión y qué prueba exigiría esa influencia.',limit:'No cambies solo el nombre del método manteniendo idénticas pregunta y prueba. Contextualizar tampoco consiste en añadir una biografía sin explicar su relación con el pasaje.',sources:[sources.hermeneutica,sources.recepcion]},
- 13:{title:'Las escalas se construyen con criterios',paragraphs:[
- 'La escala es el ámbito en que estudias una relación. Una ciudad puede ser el ámbito local de una experiencia. Una política de edición puede examinarse a escala nacional. Una red que enlaza varios países de América Latina puede estudiarse a escala continental. El criterio que elijas —lugar, institución, lengua o público— determina qué necesitas documentar.',
- 'En la conversación de 1827 recogida por Eckermann, Goethe reconoce afinidades entre una novela china y obras europeas que conoce. También propone volver a los antiguos griegos como modelo de belleza. Esa tensión permite leer su idea de Weltliteratur históricamente: la apertura a otras literaturas conserva una jerarquía en la elección de modelos.'
- ],exampleTitle:'Una lectura que intervino en una decisión editorial',example:[
- 'Ortiz Wallner recupera, a través de Kavita Panjabi, el testimonio de las editoras de We Were Making History. En la nota 6 de la p. 132 explican que, tras entrevistar a mujeres que participaron en la lucha de Telangana, decidieron publicar sus historias de vida. Leer Sandino’s Daughters, un libro de testimonios de mujeres nicaragüenses, las había alentado a hacerlo. En la p. 133, esa decisión se sitúa en el trabajo del colectivo por recuperar la historia de las mujeres en India.',
- 'Si sigues a las lectoras, el vínculo une testimonios de Nicaragua con un colectivo de India: hay una lectura documentada entre continentes. Si sigues la decisión editorial, el foco pasa a cómo ese colectivo dio forma de libro a unas entrevistas. La fuente permite identificar a estas lectoras y el uso que hicieron de su lectura. La acogida del libro entre otros públicos queda por investigar.'
- ],application:'En el mapa iniciado en la semana 7, prueba dos criterios sobre una relación de tu elección. Explica qué muestra cada uno y qué documento respalda el vínculo.',limit:'Una edición disponible permite identificar una vía de acceso. Para afirmar quién leyó la obra hace falta una huella de esa lectura.',sources:[sources.goethe,local('Ortiz Wallner · nota 6, p. 132, y explicación en p. 133 (páginas 138–139 del visor de PDF)','./materiales/world-literature-2019.pdf?v=lc-91bb45b49093#page=138')]},
- 14:{title:'La historia como madre de la verdad',paragraphs:[
- 'En B2 del capítulo IX del Quijote, el narrador exige imparcialidad a los historiadores. En ese mismo párrafo pone en duda la veracidad de Cide Hamete por ser árabe. La frase sobre la historia como madre de la verdad adquiere así una tensión particular en boca de quien acaba de juzgar a su fuente por su procedencia.'
- ],exampleTitle:'Las mismas palabras reciben dos valoraciones',example:[
- 'En el párrafo que comienza «Es una revelación cotejar», el narrador de Borges reproduce dos veces esas palabras. Atribuye la primera formulación a Cervantes y la entiende como un elogio retórico de la historia. Al atribuir la segunda a Menard, contemporáneo de William James, lee en ella la idea de que lo que tenemos por verdad histórica depende de cómo juzgamos el pasado.',
- 'Con las distinciones de Genette, podemos llamar cita a la presencia de las palabras del Quijote en el cuento y comentario a la explicación que sigue a cada aparición. El juicio cambia cuando el narrador invita a leer la frase desde la época y la autoría que le asigna.'
- ],application:'Para la ficha 5, cita el pasaje de Cervantes y localiza en Borges una expresión del narrador que oriente su interpretación. Juntos permiten explicar un cambio de sentido.',limit:'El relato de Borges permite estudiar una relectura argentina del Quijote español. Investigar cómo recibieron el cuento sus primeros lectores exigiría testimonios de recepción.',sources:[local('Cervantes · capítulo IX, A4: atribución del manuscrito y encargo de traducción','./materiales/cervantes.html?v=lc-91bb45b49093#a4'),local('Cervantes · capítulo IX, B2: la verdad de la historia y el juicio sobre su autor','./materiales/cervantes.html?v=lc-91bb45b49093#b2'),sources.menard,local('Gérard Genette · Palimpsestos, capítulo I, pp. 9–17, hasta antes del numeral II. Selección facilitada por el docente.',null)]},
- 15:{title:'Del tema abstracto a sus realizaciones y transformaciones',paragraphs:[
- 'En la matriz, el tema es el problema de sentido que permite relacionar las obras. El motivo es una situación o elemento reconocible que puede reaparecer con funciones distintas. Para explicar una variación, observa quién cuenta la escena, cómo la organiza y qué circunstancias dan sentido a sus palabras.'
- ],exampleTitle:'¿Quién encuentra aceptable la violencia en cada desenlace?',example:[
- 'En Palacio, quien investiga la muerte de Ramírez imagina el sonido de los golpes. «Debieron sonar» marca una conjetura y «maravillosos» expresa el entusiasmo de quien narra. El lector puede así advertir cuánto disfruta el investigador de la agresión que pretende esclarecer.',
- 'En «Padre contra madre», Cándido cobra la recompensa por devolver a Arminda, una mujer esclavizada, y regresa con su hijo después de que ella pierde el suyo. En paráfrasis, Cándido se dice que no todos los niños sobreviven. El narrador atribuye ese pensamiento al corazón del personaje. La frase presenta la pérdida como algo natural justo después de que el relato ha mostrado cuánto tuvo que ver con la captura.',
- 'La variación afecta a la voz y al juicio. En Palacio oímos a quien convierte una muerte ajena en espectáculo. En Machado accedemos a la justificación íntima del hombre a quien el régimen esclavista recompensa por la captura. Su frase final cobra otro sentido cuando el lector recuerda la súplica de Arminda.'
- ],application:'En la matriz, localiza una situación en cada cuento y explica quién le da sentido. La comparación de esas dos lecturas te permitirá formular la variación.',limit:'La coincidencia temática por sí sola deja abierta la cuestión de una influencia entre las obras.',sources:[local('Palacio · episodio de los golpes, página 41 en el visor del PDF','https://www.funcionjudicial.gob.ec/resources/pdf/publicaciones/unhombremuertoapuntapies.pdf#page=41'),local('Machado de Assis · «Padre contra madre», dos últimos párrafos de la traducción de Pablo Rocca facilitada en el curso',null),local('Ruiz Agila · despedida y nota de correspondencia, p. 43','./materiales/ruiz-agila-esparza-41-43.pdf?v=lc-91bb45b49093#page=3'),local('Punkrobot · origen de Historia de un oso','https://punkrobot.cl/proyecto/historia-de-un-oso/'),local('Claudio Guillén · Entre lo uno y lo diverso, Crítica, 1985, sección «Los temas: tematología». Referencia bibliográfica; ejemplar docente, sin enlace al texto completo.',null),sources.rajewsky],extra:{title:'Cómo se representa una ausencia en la crónica y en el corto',paragraphs:[
- 'Rajewsky distingue la transposición de una obra a otro medio, la combinación de medios en una obra y la referencia a otro medio mediante los recursos del propio. El teatrillo de «Historia de un oso» ilustra esta última posibilidad. La animación recrea un espectáculo de marionetas de hojalata. Al volver del teatrillo al oso que lo exhibe, el espectador debe interpretar qué relación guarda la historia representada con la vida de quien la cuenta.',
- 'En la p. 43 de Ataúd en llamas, Esparza le pide a alguien que se quede. La nota al pie identifica esa despedida como el cierre de su correspondencia con la cronista durante la cuarentena de Guayaquil. Para comparar cómo se cuenta una ausencia, vuelve en el corto al momento en que dejamos de ver el interior del teatrillo. Atiende a lo que oyes y a lo que ves del oso que lo exhibe. La productora identifica una experiencia histórica distinta que inspiró la película: el exilio político del abuelo del director durante la dictadura chilena.'
- ]}}
+ 1:{
+  title:'Una disciplina, varias maneras de construir el problema',
+  paragraphs:[
+   'Comparar obras es una práctica anterior a la literatura comparada como disciplina universitaria. Su institucionalización europea en el siglo XIX se vinculó con las literaturas nacionales y con el estudio de sus intercambios. Las fronteras literarias dependen de lenguas, instituciones y relatos históricos que conviene examinar.',
+   'Las etiquetas «escuela francesa» y «escuela estadounidense» orientan debates históricos, no compartimentos cerrados. La tradición francesa priorizó la [[analogia|relación histórica documentada]] (intermediarios, traducciones y contactos); la vertiente estadounidense amplió el cotejo hacia procedimientos formales y relaciones entre artes. En 1958, Wellek cuestionó que rastrear fuentes agotara el análisis, y en 1965 aclaró que eso no implicaba excluir la historia.',
+   'Comparar obras escritas en una misma lengua resulta plenamente pertinente. Compartir español no equivale a compartir instituciones, públicos ni relaciones de poder. En Ecuador coexisten lenguas y prácticas literarias que desbordan el castellano.',
+   'Desde América Latina y el Sur Global se pregunta quién representa, quién interpreta y cómo circula la palabra. Palacio, Montalvo, Ruiz Agila y Kowii abren diálogos desde Ecuador sin reducir el sentido de un texto a su país de origen.'
+  ],
+  exampleTitle:'Un mismo par, tres preguntas distintas',
+  example:[
+   'Ante Cervantes y Borges, una investigación de contacto busca qué edición leyó Borges y exige archivo. Un análisis formal localiza la cita del Quijote y el comentario del narrador en «Pierre Menard». Una pregunta cultural examina cómo una obra argentina interviene sobre un clásico español.',
+   'Cada afirmación exige su propia prueba: una coincidencia temática o de país nunca demuestra contacto histórico por sí sola.'
+  ],
+  takeaway:'Comparar no consiste en acumular parecidos temáticos, sino en formular un problema verificable con evidencia textual o histórica.',
+  prompt:'Piensa en dos obras que conozcas: ¿qué necesitarías probar para hablar de influencia histórica y qué bastaría para compararlas por forma?',
+  application:'En el diagnóstico inicial, formula una pregunta y decide si se responde con pasajes o si exige documentos externos.',
+  limit:'Una semejanza temática no prueba contacto, y una procedencia latinoamericana no determina automáticamente la posición de una obra.',
+  manual:'Base: Guillén (1985), pp. 13–15; Villegas (2014); Wellek (1958/1965).',
+  sources:[local('Antes de comparar · historia, referentes y perspectivas','#introduccion'),sources.wellek]
+ },
+ 2:{
+  title:'Palacio y Machado: de la observación al argumento comparado',
+  paragraphs:[
+   'Para relacionar forma e historia conviene mostrar una operación concreta del relato: quién habla, qué se admite como prueba y cómo se distribuye el juicio. El contexto explica condiciones posibles de escritura; no es un adorno añadido al final ni una causa mecánica.',
+   'Con los [[modelos-guillen|modelos de comparación de Guillén]] (A, B y C) justificamos qué tipo de respaldo exige cada cotejo. La [[autoria-voz|distinción entre autoría y voz]] evita atribuir al autor las certezas o prejuicios del narrador.',
+   'La crítica de Antonio Candido sirve como referencia docente para observar cómo una dinámica social entra en la forma narrativa. Su estudio sobre el Brasil del siglo XIX orienta preguntas, pero no se traslada automáticamente a Palacio ni a Machado.'
+  ],
+  exampleTitle:'Cómo estructurar una demostración comparativa',
+  example:[
+   'Pregunta guía: ¿mediante qué procedimientos construye cada narrador una apariencia de explicación o legitimidad frente a la violencia?'
+  ],
+  walkthrough:[
+   {title:'1. Observar el procedimiento',text:'Localiza un pasaje exacto en Palacio y otro en Machado. Describe qué hace la escritura (clasificar, enumerar, presentar un oficio o justificar un acto) antes de resumir la trama.'},
+   {title:'2. Construir el criterio común',text:'Relaciona ambos pasajes con un [[criterio-comparacion|criterio de comparación]] claro. Muestra qué hace visible el contraste que una lectura aislada dejaría pasar.'},
+   {title:'3. Integrar una objeción real',text:'Plantea una lectura rival plausible (por ejemplo, el papel del humor o la distancia irónica) y respóndela con un detalle localizado.'},
+   {title:'4. Delimitar la conclusión',text:'Conserva una diferencia formal o contextual relevante y declara qué no prueban los cuentos por sí solos.'}
+  ],
+  takeaway:'Una buena comparación articula tesis, evidencia de ambos textos bajo un mismo criterio, diferencia contextual, objeción respondida y límite.',
+  prompt:'Antes de escribir la Ficha 1, comprueba: si quitas uno de los dos cuentos, ¿tu pregunta deja de tener sentido?',
+  application:'Prepara la Ficha 1 con tus propios pasajes de Palacio y Machado, localizadores exactos y una diferencia formal o contextual.',
+  limit:'La voz del narrador no equivale al autor. Un cuento permite analizar una representación de instituciones, no documentar toda la sociedad de su época.',
+  manual:'Base: Guillén (1985), pp. 93–95; Palacio (1927); Machado de Assis (1906).',
+  sources:[sources.palacio,sources.candido]
+ },
+ 3:{
+  title:'De interpretar los cuentos a justificar su elección',
+  paragraphs:[
+   'Argumentar un valor literario consiste en mostrar cómo está construido un pasaje, qué efecto produce y por qué merece atención. La [[canon|canonización]], en cambio, describe cómo ciertas obras adquieren autoridad y transmisión sostenida en una comunidad.',
+   'Tres marcos iluminan dimensiones distintas sin confundirse. Harold Bloom defiende un valor estético ligado a la originalidad, la extrañeza y el diálogo con precursores. Pierre Bourdieu analiza la [[consagracion|consagración en el campo literario]]: editores, críticos, premios y universidades que disputan prestigio.',
+   'John Guillory estudia la distribución escolar del [[capital-cultural|capital cultural]]: los saberes y prácticas interpretativas que permiten apropiarse de una obra. Distinguir tu valoración personal del reconocimiento institucional evita confundir gusto con historia.'
+  ],
+  exampleTitle:'Separar valoración literaria y dato editorial en Palacio',
+  example:[
+   'En las pp. 34–35 de Palacio, contrastar las conclusiones seguras del narrador con sus pruebas frágiles fundamenta un juicio estético basado en la escritura.',
+   'La página legal del PDF (página 6 del visor) identifica al Consejo de la Judicatura y su distribución gratuita. Ese dato prueba una [[mediacion|mediación]] institucional puntual, no una consagración crítica duradera.'
+  ],
+  takeaway:'Valorar una obra por su escritura (Bloom), explicar su prestigio (Bourdieu) y analizar el acceso educativo a su lectura (Guillory) responden a preguntas y pruebas distintas.',
+  prompt:'Piensa en un libro escolar que recuerdes: ¿llegó a tus manos por una razón estética, por una decisión editorial o por un programa educativo?',
+  application:'El pasaje literario sostiene tu juicio de valor; los datos editoriales y las listas A/B y C/D permiten estudiar criterios de selección institucional.',
+  limit:'Valorar un recurso estilístico no prueba que el autor lo haya inventado ni documenta por sí solo su recepción histórica.',
+  manual:'Base: Dossier de canon (Bloom, 1994; Bourdieu, 1992; Guillory, 1993).',
+  sources:[local('Dossier · Bloom, Bourdieu y Guillory: explicaciones, ediciones y pasajes','./materiales/canon.html?v=lc-69cd586a0ccf#fundamentos'),local('Palacio · procedimiento del narrador, pp. 34–35','https://www.funcionjudicial.gob.ec/resources/pdf/publicaciones/unhombremuertoapuntapies.pdf#page=34'),local('Palacio · página legal de la edición de 2013 (página 6 del visor de PDF)','https://www.funcionjudicial.gob.ec/resources/pdf/publicaciones/unhombremuertoapuntapies.pdf#page=6')]
+ },
+ 4:{
+  title:'Elegir obras para lectores y ámbitos distintos',
+  paragraphs:[
+   'Los ámbitos personal, escolar, crítico y editorial distinguen quién selecciona una obra y con qué finalidad. Una selección institucional —biblioteca, colegio o editorial— articula público destinatario, propósito formativo y condiciones reales de acceso.',
+   'Conviene separar el [[criterio-seleccion|criterio de selección]] (por qué entra una obra en un corpus) del [[criterio-comparacion|criterio de comparación]] (qué operación analizas entre dos textos).',
+   'Para Itamar Even-Zohar, el [[repertorio|repertorio]] reúne materiales, reglas y modelos disponibles para producir y comprender textos. No es una simple lista de títulos: incluye las convenciones de género y los modos de lectura vigentes en un sistema.'
+  ],
+  exampleTitle:'Una misma obra, razones diferentes según el ámbito',
+  example:[
+   'Un lector puede elegir un cuento por la extrañeza de su narrador. Un club universitario puede seleccionarlo para debatir cómo se construye una verdad sin pruebas. Una editorial puede reeditarlo por su diálogo con el género policial.',
+   'Cuando una obra aparece en ambas selecciones del equipo, comparar sus justificaciones vuelve visible qué cambia al pasar del gusto personal a un proyecto institucional.'
+  ],
+  takeaway:'Seleccionar para una institución obliga a articular valor literario, propósito formativo, repertorio y condiciones reales de acceso.',
+  prompt:'Al elegir cuatro obras para una institución concreta, ¿qué práctica de lectura ayuda a aprender cada título y qué dejaría fuera?',
+  application:'En el producto grupal de dos selecciones, aplica al menos tres conceptos teóricos al conjunto y dedica un espacio propio a comparar criterios.',
+  limit:'Reconocer una convención no demuestra que sea dominante; la selección del equipo es una propuesta razonada, no una consagración histórica comprobada.',
+  manual:'Base: Dossier de canon (§ Tipos de canon y repertorio); Even-Zohar (1990), § 2.5.',
+  sources:[local('Dossier · ámbitos del canon y criterios de selección','./materiales/canon.html?v=lc-69cd586a0ccf#tipos'),local('Dossier · repertorio y documentos C/D','./materiales/canon.html?v=lc-69cd586a0ccf#repertorio'),sources.repertorio]
+ },
+ 5:{
+  title:'La autoridad del rey y la del cronista',
+  paragraphs:[
+   'La [[subalternidad|subalternidad]] plantea una pregunta relacional sobre el poder: en qué condiciones puede alguien intervenir en decisiones que le afectan y lograr que su palabra cuente. En una crónica dirigida al rey conviene distinguir la capacidad de escribir una propuesta de la autoridad efectiva para aplicarla.',
+   'Lo canónico y lo no canónico dependen de qué referentes sostiene una comunidad a lo largo del tiempo. Hablar de periferia exige precisar respecto de qué institución, lengua o circuito editorial se define esa posición.',
+   'Antonio Cornejo Polar llamó [[heterogeneidad|literaturas heterogéneas]] a aquellas donde producción, mundo representado y circuito de recepción pertenecen a universos socioculturales en tensión. Desde ahí y desde la [[colonialidad|colonialidad del poder]] podemos interrogar la crónica andina de Guamán Poma sin suponer una identidad homogénea.'
+  ],
+  exampleTitle:'Cómo lee Silvia Rivera Cusicanqui una imagen (y qué preguntar a la lámina 961 [975])',
+  example:[
+   'Silvia Rivera Cusicanqui pone en serie dos imágenes del tejido (pp. 25–26): en una, la tejedora goza de prestigio en el orden andino; en la otra, un cura impone el trabajo. Observar los cuerpos y quién dispone de la labor le permite leer una crítica visual al orden colonial.',
+   'Lleva esa misma pregunta a la audiencia dibujada por Guamán Poma en la lámina 961 [975]: observa la postura del rey y del cronista, lee los rótulos que reparten quién pregunta y quién responde, y contrasta tu lectura inicial con el texto escrito del folio 962 [976].'
+  ],
+  takeaway:'En la crónica visual colonial se articulan autoría, voz representada y destinatario declarado; leer imagen y texto juntos evita simplificaciones.',
+  prompt:'¿Qué afirma la postura de los cuerpos en la lámina 961 [975] que las palabras del folio 962 [976] confirman o matizan?',
+  application:'En tu mapa de voces, distingue qué muestra la imagen, qué añade el texto escrito y qué límite histórico conserva tu lectura.',
+  limit:'El manuscrito documenta cómo Guamán Poma se dirigió al rey. Saber si el monarca lo leyó exige testimonios de recepción ajenos a la crónica.',
+  manual:'Base: Rivera Cusicanqui (2010), pp. 19–26; Guamán Poma, fols. 961–962 [975–976]; Cornejo Polar (1978).',
+  sources:[local('Rivera Cusicanqui · Sociología de la imagen, pp. 19–26 (ejemplo del tejido, pp. 25–26)','https://tintalimon.com.ar/public/ndo9b7sk2k4fpf4v20uu7xvup6zb/pdf_978-987-25185-4-7.pdf#page=25'),local('Guamán Poma · audiencia real, 961 [975]','https://permalink.kb.dk/permalink/2006/manus/253/esp/975/'),local('Cornejo Polar · El indigenismo y las literaturas heterogéneas (1978), ficha bibliográfica','https://rcllletras.unmsm.edu.pe/index.php/content/es/article/view/160'),local('Quijano · Colonialidad del poder, eurocentrismo y América Latina, referencia para el docente','https://biblioteca-repositorio.clacso.edu.ar/items/7f3ecb3e-ebe8-40f9-a505-2de073fb0a49'),local('Brígido-Corachán y Domínguez · inclusión de «Takina/Poema» en la antología de Rocha Vivas, p. 84 (página 90 del visor de PDF)','./materiales/world-literature-2019.pdf?v=lc-69cd586a0ccf#page=90')]
+ },
+ 6:{
+  title:'La oralitura de Chikangana en la página',
+  paragraphs:[
+   'Fredy Chikangana (Wiñay Mallki) practica la [[oralitura|oralitura]]: una creación contemporánea que articula memoria oral yanakuna, escritura y diseño de página. Escribir en dos lenguas —ruma simi y castellano— define una postura cultural frente a distintos públicos y circuitos.',
+   'Brígido-Corachán y Domínguez muestran que sus poemarios ubican primero el ruma simi y después el castellano (pp. 84–85), vinculando el libro con la autotraducción. Conviene separar la historia editorial reconstruida en el estudio de los detalles observables directamente en la página.'
+  ],
+  exampleTitle:'Cómo observar la disposición visual y el destinatario en poesía bilingüe',
+  example:[
+   'En un poema visual, el espacio en blanco y el ángulo de los versos deciden qué palabras convergen y abren más de un recorrido de lectura. Si lo transcribes en columna plana, conservas el léxico pero borras esa operación formal.',
+   'Abre «Takina/Poema» en la p. 85 del estudio y observa qué marcas de segunda persona aparecen y a qué [[destinatario|destinatario]] interpela la voz. Contrasta luego esa apertura con la audiencia política de Guamán Poma.'
+  ],
+  extra:{
+   title:'La escucha en el rimanakuy según Ariruma Kowii',
+   paragraphs:[
+    'En la p. 8 de su ensayo, el escritor kichwa ecuatoriano Ariruma Kowii explica el rimanakuy como diálogo ligado al trabajo compartido donde se habla, se escucha y se aprende a la vez. Esa noción plantea una pregunta precisa: ¿qué lugar reserva cada obra a quien escucha?',
+    'Kowii aporta un apoyo conceptual en aula; la Ficha 3 mantiene el cotejo centrado en Guamán Poma y Chikangana.'
+   ]
+  },
+  takeaway:'Comparar Guamán Poma y Chikangana exige atender voz, destinatario, diseño de página y mediación sin borrar cuatro siglos de distancia histórica.',
+  prompt:'¿Qué cambia en tu lectura de «Takina/Poema» al seguir su forma visual en la p. 85 frente a leer los versos en prosa continua?',
+  application:'Para la Ficha 3 (250–350 palabras), construye tu comparación de voz y destinatario con un detalle localizado de cada obra.',
+  limit:'La reproducción permite analizar el diseño y la versión castellana. Afirmar matices internos del ruma simi exige competencia lingüística o fuente acreditada.',
+  manual:'Base: Brígido-Corachán y Domínguez (2019), pp. 84–87; Chikangana (2010); Kowii (2012), p. 8.',
+  sources:[local('Brígido-Corachán y Domínguez · estudio, pp. 84–87 (páginas 90–93 del visor de PDF)','./materiales/world-literature-2019.pdf?v=lc-69cd586a0ccf#page=90'),sources.kowii,local('Juan Diego López Fernández · entrevista a Fredy Chikangana sobre oralitura, memoria y educación (2025), apoyo docente','https://revistas.udea.edu.co/index.php/elc/article/view/359811')]
+ },
+ 7:{
+  title:'La voz en el poema documental y en la correspondencia',
+  paragraphs:[
+   'Diosce Martínez escribe poesía trans documental a partir de historias compartidas por mujeres trans de Quilicura (Chile). En Ataúd en llamas, Gabriela Ruiz Agila reúne correspondencia del Guayaquil pandémico, incluida la pieza de Nicolás Esparza.',
+   'En ambos casos conviene separar tres instancias de la [[testimonio|voz testimonial]]: quien vivió la experiencia, la voz que habla en el texto y quien edita o firma la publicación. Esta distinción prepara la [[cartografia|cartografía de circulación]] y permite identificar [[asimetria|asimetrías]] documentadas en lugar de suponerlas.'
+  ],
+  exampleTitle:'Tres distinciones para leer testimonios y trazar circuitos',
+  example:[],
+  walkthrough:[
+   {title:'Separar experiencia, inferencia y versión referida',text:'Identifica qué corresponde a observación directa de la voz, qué es deducción sobre terceros y qué atribuye a la prensa u otras fuentes.'},
+   {title:'Leer el paratexto como mediación',text:'Examina el [[paratexto|paratexto]] (encabezados, presentaciones y notas): muestra cómo una correspondencia o historia oral llega a ser publicación.'},
+   {title:'Distinguir red colectiva de semejanza temática',text:'Una red exige participantes, fechas y acciones documentadas (como el taller de 1997 y la prensa en Chikangana). Coincidir en un tema o aparecer en internet no prueba una red.'}
+  ],
+  extra:{
+   title:'De una voz a un circuito compartido',
+   paragraphs:[
+    'La cartografía registra tanto desigualdades de acceso como alianzas entre escritores, cronistas, editoriales y medios. Si el equipo arma la cartografía directamente en la semana 13, estas mismas distinciones siguen vigentes.'
+   ]
+  },
+  takeaway:'En la escritura documental y testimonial, la mediación editorial forma parte del sentido y exige separar vínculos probados de hipótesis.',
+  prompt:'En la nota de correspondencia de Ataúd en llamas (p. 43), ¿qué dato puedes confirmar y qué decisión editorial queda abierta?',
+  application:'Aplica estas distinciones al comparar Martínez y Esparza/Ruiz Agila, y rotula con fuentes exactas los vínculos de la cartografía.',
+  limit:'Una experiencia situada no representa a toda una ciudad ni a todo un colectivo; citar prensa dentro de un testimonio no reemplaza verificar el archivo.',
+  manual:'Base: Martínez (2021); Ruiz Agila / Esparza (2020), pp. 41–43; Brígido-Corachán y Domínguez (2019), pp. 81 y 84.',
+  sources:[sources.ataud,local('Martínez · muestra del corpus para el contraste','https://circulodepoesia.com/2021/03/senorita-primavera-poesia-trans-documental-de-diosce-martinez/')]
+ },
+ 9:{
+  title:'Revisar una lectura es también revisar desde dónde preguntamos',
+  paragraphs:[
+   'En Verdad y método (1960), Hans-Georg Gadamer sostiene que toda comprensión es histórica. Llegamos a un texto con [[presupuesto|presupuestos de lectura]] —expectativas sobre [[verosimilitud|verosimilitud]], tiempo, justicia o género— que permiten empezar a leer, pero que la obra puede poner en crisis.',
+   'El [[hermeneutica|círculo hermenéutico]] describe el vaivén entre parte y conjunto. Interpretas un pasaje desde una idea global del relato y, al releer, un indicio inesperado obliga a ajustar esa idea o la pregunta inicial.'
+  ],
+  exampleTitle:'Cómo funciona una revisión hermenéutica (modelo de procedimiento)',
+  example:[
+   'Al abrir un relato de enigma o suspenso, solemos asumir que el tiempo avanza en línea recta y que el protagonista merece empatía inmediata. Al volver sobre un detalle secundario tras el cierre, advertimos que esas certezas venían de nuestro hábito lector, no de una promesa del relato.',
+   'Lleva esta operación a Carrington y Bierce con tu propia mirada: anota qué esperabas antes del final, señala un pasaje que confirme o altere esa expectativa y explica qué cambia, se precisa o se mantiene.'
+  ],
+  takeaway:'Comprender hermenéuticamente no consiste en resumir una sorpresa final, sino en explicar qué presupuesto propio transformó un pasaje concreto.',
+  prompt:'¿Qué supuesto sobre lo verosímil o sobre el paso del tiempo tuviste que revisar al releer Carrington y Bierce?',
+  application:'En la práctica de aula (sin ficha evaluada), compara procedimientos de Carrington y Bierce y conserva una diferencia contextual apoyada en pasajes.',
+  limit:'La sorpresa narrativa no agota la hermenéutica, y una reacción individual no prueba cómo leyó toda una época.',
+  manual:'Base: Dossier de hermenéutica (Gadamer, 1960); Carrington; Bierce.',
+  sources:[sources.hermeneutica,local('Carrington · La debutante (cuento completo)','https://ciudadseva.com/texto/la-debutante/'),local('Bierce · El incidente del Puente del Búho (PDF)','https://web.seducoahuila.gob.mx/biblioweb/upload/ElincidentePuenteBuho.pdf')]
+ },
+ 10:{
+  title:'Del portazo de Nora a la teoría de la recepción',
+  paragraphs:[
+   'La teoría de la recepción distingue tres planos que conviene no mezclar. Hans Robert Jauss llama [[horizonte|horizonte de expectativas]] al sistema de normas de género, convenciones morales y obras previas desde el cual un público histórico juzga un texto; reconstruirlo exige documentos fechados.',
+   'Wolfgang Iser estudia en cambio el [[lector|lector o espectador implícito]]: los silencios, vacíos de indeterminación y operaciones inscritos en la estructura de la obra. Umberto Eco fija los [[limites-interpretacion|límites de la interpretación]]: aunque un texto admita lecturas diversas, toda hipótesis debe responder ante pruebas textuales y documentales.'
+  ],
+  exampleTitle:'Henrik Ibsen, Casa de muñecas (1879–1880): recepción teatral en vivo',
+  example:[
+   'En 1880, la actriz principal y varios directores teatrales alemanes rechazaron el final original de Casa de muñecas (I1, el portazo de Nora) porque chocaba con sus expectativas morales sobre la maternidad. Sin convenio internacional de derechos de autor, Ibsen redactó un cierre alternativo (I2) donde Nora se detiene frente a la puerta de los niños, y luego denunció en la prensa danesa (I3) esa presión como «un acto de violencia bárbara».',
+   'En clase analizamos también el caso Tess del manual (pp. 120–122) como relato mediado. Ambos casos permiten separar recepción histórica documentada (Jauss), estructura escénica (Iser) y reacción personal.'
+  ],
+  takeaway:'El portazo de 1879 (I1), el cierre alemán de 1880 (I2) y la carta de Ibsen (I3) permiten separar con claridad horizonte histórico, espectador implícito y opinión personal.',
+  prompt:'¿Qué prueba el rechazo teatral de 1880 (Jauss) y qué operación distinta abre el silencio del portazo frente a Nora arrodillada (Iser)?',
+  application:'En la Ficha 4 (250–350 palabras), contrasta I1, I2 e I3 (o la alternativa Avellaneda/Cervantes en Biblioteca) separando Jauss, Iser, reacción personal y límites de Eco.',
+  limit:'La polémica de 1880 documenta la presión de unos teatros y la protesta de Ibsen; no equivale a una encuesta de todo el público europeo.',
+  manual:'Base: Dossier de recepción (Jauss, 1967; Iser, 1978; Eco, 1992); Ibsen (1879–1880); Manual, pp. 120–122.',
+  sources:[sources.recepcion,sources.ibsen,sources.documentos]
+ },
+ 11:{
+  title:'Del cotejo a la explicación de un efecto',
+  paragraphs:[
+   'Traducir es una forma de [[mediacion|mediación]]: cada versión decide léxico, ritmo, temporalidad y posición del observador. Hacer un [[cotejo|cotejo textual]] no consiste en premiar la versión que «suena mejor», sino en mostrar qué escena construye cada elección verbal.',
+   'Trabaja con cuatro pasos claros: localizar la diferencia exacta → comprobar su función en la oración completa → formular el efecto interpretativo → declarar el límite de lo observable en español frente al original francés.'
+  ],
+  exampleTitle:'Cómo analizar una diferencia sin reducirla a gusto personal',
+  example:[
+   'Ante dos traducciones de una misma línea, identifica primero qué categoría gramatical cambia (adverbio temporal, sustantivo espacial o adjetivo visual). Verifica luego si el efecto percibido nace de esa palabra o de otra pieza de la oración.',
+   'En el material local del curso están reunidos el original francés de Baudelaire (1869), la versión completa de Díez-Canedo (1935) y las entradas de Julián del Casal para elegir tres diferencias propias.'
+  ],
+  takeaway:'En el comentario de traducción, cada efecto propuesto debe apoyarse en palabras exactas, en la oración completa y en una duda verificable sobre el original.',
+  prompt:'Al elegir una diferencia entre Casal y Díez-Canedo, ¿cambia el ritmo, la mirada del observador o la temporalidad de la escena?',
+  application:'Redacta tu comentario de traducción (350–450 palabras) desarrollando tres diferencias de la tabla y una duda concreta sobre el francés.',
+  limit:'Una diferencia entre versiones no demuestra error ni intención biográfica del traductor sin fuentes históricas que la respalden.',
+  manual:'Base: Domínguez, Saussy y Villanueva (2016), pp. 133–136; Baudelaire (1869); Díez-Canedo (1935); Casal.',
+  sources:[sources.puerto,local('Baudelaire · facsímil original de 1869 en Wikisource','https://fr.wikisource.org/wiki/Page:Baudelaire_-_Petits_po%C3%A8mes_en_prose_1868.djvu/128')]
+ },
+ 12:{
+  title:'Métodos contemporáneos, porosidad de géneros y auditoría de IA',
+  paragraphs:[
+   'Cambiar de método cambia las preguntas, las pruebas válidas y el alcance de la conclusión. En esta sesión contrastamos dos enfoques sobre un mismo texto: el análisis formal/retórico (voz, ironía y construcción narrativa) y la lectura hermenéutico-materialista (condiciones históricas de educación, género y acceso a la escritura).',
+   'El pasaje de «Judith Shakespeare» en Una habitación propia (1929) de Virginia Woolf ilustra además la [[porosidad|porosidad de géneros]]: un ensayo argumentativo recurre a la ficción especulativa porque los archivos históricos callan sobre las mujeres del siglo XVI.'
+  ],
+  exampleTitle:'Un texto híbrido, dos métodos y una auditoría crítica de IA (Nivel 3)',
+  example:[
+   'Un enfoque formal observa cómo Woolf abre una hipótesis ficcional («Permítanme imaginar…», J1) y traza el paralelismo entre William y Judith (J1–J4) para persuadir. Un enfoque hermenéutico-materialista analiza qué instituciones —escuela, matrimonio, teatro y archivo— condicionan esos destinos sin confundir el relato con una biografía documental.',
+   'En la sesión 12·1 realizarás la única [[auditoria-ia|auditoría crítica de IA]] del curso (Nivel 3) sobre el texto automático incluido en el material de Woolf para detectar tres fallos frecuentes: confundir ficción con archivo, generalizar en exceso y fabricar citas.'
+  ],
+  takeaway:'El método define qué cuenta como prueba; la porosidad de géneros en Woolf articula argumentación y ficción; auditar una IA exige contrastar cada frase con el texto original.',
+  prompt:'¿Qué descubre el enfoque formal en J1–J5 que el hermenéutico-materialista no alcanza solo, y viceversa?',
+  application:'Completa en clase la matriz de dos métodos + auditoría de IA sobre «Judith Shakespeare» (J1–J5) y lleva una decisión útil al esquema de tu ensayo. En 12·2 se realiza la 1.ª jornada de microclases.',
+  limit:'No confundas método con resumen de trama; en la auditoría de IA, cada corrección debe citar el localizador exacto (J1–J5).',
+  manual:'Base: Virginia Woolf, Una habitación propia (1929), cap. 3 (J1–J5); dossiers de hermenéutica y recepción.',
+  sources:[sources.woolf,sources.hermeneutica,sources.recepcion]
+ },
+ 13:{
+  title:'Weltliteratur y escalas de circulación: de Goethe a Borges',
+  paragraphs:[
+   'El concepto de [[weltliteratur|Weltliteratur]], formulado por Goethe ante Eckermann en 1827, abre el horizonte de los intercambios entre literaturas. Sin embargo, conserva jerarquías: elogia una novela china y enseguida reafirma a los antiguos griegos como modelo supremo.',
+   'Desde América Latina, Jorge Luis Borges interviene en «El escritor argentino y la tradición» (1951). Rechaza el color local obligatorio y la imitación pasiva, reivindicando el derecho a apropiarse con libertad de toda la tradición occidental.',
+   'Alexandra Ortiz Wallner amplía el debate hacia circuitos Sur–Sur al documentar cómo el [[testimonio|testimonio]] latinoamericano circula, se traduce y cambia de función en India (pp. 132–135).'
+  ],
+  exampleTitle:'Una obra cambia de escala según el criterio que documentas',
+  example:[
+   'Local, nacional, continental y mundial son [[escala|escalas de análisis]], no etiquetas fijas. Según el criterio que elijas —lugar de escritura, ciudad de edición, lengua de traducción o lectores comprobados—, una misma obra participa en circuitos distintos.',
+   'En la [[cartografia|cartografía grupal]] de esta semana (revisada desde S7 o construida completa en S13), aplica dos criterios de escala y respalda cada vínculo con una fuente verificable.'
+  ],
+  takeaway:'Literatura mundial no es una lista de clásicos famosos: es un campo de intercambios desiguales donde cada escala requiere criterios y fuentes explícitas.',
+  prompt:'Si ubicas una obra del curso en escala «continental» o «mundial», ¿qué dato editorial o de traducción sostiene ese salto de escala?',
+  application:'Construye o revisa con tu equipo la cartografía de circulación y escalas, declarando criterios, una asimetría documentada y vínculos pendientes de archivo.',
+  limit:'Una edición digital disponible o una afinidad temática no prueban recepción mundial efectiva; toda flecha probada exige fuente.',
+  manual:'Base: Goethe–Eckermann (1827); Borges (1951); Ortiz Wallner (2019), pp. 132–135.',
+  sources:[sources.goethe,local('Ortiz Wallner · caso América Latina–India, pp. 132–135 (visor 138–141)','./materiales/world-literature-2019.pdf?v=lc-69cd586a0ccf#page=138')]
+ },
+ 14:{
+  title:'Intertextualidad, hipertextualidad y porosidad: Cervantes, Montalvo y Borges',
+  paragraphs:[
+   'En el capítulo I de Palimpsestos (1982/1989), Gérard Genette organiza la [[transtextualidad|transtextualidad]] en cinco categorías: [[intertextualidad|intertextualidad]] (cita, alusión o plagio), [[paratexto|paratextualidad]] (títulos, prólogos y notas), [[metatextualidad|metatextualidad]] (comentario crítico), [[hipertextualidad|hipertextualidad]] (transformación o imitación) y [[architextualidad|architextualidad]] (género).',
+   'Contrastar Cervantes (Quijote I, IX), Juan Montalvo (Capítulos que se le olvidaron a Cervantes, 1895) y Jorge Luis Borges («Pierre Menard, autor del Quijote», 1939) concreta estas categorías en un diálogo España–Ecuador–Argentina.',
+   'Montalvo practica el [[pastiche|pastiche]] estilístico declarado desde su prólogo «El buscapié». Borges construye un texto con [[porosidad|porosidad entre cuento y ensayo]], donde unas mismas palabras cambian de sentido al cambiar su atribución y su época.'
+  ],
+  exampleTitle:'Imitación estilística frente a cambio de atribución',
+  example:[
+   'En Cervantes (I, IX, A1–B2), la ficción arma una cadena de mediadores: manuscrito arábigo, Cide Hamete Benengeli, traductor morisco y narrador editor. En Montalvo (M1–M2), el escritor ambateño asume abiertamente el reto de imitar la sintaxis y el léxico del siglo XVII.',
+   'En Borges, el narrador cita la frase sobre la historia como «madre de la verdad» y comenta cómo su sentido se transforma al atribuirla a un escritor del siglo XX. Para tu Ficha 5 (análisis o [[recreacion|micro-recreación C9]]), elige tus propios pasajes sin afirmar influencia histórica inversa sobre Cervantes.'
+  ],
+  takeaway:'Genette permite nombrar con precisión qué hace un texto con otro: citarlo, comentarlo, imitar su estilo o reescribirlo en otro género y contexto.',
+  prompt:'¿En qué se diferencia la relación de Montalvo con el Quijote (imitación estilística) de la operación que imagina Borges en «Pierre Menard»?',
+  application:'En la Ficha 5 (250–350 palabras) elige Modalidad A (análisis Cervantes–Montalvo–Borges con Genette) o Modalidad B (micro-recreación de ~120 palabras + ~150 palabras de justificación crítica).',
+  limit:'Una relectura contemporánea cambia nuestra manera de leer un clásico, pero nunca demuestra influencia histórica hacia el pasado ni borra las diferencias de época.',
+  manual:'Base: Genette (1982/1989), cap. I, pp. 9–17; Cervantes (1605), I, IX; Montalvo (1895); Borges (1939).',
+  sources:[local('Cervantes · capítulo IX (pasajes A y B)','./materiales/cervantes.html?v=lc-69cd586a0ccf'),sources.montalvo,sources.menard,local('Gérard Genette · Palimpsestos, cap. I, pp. 9–17 (selección docente)',null)]
+ },
+ 15:{
+  title:'Tematología, teatro y relaciones entre medios: el cuerpo insepulto y el derecho al duelo',
+  paragraphs:[
+   'Con Claudio Guillén, la [[tematologia|tematología]] separa un tema amplio (un problema de sentido) de los motivos concretos que lo materializan y cambian según época y género. Aquí analizamos un problema de larga duración: el cuerpo insepulto y el derecho al duelo.',
+   'Contrastamos el enfrentamiento entre Antígona y Creonte en Sófocles (vv. 446–460) con la versión libre de José Watanabe (Antígona, Lima, 2000, escrita para Yuyachkani). En Watanabe, la voz se desplaza al monólogo de Ismene y la [[porosidad|porosidad entre poesía y teatro]] resuena con el duelo por los desaparecidos en el Perú contemporáneo.',
+   'Después extendemos el contraste a otros medios con Irina Rajewsky, distinguiendo transposición, combinación y referencia dentro de la [[intermedialidad|intermedialidad]].'
+  ],
+  exampleTitle:'De la tragedia clásica a la crónica y el cine sin diálogos',
+  example:[
+   'En la primera parte comparas Sófocles y Watanabe: qué cambia en la voz (diálogo trágico frente al monólogo lírico-escénico de Ismene), en el género y en el horizonte histórico.',
+   'En la segunda parte extiendes el problema del duelo y la ausencia a dos medios distintos: la crónica epistolar de Nicolás Esparza / Gabriela Ruiz Agila (Ataúd en llamas, 2020) y el cortometraje animado sin diálogos Historia de un oso (Gabriel Osorio / Punkrobot, 2014). Observa cómo palabra, imagen, música, silencios y el teatrillo mecánico (referencia intermedial) construyen ausencia sin afirmar adaptación.'
+  ],
+  takeaway:'Un mismo motivo —el derecho al duelo— cambia de sentido al pasar de la tragedia griega a la poesía teatral latinoamericana, la crónica epistolar y la animación sin diálogos.',
+  prompt:'¿Por qué el teatrillo de hojalata en Historia de un oso es una referencia intermedial y no una adaptación de Ataúd en llamas?',
+  application:'Completa en clase la matriz tematológica (Sófocles ↔ Watanabe) y el contraste intermedial (Ataúd en llamas ↔ Historia de un oso) para afinar tu ensayo final. En 15·2 se realiza la 2.ª jornada de microclases.',
+  limit:'Compartir el motivo del duelo no iguala la Atenas clásica, el Perú de 2000, el Guayaquil de 2020 y la dictadura chilena; comparar medios distintos tampoco prueba adaptación.',
+  manual:'Base: Guillén (1985), tematología; Sófocles (vv. 446–460); Watanabe (2000); Rajewsky (2005/2020).',
+  sources:[sources.antigona,sources.ataud,local('Punkrobot · origen de Historia de un oso','https://punkrobot.cl/proyecto/historia-de-un-oso/'),local('Claudio Guillén · Entre lo uno y lo diverso, Crítica, 1985, sección «Los temas: tematología» (ejemplar docente)',null),sources.rajewsky]
+ }
 };
+
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
 const reviewNotes={
- 9:{title:'Revisar el juicio sobre quien narra',paragraphs:[
-  'En el comienzo de La debutante, puede despertarte simpatía la joven que quiere evitar el baile y encuentra una amiga en la hiena. ¿Qué supuesto sobre la rebeldía y la simpatía por un personaje orientó esa primera lectura?',
-  'Cuando la hiena propone usar la cara de Marie, la narradora objeta primero por el riesgo de que encuentren el cadáver y las encarcelen. Luego pide que la maten antes de arrancarle la cara para evitarle dolor. Al volver al comienzo puedes reconocer a la vez la presión del baile y la responsabilidad de la joven en lo que le ocurre a Marie. Otra lectura podría dar más peso a su solicitud de evitarle dolor. Explica qué detalle sostendría esa objeción y qué conservas o revisas después de considerarla.'
- ],sources:[local('Carrington · primer párrafo y diálogo sobre el disfraz de la hiena','https://ciudadseva.com/texto/la-debutante/')],label:'Recuperar a Gadamer y el ejemplo de Bierce'},
- 10:{title:'Una réplica, una operación de lectura y un límite',paragraphs:[
-  'Avellaneda plantea la disputa como una pérdida de ganancia. Cervantes declara que le importa poco. Los dos prólogos documentan cómo interviene cada autor en esa controversia. Para afirmar qué efecto tuvo en las ventas necesitaríamos documentos sobre esas ventas.',
-  'Cuando Cervantes escribe «Dile también», sitúa a su destinatario en el papel de transmitir una réplica. Desde Iser puedes describir la operación que propone el texto: relacionar la amenaza anterior con la respuesta y reconstruir a quién tendría que comunicarla el interlocutor. Luego distingue esa operación de tu reacción personal, como leer el desdén con simpatía o con suspicacia.'
- ],sources:[sources.documentos,sources.recepcion],label:'Recuperar el horizonte de expectativas y el caso Tess'},
- 14:{title:'¿Qué peso tiene la admiración del narrador?',paragraphs:[
-  'Una primera hipótesis atribuye la diferencia de valor entre las dos versiones a los siglos que separan a Cervantes de Menard. Hay un detalle que obliga a precisarla. Al recordar el capítulo XXVI, el narrador cree reconocer la voz de su amigo en unas líneas que, según él mismo admite, Menard nunca reescribió.',
-  'La atribución a un escritor del siglo XX ayuda a explicar la nueva interpretación de la frase sobre la historia. La admiración del narrador ayuda a explicar por qué proclama superior la versión de Menard e incluso oye a su amigo en otro capítulo. La ficha puede distinguir esas dos cuestiones o proponer otra lectura apoyada en los pasajes.'
- ],sources:[sources.menard,local('Cervantes · volver a las palabras que recoge el cuento, B2','./materiales/cervantes.html?v=lc-91bb45b49093#b2')],label:'Volver al cotejo de la frase sobre la historia'},
- 11:{title:'Revisar qué palabra sostiene el efecto',paragraphs:[
-  'En el primer párrafo de «El puerto», «salientes» en Casal y «esbeltas» en Díez-Canedo describen la silueta de los barcos. La oración atribuye el vaivén a las olas o a la marejada. Si en tu primera lectura relacionaste la movilidad de los barcos con el adjetivo, distingue ahora qué impresión de la forma produce cada versión y qué parte de la frase explica el movimiento.',
-  'El manual (p. 135) llama la atención sobre la invisibilidad del traductor. Cuando leíste una sola versión, ¿qué rasgo del puerto o del observador atribuiste directamente a Baudelaire? Explica qué puedes precisar después de leer la otra versión. Una duda concreta para el cotejo guiado es qué describe «élancées» y qué verbo indica de dónde viene el movimiento.'
- ],sources:[local('Testimonios y tabla del taller','#actividad/3-traduccion')],label:'Recuperar el cotejo de «no tiene» y «ya no tiene»'},
- 5:{title:'Qué cambia al leer la imagen junto al texto',paragraphs:[
-  'En el inicio de la página 962 [976], el propio cronista escribe la respuesta que dirige al rey sobre el gobierno del Perú. Leída junto a la lámina anterior, esa intervención da contenido a la postura del autor que responde. El dibujo organiza la relación entre los interlocutores y la prosa desarrolla el consejo que uno de ellos puede ofrecer.',
-  'Rivera llama la atención sobre la capacidad de los dibujos para expresar un juicio político. Al trasladar su pregunta a la audiencia dibujada podemos explicar la autoridad que reclama el cronista dentro del manuscrito. Para estudiar la intervención efectiva de la Corona harían falta documentos de sus decisiones.'
- ],label:'Volver al análisis de Rivera Cusicanqui y de la audiencia real'},
- 6:{title:'Hasta dónde llega la comparación',paragraphs:[
-  'Una objeción pone a prueba una afirmación concreta. Si sostienes que dirigirse a alguien convierte ambas obras en diálogos entre iguales, vuelve a la distribución de los turnos en la audiencia real. Explica qué detalle apoya o dificulta lo que afirmaste. A partir de ahí puedes mantener tu lectura, precisarla o defender otra.'
- ],label:'Volver a la lectura de «Takina/Poema» y al pasaje de Kowii'},
- 2:{title:'Del comentario de Palacio a tu argumento',paragraphs:[
-  'Recupera tus pasajes de Palacio y Machado. Explica qué procedimiento sostiene la comparación, responde una objeción concreta y explica una diferencia formal o contextual. El comentario de la sesión anterior modela el razonamiento; tu ficha debe desarrollar una conclusión propia con evidencias de ambos cuentos.',
-  'No necesitas releer el comentario completo para empezar a escribir. Consúltalo si debes revisar cómo pasas de un indicio a una explicación o cómo delimitas lo que puedes demostrar.'
- ],label:'Consultar el comentario completo de Palacio'},
- 3:{title:'De la disponibilidad a las oportunidades de lectura',paragraphs:[
-  'Guillory llama la atención sobre la distribución del capital cultural: saberes y competencias que reciben valor social, como justificar una interpretación o utilizar una edición crítica. Incluir más autores puede ampliar la representación; para que cambien las oportunidades de aprendizaje también cuentan la enseñanza, el tiempo y las condiciones del alumnado.',
-  'El acceso al texto y el aprendizaje de una práctica de lectura son dimensiones de la transmisión educativa. Un PDF disponible permite consultar una obra. Reconocer la ironía del narrador de Palacio requiere además aprender a relacionar sus afirmaciones con los apoyos que ofrece. La enseñanza, la relectura y la discusión pueden contribuir a ese aprendizaje.',
-  'Un documento institucional permite conocer una acción declarada, como publicar una edición o facilitar su descarga. Interpretar esa acción exige considerar qué ofrece al lector. Afirmar que produjo un aprendizaje requiere otras fuentes, como registros de lectura o trabajos de estudiantes.'
- ],exampleTitle:'Qué documentan C y D',example:[
-  'C: RAE/ASALE presenta la edición del Quijote de 2004 como homenaje y difusión, con texto crítico y estudios. Esto documenta una intervención académica y editorial. No permite afirmar cuántas clases la utilizaron ni cómo la leyeron sus estudiantes.',
-  'D: la presentación de Biblioteca Ayacucho en CLACSO declara la colaboración para ofrecer una selección en acceso abierto. C destaca el texto crítico y los estudios de su edición, mientras que D destaca el acceso abierto a una selección. Ambas iniciativas seleccionan y difunden literatura. Sus presentaciones documentan lo que ofrecen al lector.',
-  'En Palacio, el contraste entre una conclusión del narrador y la razón que ofrece permite examinar su aparente certeza. Aprender esa operación supone adquirir una herramienta para interpretar. El problema de la transmisión educativa comprende quiénes tienen oportunidades de adquirir y practicar herramientas de lectura, además de conseguir los libros. La comparación de selecciones y mediaciones permite examinar cómo se forma el corpus que llega a distintos lectores.'
- ],sources:[local('Dossier · Guillory y capital cultural: explicación en español','./materiales/canon.html?v=lc-91bb45b49093#transmision'),local('Trujillo · Reseña crítica en español, pp. 382–383 (opcional)','./materiales/canon.html?v=lc-91bb45b49093#resena-trujillo'),local('Lecturas opcionales en español y guía para el artículo en francés','./materiales/canon.html?v=lc-91bb45b49093#fuentes-canon'),local('C · Presentación de la edición conmemorativa del Quijote','https://www.asale.org/obras-academicas/ediciones-conmemorativas/el-quijote'),local('D · Presentación de Biblioteca Ayacucho en CLACSO','https://libreria.clacso.org/biblioteca_ayacucho/')],label:'Recuperar la explicación de valor, selección y canonización'},
- 4:{title:'Una obra en dos selecciones',paragraphs:['El ejemplo ilustra razones distintas para incluir una obra; no resuelve todo el trabajo. Cada selección contiene cuatro obras y el producto completo aplica al menos tres conceptos.'],exampleTitle:'Ejemplo parcial con Palacio',example:[
-  'Reseña breve. Un hombre muerto a puntapiés presenta una pesquisa que intenta explicar un asesinato a partir de información insuficiente. El narrador mezcla razonamiento y conjetura, y compromete la confianza en su relato.',
-  'Elección personal, propuesta por una integrante ficticia del grupo. Volvería a este cuento por la extrañeza de su investigación: el contraste entre tono seguro y razones débiles desestabiliza mi confianza. Relaciono ese efecto con la extrañeza discutida por Bloom. El análisis de las pp. 34–35 de la edición del Consejo de la Judicatura (2013) sostiene mi valoración; no demuestra por sí solo originalidad absoluta.',
-  'Propuesta institucional. Para un taller de lectura de una biblioteca universitaria, incluiríamos el cuento para practicar la distinción entre narrador y autor y la evaluación de las razones de una interpretación. El capital cultural, trabajado con Guillory, permite explicar qué herramientas de lectura queremos ayudar a desarrollar y qué acompañamiento necesitan los lectores. La edición gratuita facilita el acceso; no garantiza ese aprendizaje.'
- ],explanation:'Comparación en un apartado propio. La obra permanece, pero las razones cambian: en la selección personal importa una experiencia valorada de relectura; en la institucional, también las oportunidades de aprendizaje de un público. El ejemplo aplica dos conceptos; el trabajo completo debe aplicar al menos tres, sin forzarlos en cada obra.',sources:[local('Dossier · consigna y comparación independiente','./materiales/canon.html?v=lc-91bb45b49093#ficha2'),local('Palacio · pp. 34–35','https://www.funcionjudicial.gob.ec/resources/pdf/publicaciones/unhombremuertoapuntapies.pdf#page=34')],label:'Recuperar tipos de canon, repertorio y ejemplo de Palacio'},
- 7:{title:'Del testimonio a los registros de circulación',paragraphs:[
-  'Recupera en la pieza de Esparza una decisión de composición y distingue voz testimonial, paratexto e interpretación. Utiliza esa distinción para revisar los registros de la cartografía: identifica qué agente, medio y relación documenta cada fuente, y qué no permite afirmar.',
-  'Trabaja con los pasajes y registros que ya preparaste. El comentario completo queda disponible para consultar la secuencia temporal, la nota de correspondencia y los límites de las inferencias; no se añade otra lectura.'
- ],label:'Consultar el comentario completo de Ruiz Agila / Esparza'},
- 13:{title:'Cómo precisar una relación del mapa de Guayaquil',paragraphs:[
-  'En un primer mapa podría leerse «El testimonio de Esparza llegó a todo Ecuador». Al volver a las fuentes aparecen dos relaciones que sí podemos precisar. Por el lugar de la experiencia, la escena pertenece al Guayaquil de la pandemia. La nota de la p. 43 identifica la despedida de Esparza como parte de su correspondencia con Gabriela Ruiz Agila.',
-  'Al usar un segundo criterio, el lugar de edición, el mapa se amplía. Los créditos del libro sitúan a la Universidad de las Artes en Guayaquil y a Mecánica Giratoria en Quito. Podemos seguir la despedida desde la correspondencia hasta la página de un libro en cuya edición participaron agentes de ambas ciudades. Para documentar una lectura en otra ciudad serviría, por ejemplo, una reseña publicada allí.',
-  'También se distinguen las funciones: Esparza cuenta la experiencia, Ruiz Agila compone la crónica y los créditos identifican a quienes participaron en la edición. Para atribuir a alguien una decisión concreta sobre qué se publicó o se excluyó, habría que encontrar una fuente que documente esa decisión.'
- ],sources:[local('Ruiz Agila · nota sobre la correspondencia de Esparza, p. 43 (página 3 del visor de la selección)','./materiales/ruiz-agila-esparza-41-43.pdf?v=lc-91bb45b49093#page=3'),local('Ataúd en llamas · créditos de la edición, p. 3 del libro completo','./materiales/ataud-en-llamas.pdf?v=lc-91bb45b49093#page=3')],label:'Volver a Goethe y al ejemplo de Ortiz Wallner'}
+ 9:{
+  title:'Revisar qué presupuesto orientó tu lectura',
+  paragraphs:[
+   'Al volver sobre Carrington y Bierce en esta segunda sesión, no busques únicamente «la sorpresa» del cierre. Pregunta qué [[presupuesto|presupuestos]] sobre [[verosimilitud|verosimilitud]], empatía o tiempo llevabas al empezar a leer.',
+   'Formula una lectura rival apoyada en un detalle concreto y explica con pasajes localizados qué cambias, precisas o decides sostener.'
+  ],
+  takeaway:'La revisión hermenéutica justifica con pasajes por qué una hipótesis cambia, se afina o resiste una lectura rival.',
+  prompt:'¿Qué pasaje exacto de Carrington o Bierce usaría otro lector para discutir tu interpretación?',
+  sources:[local('Dossier de hermenéutica','./materiales/hermeneutica.html?v=lc-69cd586a0ccf'),local('Carrington · La debutante','https://ciudadseva.com/texto/la-debutante/'),local('Bierce · El incidente del Puente del Búho','https://web.seducoahuila.gob.mx/biblioweb/upload/ElincidentePuenteBuho.pdf')],
+  label:'Recuperar a Gadamer y el procedimiento hermenéutico'
+ },
+ 10:{
+  title:'Separar horizonte histórico, escena y opinión personal',
+  paragraphs:[
+   'Al redactar tu Ficha 4 sobre Ibsen (I1, I2 e I3), comprueba qué prueba sostiene cada afirmación. El rechazo teatral alemán de 1880 y la carta a Nationaltidende documentan un [[horizonte|horizonte de expectativas]] histórico (Jauss).',
+   'El portazo fuera de escena frente a Nora arrodillada muestran operaciones del [[lector|espectador implícito]] (Iser). Tu preferencia personal sirve como punto de partida, pero no reemplaza a Jauss ni a Iser; declara también los [[limites-interpretacion|límites]] de estas fuentes (Eco).'
+  ],
+  takeaway:'Cada plano de recepción exige su evidencia: archivo fechado para Jauss, estructura escénica para Iser y alcance delimitado para Eco.',
+  prompt:'¿Tu borrador distingue claramente qué protestó Ibsen en 1880 de lo que tú opinas hoy sobre el portazo de Nora?',
+  sources:[sources.ibsen,sources.recepcion,sources.documentos],
+  label:'Recuperar el desarrollo de recepción y el caso Tess'
+ },
+ 14:{
+  title:'Precisar categorías de Genette y límites de la reescritura',
+  paragraphs:[
+   'Antes de cerrar la Ficha 5, comprueba si nombras una cita literal ([[intertextualidad|intertextualidad]]), el comentario del narrador ([[metatextualidad|metatextualidad]]) o una imitación/transformación global ([[hipertextualidad|hipertextualidad]], como en el [[pastiche|pastiche]] de Montalvo o el proyecto atribuido a Menard).',
+   'Si eliges la [[recreacion|micro-recreación (C9)]], asegura que tu justificación crítica (~150 palabras) explique con rigor qué operación transtextual realizaste y qué cambia al mudar época o género.'
+  ],
+  takeaway:'Nombrar con exactitud las categorías de Genette evita reducir toda relación entre textos a una vaga «influencia».',
+  prompt:'En tu Ficha 5, ¿se reconoce qué voz pertenece a Cervantes, cuál a Montalvo o Borges y cuál a tu propio análisis?',
+  sources:[sources.menard,sources.montalvo,local('Cervantes · capítulo IX (pasajes A y B)','./materiales/cervantes.html?v=lc-69cd586a0ccf')],
+  label:'Volver al marco de Genette y Cervantes–Montalvo–Borges'
+ },
+ 11:{
+  title:'Verificar qué palabra sostiene realmente el efecto',
+  paragraphs:[
+   'Antes de entregar tu comentario de traducción (350–450 palabras), subraya cada efecto interpretativo propuesto. Comprueba en la frase completa de Casal y Díez-Canedo si depende de esa palabra o de otra estructura sintáctica.',
+   'Incluye una duda concreta para el [[cotejo|cotejo]] del francés y evita atribuir intenciones biográficas no documentadas a los traductores.'
+  ],
+  takeaway:'Un comentario sólido vincula cada variación léxica o sintáctica con la oración completa y declara su alcance frente al francés.',
+  prompt:'¿Alguna de tus tres diferencias se apoya todavía en «suena más poético» en lugar de un efecto verificable en la escena?',
+  sources:[sources.puerto,local('Baudelaire · facsímil original de 1869 en Wikisource','https://fr.wikisource.org/wiki/Page:Baudelaire_-_Petits_po%C3%A8mes_en_prose_1868.djvu/128')],label:'Recuperar los pasos del cotejo de traducción'
+ },
+ 5:{
+  title:'Qué cambia al leer la imagen junto al texto',
+  paragraphs:[
+   'Al leer el inicio de 962 [976] junto a la lámina 961 [975], pon a prueba tu primera hipótesis visual. Comprueba qué confirma, matiza o corrige la palabra escrita respecto del reparto de autoridad en el dibujo.',
+   'Distingue siempre lo que muestra el manuscrito de Guamán Poma de lo que requeriría documentación sobre la respuesta efectiva de la Corona ([[destinatario|destinatario vs. público]]).'
+  ],
+  takeaway:'Contrastar lámina y prosa escrita obliga a revisar las primeras impresiones sobre la autoridad en la crónica colonial.',
+  prompt:'¿Qué expresión exacta del folio 962 [976] afina o contradice tu lectura inicial del dibujo?',
+  label:'Volver al análisis de Rivera Cusicanqui y de la audiencia real'
+ },
+ 6:{
+  title:'Hasta dónde llega la comparación',
+  paragraphs:[
+   'Una objeción seria pone a prueba una afirmación concreta. Si sostienes que dirigirse a un interlocutor vuelve equivalentes ambas obras, revisa cómo cambian [[destinatario|destinatario]], [[oralitura|oralitura]] y [[mediacion|mediación]] entre la crónica colonial y el poema bilingüe.',
+   'Apóyate en un detalle localizado de cada obra, precisa tu tesis y declara el alcance de tu lectura del castellano.'
+  ],
+  takeaway:'Responder una objeción con evidencia de ambos textos fortalece la comparación sin borrar sus cuatro siglos de distancia.',
+  prompt:'¿Declaraste explícitamente qué puedes observar en castellano y qué requeriría apoyo lingüístico en ruma simi?',
+  label:'Volver a la lectura de «Takina/Poema» y al pasaje de Kowii'
+ },
+ 2:{
+  title:'Del comentario de procedimiento a tu argumento',
+  paragraphs:[
+   'Recupera tus pasajes de Palacio y Machado. Explica qué [[criterio-comparacion|criterio]] sostiene el contraste, responde una objeción concreta y conserva una diferencia formal o contextual.',
+   'Verifica que tu Ficha 1 (250–350 palabras) reúna tesis, análisis relacionado de ambos cuentos, diferencia, objeción con respuesta y límite, con tus propias citas.'
+  ],
+  takeaway:'Una ficha comparativa no yuxtapone dos resúmenes: hace dialogar dos pasajes alrededor de una sola pregunta crítica.',
+  prompt:'¿Tu conclusión evita afirmar un contacto histórico que los cuentos por sí solos no demuestran?',
+  label:'Consultar los cuatro pasos de demostración'
+ },
+ 3:{
+  title:'De la disponibilidad a las oportunidades de lectura',
+  paragraphs:[
+   'John Guillory destaca la distribución desigual del [[capital-cultural|capital cultural]]: saberes valorados socialmente como argumentar una interpretación o usar una edición crítica. Tener acceso a un archivo ayuda, pero apropiarse de esas prácticas requiere acompañamiento educativo.',
+   'Contrasta las intervenciones editoriales documentadas en C (RAE/ASALE) y D (CLACSO/Ayacucho): qué ofrecen al lector y qué no prueban sin registros reales de lectura.'
+  ],
+  exampleTitle:'Qué documentan C y D',
+  example:[
+   'C: RAE/ASALE presenta la edición conmemorativa del Quijote (2004) con texto crítico y estudios; documenta una intervención académica y editorial.',
+   'D: Biblioteca Ayacucho en CLACSO destaca el acceso abierto a una selección latinoamericana. Sus presentaciones documentan qué ofrecen, no cómo leyeron esos libros distintos estudiantes.'
+  ],
+  takeaway:'Disponer gratuitamente de un libro (acceso material) y aprender a interpretarlo críticamente (transmisión escolar) requieren condiciones distintas.',
+  prompt:'¿Qué ayuda concreta necesitaste en clase para leer la ironía de Palacio que el solo archivo PDF no te daba?',
+  sources:[local('Dossier · Guillory y capital cultural','./materiales/canon.html?v=lc-69cd586a0ccf#transmision'),local('Trujillo · Reseña crítica (opcional)','./materiales/canon.html?v=lc-69cd586a0ccf#resena-trujillo'),local('C · RAE/ASALE','https://www.asale.org/obras-academicas/ediciones-conmemorativas/el-quijote'),local('D · CLACSO/Ayacucho','https://libreria.clacso.org/biblioteca_ayacucho/')],
+  label:'Recuperar valor, selección y canonización'
+ },
+ 4:{
+  title:'Una obra en dos selecciones',
+  paragraphs:['El ejemplo ilustra razones distintas para incluir una misma obra; no resuelve todo el trabajo. Cada selección contiene cuatro obras y el producto completo aplica al menos tres conceptos.'],
+  exampleTitle:'Ejemplo parcial con Palacio',
+  example:[
+   'Reseña breve: Un hombre muerto a puntapiés presenta una pesquisa construida con información insuficiente donde el narrador mezcla conjetura y certeza.',
+   'Elección personal (ficticia): la extrañeza de una voz segura con razones débiles (Bloom), apoyada en pp. 34–35.',
+   'Propuesta institucional: taller de biblioteca universitaria para practicar la distinción entre narrador y autor y el análisis de evidencias ([[capital-cultural|capital cultural]], Guillory).'
+  ],
+  explanation:'En el apartado independiente de comparación se explica qué cambia al pasar del gusto personal al público y propósito institucionales.',
+  takeaway:'Comparar la selección personal con la institucional hace visibles las reglas, destinatarios y límites de cada canon.',
+  prompt:'En el espacio independiente de comparación, ¿explicaron qué criterio cambió o qué desacuerdo resolvió el equipo?',
+  sources:[local('Dossier · consigna y comparación independiente','./materiales/canon.html?v=lc-69cd586a0ccf#ficha2'),local('Palacio · pp. 34–35','https://www.funcionjudicial.gob.ec/resources/pdf/publicaciones/unhombremuertoapuntapies.pdf#page=34')],
+  label:'Recuperar tipos de canon y repertorio'
+ },
+ 7:{
+  title:'Del testimonio a los registros de circulación',
+  paragraphs:[
+   'Recupera tus notas sobre Martínez y Esparza/Ruiz Agila distinguiendo [[testimonio|voz testimonial]], [[paratexto|paratexto]] y circuito. Cada flecha documentada de la [[cartografia|cartografía]] debe incluir su fuente y página o enlace.',
+   'Conserva el mapa y su comentario para retomarlos o ampliarlos con escalas en la semana 13.'
+  ],
+  takeaway:'En una cartografía rigurosa, las relaciones comprobadas llevan fuente exacta y las conexiones por investigar quedan marcadas como hipótesis.',
+  prompt:'¿Cada flecha de su mapa distingue con claridad un vínculo editorial probado de una afinidad temática?',
+  label:'Consultar las distinciones de la sesión 1'
+ },
+ 13:{
+  title:'Precisar escalas y fuentes en la cartografía',
+  paragraphs:[
+   'Antes de cerrar la cartografía grupal, comprueba que cada afirmación de [[escala|escala]] (local, nacional, continental o mundial) declare su criterio: lugar de experiencia, ciudad de edición, lengua o recepción comprobada.',
+   'Separa con claridad los vínculos verificados en fuente real de las conexiones marcadas «por investigar».'
+  ],
+  takeaway:'Definir criterios de escala y verificar cada fuente convierte un esquema gráfico en una cartografía crítica.',
+  prompt:'¿Qué asimetría concreta de edición, lengua o acceso hace visible el mapa de su equipo?',
+  sources:[sources.goethe,local('Ruiz Agila · nota de correspondencia, p. 43','./materiales/ruiz-agila-esparza-41-43.pdf?v=lc-69cd586a0ccf#page=3'),local('Ortiz Wallner · caso América Latina–India, pp. 132–135','./materiales/world-literature-2019.pdf?v=lc-69cd586a0ccf#page=138')],
+  label:'Volver a Goethe, Borges y Ortiz Wallner'
+ }
 };
+
+export function recapItemsFor(week,{review=false}={}){
+ const src=review&&reviewNotes[week]?reviewNotes[week]:theoryNotes[week];
+ if(!src)return [];
+ const out=[];
+ if(src.title)out.push([src.title,plainText(src.takeaway||src.paragraphs?.[0]||'')]);
+ if(src.application)out.push(['Aplicación',plainText(src.application)]);
+ if(src.limit)out.push(['Precisión metodológica',plainText(src.limit)]);
+ return out;
+}
+
 export function theoryNoteHtml(week,{review=false}={}){
- if(review&&reviewNotes[week]){const r=reviewNotes[week];return `<section class="theory-review"><h3>${esc(r.title)}</h3>${r.paragraphs.map(p=>`<p>${esc(p)}</p>`).join('')}${r.example?`<h4>${esc(r.exampleTitle)}</h4>${r.example.map(p=>`<p>${esc(p)}</p>`).join('')}`:''}${r.explanation?`<p>${esc(r.explanation)}</p>`:''}${r.sources?`<details class="theory-sources"><summary>Fuentes y alcance de esta explicación</summary><p class="caption">Síntesis y aplicación docente; los ejemplos no atribuyen a los autores un análisis de nuestro grupo.</p><ul>${r.sources.map(s=>`<li><a href="${esc(s.href)}"${s.href.startsWith('http')?' target="_blank" rel="noopener noreferrer"':''}>${esc(s.label)}</a></li>`).join('')}</ul></details>`:''}<details class="theory-recovery"><summary>${esc(r.label)}</summary>${theoryNoteHtml(week)}</details></section>`;}
- const n=theoryNotes[week];if(!n)return '';
- const paragraphs=items=>items.map(p=>`<p>${esc(p)}</p>`).join('');
+ const diagram=diagramHtml(week);
+ if(review&&reviewNotes[week]){
+  const r=reviewNotes[week];
+  return `<section class="theory-review"><h3>${esc(r.title)}</h3>${r.paragraphs.map(p=>`<p>${prose(p)}</p>`).join('')}${r.example?`<h4>${esc(r.exampleTitle)}</h4>${r.example.map(p=>`<p>${prose(p)}</p>`).join('')}`:''}${r.explanation?`<p>${prose(r.explanation)}</p>`:''}${r.takeaway?`<p class="theory-takeaway"><strong>Idea central:</strong> ${prose(r.takeaway)}</p>`:''}${r.prompt?`<p class="theory-prompt">${uiIcon('question')}<span><strong>Para comprobar tu lectura:</strong> ${prose(r.prompt)}</span></p>`:''}${r.sources?`<details class="theory-sources"><summary>Fuentes y alcance de esta explicación</summary><p class="caption">Síntesis y aplicación docente; los ejemplos orientan el método sin sustituir tu propia lectura.</p><ul>${r.sources.map(s=>`<li><a href="${esc(s.href)}"${s.href.startsWith('http')?' target="_blank" rel="noopener noreferrer"':''}>${esc(s.label)}</a></li>`).join('')}</ul></details>`:''}<details class="theory-recovery"><summary>${esc(r.label)}</summary>${theoryNoteHtml(week)}</details></section>`;
+ }
+ const n=theoryNotes[week];if(!n)return diagram;
+ const paragraphs=items=>items.map(p=>`<p>${prose(p)}</p>`).join('');
  const example=workedExampleHtml(week,n);
- const walkthrough=n.walkthrough?`<ol class="theory-reasoning">${n.walkthrough.map(s=>`<li><p><strong>${esc(s.title)}.</strong> ${esc(s.text)}</p></li>`).join('')}</ol>`:'';
- return `<section class="theory-development" aria-label="Desarrollo y aplicación teórica"><h3>${esc(n.title)}</h3>${paragraphs(n.paragraphs)}${example||`<h4>${esc(n.exampleTitle)}</h4>${paragraphs(n.example)}${walkthrough}`}${n.extra?`<h4>${esc(n.extra.title)}</h4>${paragraphs(n.extra.paragraphs)}`:''}<p class="theory-application"><strong>${[3,4].includes(week)?'Relación entre los conceptos.':'Aplicación al trabajo de esta clase.'}</strong> ${esc(n.application)}</p><p><strong>Límite de la interpretación.</strong> ${esc(n.limit)}</p><details class="theory-sources"><summary>Fuentes y alcance de esta explicación</summary><p class="caption">Síntesis docente y ejemplos de aplicación. En Lecturas encontrarás las selecciones de trabajo; aquí puedes consultar las fuentes que fundamentan la explicación.</p><ul>${n.sources.map(s=>s.href?`<li><a href="${esc(s.href)}"${s.field?` data-goto-field="${esc(s.field)}"`:''}${s.href.startsWith('http')?' target="_blank" rel="noopener noreferrer"':''}>${esc(s.label)}</a></li>`:`<li>${esc(s.label)}</li>`).join('')}</ul></details></section>`;
+ const walkthrough=n.walkthrough?`<ol class="theory-reasoning">${n.walkthrough.map(s=>`<li><p><strong>${esc(s.title)}.</strong> ${prose(s.text)}</p></li>`).join('')}</ol>`:'';
+ return `<section class="theory-development" aria-label="Desarrollo y aplicación teórica"><h3>${esc(n.title)}</h3>${paragraphs(n.paragraphs)}${diagram}${example||`<h4>${esc(n.exampleTitle)}</h4>${paragraphs(n.example)}${walkthrough}`}${n.extra?`<h4>${esc(n.extra.title)}</h4>${paragraphs(n.extra.paragraphs)}`:''}${n.takeaway?`<p class="theory-takeaway"><strong>Idea central:</strong> ${prose(n.takeaway)}</p>`:''}${n.prompt?`<p class="theory-prompt">${uiIcon('question')}<span><strong>Para comprobar tu lectura:</strong> ${prose(n.prompt)}</span></p>`:''}<p class="theory-application"><strong>${[3,4].includes(week)?'Relación entre los conceptos.':'Aplicación al trabajo de esta clase.'}</strong> ${prose(n.application)}</p><p><strong>Límite de la interpretación.</strong> ${prose(n.limit)}</p>${n.manual?`<p class="manual-source">${esc(n.manual)}</p>`:''}<details class="theory-sources"><summary>Fuentes y alcance de esta explicación</summary><p class="caption">Síntesis docente y orientaciones de método. En la pestaña Lecturas encontrarás las selecciones de trabajo.</p><ul>${n.sources.map(s=>s.href?`<li><a href="${esc(s.href)}"${s.field?` data-goto-field="${esc(s.field)}"`:''}${s.href.startsWith('http')?' target="_blank" rel="noopener noreferrer"':''}>${esc(s.label)}</a></li>`:`<li>${esc(s.label)}</li>`).join('')}</ul></details></section>`;
 }

@@ -48,32 +48,32 @@ export const weeks=[
   {
     "week": 10,
     "title": "Recepción y límites de la lectura",
-    "description": "Docencia: horizonte de expectativas en Jauss, lector implícito e indeterminación en Iser, límites interpretativos en Eco. Práctica: caso Tess del manual, pp. 120–122 en aula, y contraste con dos documentos de recepción. Autónomo: dossier de 4 páginas y ficha 4. Evidencia: distinguir lector textual, lectura personal y recepción histórica documentada."
+    "description": "Docencia: horizonte de expectativas en Jauss, lector/espectador implícito en Iser y límites interpretativos en Eco. Práctica: contraste teatral de los dos finales de Casa de muñecas de Ibsen (1879 vs. 1880) y carta a Nationaltidende, junto al caso Tess del manual (pp. 120–122) en aula. Autónomo: dossier de recepción, selección de Ibsen y Ficha 4 (alternativa en Biblioteca: Avellaneda/Cervantes). Evidencia: distinguir horizonte histórico, espectador implícito y respuesta personal."
   },
   {
     "week": 11,
     "title": "Un texto y dos traducciones",
-    "description": "Docencia: traducción como mediación y lectura cercana; visibilidad del traductor. Práctica: cotejar Le Port con Casal y Díez-Canedo en tres lugares precisos e iniciar el comentario. Autónomo: versiones completas de Casal y Díez-Canedo, manual de Domínguez, Saussy y Villanueva, pp. 133–136 hasta antes de «Transducción», y terminación del comentario de 400–500 palabras. Los segmentos franceses de la tabla se cotejan en clase con guía docente; no se exige leer el original completo por cuenta propia."
+    "description": "Docencia: traducción como mediación y lectura cercana; visibilidad del traductor. Práctica: cotejar Le Port (Baudelaire, 1869) con Casal y Díez-Canedo en tres lugares precisos e iniciar el comentario. Autónomo: material local de El puerto, manual de Domínguez, Saussy y Villanueva, pp. 133–136 hasta antes de «Transducción», y terminación del comentario de 350–450 palabras."
   },
   {
     "week": 12,
-    "title": "Métodos en contraste y enseñanza",
-    "description": "Docencia: situar históricamente y contrastar análisis formal y narrativo, hermenéutica contextual y recepción: objeto, procedimiento, evidencia y límites de cada enfoque. Práctica: aplicar dos enfoques a pasajes ya leídos y revisar una explicación automática sin fuentes; primera jornada de microclases. Autónomo: preparación o revisión de microclase y esquema del ensayo. Evidencia: matriz de métodos, sin lectura nueva."
+    "title": "Métodos, ensayo y auditoría de IA",
+    "description": "Docencia: contrastar enfoque formal/retórico y hermenéutica materialista o de género, porosidad entre ensayo y ficción especulativa, y hermenéutica aplicada a problemáticas actuales con Virginia Woolf («Judith Shakespeare», Una habitación propia). Práctica: matriz de dos métodos + auditoría crítica de una explicación generada por IA (Nivel 3); primera jornada de microclases. Autónomo: lectura breve de Woolf (J1–J5), preparación de microclase y esquema del ensayo."
   },
   {
     "week": 13,
     "title": "Literatura mundial y mapas literarios",
-    "description": "Docencia: origen de Weltliteratur en Goethe; definir escalas continental, nacional y local, con ejemplos y tensiones. Práctica: caso Sur–Sur de Ortiz Wallner, pp. 132–135 en aula; revisar la misma cartografía iniciada en la semana 7 mediante dos criterios de escala, atendiendo al lugar de producción y a la circulación documentada. Autónomo: Goethe, 1–2 páginas, e inicio de Borges. Evidencia: cartografía revisada que justifica las escalas y sus límites."
+    "description": "Docencia: Weltliteratur en Goethe (1827), tradición y escalas en Borges («El escritor argentino y la tradición», 1951) y circuitos Sur–Sur en Ortiz Wallner (pp. 132–135). Práctica: cartografía grupal de circulación y escalas (revisa el mapa de la semana 7 si existe, o se construye completa y autónoma en la semana 13). Autónomo: Goethe, selección de Borges e inicio de «Pierre Menard». Evidencia: cartografía grupal única con escalas, fuentes y límites."
   },
   {
     "week": 14,
-    "title": "Intertextualidad y reescritura",
-    "description": "Docencia: distinguir intertextualidad y otras relaciones transtextuales con Genette. Práctica: cotejar Quijote–Pierre Menard, cita y contexto; ubicar su diálogo entre España y Argentina y su inscripción transcontinental. Autónomo: terminar Borges, fragmentos de Cervantes y capítulo I de Genette; ficha 5. La lectura retrospectiva no demuestra influencia histórica inversa."
+    "title": "Intertextualidad, reescritura y recreación",
+    "description": "Docencia: relaciones transtextuales con Genette y porosidad cuento–ensayo. Práctica: diálogo España–Ecuador–Argentina entre Cervantes (Quijote I, IX), Juan Montalvo (Capítulos que se le olvidaron a Cervantes) y Borges («Pierre Menard»). Autónomo: terminar Borges, recortes de Cervantes y Montalvo, capítulo I de Genette y Ficha 5 (modalidad analítica o micro-recreación breve C9 con justificación crítica)."
   },
   {
     "week": 15,
-    "title": "Tematología y relaciones entre medios",
-    "description": "Docencia: sistematizar tema, motivo y variación histórica con Guillén; violencia y deshumanización en Palacio–Machado como comparación entre literaturas ecuatoriana y brasileña. Práctica: breve extensión intermedial con Ataúd en llamas e Historia de un oso, microclases y taller del ensayo. Autónomo: revisar el borrador sin lectura nueva. Evidencia: matriz tematológica con diferencias formales y contextuales."
+    "title": "Tematología, teatro y relaciones entre medios",
+    "description": "Docencia: tema, motivo y variación histórica con Guillén; teatro y porosidad poesía/teatro en torno al cuerpo insepulto y el derecho al duelo: Sófocles (Antígona, vv. 446–460) y José Watanabe (Antígona, 2000). Práctica: matriz tematológica, extensión intermedial con Ataúd en llamas e Historia de un oso (Rajewsky), segunda jornada de microclases y taller del ensayo. Autónomo: selección breve de Antígona y revisión del borrador del ensayo."
   },
   {
     "week": 16,
@@ -140,42 +140,42 @@ export const minimumContents=[
     "module": 3,
     "title": "La hermenéutica Literaria: Teoría de la recepción",
     "weeks": "10",
-    "evidence": "Distinguir Jauss e Iser; comparar dos documentos de recepción y el trabajo del lector."
+    "evidence": "Distinguir Jauss, Iser y Eco contrastando los dos finales de Casa de muñecas de Ibsen (1879–1880) y su carta pública."
   },
   {
     "module": 3,
     "title": "Métodos Modernos y Contemporáneos. Teoría de la Recepción",
     "weeks": "10–12",
-    "evidence": "Matriz: comparar objeto, procedimiento, evidencias y límites de dos enfoques aplicados."
+    "evidence": "Matriz sobre Virginia Woolf («Judith Shakespeare»): comparar objeto, procedimiento, porosidad de géneros, evidencias y límites de dos enfoques."
   },
   {
     "module": 3,
     "title": "Hermenéutica aplicada y problemáticas actuales.",
     "weeks": "11–12",
-    "evidence": "Comentario de traducción y contraste de interpretaciones contemporáneas con evidencias."
+    "evidence": "Comentario de traducción (Baudelaire/Casal/Díez-Canedo) y auditoría crítica de una explicación generada por IA sobre Woolf."
   },
   {
     "module": 4,
     "title": "El origen del concepto de literatura universal: Weltliteratur",
     "weeks": "13; anticipación 1",
-    "evidence": "Lectura de Goethe y discusión de apertura, jerarquía y circulación."
+    "evidence": "Contraste entre Goethe (1827) y Borges («El escritor argentino y la tradición», 1951) sobre apertura, jerarquía y circulación."
   },
   {
     "module": 4,
     "title": "Literaturas continentales, nacionales y locales: definiciones, ejemplos y tensiones.",
     "weeks": "13; transversal",
-    "evidence": "Cartografía revisada: definir cada escala, dar ejemplos y explicar una tensión de circulación."
+    "evidence": "Cartografía de circulación y escalas: definir dos criterios de escala, dar ejemplos documentados y explicar una tensión."
   },
   {
     "module": 4,
     "title": "Intertextualidad: diálogos entre textos de diferentes escalas (continental y nacional y local).",
     "weeks": "14",
-    "evidence": "Ficha 5: cita y contexto en Cervantes–Borges; explicar su diálogo entre espacios literarios."
+    "evidence": "Ficha 5 (analítica o micro-recreación C9): diálogo España–Ecuador–Argentina entre Cervantes, Montalvo y Borges con Genette."
   },
   {
     "module": 4,
     "title": "Tematología: estudio comparado de temas recurrentes en diferentes literaturas.",
     "weeks": "2, 7, 15",
-    "evidence": "Matriz Palacio–Machado: tema, motivos y variaciones en literaturas ecuatoriana y brasileña."
+    "evidence": "Matriz Sófocles–Watanabe (teatro, poesía y derecho al duelo) y contraste intermedial con Ataúd en llamas e Historia de un oso."
   }
 ];

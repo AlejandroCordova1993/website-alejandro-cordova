@@ -12,8 +12,8 @@
 .weekly-plan details{scroll-margin-top:100px}
 @media(max-width:740px){.side-item .work-progress .status-chip{display:inline-flex}.side-item{min-width:220px;max-width:245px}.side-item .work-progress{font-size:12px}.week-shortcut{padding:12px 22px;display:flex;align-items:center;gap:12px}.week-shortcut label{margin:0;flex-shrink:0}.week-shortcut select{max-width:calc(100% - 130px)}.project-stages .work-progress{grid-column:2}.destination-note{white-space:normal}.weekly-plan details{scroll-margin-top:22px}}
 @media(max-height:820px) and (min-width:741px){#class-dialog{padding:18px 4vw}.class-toolbar{gap:10px;padding-bottom:12px}.class-slide{padding:14px 2px}.class-slide h2{font-size:clamp(28px,3.1vw,43px);line-height:1.15;margin:12px 0 16px}.class-slide p{font-size:clamp(18px,1.8vw,23px);line-height:1.4}.class-detail{font-size:18px;line-height:1.4;margin-top:16px;padding-top:14px}.class-pair p{font-size:19px}.class-pair h3{font-size:23px}}
-.teaching-plan,.unit-tasks,.course-assessment{margin:42px 0;padding-top:24px;border-top:1px solid var(--line)}
-.teaching-plan h2,.unit-tasks h2,.course-assessment h2{margin-bottom:18px}
+.teaching-plan,.unit-tasks,.course-assessment{margin:20px 0;padding-top:16px;border-top:1px solid var(--line)}
+.teaching-plan h2,.unit-tasks h2,.course-assessment h2{margin-bottom:12px}
 /* Contenidos mínimos: tarjeta neutra. Tareas de unidad (verde) y materiales docentes (ocre) usan .tone-card. */
 .minimum-list{margin:24px 0;padding:8px 24px 16px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-panel)}
 .unit-task,.teacher-resources{margin:24px 0}
@@ -26,9 +26,9 @@
 .weekly-plan summary>span:nth-child(2){min-width:0;overflow-wrap:break-word}
 .weekly-body{padding:0 0 14px 44px}.weekly-body p{margin:0 0 12px}
 .unit-task .tone-body>p{margin:0 0 12px}
-.assessment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:24px 0}
-.assessment-grid article{padding:22px 24px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-panel)}
-.assessment-grid h3{margin:10px 0}.course-assessment>details{margin:20px 0}.course-assessment>details p{margin:12px 0}
+.assessment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}
+.assessment-grid article{padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-panel)}
+.assessment-grid h3{margin:6px 0}.course-assessment>details{margin:14px 0}.course-assessment>details p{margin:8px 0}
 .resource-role{color:var(--muted)}.teacher-resources .resource-grid{margin-top:22px;grid-template-columns:1fr}
 @media(max-width:650px){.assessment-grid{grid-template-columns:1fr}.minimum-list{padding:4px 16px 12px}.assessment-grid article{padding:18px 16px}.weekly-body{padding-left:0}.weekly-plan summary{gap:12px}}
 :root{--control-line:#717d89;--ok:#123c69;--ok-bg:#e7eef4;--ok-border:#afc0d1;--review:#101820;--review-bg:#e8e5dc;--review-border:#c3c0b5;--alert-icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.6' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7.5v6M12 16.6v.1'/%3E%3C/svg%3E")}
