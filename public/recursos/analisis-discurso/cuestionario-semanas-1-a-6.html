@@ -1,0 +1,1217 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cuestionario · Análisis del discurso · Semanas 1–6</title>
+<style>
+:root{color-scheme:light;--ink:#183535;--teal:#105b51;--muted:#4f635f;--line:#c4d0c8;--paper:#fffef9;--canvas:#f4f2e9;--red:#852e24}
+*{box-sizing:border-box}body{margin:0;background:var(--canvas);color:var(--ink);font:1.05rem/1.5 "Segoe UI",Arial,sans-serif}
+main{max-width:820px;margin:auto;padding:24px clamp(14px,4vw,38px) 48px}
+header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:18px}
+h1{font:600 clamp(1.25rem,4vw,1.7rem)/1.2 Georgia,serif;margin:0}header span,.meta{color:var(--muted);font-size:.94rem}
+article{background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:clamp(17px,4vw,34px)}
+.meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-weight:600}progress{width:100%;height:7px;accent-color:var(--teal);display:block;margin:10px 0 23px;border:none;background:#e0e8e2;border-radius:5px;overflow:hidden}progress::-webkit-progress-bar{background:#e0e8e2}progress::-webkit-progress-value{background:var(--teal)}progress::-moz-progress-bar{background:var(--teal)}
+.case{border-left:4px solid #789e91;padding:4px 0 4px 15px;font:1.16rem/1.52 Georgia,serif;margin:0 0 17px}
+h2{font-size:clamp(1.2rem,3vw,1.55rem);line-height:1.29;margin:0 0 10px}.instruction{font-size:.96rem;color:var(--muted);margin:0 0 13px}
+button{font:inherit;cursor:pointer}.opt{width:100%;display:flex;align-items:baseline;gap:12px;text-align:left;background:white;color:var(--ink);border:1px solid #93a99f;border-radius:9px;padding:11px 14px;line-height:1.4}.opt+.opt{margin-top:8px}
+.letter{font-size:.86rem;font-weight:700;color:#426258}.opt:disabled{opacity:1;cursor:default}.opt:enabled:hover{background:#eff5f1;border-color:var(--teal)}button:focus-visible,h2:focus-visible{outline:3px solid #2763a3;outline-offset:3px}
+.opt.right{background:#e5f5e9;border:2px solid #30744c}.opt.wrong{background:#fff0eb;border:2px solid #9e4534}
+.note{margin-top:18px;padding:13px 16px;border-radius:8px;background:#ecf4ee;border-left:4px solid #30744c}.note.error{background:#fff0eb;border-color:var(--red)}.note strong{display:block}.note p{margin:5px 0 0}.answer-line{font-weight:600}
+.action{background:var(--teal);color:white;border:0;padding:12px 20px;border-radius:8px;font-weight:650;margin-top:14px}
+[hidden]{display:none!important}#result p{font-size:1.2rem}h2:focus:not(:focus-visible){outline:0}
+.mode{display:block;width:100%;padding:17px 18px;margin-top:12px;border:1px solid #93a99f;border-radius:9px;background:white;color:var(--ink);text-align:left}
+.mode:hover{background:#eff5f1;border-color:var(--teal)}.mode strong,.mode span{display:block}.mode strong{font-size:1.15rem;color:var(--teal)}.mode span{margin-top:3px}
+#navigator{margin:0 0 20px}#navigator label{display:block;font-weight:600;margin-bottom:4px}.jump-row{display:flex;gap:8px}.jump-row select{font:inherit;background:white;color:var(--ink);min-width:0;flex:1;border:1px solid #93a99f;border-radius:7px;padding:7px}.jump-row button{margin:0;padding:8px 16px}
+</style></head>
+<body><main><header><h1>Análisis del discurso</h1><span>Cuestionario · Semanas 1 a 6</span></header>
+<nav aria-label="Volver al curso" style="margin:0 0 16px"><a style="color:var(--teal)" href="./index.html#semana/6/2">← Volver a la semana 6, sesión 2</a></nav>
+<noscript>Activa JavaScript en tu navegador para responder el cuestionario.</noscript>
+<article id="start" hidden><h2 id="mode-heading" tabindex="-1">¿Cómo quieres practicar?</h2>
+<button class="mode" id="ordered" type="button"><strong>Por orden de clases</strong><span>Sigue la secuencia del curso o elige una pregunta para responderla o repasarla.</span></button>
+<button class="mode" id="random" type="button"><strong>Preguntas aleatorias</strong><span>Responde las 40 preguntas en un orden mezclado. Cada respuesta te permite pasar a la siguiente.</span></button></article>
+<article id="quiz" hidden><div class="meta"><span id="count"></span><span id="week"></span></div>
+<progress id="progress" aria-label="Preguntas respondidas" value="0" max="40"></progress>
+<form id="navigator" hidden><label for="jump">Ir a una pregunta</label><div class="jump-row"><select id="jump"></select><button type="submit" class="action">Ir</button></div></form>
+<p id="context" class="case"></p><h2 id="prompt" tabindex="-1" aria-describedby="context"></h2>
+<p class="instruction" id="instruction">Elige una respuesta para ver la explicación.</p><div id="choices" role="group" aria-labelledby="prompt"></div>
+<div id="feedback" tabindex="-1" hidden class="note"><strong id="verdict"></strong><p id="reason"></p><p class="answer-line" id="key"></p><p id="correct-reason"></p></div>
+<button type="button" id="next" class="action" hidden></button></article>
+<article id="result" hidden><h2 id="done" tabindex="-1">Cuestionario completado</h2><p id="score"></p><button type="button" id="restart" class="action">Volver a practicar</button></article>
+</main><script id="items" type="application/json">
+[
+ {
+  "week": 1,
+  "session": 1,
+  "context": "",
+  "prompt": "¿Qué significa estudiar el discurso como lenguaje en uso?",
+  "kind": "concepto",
+  "options": [
+   {
+    "text": "Describir las reglas que se siguen al construir oraciones.",
+    "why": "Esas reglas permiten estudiar cómo se organiza la lengua. Para estudiar el discurso se examina además qué hace una persona o institución al usarla ante determinados destinatarios."
+   },
+   {
+    "text": "Describir cómo se prepara y se pronuncia una exposición oral.",
+    "why": "Una conferencia es un ejemplo. El concepto también abarca intercambios espontáneos y textos escritos, como una conversación en un café o un aviso de la biblioteca."
+   },
+   {
+    "text": "Estudiar qué hacen las personas con el lenguaje en una situación.",
+    "why": "Un aviso, una conversación y una carta pueden estudiarse como discursos. Importa qué dicen, quién se dirige a quién y qué hacen esas palabras en cada situación."
+   },
+   {
+    "text": "Identificar el asunto que comparten varios textos de una institución.",
+    "why": "Eso identifica un tema compartido. Sobre un mismo tema, una institución puede informar, hacer una petición o imponer una obligación mediante discursos diferentes."
+   }
+  ],
+  "answer": 2
+ },
+ {
+  "week": 1,
+  "session": 1,
+  "context": "Aviso B del diagnóstico: «Se suspendieron las becas de cuarenta estudiantes».",
+  "prompt": "¿Qué puedes comprobar con solo leer las palabras del aviso?",
+  "options": [
+   {
+    "text": "El aviso da la cantidad de afectados y deja sin nombrar a quien decidió.",
+    "why": "La expresión «cuarenta estudiantes» da la cantidad mencionada en el aviso. Al releer «se suspendieron», puedes comprobar también que la oración deja sin nombrar a quien decidió la suspensión."
+   },
+   {
+    "text": "La autoridad prefirió esa fórmula para evitar reclamos.",
+    "why": "Es posible preguntarse por qué se omitió el nombre. Afirmar que la autoridad quería evitar reclamos exige un dato sobre su intención, por ejemplo un testimonio de quien redactó el aviso."
+   },
+   {
+    "text": "Los lectores reconocen a la autoridad por experiencias anteriores.",
+    "why": "Un lector habitual podría reconocer a la autoridad. Para saber si eso ocurrió habría que preguntarle qué entendió y en qué información previa se apoyó."
+   },
+   {
+    "text": "La suspensión será temporal mientras se revisan los expedientes.",
+    "why": "«Se suspendieron» comunica una interrupción. El aviso no menciona ninguna revisión de expedientes ni fija una fecha para restituir las becas."
+   }
+  ],
+  "answer": 0,
+  "kind": "caso"
+ },
+ {
+  "week": 1,
+  "session": 2,
+  "context": "",
+  "prompt": "¿Qué es un enunciado?",
+  "kind": "concepto",
+  "options": [
+   {
+    "text": "El acto por el que alguien toma la palabra y se dirige a otra persona.",
+    "why": "Esto define la enunciación. El enunciado es lo producido en ese acto: las palabras concretas que puedes citar al analizarlo."
+   },
+   {
+    "text": "La información previa que el lector necesita para interpretar un mensaje.",
+    "why": "Esa información forma parte del contexto. Puede ayudarte a comprender «mañana», pero el enunciado es lo que efectivamente dijo o escribió la persona."
+   },
+   {
+    "text": "La intención que el lector atribuye a la persona que habla.",
+    "why": "La intención atribuida es una interpretación. Dos lectores pueden discutir qué pretendía alguien y citar exactamente el mismo enunciado para sostener sus lecturas."
+   },
+   {
+    "text": "Lo que alguien dice o escribe en una situación concreta.",
+    "why": "Si una docente dice «Volvemos mañana», esas palabras constituyen el enunciado. Incluso una sola palabra puede funcionar como enunciado si comunica algo en una situación."
+   }
+  ],
+  "answer": 3
+ },
+ {
+  "week": 1,
+  "session": 2,
+  "context": "Un aviso dice: «El comité decidió aplazar la reunión. Se aplazó hasta el lunes». En la segunda oración, «se aplazó» deja sin nombrar a quien decidió.",
+  "prompt": "Al leer las dos oraciones juntas, ¿qué conclusión puedes sostener?",
+  "options": [
+   {
+    "text": "Los asistentes aceptaron que se cambiara la fecha.",
+    "why": "El aviso comunica la decisión y la nueva fecha. Para saber cómo la recibieron los asistentes haría falta una respuesta suya."
+   },
+   {
+    "text": "El comité tomó la decisión de aplazar la reunión.",
+    "why": "«El comité decidió» indica quién tomó la decisión que se retoma en la segunda oración. Esa información procede del cotexto: las palabras que rodean el fragmento."
+   },
+   {
+    "text": "El comité eligió el lunes porque ese día podían asistir todos.",
+    "why": "«Hasta el lunes» fija la nueva fecha. El aviso deja abierta la razón por la que el comité eligió precisamente ese día."
+   },
+   {
+    "text": "El comité evitó repetir su nombre para eludir reclamos.",
+    "why": "La segunda oración omite el nombre que acaba de aparecer en la primera. Explicar esa omisión como un intento de evitar reclamos requeriría más evidencia."
+   }
+  ],
+  "answer": 1,
+  "kind": "caso"
+ },
+ {
+  "week": 1,
+  "session": 2,
+  "context": "",
+  "prompt": "¿Qué se entiende por enunciación?",
+  "kind": "concepto",
+  "options": [
+   {
+    "text": "La secuencia de palabras que puede citarse después de una conversación.",
+    "why": "Las palabras que citas constituyen el enunciado. Para estudiar la enunciación preguntas también quién las pronunció, a quién se dirigía y en qué momento."
+   },
+   {
+    "text": "El acto de dirigirse a alguien mediante la lengua en una situación concreta.",
+    "why": "Cuando una docente anuncia «Volvemos mañana», les habla a sus estudiantes desde un presente concreto. Ese acto de dirigirse a ellos es la enunciación."
+   },
+   {
+    "text": "El efecto que una intervención produce en quienes la escuchan.",
+    "why": "El efecto se observa en lo que ocurre después. La enunciación tiene lugar cuando alguien habla o escribe, incluso si todavía desconocemos cómo respondió el destinatario."
+   },
+   {
+    "text": "El proceso de pasar por escrito una intervención grabada.",
+    "why": "Eso es transcribir. La enunciación que se analiza ya tuvo lugar cuando la persona habló en aquella situación."
+   }
+  ],
+  "answer": 1
+ },
+ {
+  "week": 1,
+  "session": 2,
+  "context": "El viernes, Cristina le dice a un amigo: «Mañana iremos a tomar café juntos». La conversación se publica el domingo y un estudiante la lee el lunes.",
+  "prompt": "¿A qué día se refiere «mañana» en las palabras de Cristina?",
+  "options": [
+   {
+    "text": "El viernes, el día de la conversación.",
+    "why": "El viernes es el punto desde el que se cuenta. «Mañana» desplaza la referencia un día hacia adelante respecto de ese momento."
+   },
+   {
+    "text": "El lunes, el día siguiente a la publicación.",
+    "why": "Tomar el domingo como punto de partida situaría la referencia en la publicación. La palabra «mañana» pertenece al diálogo del viernes."
+   },
+   {
+    "text": "El martes, el día siguiente a la lectura.",
+    "why": "El martes sería «mañana» para el estudiante que lee el lunes. En el diálogo se interpreta desde el momento en que Cristina le habla a su amigo."
+   },
+   {
+    "text": "El sábado, día siguiente al diálogo.",
+    "why": "Cristina habla el viernes, así que «mañana» designa el sábado. Podemos situar la salida que anuncia aunque desconozcamos si llegó a realizarse."
+   }
+  ],
+  "answer": 3,
+  "kind": "caso"
+ },
+ {
+  "week": 2,
+  "session": 1,
+  "context": "",
+  "prompt": "Al preparar una transcripción para analizar una grabación oral, ¿qué se busca conservar?",
+  "kind": "concepto",
+  "options": [
+   {
+    "text": "Las palabras y los rasgos pertinentes que pueden comprobarse en el registro.",
+    "why": "La pregunta de análisis guía qué se transcribe. El audio permite comprobar una pausa y un video que muestre al hablante permite documentar también un gesto."
+   },
+   {
+    "text": "Una versión corregida que elimine vacilaciones y repeticiones.",
+    "why": "Una corrección editorial puede borrar repeticiones o reformulaciones que interesan al análisis. Una transcripción permite volver a localizar cómo se produjo la intervención."
+   },
+   {
+    "text": "La intención que el analista atribuye a cada pausa del hablante.",
+    "why": "La transcripción puede señalar dónde se oyó una pausa. Explicar su función requiere relacionarla después con las palabras que la rodean y con la situación."
+   },
+   {
+    "text": "Las ideas principales reunidas en un resumen de la intervención.",
+    "why": "El resumen reduce la intervención a sus ideas principales. La transcripción conserva palabras o rasgos de su realización para poder examinarlos en un tramo concreto."
+   }
+  ],
+  "answer": 0
+ },
+ {
+  "week": 2,
+  "session": 1,
+  "context": "El subtítulo de un video muestra «Bueno, seguimos». Quieres incluir [pausa] después de «bueno».",
+  "prompt": "¿Qué evidencia justifica escribir [pausa] justo después de «bueno»?",
+  "options": [
+   {
+    "text": "La coma que separa «bueno» de «seguimos» en el subtítulo.",
+    "why": "Una coma puede facilitar la lectura incluso cuando la voz continúa sin interrumpirse. Usarla como prueba trasladaría una decisión de quien escribió el subtítulo a la descripción del audio."
+   },
+   {
+    "text": "El cambio de idea que parece introducir la palabra «bueno».",
+    "why": "«Bueno» puede anunciar una transición aunque se pronuncie seguido de la frase siguiente. Su función en el discurso y la presencia de una pausa se comprueban con pistas distintas."
+   },
+   {
+    "text": "Una interrupción audible entre «bueno» y «seguimos».",
+    "why": "La marca [pausa] significa que se percibe una interrupción al escuchar. Volver al tramo donde se dice «bueno» permite comprobar si esa interrupción ocurre y dónde anotarla."
+   },
+   {
+    "text": "El tiempo durante el que aparece en pantalla el subtítulo completo.",
+    "why": "El tiempo que el subtítulo permanece en pantalla incluye toda la frase. Para localizar una pausa después de una palabra concreta es necesario escuchar ese punto del registro."
+   }
+  ],
+  "answer": 2,
+  "kind": "caso"
+ },
+ {
+  "week": 2,
+  "session": 2,
+  "context": "",
+  "prompt": "¿Qué caracteriza a los recursos paraverbales en una intervención oral?",
+  "kind": "concepto",
+  "options": [
+   {
+    "text": "Son elecciones de palabras, como usar un pronombre o repetir un nombre.",
+    "why": "Los pronombres y las repeticiones léxicas pertenecen a la formulación verbal. Para analizar lo paraverbal hay que atender también a cómo suenan esas palabras."
+   },
+   {
+    "text": "Son movimientos visibles, como orientar el rostro o señalar con la mano.",
+    "why": "La orientación del rostro y el gesto son recursos corporales. Pueden coincidir con un cambio de voz, pero para observarlos necesitamos ver la intervención."
+   },
+   {
+    "text": "Son convenciones del intercambio, como quién puede tomar la palabra.",
+    "why": "La asignación de turnos organiza la participación. Para identificar un recurso paraverbal se escucha cómo se produjo un tramo de voz, por ejemplo si aumentó su intensidad."
+   },
+   {
+    "text": "Son rasgos de la realización vocal, como la altura, la intensidad y las pausas.",
+    "why": "Una misma frase puede sonar más aguda, más suave o entrecortada. Esas variaciones se reconocen al escuchar cómo se pronuncia."
+   }
+  ],
+  "answer": 3
+ },
+ {
+  "week": 2,
+  "session": 2,
+  "context": "Una estudiante dice «esa línea» mientras extiende el índice hacia una de tres líneas dibujadas en la pizarra.",
+  "prompt": "Según la dirección del índice, ¿qué información aporta el gesto al decir «esa»?",
+  "options": [
+   {
+    "text": "Marca qué sílaba de «línea» recibió mayor intensidad.",
+    "why": "Un gesto puede coincidir con una sílaba destacada. En este caso solo se describe hacia dónde apunta el índice. Para afirmar que una sílaba sonó más fuerte hay que escucharla."
+   },
+   {
+    "text": "Indica que la estudiante está cediendo el turno a otra persona.",
+    "why": "Señalar a una persona puede ayudar a darle el turno. Aquí el índice se dirige a la pizarra y coincide con «esa», dos pistas que ayudan a identificar la línea."
+   },
+   {
+    "text": "Ayuda a identificar a qué línea se refiere la palabra «esa».",
+    "why": "«Esa» orienta al público hacia algo presente, pero hay tres líneas posibles. Al extender el índice mientras pronuncia la palabra, la estudiante da una pista visible para escoger una de ellas."
+   },
+   {
+    "text": "Confirma que todo el grupo distinguió la línea señalada.",
+    "why": "Mostrar una línea facilita que el grupo la reconozca. Para confirmar lo que entendió cada persona haría falta una respuesta, como que señale la misma línea."
+   }
+  ],
+  "answer": 2,
+  "kind": "caso"
+ },
+ {
+  "week": 2,
+  "session": 2,
+  "context": "En un grupo de cuatro personas, Ana pregunta «Luis, ¿cómo interpretaste el aviso?». Al terminar la pregunta, Ana guarda silencio y Luis responde.",
+  "prompt": "¿Cómo se asigna el turno de respuesta en este intercambio?",
+  "options": [
+   {
+    "text": "Luis se autoselecciona porque es quien comienza la respuesta.",
+    "why": "Para reconocer autoselección habría que ver a Luis tomar la palabra sin que alguien lo hubiera elegido. Aquí «Luis, ¿cómo interpretaste…?» ya le asigna el turno."
+   },
+   {
+    "text": "Ana selecciona a Luis al nombrarlo y dirigirle la pregunta.",
+    "why": "Ana llama a Luis por su nombre y le dirige la pregunta. A esta forma de asignar el turno se la llama heteroselección: quien habla elige al siguiente participante."
+   },
+   {
+    "text": "Ana deja el turno disponible para cualquiera del grupo.",
+    "why": "Una pregunta como «¿Alguien quiere comentar?» dejaría abierta la elección. Ana menciona un nombre y formula la pregunta directamente a esa persona."
+   },
+   {
+    "text": "El grupo elige a Luis al dejar unos segundos de silencio.",
+    "why": "El silencio da espacio a la respuesta. La elección ya se había hecho cuando Ana nombró a Luis y le dirigió la pregunta."
+   }
+  ],
+  "answer": 1,
+  "kind": "caso"
+ },
+ {
+  "week": 3,
+  "session": 1,
+  "context": "",
+  "prompt": "¿Qué significa que una sílaba tenga prominencia al hablar?",
+  "kind": "concepto",
+  "options": [
+   {
+    "text": "Que sobresale al oído respecto de las sílabas cercanas.",
+    "why": "Puede destacar por su duración, altura o intensidad, o por una combinación de estas. Se reconoce al comparar la sílaba con las que la rodean."
+   },
+   {
+    "text": "Que pertenece a la palabra más importante para resumir el tema.",
+    "why": "La importancia temática se reconstruye a partir del contenido. La prominencia vocal necesita una diferencia audible, incluso cuando destaca una palabra tan breve como «sí»."
+   },
+   {
+    "text": "Que la persona interrumpe el habla durante un momento.",
+    "why": "La interrupción es una pausa. Puede ayudar a destacar una palabra cercana, pero son observaciones distintas y pueden anotarse por separado."
+   },
+   {
+    "text": "Que la persona pronuncia todo su turno más deprisa que su interlocutor.",
+    "why": "Esa comparación describe la rapidez de dos intervenciones. Para reconocer prominencia se examina qué parte sobresale dentro de la secuencia que se escucha."
+   }
+  ],
+  "answer": 0
+ },
+ {
+  "week": 3,
+  "session": 1,
+  "context": "Una docente presenta dos casos seguidos, sin intervenciones del público. Al cerrar el primero dice «El ejemplo es bueno». Luego continúa: «Bueno, pasemos al segundo caso».",
+  "prompt": "¿Qué función de «bueno» se reconoce por las palabras «pasemos al segundo caso»?",
+  "options": [
+   {
+    "text": "Introduce una transición hacia otro punto del taller.",
+    "why": "En «Bueno, pasemos al segundo caso», la invitación a pasar a otro caso permite oír «bueno» como una señal de transición. Ayuda al grupo a seguir la organización del taller."
+   },
+   {
+    "text": "Califica la calidad del segundo ejemplo.",
+    "why": "«El ejemplo es bueno» sí atribuye una cualidad al ejemplo. En la segunda intervención, «bueno» aparece antes de una invitación a continuar y ayuda a introducirla."
+   },
+   {
+    "text": "Introduce una objeción a lo dicho sobre el primer caso.",
+    "why": "«Bueno» podría preceder una objeción en otro intercambio. Aquí las palabras siguientes anuncian el segundo caso sin plantear una dificultad al primero."
+   },
+   {
+    "text": "Indica que terminó toda la actividad.",
+    "why": "El hablante puede estar cerrando el primer caso. Al anunciar el segundo, señala también que el taller continúa, de modo que el cierre afecta solo a una parte."
+   }
+  ],
+  "answer": 0,
+  "kind": "caso"
+ },
+ {
+  "week": 3,
+  "session": 1,
+  "context": "",
+  "prompt": "¿Qué función cumple un marcador discursivo?",
+  "kind": "concepto",
+  "options": [
+   {
+    "text": "Nombrar a la persona o al grupo responsable de una acción.",
+    "why": "Nombrar participantes ayuda a estudiar la agencia. Un marcador como «en fin» puede orientar la lectura de una conclusión sin identificar quién hizo algo."
+   },
+   {
+    "text": "Guiar la interpretación del vínculo entre partes del discurso.",
+    "why": "Un marcador puede anunciar que se retoma un asunto o se pasa a otro. Su función se reconoce atendiendo a su posición y a las palabras cercanas."
+   },
+   {
+    "text": "Identificar el lugar y el momento desde los que se está hablando.",
+    "why": "Esa función corresponde a expresiones deícticas como «aquí» y «ahora». Para reconocer un marcador interesa cómo orienta el desarrollo del discurso."
+   },
+   {
+    "text": "Aportar una prueba que permita comprobar si una conclusión es verdadera.",
+    "why": "Un marcador como «por tanto» anuncia una conclusión. Para valorar si está bien fundada hay que examinar las razones y los datos que la sostienen."
+   }
+  ],
+  "answer": 1
+ },
+ {
+  "week": 3,
+  "session": 1,
+  "context": "En el taller se discuten dos propuestas. Una estudiante dice «La primera exige un informe. Esta solo pide un párrafo». La primera sílaba de «esta» se oye más larga y más aguda.",
+  "prompt": "¿Qué interpretación del énfasis en «esta» tiene más apoyo en el contraste entre las dos propuestas?",
+  "options": [
+   {
+    "text": "Expresa la preferencia de la estudiante por la segunda propuesta.",
+    "why": "La hablante distingue los requisitos de las dos propuestas. Podría hacerlo aunque prefiriera la primera, la segunda o ninguna de ellas."
+   },
+   {
+    "text": "Corrige a un interlocutor que confundió la extensión de los textos.",
+    "why": "Para interpretar el énfasis como corrección habría que conocer una intervención previa con esa confusión. El fragmento solo presenta las palabras de la estudiante."
+   },
+   {
+    "text": "Destaca la segunda propuesta al compararla con la primera.",
+    "why": "Después de «la primera», el demostrativo «esta» dirige la atención hacia la otra propuesta. La mayor duración y altura de su sílaba inicial refuerzan ese contraste."
+   },
+   {
+    "text": "Subraya que se debe entregar un párrafo en ambas propuestas.",
+    "why": "«Esta» retoma una propuesta concreta. La frase anterior asigna a la primera un requisito distinto: entregar un informe."
+   }
+  ],
+  "answer": 2,
+  "kind": "caso"
+ },
+ {
+  "week": 3,
+  "session": 2,
+  "context": "Un ponente enumera dos ventajas, hace una pausa y continúa con «En cuanto a los límites…». Una primera nota dice «la pausa revela inseguridad».",
+  "prompt": "¿Qué interpretación permite revisar la nota «la pausa revela inseguridad» a partir de lo que el ponente dice antes y después?",
+  "options": [
+   {
+    "text": "La pausa parece darle tiempo al ponente para recordar el siguiente dato.",
+    "why": "Buscar una palabra en la memoria podría producir una pausa semejante. En el registro solo se oye la interrupción y se reconoce el cambio de asunto por las palabras que la rodean."
+   },
+   {
+    "text": "La pausa parece dejar un turno para que el público cuestione las ventajas.",
+    "why": "Una pausa puede abrir un turno de respuesta. Aquí el mismo ponente continúa y pasa a hablar de los límites. El fragmento no describe una invitación al público."
+   },
+   {
+    "text": "La pausa parece señalar que los límites pesan más que las ventajas.",
+    "why": "Que un aspecto se mencione en segundo lugar informa sobre el orden de exposición. Para atribuirle mayor importancia haría falta una valoración del hablante u otra pista que apoyara esa lectura."
+   },
+   {
+    "text": "La pausa ayuda a separar las ventajas de los límites que vienen después.",
+    "why": "Antes de la pausa se enumeran ventajas. Justo después, «en cuanto a los límites» anuncia otro aspecto del tema. Esa coincidencia permite proponer una función de organización que otro oyente puede contrastar."
+   }
+  ],
+  "answer": 3,
+  "kind": "caso"
+ },
+ {
+  "week": 4,
+  "session": 1,
+  "context": "",
+  "prompt": "¿Qué es el tema de un texto?",
+  "kind": "concepto",
+  "options": [
+   {
+    "text": "La posición que el autor pide al lector que acepte.",
+    "why": "Esa es la tesis. Para identificar el tema basta con nombrar el asunto sobre el cual se está adoptando esa posición."
+   },
+   {
+    "text": "El asunto del que trata el texto.",
+    "why": "El uso de IA en trabajos universitarios es un tema. Dos cartas pueden ocuparse de ese mismo asunto y llegar a propuestas opuestas."
+   },
+   {
+    "text": "La razón principal que se ofrece para defender una propuesta.",
+    "why": "Una razón explica por qué convendría aceptar la tesis. El tema puede identificarse incluso antes de que aparezca esa justificación."
+   },
+   {
+    "text": "La petición concreta que se dirige a una autoridad.",
+    "why": "La petición indica qué acción solicita el autor. El tema puede ser más amplio y también puede aparecer en textos que se limitan a informar."
+   }
+  ],
+  "answer": 1
+ },
+ {
+  "week": 4,
+  "session": 1,
+  "context": "Una estudiante prepara una carta para la dirección de su carrera sobre el uso de IA en los trabajos.",
+  "prompt": "¿Con cuál de estas frases sabría la dirección qué medida defiende la estudiante?",
+  "options": [
+   {
+    "text": "La carta aborda el uso de IA en trabajos universitarios.",
+    "why": "Conocer el tema permite anticipar de qué se hablará. Dos cartas pueden tratar sobre IA y defender decisiones opuestas, por lo que aún hace falta identificar qué propone esta autora."
+   },
+   {
+    "text": "Escribo esta carta a la dirección y a mis compañeros de carrera.",
+    "why": "Nombrar a la dirección y a los compañeros sitúa la carta y a sus lectores. Después de leer esa frase, la dirección todavía podría preguntar qué decisión le piden tomar."
+   },
+   {
+    "text": "Propongo permitir la IA para revisar un párrafo propio si su autor explica los cambios.",
+    "why": "«Propongo permitir» expresa qué decisión se defiende y «si su autor explica los cambios» precisa en qué condiciones. Un compañero podría aceptar o discutir esa propuesta, lo que permite reconocerla como tesis."
+   },
+   {
+    "text": "En los próximos párrafos compararé dos usos de IA.",
+    "why": "Anunciar una comparación prepara al lector para el desarrollo. El autor podría hacer esa misma comparación para defender o para cuestionar el uso de IA, según la conclusión que sostenga."
+   }
+  ],
+  "answer": 2,
+  "kind": "caso"
+ },
+ {
+  "week": 4,
+  "session": 1,
+  "context": "",
+  "prompt": "¿Qué es la tesis en una carta argumentativa?",
+  "kind": "concepto",
+  "options": [
+   {
+    "text": "El título que anuncia el asunto de la carta a sus lectores.",
+    "why": "Un título puede anticipar la tesis o limitarse a nombrar un asunto. Para identificar la tesis hay que poder expresar qué postura defiende la carta."
+   },
+   {
+    "text": "Una referencia externa que ayuda a respaldar la propuesta.",
+    "why": "La referencia aporta apoyo para sostener una posición. La tesis pertenece a quien escribe y puede formularse con sus propias palabras."
+   },
+   {
+    "text": "La explicación de una dificultad que podría plantear otro lector.",
+    "why": "Esa dificultad funciona como objeción. Reconocer la tesis permite entender precisamente a qué posición se dirige la objeción."
+   },
+   {
+    "text": "La posición que quien escribe se propone defender con razones.",
+    "why": "Una tesis permite reconocer qué pide aceptar o discutir el autor. Puede defender una medida y precisar bajo qué condiciones sería conveniente aplicarla."
+   }
+  ],
+  "answer": 3
+ },
+ {
+  "week": 4,
+  "session": 1,
+  "context": "Una carta pide permitir la revisión de borradores con IA siempre que el estudiante explique por qué aceptó o descartó una sugerencia.",
+  "prompt": "¿Cuál de estas razones explica por qué conviene pedir al estudiante que justifique su elección?",
+  "options": [
+   {
+    "text": "Así el docente puede valorar el criterio de quien hizo la revisión.",
+    "why": "El texto final muestra qué versión eligió el estudiante. Al explicar su elección, hace visible qué criterio usó para aceptar o descartar una sugerencia. Eso es lo que el docente puede valorar."
+   },
+   {
+    "text": "La consulta permite comparar dos redacciones del mismo párrafo.",
+    "why": "Comparar dos redacciones explica una ventaja de consultar la herramienta. La pregunta se centra en el paso siguiente: qué se gana al pedir al estudiante que dé cuenta de su decisión."
+   },
+   {
+    "text": "La herramienta puede sugerir una redacción en pocos segundos.",
+    "why": "La rapidez podría ser una razón para consultar la herramienta cuando hay poco tiempo. También se obtendría una respuesta rápida sin explicar nada, así que queda pendiente justificar esa condición."
+   },
+   {
+    "text": "Los compañeros discrepan sobre qué herramientas deberían usar.",
+    "why": "Un desacuerdo puede dar lugar al debate de la carta. Para defender esta condición concreta hay que indicar qué aporta conocer las razones que tuvo el autor para elegir una versión."
+   }
+  ],
+  "answer": 0,
+  "kind": "caso"
+ },
+ {
+  "week": 4,
+  "session": 1,
+  "context": "",
+  "prompt": "¿Qué función cumple una razón en la argumentación de una carta?",
+  "kind": "concepto",
+  "options": [
+   {
+    "text": "Anunciar el asunto sobre el que se pronunciará el autor.",
+    "why": "Anunciar el asunto sitúa el tema. Para que funcione como razón, una afirmación tiene que ayudar a entender por qué el lector debería aceptar la posición."
+   },
+   {
+    "text": "Volver a expresar la propuesta con palabras más precisas.",
+    "why": "Reformular puede aclarar qué se propone. Dar una razón exige avanzar un paso y justificar por qué esa medida sería conveniente."
+   },
+   {
+    "text": "Indicar a qué persona o institución se dirige la propuesta.",
+    "why": "Identificar al destinatario sitúa la carta. Todavía hace falta explicar por qué ese destinatario tendría motivos para aceptar la medida."
+   },
+   {
+    "text": "Dar un motivo para aceptar la tesis o una parte de ella.",
+    "why": "Una razón conecta la propuesta con algo que cuenta a su favor. Si la propuesta exige justificar cambios, poder valorar el criterio del autor es una razón para pedir esa explicación."
+   }
+  ],
+  "answer": 3
+ },
+ {
+  "week": 4,
+  "session": 1,
+  "context": "",
+  "prompt": "En una carta argumentativa, ¿qué hace que el apoyo a una razón sea verificable y pertinente?",
+  "kind": "concepto",
+  "options": [
+   {
+    "text": "Ofrecer evidencia localizable y explicar cómo respalda la razón.",
+    "why": "El lector necesita saber de dónde procede el apoyo y qué aspecto del argumento ayuda a sostener. Una cita identificable puede cumplir esa función si se explica su pertinencia."
+   },
+   {
+    "text": "Una frase que expresa la seguridad con la que el autor defiende la razón.",
+    "why": "La seguridad muestra la postura del autor. Para comprobar el fundamento de esa postura, el lector necesita algún dato, ejemplo o fuente que pueda examinar."
+   },
+   {
+    "text": "Nombrar una institución reconocida sin identificar qué información suya respalda la razón.",
+    "why": "El prestigio y la coincidencia temática no bastan. Hay que identificar una idea o dato concreto de esa institución y mostrar cómo respalda la razón."
+   },
+   {
+    "text": "Una reformulación de la misma razón con palabras más técnicas.",
+    "why": "La nueva redacción puede precisar el vocabulario. Para que el lector pueda comprobar el argumento, aún hace falta identificar la evidencia que lo respalda."
+   }
+  ],
+  "answer": 0
+ },
+ {
+  "week": 4,
+  "session": 1,
+  "context": "",
+  "prompt": "¿Qué es una objeción a una tesis?",
+  "kind": "concepto",
+  "options": [
+   {
+    "text": "Un ejemplo adicional que muestra otra ventaja de la medida propuesta.",
+    "why": "Otra ventaja funciona como razón o apoyo a favor. Una objeción introduce una dificultad que podría llevar a un lector a discrepar de la propuesta."
+   },
+   {
+    "text": "Una dificultad o un argumento que pone en cuestión la posición defendida.",
+    "why": "Una objeción puede señalar un caso que la medida propuesta resolvería mal. Responderla exige explicar cómo se afronta esa dificultad o qué condición habría que precisar."
+   },
+   {
+    "text": "Una condición que el autor incluye para delimitar su propia propuesta.",
+    "why": "La condición precisa cuándo se aplicaría la medida. Podría surgir al responder una objeción, pero la objeción es la dificultad que motivó ese ajuste."
+   },
+   {
+    "text": "Una explicación del significado de un término empleado en la propuesta.",
+    "why": "Definir el término ayuda a comprender la tesis. Para formular una objeción habría que mostrar qué problema se le puede plantear a esa tesis."
+   }
+  ],
+  "answer": 1
+ },
+ {
+  "week": 4,
+  "session": 2,
+  "context": "",
+  "prompt": "Al analizar la modalidad, ¿qué aspecto de un enunciado se examina?",
+  "kind": "concepto",
+  "options": [
+   {
+    "text": "A qué participante atribuye el texto la ejecución de una acción.",
+    "why": "Esa pregunta orienta el análisis de la agencia. Se puede nombrar al mismo participante y cambiar la modalidad al pasar de «debe hacerlo» a «quizá lo haga»."
+   },
+   {
+    "text": "Cómo se conectan dos párrafos mediante repeticiones y referencias.",
+    "why": "Esos enlaces permiten estudiar la cohesión. Para estudiar la modalidad se buscan expresiones que muestren, por ejemplo, certeza, duda, obligación o permiso."
+   },
+   {
+    "text": "Con qué certeza se afirma un hecho o cómo se presenta una acción.",
+    "why": "«Quizá se publique» expresa incertidumbre sobre un hecho. Si una estudiante recomienda a la dirección «debería publicarlo», presenta esa acción como conveniente. Esas marcas permiten analizar la modalidad."
+   },
+   {
+    "text": "Qué orden da el autor a los hechos que cuenta en su relato.",
+    "why": "El orden ayuda a reconstruir la secuencia de hechos. La modalidad permite examinar con qué seguridad los presenta o qué actitud adopta ante ellos."
+   }
+  ],
+  "answer": 2
+ },
+ {
+  "week": 4,
+  "session": 2,
+  "context": "Una estudiante escribe: «Solicito a la dirección que publique los criterios que acordó la comisión».",
+  "prompt": "¿Quién realiza cada acción tal como la presenta la carta?",
+  "options": [
+   {
+    "text": "La estudiante pide, la dirección publicaría y la comisión acordó los criterios.",
+    "why": "«Solicito» sitúa la petición en quien escribe. «Que publique» atribuye a la dirección la acción solicitada, todavía pendiente. «Acordó» presenta como tomada la decisión de la comisión."
+   },
+   {
+    "text": "La dirección pide, la estudiante publicaría y la comisión acordó los criterios.",
+    "why": "«A la dirección» identifica a quien recibe la petición. La primera persona de «solicito» permite reconocer a la estudiante como quien la formula."
+   },
+   {
+    "text": "La estudiante pide, la comisión publicaría y la dirección acordó los criterios.",
+    "why": "La comisión aparece como responsable del acuerdo. La publicación se solicita a la dirección. Distinguir los dos verbos permite reconstruir el reparto de responsabilidades."
+   },
+   {
+    "text": "La estudiante pide y la dirección ya acordó y publicó los criterios.",
+    "why": "«Que publique» expresa lo que se pide hacer. La única acción anterior a la petición que la carta presenta como realizada es el acuerdo de la comisión."
+   }
+  ],
+  "answer": 0,
+  "kind": "caso"
+ },
+ {
+  "week": 4,
+  "session": 2,
+  "context": "Una estudiante escribe en su carta: «Para que sepamos cómo actuar, la dirección debería publicar criterios comunes. Es posible que la dirección ya tenga esos criterios».",
+  "prompt": "¿Qué postura expresa la estudiante en cada frase?",
+  "options": [
+   {
+    "text": "Primero anuncia una decisión tomada y después recomienda aplicarla.",
+    "why": "Si la dirección hubiera tomado una decisión, cabría anunciar «publicará los criterios». «Debería publicar» todavía deja abierta esa decisión, y la segunda frase expresa una posibilidad."
+   },
+   {
+    "text": "Primero expresa incertidumbre y después concede un permiso.",
+    "why": "La incertidumbre aparece en «es posible que». Lo que queda en duda es la existencia de los criterios. Para conceder un permiso habría que autorizar a alguien a hacer algo."
+   },
+   {
+    "text": "Primero asume un compromiso personal y después formula una orden.",
+    "why": "El sujeto de «debería publicar» es la dirección. La autora recomienda una acción a esa institución. En la segunda frase tampoco exige actuar: considera posible que los criterios ya existan."
+   },
+   {
+    "text": "Recomienda publicar y considera posible que ya existan criterios.",
+    "why": "Con «debería publicar», la autora defiende lo que considera conveniente hacer. Con «es posible que ya tenga», reconoce que desconoce si los criterios existen. Cambia de una recomendación a un juicio sobre la certeza."
+   }
+  ],
+  "answer": 3,
+  "kind": "caso"
+ },
+ {
+  "week": 5,
+  "session": 1,
+  "context": "",
+  "prompt": "¿Qué es una presuposición en un enunciado?",
+  "kind": "concepto",
+  "options": [
+   {
+    "text": "La información principal que el autor afirma de manera explícita.",
+    "why": "En «Sigo revisando la carta», se afirma que la revisión continúa. Haber empezado antes es el dato que se trata como ya establecido."
+   },
+   {
+    "text": "Una consecuencia que debe ocurrir después de que alguien lea el mensaje.",
+    "why": "Una reacción posterior se tendría que observar. La presuposición se reconoce en cómo está formulado el mensaje, antes de saber qué harán sus lectores."
+   },
+   {
+    "text": "Una información que la formulación presenta como ya compartida.",
+    "why": "En «Sigo revisando la carta», «sigo» da por iniciada la revisión. La frase trata ese dato como conocido, aun cuando un lector pudiera cuestionarlo."
+   },
+   {
+    "text": "Una opinión que el lector atribuye al autor a partir del tono del texto.",
+    "why": "El tono puede sugerir aprobación o molestia. Una presuposición se identifica al precisar qué información presenta la formulación como punto de partida."
+   }
+  ],
+  "answer": 2
+ },
+ {
+  "week": 5,
+  "session": 1,
+  "context": "Una carta comienza con «Mantengamos el permiso para revisar borradores con IA».",
+  "prompt": "¿Qué da por supuesto el autor sobre el permiso cuando escribe «mantengamos»?",
+  "options": [
+   {
+    "text": "Que la dirección ampliará el permiso a otros trabajos.",
+    "why": "Ampliar un permiso cambiaría su alcance, por ejemplo al incluir la redacción de textos completos. «Mantengamos» propone que continúe el permiso para el uso mencionado, la revisión de borradores."
+   },
+   {
+    "text": "Que ya existe un permiso para ese uso de IA.",
+    "why": "Quien dice «mantengamos el permiso» invita a continuar algo y habla como si el permiso ya estuviera vigente. Eso es lo que presupone. Para saber si realmente existe, habría que consultar la norma."
+   },
+   {
+    "text": "Que la mayoría de estudiantes está conforme con el permiso.",
+    "why": "El plural incluye a otras personas en la propuesta de mantener el permiso. Invitar al grupo a apoyarla es compatible con que parte de sus integrantes esté en desacuerdo."
+   },
+   {
+    "text": "Que es la primera vez que se solicita esa autorización.",
+    "why": "Para solicitar por primera vez ese permiso sería natural decir «propongo que se autorice». Elegir «mantengamos» presenta la autorización como algo con lo que las personas ya cuentan."
+   }
+  ],
+  "answer": 1,
+  "kind": "caso"
+ },
+ {
+  "week": 5,
+  "session": 1,
+  "context": "",
+  "prompt": "En una conversación, ¿qué caracteriza a una implicatura?",
+  "kind": "concepto",
+  "options": [
+   {
+    "text": "Una reformulación que conserva exactamente lo que se afirmó de manera explícita.",
+    "why": "Una reformulación expresa de otra manera el contenido dicho. La implicatura añade una lectura que el oyente reconstruye al interpretar esa intervención en la conversación."
+   },
+   {
+    "text": "Una información que la propia formulación presenta como ya establecida.",
+    "why": "Esa descripción corresponde a una presuposición. Al estudiar una implicatura interesa qué se comunica indirectamente al elegir esa respuesta en ese contexto."
+   },
+   {
+    "text": "Algo que se da a entender al decir una cosa en determinado contexto.",
+    "why": "Si alguien responde «Tengo clase a esa hora» a una invitación a almorzar, puede sugerir que faltará. Añadir «pero hoy puedo salir antes y sí iré» aclara la intención sin contradecir que tenga clase."
+   },
+   {
+    "text": "Una consecuencia que debe ser verdadera siempre que lo dicho sea verdadero.",
+    "why": "Una consecuencia necesaria se mantiene en cualquier situación compatible con lo dicho. Una implicatura conversacional admite aclaraciones que pueden retirar la lectura sugerida."
+   }
+  ],
+  "answer": 2
+ },
+ {
+  "week": 5,
+  "session": 1,
+  "context": "Alguien pregunta «¿Todos los docentes aceptan borradores digitales?». La respuesta es «Algunos los aceptan».",
+  "prompt": "Al responder «algunos» a la pregunta «¿todos?», ¿qué sugiere el hablante sobre cuántos docentes los aceptan?",
+  "options": [
+   {
+    "text": "Que al menos una parte de los docentes los acepta.",
+    "why": "«Al menos algunos los aceptan» recoge lo que la respuesta dice de manera explícita. La implicatura surge cuando, además, el oyente interpreta que quizá los demás no los acepten."
+   },
+   {
+    "text": "Que los acepta solo una parte del grupo.",
+    "why": "«Algunos» afirma que hay docentes que los aceptan. Como respuesta a «¿todos?», suele sugerir «solo algunos». El hablante podría retirar esa sugerencia diciendo «de hecho, todos los aceptan»."
+   },
+   {
+    "text": "Que los acepta la mayoría de los docentes.",
+    "why": "«Algunos» deja sin precisar cuántos son. Se podría tratar de una mayoría o de una minoría. La pregunta «¿todos?» orienta la lectura hacia la diferencia entre una parte y la totalidad."
+   },
+   {
+    "text": "Que los acepta menos de la mitad de los docentes.",
+    "why": "Inferir «solo una parte» deja abierta la proporción. Para afirmar que son menos de la mitad necesitaríamos un dato adicional sobre el grupo."
+   }
+  ],
+  "answer": 1,
+  "kind": "caso"
+ },
+ {
+  "week": 5,
+  "session": 2,
+  "context": "",
+  "prompt": "¿Qué es la cohesión textual?",
+  "kind": "concepto",
+  "options": [
+   {
+    "text": "Los recursos con que se enlazan expresiones o segmentos de un texto.",
+    "why": "Pronombres, repeticiones y conectores pueden enlazar segmentos. Por ejemplo, «esa medida» invita al lector a recuperar una propuesta mencionada antes."
+   },
+   {
+    "text": "La idea global que un lector reconstruye al resumir el texto completo.",
+    "why": "La idea global pertenece al plano de la macroestructura. La cohesión se aprecia al seguir enlaces concretos entre expresiones o segmentos del texto."
+   },
+   {
+    "text": "El grado de acuerdo del lector con la conclusión del autor.",
+    "why": "Un lector puede seguir perfectamente cómo se enlazan las frases y discrepar de la conclusión. El acuerdo es una reacción distinta de la cohesión."
+   },
+   {
+    "text": "La fuerza con la que los datos demuestran una conclusión.",
+    "why": "La solidez del argumento depende de sus fundamentos. Un conector como «por tanto» puede enlazar dos frases incluso cuando la conclusión está mal justificada."
+   }
+  ],
+  "answer": 0
+ },
+ {
+  "week": 5,
+  "session": 2,
+  "context": "Una carta dice: «En una materia se permite corregir comas con IA y en otra se considera una falta. Pedimos una pauta común para la carrera: permitir la IA únicamente para revisar la ortografía y la puntuación de borradores propios».",
+  "prompt": "¿Qué resumen recoge el problema, la solución que se pide y sus límites?",
+  "options": [
+   {
+    "text": "Ante los criterios distintos, el grupo propone permitir la IA para mejorar toda la redacción propia.",
+    "why": "La carta menciona dos aspectos concretos. «Toda la redacción» ampliaría el permiso, por ejemplo, a reformular argumentos o reorganizar un párrafo."
+   },
+   {
+    "text": "Ante los criterios distintos, el grupo pide que cada docente decida qué correcciones admitir.",
+    "why": "La primera oración presenta la diversidad de criterios como un problema. La segunda propone una pauta común para la carrera, en lugar de una decisión separada por docente."
+   },
+   {
+    "text": "El grupo pide una pauta común para revisar con IA la ortografía y la puntuación de cualquier borrador.",
+    "why": "Este resumen mantiene las dos clases de corrección. Sin embargo, «cualquier borrador» incluiría textos ajenos y la carta restringe el permiso a los propios."
+   },
+   {
+    "text": "Para unificar los criterios, el grupo pide permitir la IA solo para corregir ortografía y puntuación en borradores propios.",
+    "why": "La primera frase de la carta explica el problema y la segunda propone una respuesta común. Una síntesis fiel conserva además qué dos correcciones se permitirían y de quién debe ser el borrador."
+   }
+  ],
+  "answer": 3,
+  "kind": "caso"
+ },
+ {
+  "week": 5,
+  "session": 2,
+  "context": "",
+  "prompt": "¿A qué se refiere la macroestructura de un texto?",
+  "kind": "concepto",
+  "options": [
+   {
+    "text": "A la distribución de los márgenes, los títulos y los recuadros en la página.",
+    "why": "Estos rasgos pertenecen a la composición visual. Pueden orientar la lectura, aunque por sí solos no explican de qué trata el texto en conjunto."
+   },
+   {
+    "text": "Al sentido global que se obtiene al relacionar las ideas centrales.",
+    "why": "Al resumir una carta, reconstruyes qué se propone y qué condiciones importan para entenderla. Eso exige distinguir las ideas centrales de los detalles que pueden omitirse."
+   },
+   {
+    "text": "A la relación entre un pronombre y la expresión anterior a la que remite.",
+    "why": "Esa relación es un enlace local de cohesión. La macroestructura se reconstruye tomando en cuenta el significado del texto completo."
+   },
+   {
+    "text": "A la lista de oraciones en el orden exacto en que se escribieron.",
+    "why": "Una copia conserva todas las oraciones. Para reconocer la macroestructura hace falta seleccionar ideas y explicar cómo se relacionan en el sentido global."
+   }
+  ],
+  "answer": 1
+ },
+ {
+  "week": 6,
+  "session": 1,
+  "context": "",
+  "prompt": "¿Qué es la prominencia visual en una página?",
+  "kind": "concepto",
+  "options": [
+   {
+    "text": "El grado en que destaca un elemento frente a los que lo rodean.",
+    "why": "Una frase puede destacar al aumentar su tamaño o su grosor. Es posible describir ese contraste y, por separado, consultar a un lector qué reconoció primero."
+   },
+   {
+    "text": "La ubicación que ocupa un dato al principio o al final de la página.",
+    "why": "La ubicación describe la posición y puede contribuir al destaque. La prominencia abarca qué sobresale visualmente, incluso si el elemento permanece en el mismo lugar."
+   },
+   {
+    "text": "El límite que agrupa varias frases dentro de una misma zona.",
+    "why": "Un borde común es un recurso de encuadre. Agrupar y destacar pueden coincidir, aunque describen decisiones distintas sobre la composición."
+   },
+   {
+    "text": "La cantidad de lectores que recuerda un dato después de leer.",
+    "why": "Eso mide un efecto en lectores concretos. Para describir la prominencia se compara el aspecto del dato con el de los elementos que lo rodean."
+   }
+  ],
+  "answer": 0
+ },
+ {
+  "week": 6,
+  "session": 1,
+  "context": "Quienes asisten al coro suelen ir a la sala habitual. En dos avisos, la frase «Esta vez ensayamos en el auditorio» tiene las mismas palabras y el mismo formato. En uno aparece al pie y en el otro, en la primera línea.",
+  "prompt": "¿Qué ventaja de lectura se puede atribuir a la segunda versión sin haber observado todavía a sus lectores?",
+  "options": [
+   {
+    "text": "La nueva sala se presenta como una obligación más estricta.",
+    "why": "El cambio de posición modifica cómo se encuentra el dato. Las palabras que anuncian el lugar conservan la misma fuerza en los dos avisos."
+   },
+   {
+    "text": "Quienes leyeron el aviso anterior reconocerán un cambio permanente.",
+    "why": "«Esta vez» limita el anuncio a esta ocasión en ambas versiones. Mover la frase hasta arriba deja intacto ese alcance."
+   },
+   {
+    "text": "Los asistentes recordarán mejor el lugar después del ensayo.",
+    "why": "El recuerdo posterior es un efecto posible. Para comprobarlo habría que consultar a los lectores después de que vieran el aviso."
+   },
+   {
+    "text": "El lector que empieza por arriba encuentra antes el cambio de sala.",
+    "why": "En la segunda versión, el dato que interesa a quien suele ir a la sala habitual aparece ya en la primera línea. Se puede describir esa oportunidad de lectura a partir de la composición."
+   }
+  ],
+  "answer": 3,
+  "kind": "caso"
+ },
+ {
+  "week": 6,
+  "session": 1,
+  "context": "",
+  "prompt": "¿Qué función cumple el encuadre en la composición visual?",
+  "kind": "concepto",
+  "options": [
+   {
+    "text": "Dar más grosor a las letras para que una expresión atraiga la vista.",
+    "why": "Aumentar el grosor puede crear prominencia visual. El encuadre se reconoce por la agrupación o separación que resulta en la página."
+   },
+   {
+    "text": "Elegir qué información se coloca al principio del recorrido de lectura.",
+    "why": "Esa decisión se refiere a la posición. Se puede mover un grupo completo al comienzo sin alterar el límite que mantiene unidos sus elementos."
+   },
+   {
+    "text": "Indicar mediante límites o espacios qué elementos forman un grupo.",
+    "why": "Un borde o una franja de espacio puede señalar qué partes conviene leer juntas. Para identificar el encuadre, observa dónde se percibe el límite del grupo."
+   },
+   {
+    "text": "Precisar verbalmente a qué situaciones se aplica una propuesta.",
+    "why": "Esa precisión delimita el alcance de la tesis mediante palabras. El encuadre aborda otra dimensión: cómo se agrupa o separa la información a la vista."
+   }
+  ],
+  "answer": 2
+ },
+ {
+  "week": 6,
+  "session": 1,
+  "context": "Una autora presenta a su compañero dos versiones de la misma carta. Solo cambia la negrita de «solo para revisar borradores».",
+  "prompt": "¿Qué comparación aporta evidencia sobre cómo entendió ese compañero el alcance del permiso?",
+  "options": [
+   {
+    "text": "Lo que la autora quería destacar en cada versión.",
+    "why": "La intención de la autora ayuda a explicar la decisión de diseño. Para saber cómo la interpretó el compañero hace falta recoger su propia lectura."
+   },
+   {
+    "text": "Qué palabras dice el compañero que le llaman más la atención en cada versión.",
+    "why": "Esa comparación mostraría qué palabras percibió como destacadas. Para saber si entendió el límite, se necesita que explique qué usos de IA cree que permitiría la carta."
+   },
+   {
+    "text": "Cuánto tarda el compañero en leer cada versión de la carta.",
+    "why": "El tiempo de lectura puede variar por varios motivos. Aunque termine antes una versión, sigue pendiente saber qué uso de la IA entendió como permitido."
+   },
+   {
+    "text": "Qué usos de IA cree permitidos el compañero después de leer cada versión.",
+    "why": "Si el compañero dice «solo para revisar» en uno de sus resúmenes, hay evidencia de cómo entendió esa versión. La comparación informa sobre su lectura concreta, sin atribuir por sí sola el cambio a la negrita."
+   }
+  ],
+  "answer": 3,
+  "kind": "caso"
+ },
+ {
+  "week": 6,
+  "session": 2,
+  "context": "",
+  "prompt": "En la ficha 2, ¿qué permite justificar una decisión de revisión después de leer al compañero?",
+  "kind": "concepto",
+  "options": [
+   {
+    "text": "Aceptar la sugerencia del compañero y copiar el comentario al final del borrador.",
+    "why": "Así queda constancia de la sugerencia recibida. Falta explicar por qué aceptarla ayuda a comunicar la postura que querías defender en ese pasaje."
+   },
+   {
+    "text": "Contar cuántas palabras cambiaron entre el borrador y la versión final.",
+    "why": "El recuento describe la cantidad de modificaciones. La justificación necesita mostrar qué problema de lectura se atendió o qué expresión convenía conservar."
+   },
+   {
+    "text": "Explicar qué lectura del pasaje motivó el cambio o su conservación.",
+    "why": "La justificación permite reconstruir la decisión. Si un compañero entendió una petición individual como colectiva, puedes mostrar qué expresión provocó esa lectura y cómo decidiste tratarla."
+   },
+   {
+    "text": "Reescribir todos los pasajes comentados para que cada observación produzca un cambio.",
+    "why": "También se puede conservar una formulación que el lector entendió como se pretendía. Lo importante es explicar la elección con el pasaje y el comentario correspondiente."
+   }
+  ],
+  "answer": 2
+ },
+ {
+  "week": 6,
+  "session": 2,
+  "context": "La autora quiere pedir que se publiquen criterios comunes. Escribe «Los estudiantes exigimos que la dirección publique los criterios». Un compañero entiende que habla por todo el curso, aunque la petición es personal.",
+  "prompt": "¿Qué frase mantiene la petición de criterios y deja claro que la autora habla por sí misma?",
+  "options": [
+   {
+    "text": "«Como estudiante, solicito que la dirección publique criterios comunes».",
+    "why": "«Como estudiante» sitúa a la autora a título personal y «solicito» mantiene la petición en singular. La dirección sigue siendo quien podría publicar los criterios, así que la revisión conserva el propósito."
+   },
+   {
+    "text": "«Nuestra promoción solicita que la dirección publique criterios comunes».",
+    "why": "«Nuestra promoción» presenta a un colectivo como autor de la solicitud. Se conserva la medida solicitada, pero el compañero seguiría teniendo razones para atribuirla a todo un grupo."
+   },
+   {
+    "text": "«A título personal, agradezco que la dirección haya publicado los criterios».",
+    "why": "«A título personal» aclara la voz individual. Sin embargo, agradecer una publicación ya realizada cambia la acción original, que consistía en pedir que se publicaran los criterios."
+   },
+   {
+    "text": "«Deberíamos exigir juntos la publicación de criterios comunes».",
+    "why": "«Deberíamos» invita a otras personas a exigir algo juntas. Ese giro conserva una orientación colectiva y deja sin resolver la duda del compañero sobre a quién representa la autora."
+   }
+  ],
+  "answer": 0,
+  "kind": "caso"
+ },
+ {
+  "week": 6,
+  "session": 2,
+  "context": "Tu borrador dice «solo para revisar borradores propios». Tu compañero comenta: «Entendí que puedo revisar mi texto con IA, pero no encargarle que lo escriba desde cero».",
+  "prompt": "Ya justificaste la decisión visual de tu carta. ¿Qué anotación justificaría otra decisión, esta vez sobre el alcance del permiso?",
+  "options": [
+   {
+    "text": "«Conservé la negrita del título. Al revisar la página, el lector vio el título antes que los ejemplos».",
+    "why": "Esta anotación fundamenta una decisión de presentación. La pregunta pide otra decisión: cómo delimitar con palabras el uso de IA que se propone permitir."
+   },
+   {
+    "text": "«Conservé “solo para revisar”. Mi compañero distinguió la revisión de un texto propio de su redacción desde cero».",
+    "why": "La anotación identifica las palabras conservadas, recoge lo que el compañero entendió y explica por qué conviene mantenerlas. Cuenta como una decisión distinta de la visual."
+   },
+   {
+    "text": "«Cambié “revisar” por “redactar”. Así recojo la lectura del compañero sobre cómo empezar el texto».",
+    "why": "El comentario distingue revisar de redactar desde cero. La sustitución cambiaría lo que se quiere permitir y atribuiría al lector una interpretación contraria a la que expresó."
+   },
+   {
+    "text": "«Mi compañero entendió qué uso de IA se permite. Copié su comentario en mi versión final».",
+    "why": "La nota recoge la reacción del lector. Para justificar la revisión todavía hace falta identificar qué palabras decidió conservar o cambiar el autor y por qué."
+   }
+  ],
+  "answer": 1,
+  "kind": "caso"
+ }
+]
+</script><script>
+'use strict';
+const questions=JSON.parse(document.getElementById('items').textContent);
+const el=id=>document.getElementById(id);
+let order = [];
+let current = 0;
+let mode = '';
+const responses = new Map();
+
+function startPractice(selectedMode) {
+  mode = selectedMode;
+  current = 0;
+  responses.clear();
+  order = questions.map((_, i) => i);
+  if (mode === 'random') {
+    for (let end = order.length - 1; end > 0; end--) {
+      const pick = Math.floor(Math.random() * (end + 1));
+      [order[end], order[pick]] = [order[pick], order[end]];
+    }
+  } else {
+    buildNavigator();
+  }
+  el('navigator').hidden = mode !== 'ordered';
+  el('start').hidden = true;
+  el('quiz').hidden = false;
+  showQuestion();
+}
+
+function buildNavigator() {
+  const select = el('jump');
+  select.replaceChildren();
+  let group;
+  questions.forEach((q, i) => {
+    const label = 'Semana '+q.week+' · Sesión '+q.session;
+    if (!group || group.label !== label) {
+      group = document.createElement('optgroup');
+      group.label = label;
+      select.append(group);
+    }
+    group.append(new Option((i+1)+'. '+q.prompt, String(i)));
+  });
+}
+
+function showQuestion() {
+  const id = order[current];
+  const q = questions[id];
+  el('count').textContent = 'Pregunta '+(current+1)+' de '+order.length;
+  el('week').textContent = 'Semana '+q.week+' · Sesión '+q.session;
+  el('progress').max = order.length;
+  el('progress').value = responses.size;
+  if (mode === 'ordered') el('jump').value = String(current);
+  el('context').hidden = !q.context;
+  el('context').textContent = q.context;
+  el('prompt').textContent = q.prompt;
+  if (q.context) el('prompt').setAttribute('aria-describedby','context');
+  else el('prompt').removeAttribute('aria-describedby');
+  el('feedback').hidden = true;
+  el('next').hidden = true;
+  el('instruction').hidden = responses.has(id);
+  el('choices').replaceChildren();
+  q.options.forEach((option, i) => {
+    const button = document.createElement('button');
+    button.type = 'button'; button.className = 'opt';
+    const letter = document.createElement('span');
+    letter.className = 'letter'; letter.textContent = 'ABCD'[i]+'.';
+    const label = document.createElement('span');
+    label.textContent = option.text;
+    button.append(letter,label);
+    button.addEventListener('click', () => grade(id,i));
+    el('choices').append(button);
+  });
+  if (responses.has(id)) showFeedback(q,responses.get(id));
+  el('prompt').focus({preventScroll:true});
+  window.scrollTo(0,0);
+}
+
+function grade(id,i) {
+  if (id !== order[current] || responses.has(id)) return;
+  responses.set(id,i);
+  el('instruction').hidden = true;
+  el('progress').value = responses.size;
+  if (mode === 'ordered') {
+    el('jump').options[current].textContent = (current+1)+'. Respondida · '+questions[id].prompt;
+  }
+  showFeedback(questions[id],i);
+  el('feedback').focus();
+}
+
+function showFeedback(q,i) {
+  const correct = i === q.answer;
+  const buttons = Array.from(el('choices').children);
+  buttons.forEach(b => b.disabled = true);
+  buttons[q.answer].classList.add('right');
+  if (!correct) buttons[i].classList.add('wrong');
+  el('verdict').textContent = correct ? 'Correcto' : 'Incorrecto';
+  el('reason').textContent = q.options[i].why;
+  el('key').hidden = correct; el('correct-reason').hidden = correct;
+  el('key').textContent = correct ? '' : 'Respuesta correcta: '+ 'ABCD'[q.answer]+'. '+q.options[q.answer].text;
+  el('correct-reason').textContent = correct ? '' : q.options[q.answer].why;
+  const note = el('feedback');
+  note.classList.toggle('error',!correct); note.hidden = false;
+  const next = el('next');
+  if (responses.size === questions.length) next.textContent = 'Ver resultado';
+  else if (current === order.length-1) next.textContent = 'Ir a la primera pendiente';
+  else next.textContent = 'Siguiente pregunta';
+  next.hidden = false;
+}
+
+el('navigator').addEventListener('submit',event => {
+  event.preventDefault();
+  if (mode !== 'ordered') return;
+  current = Number(el('jump').value);
+  showQuestion();
+});
+el('next').addEventListener('click',() => {
+  if (!responses.has(order[current])) return;
+  if (responses.size === order.length) {
+    let hits = 0;
+    responses.forEach((choice,id) => {if (choice === questions[id].answer) hits++;});
+    el('quiz').hidden = true;
+    el('score').textContent = 'Aciertos: '+hits+' de '+order.length+'.';
+    el('result').hidden = false;
+    el('done').focus(); window.scrollTo(0,0);
+    return;
+  }
+  current = current+1 < order.length ? current+1 : order.findIndex(id => !responses.has(id));
+  showQuestion();
+});
+el('ordered').addEventListener('click',() => startPractice('ordered'));
+el('random').addEventListener('click',() => startPractice('random'));
+el('restart').addEventListener('click',() => {
+  el('result').hidden = true;
+  el('start').hidden = false;
+  el('mode-heading').focus(); window.scrollTo(0,0);
+});
+el('start').hidden = false;
+</script></body></html>

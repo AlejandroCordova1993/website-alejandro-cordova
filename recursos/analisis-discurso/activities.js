@@ -1,12 +1,13 @@
+import {unitWork,revisedClasses} from './unit-work.js';
 // Instructions use the existing note fields and records; no additional assignments.
-export const activityTitles={2:'Escribir y representar: una carta abierta',3:'Explicar un discurso con datos de su contexto',4:'Quién habla y quién responde por las ideas',5:'Qué cambia al transformar un texto para otro destinatario',6:'Cómo se organiza y se sostiene una explicación'};
+export const activityTitles={2:'Escribir y representar: una carta abierta',...Object.fromEntries(Object.entries(unitWork).map(([id,work])=>[id,work.title]))};
 export const questionExamples={
  1:'¿Cómo distingue Drexler sus propias palabras de las que atribuye a Joaquín Sabina?',
  2:'¿Cómo presenta el artículo 3 los criterios para distribuir las becas?',
- 3:'¿Por qué Sarayaku celebra la sentencia y, en el mismo comunicado, afirma que estará atento a su cumplimiento?',
- 4:'¿Cómo vincula Menchú el premio con una lucha colectiva y para qué retoma Márquez la voz de Davis al hablar de las diferencias entre mujeres?',
- 5:'¿Qué le pides a la dirección en tu carta y qué les pides a los estudiantes en tu aviso?',
- 6:'¿Cómo pasa mi aviso de contar lo que propuse a pedir sugerencias a primer semestre?'
+ 3:unitWork[3].question,
+ 4:unitWork[4].question,
+ 5:unitWork[5].question,
+ 6:unitWork[6].question
 };
 export const unitActivities={
  1:{
@@ -57,113 +58,24 @@ export const unitActivities={
    "rubric": [["Análisis individual de la carta del compañero. Cinco respuestas de análisis, 3 puntos cada una. En cada respuesta se valora con 1 punto la selección y ubicación de las palabras pertinentes, con 1 punto la aplicación del concepto y con 1 punto la explicación de cómo esas palabras sustentan la conclusión. Puedes justificar por qué los indicios son insuficientes.",15],["Carta situada. Identifica el destinatario, formula una tesis y desarrolla dos razones que la sostienen.",2],["Apoyo y organización. Integra un apoyo verificable y responde a una objeción de modo que el lector pueda seguir la propuesta.",1],["Revisión de la carta propia. Justifica tres decisiones con pasajes, comentarios y conceptos. Una recoge la prueba de presentación.",2]],
    "aiHelp": "Durante la revisión puedes pedir a una IA dos comentarios sobre pasajes de tu carta usando esta rúbrica. Contrástalos con la lectura del compañero. En tus tres decisiones indica qué aceptas, adaptas o rechazas y por qué; si la usaste, anota la herramienta."
  },
- 3:{
-  "material": "Lee el pronunciamiento del Pueblo Originario Kichwa de Sarayaku dirigido a la opinión pública. Trabajarás con dos pasajes del mismo texto.",
-  "product": "Un párrafo que explique el cierre del pronunciamiento con dos pasajes y un dato de la sentencia, o la explicación de la carta que ya empezaste.",
-  "steps": [
-    [
-      "Localizar · semana 7, clase 1",
-      "Lee el pronunciamiento completo. En el primer párrafo, marca cómo Sarayaku cuenta que recibió la sentencia. En el párrafo que empieza «Sarayaku manifiesta su satisfacción», marca lo que anuncia que hará. Guarda ambos pasajes juntos en tu ficha con sus localizadores."
-    ],
-    [
-      "Explicar · semana 7, clase 2",
-      "Consulta el punto 3 de «Y dispone» en la sentencia. Anota qué debía hacer el Estado ante futuros proyectos que pudieran afectar el territorio. En «Mi argumento», explica en un párrafo qué significa «estaremos atentos» a la luz de esa obligación."
-    ],
-    [
-      "Revisar · semana 8, clase 1",
-      "Vuelve a tu párrafo y distingue lo que el pueblo anuncia de lo que ocurrió después. En «Mi revisión final», recoge el ajuste o indica por qué mantienes tu lectura. En el expediente basta remitir a la ficha 3 y resumir el procedimiento."
-    ]
-  ],
-  "questionHelp": "La pregunta común ya está indicada. Este campo es opcional. Si empezaste con otra pregunta, puedes seguir con ella.",
-  "argumentHelp": "Apoya tu explicación en los dos pasajes y el dato de contexto. Si sigues con tu carta, relaciona el cambio de voz o de formulación con lo que documenta el comentario del lector.",
-  "contextHelp": "Para Sarayaku, indica la obligación y su localizador: sentencia de la Corte Interamericana, «Y dispone», punto 3, p. 100. Para tu carta, identifica el comentario o la condición de la consigna y dónde encontrarlo.",
-  "argumentSteps": [
-    "Señala quién recibe la noticia al comienzo y quién asume un compromiso en el cierre.",
-    "Relaciona una expresión concreta con la obligación que documenta la sentencia.",
-    "Distingue la postura pública del pueblo en ese momento de las medidas que se pudieran adoptar después."
-  ],
-  "reviewFocus": "Comprueba tu interpretación con los dos pasajes y la fuente del dato. Precisa qué sostienes al volver a leerlos."
-},
- 4:{
-   "material": "Lee solo los pasajes indicados del discurso y de la entrevista (unas 360 palabras en total).",
-   "product": "Una explicación de cómo cada oradora presenta a un colectivo ante su público y qué voces intervienen en su argumento.",
-   "steps": [
-     [
-       "Elige tres expresiones · semana 9, clase 1",
-       "En Menchú, localiza el párrafo que empieza con «Considero este Premio». En Márquez, localiza primero la mención de Davis y después el ejemplo del agua. En cada pasaje, subraya o copia solo las palabras que usarás para responder a la pregunta. Anota la autora y el inicio del párrafo."
-     ],
-     [
-       "Explica qué hacen · semana 9, clase 2, y semana 10, clase 1",
-       "Semana 9, clase 2. En «Mi argumento», explica qué significado da Menchú al premio ante el público del Nobel y cómo responde Márquez a las periodistas con el ejemplo del agua. Semana 10, clase 1. Amplía ese párrafo: indica qué idea atribuye Márquez a Davis y para qué la usa."
-     ],
-     [
-       "Comprueba una atribución · semana 10, clase 2",
-       "Elige una frase de tu escrito. Tu compañero busca las palabras que la respaldan y explica quién asume esa idea. En «Interpretación revisada», escribe la atribución que mantienes o corriges. En «Qué cambió y por qué», señala las palabras que apoyan tu decisión."
-     ]
-   ],
-   "questionHelp": `Puedes trabajar con la pregunta común o ajustar la que ya tienes.`,
-   "argumentHelp": "Escribe aquí tu explicación y amplíala en la clase siguiente. Apoya cada idea con palabras del pasaje que guardaste.",
-   "contextHelp": "Identifica quién habla, en qué situación y dónde se publicó.",
-   "argumentSteps": [
-     "Elige una expresión pertinente en cada pasaje y explica en tu argumento cómo ayuda a responder la pregunta.",
-     "Al comentar la voz citada, indica a quién atribuyes la idea. Si solo una lectura tiene respaldo, basta con mostrar las palabras que la sostienen."
-   ],
-   "reviewFocus": "Escribe solo la frase que mantienes o corriges después de leerla con un compañero."
- },
- 5:{
-   "material": "Retoma la propuesta de tu carta de la unidad 2 y conviértela en un aviso para estudiantes de primer semestre. Conserva la propuesta como propuesta y explica la acción que planteas. Si ya trabajaste con el reglamento, puedes continuar con esa condición. También puedes comparar dos piezas con un vínculo verificable.",
-   "product": "Una comparación que explica cómo cambia el mensaje al dirigirse a otro lector o cumplir otro propósito.",
-   "steps": [
-     [
-       "Recupera la primera pieza · semana 11, clase 1",
-       "Retoma el párrafo marcado en tu carta y anota dónde está, por ejemplo «Ficha 2, versión final, párrafo 3». Si usas otro texto, identifica tu primera pieza y su pasaje."
-     ],
-     [
-       "Prepara o recupera la segunda pieza · semana 11, clase 2",
-       "Si trabajas con tu carta, redacta un aviso de un párrafo. Conserva tu propuesta e invita a primer semestre a responder. En hojas, ponle el título «Aviso». En el cuaderno web, escribe el párrafo en «Texto de mi aviso» y pulsa «Añadir evidencia». Si comparas documentos vinculados, guarda la segunda pieza con su fuente. En «Mi argumento», cita una expresión de cada pieza y explica qué acción pide. Lee el aviso o la segunda pieza a un compañero y escucha qué acción entiende."
-     ],
-     [
-       "Contrasta la comparación · semana 12, clase 2",
-       "Relean la comparación y señalen las palabras que apoyan o ponen en duda lo que escribiste. En «Interpretación revisada», ajusta o confirma tu explicación. En «Qué cambió y por qué», registra una sola vez con quién trabajaste, qué aportó cada persona y qué formulación mantuviste o cambiaste."
-     ]
-   ],
-   "questionHelp": `Puedes usar esta pregunta para la carta y el aviso: «${questionExamples[5]}». Si comparas otros documentos, pregunta qué acción pide cada uno y a quién.`,
-   "argumentHelp": "Compara una expresión de cada pieza. Explica quién puede decidir y a quién se invita a responder, o qué acción pide cada documento que elegiste.",
-   "contextHelp": "Cita la fuente del vínculo o identifica tu versión como «Adaptación didáctica propia».",
-   "argumentSteps": [
-     "Usa un fragmento de cada pieza. Identifica el género y explica qué decisión de redacción, organización o presentación responde al propósito o al destinatario.",
-     "Identifica tu aviso como «Adaptación didáctica propia». Si comparas documentos, cita la fuente que acredita su vínculo."
-   ],
-   "reviewFocus": "Explica qué muestra la comparación después de la lectura de tu compañero."
- },
- 6:{
-   "material": "Elige un texto que ya analizaste y que sirva para la pregunta de tu expediente. Puedes retomar tu aviso, Sarayaku, Márquez, el reglamento u otro texto de tus fichas.",
-   "product": "Una explicación revisada de lo que hacen dos tramos y un hallazgo que puedes usar en el expediente.",
-   "steps": [
-     [
-       "Elige dos tramos · semana 13, clase 1",
-       "Localiza dos partes del mismo texto. En «Mi argumento», anota dónde están, por ejemplo «Ficha 5, aviso, párrafo 1». Señala una expresión de cada parte y explica qué hace. Usa «Añadir evidencia» solo si el pasaje todavía no está registrado."
-     ],
-     [
-       "Explica el paso entre los tramos · semana 13, clase 2",
-       "Sigue en «Mi argumento». Explica cómo pasas de lo que hace el primer tramo a lo que hace el segundo y para qué sirve ese cambio en el texto. Usa los mismos localizadores."
-     ],
-     [
-       "Justifica tu lectura · semana 14, clase 1",
-       "Amplía «Mi argumento». Di qué sostienes, qué palabras te llevan a pensarlo y por qué apoyan tu lectura. Si el texto sostiene una propuesta, puedes explicar su razonamiento. Añade una objeción que te obligue a precisar tu explicación."
-     ],
-     [
-       "Examina una respuesta y revisa · semana 14, clase 2",
-       "Retoma la pregunta y la respuesta sobre el aviso si las anotaste. También puedes usar los tres turnos de la viñeta de inscripción en «Teoría» como diálogo representado. Con Bolívar, explica cómo la respuesta cambia lo que se discute. En «Interpretación revisada», escribe qué sostienes ahora sobre el texto elegido. En «Qué cambió y por qué», explica qué te ayudó a precisarlo."
-     ]
-   ],
-   "questionHelp": `Usa tu pregunta anterior si te permite explicar cómo se conectan los tramos. Ejemplo con el aviso: «${questionExamples[6]}».`,
-   "argumentHelp": "Anota el número de la ficha anterior y la ubicación de tus dos tramos. Amplía aquí la misma explicación en las clases de las semanas 13 y 14.",
-   "contextHelp": "Identifica la situación. Si analizas un diálogo, indica si es registrado o representado.",
-   "argumentSteps": [
-     "Señala qué hace cada tramo y explica cómo el primero prepara, aclara o da sentido al segundo.",
-     "Relaciona las palabras elegidas con tu interpretación. Considera qué objeción, respuesta o dato te ayuda a precisar lo que puedes sostener."
-   ],
-   "reviewFocus": "Explica qué sostienes ahora sobre el pasaje después de considerar la objeción. Si el diálogo ilustrado trata otro tema, úsalo para practicar la lectura de respuestas."
- }
+ ...Object.fromEntries(Object.entries(unitWork).map(([id,work])=>{
+  const unit=Number(id);
+  const weeks={3:[7,8],4:[9,10],5:[11,12],6:[13,14]}[unit];
+  const phases=Object.entries(revisedClasses).filter(([key])=>{
+   const week=Number(key.slice(1,key.indexOf('-')));
+   return week>=weeks[0]&&week<=weeks[1];
+  });
+  return [id,{
+   material:phases[0][1].read,
+   product:work.product,
+   steps:phases.map(([key,phase])=>['Semana '+key.slice(1,key.indexOf('-'))+', clase '+key.at(-1),phase.today]),
+   questionHelp:work.question,argumentHelp:work.product,
+   contextHelp:'Indica la fuente y el localizador de los pasajes que usas.',
+   argumentSteps:work.rubric.map(([,description])=>description),
+   reviewFocus:'Indica qué conservas o corriges y apóyate en una referencia del texto.',
+   rubric:work.rubric.map(([label,description,points])=>[label+'. '+description,points]),
+   aiHelp:work.ai
+  }];
+ }))
+
 };

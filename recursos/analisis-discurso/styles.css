@@ -981,3 +981,25 @@ dialog p{font-size:var(--text-md)}
 .class-page[data-simple-work] .class-overview dl{grid-template-columns:1fr}
 .class-page[data-simple-work] .class-overview dl:has(.class-outcome){grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
 @media(max-width:760px){.class-page[data-simple-work] .class-overview dl:has(.class-outcome){grid-template-columns:1fr}}
+
+/* Segundo hemisemestre */
+.student-guide{max-width:100%;overflow-wrap:anywhere}
+.student-guide .meta,.student-guide .caption{color:var(--theory-ink);font-size:var(--text-sm);font-weight:600}
+.student-guide .group-plan,.student-guide h2{margin-top:1.7rem}
+.student-guide .boundary,.student-guide blockquote{padding:1rem 1.3rem;background:var(--theory-surface);border-left:4px solid var(--theory-ink);margin:1.1rem 0}
+.student-guide .class-list li+li{margin-top:0}
+.student-guide .small{font-size:var(--text-ui)}
+.student-guide .points{width:100%;border-collapse:collapse}
+.student-guide .points th,.student-guide .points td{padding:.65rem;text-align:left;border-bottom:1px solid var(--theory-line);vertical-align:top}
+.student-guide .points thead{background:var(--theory-surface);color:var(--theory-ink)}
+.student-guide .points td:last-child{font-weight:bold;text-align:center}
+@media(max-width:680px){
+ #sidebar .side-main-nav{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #sidebar .side-main-nav a:first-child{grid-column:1/-1}
+ .student-guide .points,.student-guide .points tbody,.student-guide .points tr,.student-guide .points td,.student-guide .points th{display:block;width:100%}
+ .student-guide .points thead{display:none}
+ .student-guide .points tr{margin:.65rem 0;border:1px solid var(--theory-line)}
+ .student-guide .points th{background:var(--theory-surface)}
+ .student-guide .points td:last-child{text-align:left}
+ .student-guide .points td:last-child:before{content:'Puntos · '}
+}

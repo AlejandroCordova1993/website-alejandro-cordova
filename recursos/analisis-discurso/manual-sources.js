@@ -58,7 +58,7 @@ export const classManualSources={
  's9-e1':['persons'],'s9-e2':['voices'],'s10-e1':['voices'],'s10-e2':['voices'],
  's11-e1':['genres','sequences','narrative','description','explanation','argument','dialogue'],
  's13-e1':['sequences','narrative','description','explanation','argument','dialogue'],
- 's13-e2':['explanation','argument'],'s14-e1':['argument'],'s14-e2':['dialogue']
+ 's13-e2':['narrative','description'],'s14-e1':['explanation','argument'],'s14-e2':['dialogue']
 };
 export const conceptManualSources={
  discurso:['foundations'],'analisis-discurso':['foundations'],enunciado:['foundations'],enunciacion:['foundations','deixis'],

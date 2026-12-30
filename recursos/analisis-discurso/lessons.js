@@ -184,7 +184,7 @@ export const lessons={
      ["Procedimientos de [[legitimacion|legitimación]]","Aportan fundamentos jurídicos, históricos o éticos para que una postura sea reconocida como justa. Sarayaku enlaza los derechos declarados por la Corte con el esfuerzo sostenido de su comunidad y sus aliados."],
      ["[[ideologia|Ideología]] y [[hegemonia|hegemonía]]","En el enfoque sociocognitivo de van Dijk (2003, pp. 154 y 167–170), la cognición social reúne tres niveles: el conocimiento (personal, grupal y cultural), las actitudes compartidas y las ideologías básicas de grupo, incluidas las de resistencia. Como un iceberg, el discurso presupone una amplia base compartida y suele organizar una polarización entre «nosotros» y «ellos» —autopresentación positiva y presentación negativa del otro— mediante selección léxica, implícitos, pasivas sin agente y omisiones estratégicas. Fairclough, por su parte, analiza cómo esos significados reproducen o disputan relaciones de hegemonía y sentido común. Un solo texto documenta una postura situada, nunca el sistema completo de creencias de una comunidad."]
     ],
-    "El capítulo de van Dijk sobre «Una propuesta contra la persecución de Microsoft» (en Wodak y Meyer, 2003, pp. 149–170) ilustra estas cuatro dimensiones trabajando juntas. La [[macroestructura|macroestructura]] exige detener el pleito judicial, mientras los significados locales oponen a los «genios creativos» del mercado frente a «funcionarios ávidos de poder» y omiten prácticas anticompetitivas. A la vez, el modelo contextual distingue a los posibles firmantes de las autoridades, y una ideología neoliberal del libre mercado sostiene todo el alegato."
+    "El capítulo de van Dijk sobre «Una propuesta contra la persecución de Microsoft» (en Wodak y Meyer, 2003, pp. 149–170) ilustra cuatro planos que se relacionan en el análisis. La [[macroestructura|macroestructura]] exige detener el pleito judicial, mientras los significados locales oponen a los «genios creativos» del mercado frente a «funcionarios ávidos de poder» y omiten prácticas anticompetitivas. A la vez, el modelo contextual distingue a los posibles firmantes de las autoridades, y una ideología neoliberal del libre mercado sostiene todo el alegato."
    ]
   ],
   [
@@ -198,7 +198,7 @@ export const lessons={
    "Hacer visible la propia posición",
    "La [[reflexividad|reflexividad]] consiste en examinar cómo tus propias decisiones —qué documentos elegiste, qué fragmentos recortaste y qué categorías aplicaste— moldean la explicación final. Por ejemplo, si solo recortaras las expresiones de alegría del comunicado de Sarayaku, parecería un texto puramente celebratorio; al incluir el futuro «estaremos atentos», aparece la vigilancia política frente a proyectos extractivos.",
    [
-    "Para sostener esta vigilancia metodológica en tu ficha 3 y en el expediente, cuida dos criterios. Primero, delimita el [[corpus|corpus]] separando el documento analizado (y sus pasajes como unidades de análisis) de las fuentes contextuales que lo iluminan. Segundo, declara con honestidad el alcance de tus fuentes: el pronunciamiento documenta la lectura pública de Sarayaku en julio de 2012, pero evaluar el cumplimiento posterior del Estado exigiría incorporar registros de años siguientes. Si continúas con tu carta de la Unidad 2, haz visible esa trazabilidad contrastando el borrador, el comentario recibido y la versión final."
+    "Para sostener esta vigilancia metodológica en tu ensayo, cuida dos criterios. Primero, delimita el [[corpus|corpus]] separando el documento analizado (y sus pasajes como unidades de análisis) de las fuentes contextuales que lo iluminan. Segundo, declara con honestidad el alcance de tus fuentes: el pronunciamiento documenta la lectura pública de Sarayaku en julio de 2012, pero evaluar el cumplimiento posterior del Estado exigiría incorporar registros de años siguientes. Si continúas con tu carta de la Unidad 2, haz visible esa trazabilidad contrastando el borrador, el comentario recibido y la versión final."
    ]
   ]
  ],
@@ -229,7 +229,7 @@ export const lessons={
    "Al incorporar palabras o ideas ajenas mediante el [[discurso-referido|discurso referido]], quien habla selecciona qué recorte traer, con qué expresión introducirlo y qué papel le asigna en su propio argumento. La [[atribucion|atribución]] marca a quién presenta el discurso como fuente de cada enunciado.",
    [
     "Las dos formas más frecuentes dejan huellas distintas. En la cita directa («La decana respondió: “Publicaremos el cronograma mañana”»), se conservan los tiempos verbales y los deícticos de la escena evocada. En la cita indirecta («La decana respondió que publicarían el cronograma al día siguiente»), quien relata integra lo dicho en su propia sintaxis y adapta las referencias. En ambos casos, el verbo introductor («afirmó», «admitió», «denunció», «prometió») orienta cómo interpreta el lector las palabras citadas.",
-    "A estas formas se suman dos recursos muy frecuentes en prensa, ensayo y narrativa. Las comillas de distanciamiento (o islotes textuales) insertan una expresión ajena marcando reserva o ironía: en la petición sobre Microsoft analizada por van Dijk (2003, p. 156), escribir «con el pretexto de “proteger al público”» cuestiona la finalidad declarada de la ley. El discurso indirecto libre, por su parte, filtra valoraciones o expresiones de otra voz dentro del relato sin verbo introductor ni comillas, generando una fusión de voces que exige revisar con cuidado el cotexto.",
+    "A estas formas se suman dos recursos muy frecuentes en prensa, ensayo y narrativa. Un islote textual incorpora unas palabras ajenas dentro de la sintaxis de quien escribe, como en «La decana afirmó que el plazo sería “improrrogable”». Se habla de comillas de distanciamiento cuando el contexto muestra que quien escribe toma distancia de esas palabras. En la petición sobre Microsoft que comenta van Dijk (2003, p. 156), la palabra «pretexto» orienta la lectura hacia la desconfianza. El discurso indirecto libre, por su parte, filtra valoraciones o expresiones de otra voz dentro del relato sin verbo introductor ni comillas, generando una fusión de voces que exige revisar con cuidado el cotexto.",
     "A la vez, la forma de seleccionar citas, apelar a la experiencia y dirigirse a la audiencia construye un [[ethos|ethos]] discursivo. Se trata de la imagen de autoridad, rigor o legitimidad colectiva que proyecta el propio discurso, nunca de un juicio psicológico sobre la sinceridad privada de quien habla."
    ]
   ],
@@ -237,7 +237,7 @@ export const lessons={
    "Contrastar la atribución",
    "Comprobar una [[atribucion|atribución]] requiere revisar tanto la expresión que introduce la voz ajena como las marcas con que quien habla retoma la palabra. En «Según el informe técnico, el plazo alcanzaba; a mi juicio, impidió revisar los borradores», «según el informe técnico» delimita la perspectiva atribuida y «a mi juicio» señala el regreso a la valoración propia.",
    [
-    "Al revisar tu ficha 4 con un compañero, vuelve siempre al texto completo. Si dos lecturas son posibles, compara las pistas que ofrece el cotexto para cada una. Si una marca favorece claramente una lectura, explica cuál y por qué."
+    "Al revisar tu interpretación, vuelve siempre al texto completo. Si dos lecturas son posibles, compara las pistas que ofrece el cotexto para cada una. Si una marca favorece claramente una lectura, explica cuál y por qué."
    ]
   ]
  ],
@@ -277,7 +277,7 @@ export const lessons={
   ],
   [
    "Recontextualizar implica seleccionar",
-   "Hablamos de [[recontextualizacion|recontextualización]] cuando una decisión, propuesta o enunciado se traslada a una situación nueva, con otro género o destinatario. Ese paso nunca es una copia mecánica: obliga a decidir qué información conservar, cuál omitir y en qué orden presentarla. En la ficha 5, el paso de la carta al aviso para primer semestre te permitirá observar esa operación de primera mano.",
+   "Hablamos de [[recontextualizacion|recontextualización]] cuando una decisión, propuesta o enunciado se traslada a una situación nueva, con otro género o destinatario. Ese paso nunca es una copia mecánica: obliga a decidir qué información conservar, cuál omitir y en qué orden presentarla. Por ejemplo, el paso del artículo 10 de la UCE al aviso para primer semestre te permitirá observar esa operación de primera mano.",
    [
     "Piensa en cómo ocurre en la vida universitaria cotidiana. Un acta del consejo de facultad registra con detalle por qué se reprogramará la semana de matrículas y qué comisiones intervinieron. Cuando bienestar estudiantil recontextualiza esa decisión en un aviso breve, coloca arriba la nueva fecha y los pasos a seguir, y deja el trámite interno en un enlace al pie.",
     "Desde los enfoques críticos (Bernstein y Fairclough), recontextualizar no es un mero ajuste de brevedad o tono: implica decisiones atravesadas por relaciones de [[poder-discursivo|poder]] e [[ideologia|ideología]]. Al pasar de una esfera social a otra, cambian qué autoridades quedan legitimadas, qué criterios se presentan como obligatorios y qué debates o disensos del ámbito original desaparecen de la vista del nuevo público."
@@ -306,7 +306,7 @@ export const lessons={
     "Al segmentar un texto real, guíate por estos cinco criterios:",
     [
      ["Delimitación funcional","Un mismo escrito puede relatar un hecho («En la primera entrega hubo pocas citas»), describir condiciones («El aula tiene treinta estudiantes y quince ejemplares») y proponer una medida («Conviene mantener el trabajo en parejas»). La frontera entre secuencias aparece donde cambia lo que hacen juntas las frases."],
-     ["Descripción ([[descripcion-tramo|anclaje, aspectualización y puesta en relación]])","Toda secuencia descriptiva fija primero el objeto del que habla (anclaje), selecciona sus partes o propiedades pertinentes (aspectualización) y lo sitúa mediante la puesta en relación con el espacio, el tiempo o comparaciones con otros referentes (Adam; Calsamiglia y Tusón, §10.2)."],
+     ["Descripción ([[descripcion-tramo|anclaje, aspectualización y puesta en relación]])","La descripción selecciona partes o propiedades (aspectualización) y puede relacionar el objeto con un lugar, un tiempo u otro referente. El anclaje identifica ese objeto y puede aparecer al inicio o después de sus rasgos, como en «Alta, de madera y con dos aldabas. Así era la puerta» (Adam; Calsamiglia y Tusón, §10.2)."],
      ["[[narracion|Narración]] (estructura y función en textos mixtos)","Toda secuencia narrativa articula temporalidad, unidad de acción y causalidad en un esquema canónico: situación inicial, complicación, acción transformadora, resolución, situación final y evaluación (Adam; Calsamiglia y Tusón, §10.1). En informes o propuestas, un relato breve suele subordinarse a la argumentación como indicio empírico que prepara una medida."],
      ["Explicación inserta","Un bloque explicativo suele intercalarse dentro de un reglamento o una propuesta para aclarar un término técnico o un procedimiento antes de retomar el argumento principal."],
      ["Diálogo inserto","Un informe o una crónica puede incorporar un breve intercambio de pregunta y respuesta para mostrar cómo se discutió o resolvió una dificultad concreta."]
@@ -330,7 +330,7 @@ export const lessons={
   ],
   [
    "Una afirmación necesita un puente",
-   "En la Unidad 2 trabajaste la argumentación con cuatro piezas: tesis, razón, apoyo y objeción. Ese esquema sirve muy bien para planificar una carta, pero al analizar argumentos complejos —o al defender tu propio expediente— aparece una pregunta más fina: ¿por qué exactamente este dato autoriza llegar a esta conclusión?",
+   "En la Unidad 2 trabajaste la argumentación con cuatro piezas: tesis, razón, apoyo y objeción. Ese esquema sirve muy bien para planificar una carta, pero al analizar argumentos complejos —o al defender tu propio ensayo— aparece una pregunta más fina: ¿por qué exactamente este dato autoriza llegar a esta conclusión?",
    [
     "Para responderla, el modelo de Plantin y Toulmin recogido por Calsamiglia y Tusón descompone el razonamiento en cinco partes:",
     [

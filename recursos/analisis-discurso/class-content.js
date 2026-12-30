@@ -254,9 +254,9 @@ export const classContent={
     "explanation": "Escoger un enfoque del análisis crítico del discurso orienta qué preguntas se plantean sobre un texto, qué [[categoria-analisis|categorías]] se activan y qué datos de contexto hacen falta.",
     "exampleFirst": true,
     "points": [
-      "Las tres filas parten exactamente de las mismas expresiones del pronunciamiento de Sarayaku, pero cada marco abre un camino distinto. Fairclough rastrea la [[practica|práctica discursiva]] y la [[interdiscursividad|interdiscursividad]] que llevan un fallo judicial al debate público. Van Dijk indaga qué necesita saber el destinatario según los [[modelo-contexto|modelos de contexto]], y Wodak examina mediante [[nominacion-predicacion|nominación y predicación]] a quién atribuye el pueblo el mérito de la victoria.",
+      "Las tres filas parten del mismo pronunciamiento de Sarayaku y cada enfoque selecciona indicios distintos. Fairclough rastrea la [[practica|práctica discursiva]] y la [[interdiscursividad|interdiscursividad]] que llevan un fallo judicial al debate público. Van Dijk indaga qué necesita saber el destinatario según los [[modelo-contexto|modelos de contexto]], y Wodak examina mediante [[nominacion-predicacion|nominación y predicación]] a quién atribuye el pueblo el mérito de la victoria.",
       "Para ver el enfoque sociocognitivo de van Dijk en acción sobre un texto completo, la lectura y el mapa mental de la actividad asincrónica sobre «Una petición en defensa de Microsoft» (Wodak y Meyer, 2003, pp. 149–170) muestran paso a paso cómo se conectan la macroestructura (la petición), la polarización léxica (las palabras), los destinatarios diferenciados (el contexto) y las creencias ideológicas.",
-      "Para tu ficha 3, selecciona el enfoque que ilumine mejor tu pregunta en lugar de acumular términos de los tres sin hilo conductor."
+      "Para tu ensayo, selecciona el enfoque que ilumine mejor tu pregunta en lugar de acumular términos de los tres sin hilo conductor."
     ],
     "example": "Sarayaku recuerda que seguía el caso desde 2003 y anuncia ante la opinión pública que vigilará el cumplimiento de la sentencia.",
     "reading": "El título identifica al público; la primera persona plural y la firma de José Gualinga como presidente construyen una voz colectiva que interpreta el fallo y proyecta su vigilancia futura.",
@@ -271,7 +271,7 @@ export const classContent={
     "title": "Contextualizar exige fuentes y función",
     "explanation": "Contextualizar en análisis del discurso supone incorporar únicamente los datos situacionales, verbales o documentales que aclaran una dificultad concreta del pasaje, separando lo que aporta el texto de lo que proviene de fuentes externas.",
     "points": [
-      "Las cuatro dimensiones del contexto de Goodwin y Duranti ayudan a ordenar tus pruebas. La fecha y la firma fijan la localización socioespacial, y el [[cotexto|cotexto]] enlaza el cierre con la sentencia del inicio. Lo no verbal, en cambio, queda fuera de observación en un texto escrito, pues exigiría observar a las personas mientras intervienen.",
+      "Las cuatro dimensiones del contexto de Goodwin y Duranti ayudan a ordenar tus pruebas. La fecha y la firma fijan la localización socioespacial, y el [[cotexto|cotexto]] enlaza el cierre con la sentencia del inicio. En el comunicado escrito también puedes analizar el tamaño del título, la posición de la firma y los elementos gráficos visibles. Para describir un gesto o una mirada, haría falta un registro de la intervención.",
       "Para entender qué vigilará el pueblo al decir «estaremos atentos», hace falta acudir al contexto extrasituacional. El punto 3 de «Y dispone» (página 100 de la sentencia) obliga al Estado a realizar una consulta previa, adecuada y efectiva ante proyectos que afecten el territorio."
     ],
     "example": "El pasaje de cierre enlaza la satisfacción por la victoria con el compromiso de vigilar lo que ocurra después.",
@@ -304,7 +304,7 @@ export const classContent={
     "exampleFirst": true,
     "points": [
       "Cada fuente cumple un papel distinto y no intercambiable: el pronunciamiento documenta cómo Sarayaku interpreta la sentencia y anuncia su vigilancia, mientras el punto 3 del fallo respalda una de las medidas exigibles al Estado.",
-      "Aplica la [[reflexividad|reflexividad]] al redactar el cierre de tu ficha 3: estas dos fuentes sostienen el análisis del posicionamiento público y del mandato jurídico en 2012, pero evaluar su cumplimiento efectivo exigiría registros de lo que se hizo después."
+      "Aplica la [[reflexividad|reflexividad]] al interpretar el ejemplo de Sarayaku: estas dos fuentes sostienen el análisis del posicionamiento público y del mandato jurídico en 2012, pero evaluar su cumplimiento efectivo exigiría registros de lo que se hizo después."
     ],
     "example": "Dos fuentes en contraste: Sarayaku anuncia su vigilancia y la Corte establece una de las medidas del fallo (consulta previa).",
     "reading": "Contrastar ambos documentos permite separar el posicionamiento público del pueblo, la obligación estatal establecida por la Corte y la pregunta empírica sobre los registros de lo que se hizo después.",
@@ -343,8 +343,8 @@ export const classContent={
     "explanation": "La [[polifonia|polifonía]] enunciativa (Ducrot) muestra cómo un solo hablante pone en escena varios puntos de vista dentro del mismo enunciado y marca cuál asume o rechaza.",
     "exampleFirst": true,
     "points": [
-      "Lo decisivo en este esquema es distinguir dos niveles: la persona real queda fuera de la escena enunciativa, mientras que dentro del enunciado el locutor evoca una lectura habitual del premio para descartarla y afirmar otra en su lugar.",
-      "Lleva esa misma atención a la responsabilidad enunciativa al pasaje del agua de Francia Márquez: observa cómo contrasta la experiencia de las mujeres urbanas con la de las niñas rurales para definir su propia idea de unidad entre feminismos."
+      "En «Es caro, pero vale la pena», el locutor acepta el precio alto. La palabra «pero» frena la conclusión esperable de renunciar a la compra y favorece la valoración positiva. Lo decisivo en este esquema es distinguir dos niveles: la persona real queda fuera de la escena enunciativa, mientras que dentro del enunciado el locutor evoca una lectura habitual del premio para descartarla y afirmar otra en su lugar.",
+      "Lleva esa misma atención a la responsabilidad enunciativa al pasaje del agua de Francia Márquez: observa cómo contrasta las condiciones de las mujeres de la capital con las de las mujeres rurales, cuyas hijas reciben agua contaminada con mercurio para definir su propia idea de unidad entre feminismos."
     ],
     "example": "«Considero este Premio, no como un galardón hacia mí en lo personal, sino como una de las conquistas […]».",
     "reading": "La primera persona identifica a Menchú como locutor que asume la valoración, mientras la estructura «no como… sino como…» contrapone el galardón personal y la conquista colectiva para dejar claro qué interpretación sostiene ante su público.",
@@ -360,7 +360,7 @@ export const classContent={
     "explanation": "Al traer palabras o ideas ajenas mediante el [[discurso-referido|discurso referido]], quien habla decide qué recorte atribuir, con qué marca encuadrarlo y cómo enlazarlo con su propio [[ethos|ethos]] y argumento.",
     "points": [
       "En la entrevista de LatFem (2021), Francia Márquez acude a la [[atribucion|atribución]] para retomar una crítica de Angela Davis: cuestionar que el ascenso individual de una mujer en la política (el «techo de cristal») represente por sí solo el avance de todas.",
-      "A partir de esa cita construye su propio [[ethos|ethos]] desde la experiencia territorial. Al situarse en el mismo lugar y contraponer el acceso al agua en la ciudad con las niñas rurales expuestas al mercurio, sostiene que una unidad feminista exige reconocer desigualdades materiales.",
+      "A partir de esa cita construye su propio [[ethos|ethos]] desde la experiencia territorial. Al comparar el acceso al agua de las mujeres de la capital con las condiciones de las mujeres rurales, cuyas hijas reciben agua con mercurio, Márquez explica por qué la unidad entre feminismos exige reconocer experiencias distintas.",
       "El verbo que introduce una cita también orienta al lector: despliega el ejemplo siguiente para observar cómo cambiar «aseguró» por «admitió» transforma el encuadre de la misma declaración sin alterar el hecho informado."
     ],
     "exampleSummary": "Otro ejemplo · Cómo cambia el sentido con «aseguró» y «admitió»",
@@ -385,7 +385,7 @@ export const classContent={
     "exampleFirst": true,
     "points": [
       "El caso UNAE muestra cómo el cambio de género transforma la redacción aunque se trate de las mismas ayudas y del mismo modo escrito. En la resolución predominan verbos de autoridad normativa («Aprobar», «Notifíquese»), mientras el aviso prioriza el saludo, los plazos y el enlace que orientan la postulación.",
-      "Lleva estas tres preguntas a la primera pieza de tu ficha 5: qué acción institucional o pública ejecuta (género), cómo se ordenan sus tramos internos (secuencias) y en qué medio y soporte llega a sus lectores."
+      "Lleva estas tres preguntas a un texto de tu elección: qué acción institucional o pública ejecuta (género), cómo se ordenan sus tramos internos (secuencias) y en qué medio y soporte llega a sus lectores."
     ],
     "example": "Comité de Becas (Resolución) y Dirección de Bienestar Universitario (Aviso): las mismas ayudas, en modo escrito, con propósitos distintos.",
     "reading": "Aunque comparten tema y modo escrito, la resolución aprueba bases y cronograma mientras el aviso comunica la decisión y orienta la postulación.",
@@ -401,34 +401,18 @@ export const classContent={
     "explanation": "La [[recontextualizacion|recontextualización]] transforma un mensaje al trasladarlo a otro género o destinatario, reordenando qué información pasa al frente, qué se reformula y qué acción se espera del lector.",
     "exampleFirst": true,
     "points": [
-      "Fíjate en el giro que produce un solo cambio verbal: pasar de «Propongo que» a «Propuse» deja la decisión todavía pendiente ante la dirección, pero convierte al estudiante de lector indirecto en interlocutor invitado a participar.",
-      "Si en tu ficha 5 comparas documentos oficiales —como la resolución y el aviso de la UNAE—, comprueba qué atribuciones de autoridad y qué requisitos obligatorios se conservan o se simplifican al dirigir el mensaje al estudiantado."
+      "«Propongo» formula una iniciativa. «Propuse» cuenta que se presentó antes. La pregunta «¿qué ejemplos te ayudarían?» invita al estudiante a intervenir. Para saber qué resolvió la dirección haría falta su respuesta.",
+      "La reformulación expresa de otra manera un contenido previo. Al adaptar un texto, la expansión agrega información, la reducción condensa y la variación sustituye una expresión por otra. Un aviso que cambia «acreditar la matrícula» por «presentar tu comprobante de matrícula» concreta la acción para quien lee.",
+      "En el ejemplo, comprueba qué autoridad fija las condiciones de uso de IA y qué responsabilidades conserva el aviso al dirigirse al estudiantado."
     ],
     "example": "La misma propuesta pasa de una carta abierta a un aviso para primer semestre.",
-    "reading": "En la carta, el autor pide una decisión a la dirección («Propongo que…»); en el aviso, informa esa gestión («Propuse…»). La pregunta «¿qué ejemplos te ayudarían?» invita al estudiante a aportar sugerencias. En ambas piezas, la decisión está pendiente.",
+    "reading": "En la carta, el autor pide una decisión a la dirección («Propongo que…»); en el aviso, informa esa gestión («Propuse…»). La pregunta «¿qué ejemplos te ayudarían?» invita al estudiante a aportar sugerencias. La respuesta de la dirección permitiría conocer su decisión.",
     "prompt": "¿Qué palabras indican quién puede decidir y quién puede responder?",
     "source": "fairclough",
     "lesson": 3
   }
  ],
  's12-e1':[
-  {
-    "block": 1,
-    "title": "De las evidencias al argumento parcial",
-    "explanation": "Un argumento parcial del expediente enlaza dos pasajes localizables para responder una parte de tu pregunta, incorporando al mismo tiempo una [[objecion|objeción]] seria y el límite real de tus fuentes.",
-    "exampleFirst": true,
-    "points": [
-      "Al retomar la carta y el aviso de la semana 11, observa cómo se afina la conclusión frente a una objeción razonable: aunque los estudiantes también pueden leer la carta abierta, solo el aviso los interpela con una pregunta directa.",
-      "La frontera con el límite de evidencia es igual de nítida: comparar ambos pasajes demuestra el desplazamiento de destinatario y de petición, pero afirmar cómo entendieron el aviso los estudiantes de primer semestre exigiría recoger sus respuestas reales."
-    ],
-    "example": "Retomamos la carta y el aviso de la semana 11. En la carta: «Propongo que la carrera publique ejemplos de uso de IA». En el aviso: «Si estás en primer semestre, ¿qué ejemplos te ayudarían?».",
-    "reading": "Una pregunta directa invita a estudiantes de primer semestre a sugerir ejemplos, aunque los estudiantes también pueden leer la carta. Comparar ambas piezas demuestra el cambio de destinatario y de acto de habla sin exceder lo que acreditan los textos.",
-    "prompt": "¿Qué relación sostienen estos pasajes y qué dato serviría para estudiar cómo leyeron el aviso?",
-    "source": "guia-5",
-    "lesson": 4
-  }
- ],
- 's12-e2':[
   {
     "block": 1,
     "title": "Un salto inferencial necesita un puente",
@@ -443,6 +427,31 @@ export const classContent={
     "prompt": "¿Qué pista permitiría sostener que el segundo cartel actualiza al primero?",
     "source": "guia-5",
     "lesson": 5
+  },
+  {
+    "block": 1,
+    "title": "De las evidencias al argumento parcial",
+    "explanation": "Un argumento parcial del ensayo enlaza dos pasajes localizables para responder una parte de tu pregunta, incorporando al mismo tiempo una [[objecion|objeción]] seria y el límite real de tus fuentes.",
+    "exampleFirst": true,
+    "points": [
+      "Al retomar la carta y el aviso del ejemplo de clase, observa cómo se afina la conclusión frente a una objeción razonable: aunque los estudiantes también pueden leer la carta abierta, solo el aviso los interpela con una pregunta directa.",
+      "La frontera con el límite de evidencia es igual de nítida: comparar ambos pasajes demuestra el desplazamiento de destinatario y de petición, pero afirmar cómo entendieron el aviso los estudiantes de primer semestre exigiría recoger sus respuestas reales."
+    ],
+    "example": "Retomamos la carta y el aviso del ejemplo de clase. En la carta: «Propongo que la carrera publique ejemplos de uso de IA». En el aviso: «Si estás en primer semestre, ¿qué ejemplos te ayudarían?».",
+    "reading": "Una pregunta directa invita a estudiantes de primer semestre a sugerir ejemplos, aunque los estudiantes también pueden leer la carta. Comparar ambas piezas demuestra el cambio de destinatario y de acto de habla sin exceder lo que acreditan los textos.",
+    "prompt": "¿Qué relación sostienen estos pasajes y qué dato serviría para estudiar cómo leyeron el aviso?",
+    "source": "guia-5",
+    "lesson": 4
+  }
+ ],
+ 's12-e2':[
+  {
+    block:0,title:'Cómo se combinan la imagen y el titular',
+    explanation:'La multimodalidad es la combinación de recursos como la escritura y la imagen para producir sentido. Una fotografía puede ilustrar un dato del titular, aportar una información distinta o completar una idea que solo se entiende al considerar ambos elementos.',
+    points:['La jerarquía visual es el orden de importancia que sugiere la composición. El tamaño y la posición de la foto, el titular y el pie de foto orientan la lectura.', 'Al circular una noticia en redes, el recorte de una imagen puede cambiar qué personas se ven y qué acción destaca. Compara la publicación completa y la vista previa.'],
+    example:'El titular dice «El campus abre sus puertas». La foto muestra mesas de orientación, estudiantes y un letrero que dice «Bienvenida».',
+    reading:'La imagen precisa el sentido de «abre sus puertas». La universidad recibe a los nuevos estudiantes en una jornada de orientación. Un recorte del portón dejaría en primer plano el acceso al edificio.',
+    takeawayLabel:'Lectura',takeaway:'Polanco Martínez y Yúfera Gómez, pp. 40–46. El enlace está en Recursos.'
   }
  ],
  's13-e1':[
@@ -453,7 +462,7 @@ export const classContent={
     "exampleFirst": true,
     "points": [
       "Las marcas de transición ayudan a justificar cada corte con precisión: «en la siguiente entrega» marca el paso temporal de la [[narracion|narración]] (de la situación inicial a la resolución tras la intervención docente), la enumeración de estudiantes, ejemplares y márgenes desarrolla la [[descripcion-tramo|descripción]] (anclaje y aspectualización de recursos) y «Conviene mantener» inicia la secuencia argumentativa dominante.",
-      "En tu ficha 6, explica qué tipo de secuencia aparece en cada tramo y qué función cumple dentro del texto completo. Aquí el relato aporta un indicio y la descripción sitúa las condiciones del aula para sostener una propuesta todavía abierta a comprobación."
+      "Al analizar el pasaje, explica qué tipo de secuencia aparece en cada tramo y qué función cumple dentro del texto completo. Aquí el relato aporta un indicio y la descripción sitúa las condiciones del aula para sostener una propuesta todavía abierta a comprobación."
     ],
     "example": "«En el primer taller de lectura, el grupo entregó respuestas muy breves. La docente incorporó un intercambio en parejas y, en la siguiente entrega, aparecieron más referencias al cuento. El curso reúne a treinta estudiantes y cuenta con quince ejemplares impresos, con márgenes amplios para anotar. Conviene mantener el intercambio para contrastar interpretaciones, pero habrá que comprobar quiénes participan y qué cambia en cada escrito antes de atribuirle la mejora».",
     "reading": "El relato selecciona una dificultad, una intervención docente y un cambio posterior; la descripción sitúa las condiciones materiales del grupo; juntos preparan la propuesta y construyen una imagen de docencia reflexiva. Cada tramo adquiere función en esa intervención completa.",
@@ -464,22 +473,29 @@ export const classContent={
  ],
  's13-e2':[
   {
+    block:0,title:'Qué sucede y cómo es el lugar',
+    explanation:'La narración organiza hechos que transforman una situación. En una narración típica hay una situación inicial, una complicación que rompe el curso esperado y un desenlace. La descripción organiza lo que sabemos de una persona, un objeto o un espacio.',
+    points:['El anclaje indica qué se describe. La descripción puede dividir ese referente en partes, atribuirles propiedades y situarlas en relación con otros elementos.'],
+    example:'Ana llegó al aula para el examen. Las sillas estaban apiladas junto a la puerta y el aula estaba vacía. Consultó su correo y encontró el aviso de cambio de sede. Corrió al otro edificio y llegó a tiempo.',
+    reading:'La llegada, el descubrimiento y la carrera hacen avanzar el relato. La descripción del aula sitúa las sillas y muestra el vacío. Esa escena hace comprensible que Ana busque el aviso.'
+  }
+ ],
+ 's14-e1':[
+  {
     "block": 1,
     "title": "Explicar y justificar tienen preguntas distintas",
     "explanation": "Diferenciar una [[explicacion|secuencia explicativa]] de una justificación argumentativa evita confundir la causa de un hecho («¿por qué ocurrió?») con las razones que respaldan una decisión («¿por qué conviene actuar así?»).",
     "exampleFirst": true,
     "points": [
       "Un conector causal y uno consecutivo pueden aparecer contiguos y cumplir papeles distintos: «porque» cierra la explicación física del problema, mientras «Por eso» abre una recomendación cuya viabilidad depende además de que el salón esté disponible y en condiciones adecuadas.",
-      "Al examinar las transiciones de tu propio texto en la ficha 6, fíjate también en cómo una definición o una reformulación con «es decir» aclara primero el terreno para respaldar después una valoración o propuesta."
+      "En la entrevista, Torres describe la infraestructura de las Unidades Educativas del Milenio y explica por qué considera decisivo el cambio pedagógico. Observa qué aporta esa descripción a su valoración."
     ],
     "example": "«El patio se inundó porque se tapó el desagüe. Por eso, propongo trasladar el encuentro al salón».",
     "reading": "El desagüe tapado explica la inundación; justificar el traslado exige además explicitar qué razón sostiene la propuesta, por ejemplo que el salón esté disponible y permita realizar el encuentro en condiciones adecuadas.",
     "prompt": "¿Qué pregunta responde cada frase y qué razón sostiene la propuesta?",
     "source": "calsamiglia",
     "lesson": 1
-  }
- ],
- 's14-e1':[
+  },
   {
     "block": 1,
     "title": "El argumento necesita una regla de paso",
@@ -487,7 +503,7 @@ export const classContent={
     "exampleFirst": true,
     "points": [
       "Distingue bien qué respaldo necesita cada pieza: la hora del último autobús sostiene la premisa. La ley de paso conecta ambas. La garantía respalda esa regla mediante una pauta de accesibilidad, y la reserva señala la excepción en que tocaría replantear la medida.",
-      "Traslada esta misma lógica a tu análisis discursivo: en la entrevista a Francia Márquez, el contraste sobre el acceso al agua opera como premisa para concluir que una unidad feminista debe atender desigualdades materiales. Explicitar ese puente —o [[topos|topos]]— vuelve discutible y verificable tu interpretación."
+      "Como repaso de la unidad 4, en la entrevista a Francia Márquez, el contraste sobre el acceso al agua opera como premisa para concluir que una unidad feminista debe atender desigualdades materiales. Explicitar ese puente —o [[topos|topos]]— vuelve discutible y verificable tu interpretación."
     ],
     "example": "«Conviene adelantar la función porque termina después de que sale el último autobús».",
     "reading": "La regla de paso explica por qué la hora del último autobús resulta pertinente para adelantar la función, ya que parte del público depende de ese transporte. Si alguien señala que los sábados el último autobús sale más tarde, esa objeción ataca la premisa y se comprueba verificando el horario de ese día.",
@@ -504,7 +520,7 @@ export const classContent={
     "exampleFirst": true,
     "points": [
       "Observa cómo se negocia aquí la valoración «accesible»: la pregunta de la estudiante desarma el supuesto de que toda persona tiene conexión y obliga a la organización a ajustar su propuesta hacia un punto presencial con horario acotado.",
-      "Al aplicar el enfoque de Bolívar en tu ficha 6, analiza juntos el turno inicial y su respuesta y aclara si trabajas con un diálogo representado o con una interacción registrada. Delimita además el alcance: para estudiar cambios institucionales sostenidos, compara otros intercambios y prácticas a lo largo del tiempo."
+      "Al aplicar el enfoque de Bolívar en una entrevista, analiza juntos el turno inicial y su respuesta y aclara si trabajas con un diálogo representado o con una interacción registrada. Delimita además el alcance: para estudiar cambios institucionales sostenidos, compara otros intercambios y prácticas a lo largo del tiempo."
     ],
     "example": "A: «La inscripción al taller de lectura es accesible: se completa en línea». B: «¿Y cómo se inscribe quien no tiene conexión?». A: «Por eso ofrecemos un punto de atención en el campus, de ocho a doce».",
     "reading": "La pregunta de B desplaza el criterio de accesibilidad hacia quienes carecen de conexión y la respuesta de A introduce una alternativa presencial. Para estudiar si esa opción resulta accesible, examina el traslado y la disponibilidad en ese horario; para estudiar un cambio en la atención institucional, compara otros intercambios y prácticas a lo largo del tiempo.",
@@ -538,7 +554,7 @@ export const classContent={
     "exampleFirst": true,
     "points": [
       "Una microconsigna lograda ofrece un fragmento localizable y pide producir una respuesta examinable apoyada en palabras concretas, en lugar de repetir definiciones de memoria.",
-      "Admite interpretaciones discrepantes que se justifiquen con evidencia y usa la prueba en trío para diagnosticar si una dificultad nace del concepto, del material elegido o de la redacción de la consigna."
+      "Admite interpretaciones discrepantes que se justifiquen con evidencia y comprueba que la pregunta pueda responderse con el pasaje elegido."
     ],
     "example": "Carta: «Propongo que la carrera publique ejemplos de uso de IA». Aviso: «Si estás en primer semestre, ¿qué ejemplos te ayudarían?».",
     "reading": "Pide al lector contrastar qué se solicita a la dirección en la carta y qué se solicita al estudiantado en el aviso. Una respuesta lograda usa una expresión de cada frase para justificar la diferencia; comentar la prueba permite ajustar la instrucción.",
@@ -553,11 +569,11 @@ export const classContent={
     "title": "Defender una decisión con evidencia",
     "explanation": "Defender un análisis en voz alta vuelve verificable el hilo entre pregunta, marcas observables, categorías teóricas y alcance de la conclusión, acogiendo las objeciones como oportunidad de ajuste.",
     "points": [
-      "Organiza tus dos minutos alrededor de una decisión central del informe: qué sostienes, en qué pasaje localizable se apoya y qué categoría o dato contextual sustenta esa lectura.",
+      "Organiza tu turno de hasta tres minutos alrededor de una decisión central del ensayo: qué sostienes, en qué pasaje localizable se apoya y qué categoría o dato contextual sustenta esa lectura.",
       "Ante una pregunta u objeción del docente, distingue si obliga a corregir una afirmación frente a un contraejemplo o a acotar el alcance de tu conclusión dentro de los límites del corpus."
     ],
     "example": "«Restringí mi conclusión a estos avisos porque mi selección no permite generalizar a todos los documentos».",
-    "reading": "Delimitar el alcance no debilita el informe: acompaña lo hallado —cómo los avisos construyen a su destinatario y reparten responsabilidades— y muestra rigor metodológico al separar lo probado de lo pendiente.",
+    "reading": "La conclusión explica lo hallado —cómo los avisos construyen a su destinatario y reparten responsabilidades— y muestra rigor metodológico al separar lo probado de lo pendiente.",
     "prompt": "¿Qué decisión puedes justificar con una evidencia concreta?",
     "source": "guia-6",
     "lesson": 4
@@ -566,14 +582,14 @@ export const classContent={
  's16-e2':[
   {
     "block": 0,
-    "title": "Cerrar un expediente conserva sus límites",
+    "title": "Cómo concluir el ensayo",
     "explanation": "Cerrar una investigación discursiva integra pregunta, método, evidencias y revisión en una conclusión coherente que declara con claridad tanto sus hallazgos como sus límites metodológicos.",
     "points": [
-      "Articula el cuerpo del informe con los anexos útiles: las fichas y transcripciones respaldan la verificabilidad del análisis, pero no reemplazan el desarrollo argumentativo de tus hallazgos.",
-      "Apóyate en la [[reflexividad|reflexividad]] en el registro de cambios y la autoevaluación para explicar qué decisiones se fortalecieron tras las lecturas entre pares y la defensa."
+      "Vuelve a la pregunta inicial. Explica qué palabra, imagen o intervención cambia la manera de entender el discurso y cita el pasaje que apoya tu conclusión.",
+      "La [[reflexividad|reflexividad]] te ayuda a precisar cómo influyó en la interpretación tu elección de pasajes."
     ],
     "example": "Una objeción muestra que un aviso no acredita recepción; el cierre restringe esa afirmación y conserva el análisis de su formulación.",
-    "reading": "El informe mantiene una conclusión sustantiva sobre cómo el aviso configura a su destinatario, jerarquiza condiciones y propone una acción, y deja documentada la recepción efectiva como pregunta abierta.",
+    "reading": "El ensayo mantiene una conclusión sustantiva sobre cómo el aviso configura a su destinatario, jerarquiza condiciones y propone una acción, y deja documentada la recepción efectiva como pregunta abierta.",
     "prompt": "¿La conclusión responde a la pregunta con el alcance que permiten las evidencias?",
     "source": "guia-6",
     "lesson": 4

@@ -69,7 +69,7 @@ export const visualSchemas={
    {text:'Conviene mantener el intercambio para contrastar interpretaciones, pero habrá que comprobar quiénes participan y qué cambia en cada escrito antes de atribuirle la mejora.',label:'Argumentación',note:'Convierte el contraste de interpretaciones en una razón para mantener la práctica y deja su eficacia por comprobar.'}
   ],
   verdict:'El conjunto presenta una práctica docente como valiosa: relata una mejora, sitúa los recursos y recomienda mantener el intercambio. Esa organización sostiene una propuesta; comprobar que el intercambio causó la mejora requiere otros datos.',
-  task:{label:'En la ficha 6',text:'Explica qué hace cada tramo y qué marcas muestran la transición.'},
+  task:{label:'En el ejemplo',text:'Explica qué hace cada tramo y qué marcas muestran la transición.'},
   source:'Ejemplo. Textos heterogéneos y secuencia dominante: Calsamiglia y Tusón (2012, §9.2.2 · páginas 266–268 del archivo). Narración, descripción y argumentación: §10.1 · páginas 270–274 del archivo; §10.2 · páginas 280–282 del archivo; §10.3 · páginas 295–300 del archivo.',
   anchors:['En el primer taller de lectura, el grupo entregó respuestas muy breves','El curso reúne a treinta estudiantes','Conviene mantener el intercambio para contrastar interpretaciones','Cada tramo adquiere función en esa intervención completa']
  },
@@ -99,7 +99,7 @@ export const visualSchemas={
    nn:{forms:'«ellas» o «la comisión» cuando se habla de otras personas',example:'Una persona comenta con su vecina «La comisión se reúne mañana». La comisión es el grupo del que hablan.'}
   },
   limit:'la forma por sí sola no decide a quién incluye: «la comisión» cambia de casilla según quién enuncia. El destinatario construido no identifica a todos los lectores reales.',
-  task:{label:'En la ficha 4',text:'En los tres pasajes de la ficha, los nombres, posesivos y formas verbales ayudan a distinguir a quien habla, al público y a los grupos mencionados.'},
+  task:{label:'En el ejemplo',text:'En estos pasajes, los nombres, posesivos y formas verbales ayudan a distinguir a quien habla, al público y a los grupos mencionados.'},
   source:'Formas de persona: Calsamiglia y Tusón (2012, §§5.1.1–5.1.4 · páginas 138–143 del archivo); receptor nombrado como «estudiante» o «usuario», página 139 del archivo; «nosotros» inclusivo y su ejemplo, página 141 del archivo; el locutor que se nombra a sí mismo, como «este departamento», página 143 del archivo. El cuadrante es síntesis del curso.',
   anchors:['«considero» está en primera persona','el saludo nombra al Comité Nobel','De quién habla','a quien habla y a quien escucha']
  },
@@ -146,7 +146,7 @@ export const visualSchemas={
   ],
   "verdict": "Una misma expresión admite preguntas distintas. Para explicar el compromiso público, relaciona la voz del pueblo con el fallo que acaba de conocer.",
   "task": {
-    "label": "En la ficha 3",
+    "label": "En el ejemplo",
     "text": "La pregunta sobre la voz colectiva puede resolverse siguiendo la primera persona del plural en los dos pasajes."
   },
   "source": "Análisis docente del pronunciamiento de Sarayaku (25 de julio de 2012), apertura y pasaje que comienza «Sarayaku manifiesta su satisfacción». Fairclough (1992: 73–75), dimensiones, y en Wodak y Meyer (2003: 184–185), enfoque dialéctico-relacional; van Dijk (1999: 124–125), modelos de contexto y de acontecimiento; Wodak (2003: 113–115), estrategias discursivas; Pardo (2012: 48), panorama de enfoques.",
@@ -193,7 +193,7 @@ export const visualSchemas={
   backing:{label:'Garantía',connector:'debido a que',text:'la pauta de accesibilidad del centro cultural pide que el horario permita volver en transporte público'},
   reserve:{label:'Reserva',connector:'a menos que',text:'haya un servicio alternativo a la salida'},
   limit:'la garantía apoya la ley de paso. Una objeción puede cuestionar la premisa si el autobús tiene un horario distinto el día de la función.',
-  task:{label:'En la ficha 6',text:'Di qué sostienes, qué expresión lo respalda y por qué. Después examina una objeción.'},
+  task:{label:'En el ejemplo',text:'Di qué sostienes, qué expresión lo respalda y por qué. Después examina una objeción.'},
   source:'Ejemplo. Esquema de Plantin (1996: 38) con garantía y reserva de Toulmin (1958), en Calsamiglia y Tusón (2012, §10.3 · páginas 297–298 del archivo).',
   anchors:['Conviene adelantar la función','la hora del último autobús','La garantía respalda esa regla','Si alguien señala que los sábados el último autobús sale más tarde']
  },
@@ -228,7 +228,7 @@ export const visualSchemas={
   ],
   "verdict": "La consulta previa es una de las medidas que el pueblo puede exigir al Estado. Conocerla aclara una razón para mantenerse atento incluso después de la victoria.",
   "task": {
-    "label": "En la ficha 3",
+    "label": "En el ejemplo",
     "text": "Comprueba tu explicación con estos registros y precisa qué sostienes después del contraste."
   },
   "source": "Pronunciamiento de Sarayaku, párrs. 1 y 5. Corte Interamericana, sentencia de 27 de junio de 2012, «Y dispone», punto 3. Principio de triangulación: Wodak, en Wodak y Meyer (comps., 2003: 104).",
@@ -249,9 +249,9 @@ export const visualSchemas={
    {kind:'Invita a responder',text:'«¿Qué ejemplos te ayudarían?» da al estudiante un papel preciso: sugerir ejemplos desde su experiencia.'}
   ],
   verdict:'Quien leía la carta como parte de la comunidad universitaria pasa a ser la persona a quien se dirige la pregunta.',
-  task:{label:'En la ficha 5',text:'Compara las dos piezas de tu ruta: qué se conserva, omite o reformula, con vínculo documentado o adaptación identificada.'},
+  task:{label:'En el ejemplo',text:'Compara el aviso con el artículo 10. Explica qué se conserva o cambia y qué podría entender el lector.'},
   source:'Carta de ejemplo del curso. La adaptación es propia. Recontextualización: apartado «Recontextualizar implica seleccionar» de la lectura integrada de «Teoría» y de la guía de la unidad 5, síntesis docente de Fairclough, Discourse and Social Change (1992).',
-  anchors:['La misma propuesta pasa de una carta abierta a un aviso','el autor pide una decisión a la dirección','La pregunta «¿qué ejemplos te ayudarían?» invita al estudiante','En ambas piezas, la decisión está pendiente']
+  anchors:['La misma propuesta pasa de una carta abierta a un aviso','el autor pide una decisión a la dirección','La pregunta «¿qué ejemplos te ayudarían?» invita al estudiante','La respuesta de la dirección permitiría conocer su decisión']
  },
  'intercambio-accesible':{
   type:'turns',planned:'s14-e2',topic:'Una respuesta modifica la interacción',placed:true,replaces:'example',
@@ -272,7 +272,7 @@ export const visualSchemas={
   ],
   note:'A defiende que la inscripción es «accesible» porque se realiza en línea. Al preguntar por quienes no tienen conexión, B cuestiona ese criterio y obliga a reajustar la respuesta hacia un punto presencial con lugar y horario acotados. Seguir los tres turnos permite ver cómo se negocia una valoración en el intercambio.',
   limit:'para estudiar un cambio en la atención institucional, compara otros intercambios y prácticas a lo largo del tiempo.',
-  task:{label:'En la ficha 6',text:'Puedes practicar con este diálogo representado. Al expediente lleva la objeción o la respuesta solo si ayuda a responder la pregunta del informe.'},
+  task:{label:'En el ejemplo',text:'Usa este diálogo para repasar. Puedes examinar una pregunta y su respuesta en la entrevista a Rosa María Torres.'},
   source:'Ejemplo. Intervenciones e intercambios: Calsamiglia y Tusón (2012, §10.5 · páginas 319–323 del archivo). Diálogo, evaluación y escalas de cambio: Bolívar (2024: 99–100 / páginas 7–8 del archivo).',
   anchors:['La inscripción al taller de lectura es accesible: se completa en línea','¿Y cómo se inscribe quien no tiene conexión?','Por eso ofrecemos un punto de atención en el campus, de ocho a doce','compara otros intercambios y prácticas a lo largo del tiempo']
  },
@@ -427,14 +427,14 @@ export const visualSchemas={
   anchors:['Comité de Becas','Dirección de Bienestar Universitario','las mismas ayudas','orientan la postulación','modo escrito']
  },
  'puente-faltante':{
-  type:'argument',planned:'s12-e2',topic:'Un salto inferencial necesita un puente',placed:true,replaces:'example',
+  type:'argument',planned:'s12-e1',topic:'Un salto inferencial necesita un puente',placed:true,replaces:'example',
   label:'Una conclusión que descansa en una ley de paso implícita',
   premise:{label:'Premisa · dato',text:'ambos carteles anuncian el cierre del mismo parque'},
   conclusion:{label:'Conclusión',connector:'por eso',text:'el segundo actualiza al primero'},
   law:{label:'Ley de paso implícita, sin justificar',text:'si dos carteles anuncian el mismo cierre, el segundo actualiza al primero',missing:true},
   verdict:'Para comprobar la actualización, busca una referencia al cartel anterior o un registro del cambio. En la UNAE, el número y el enlace del aviso permiten identificar la resolución que este comunica.',
   limit:'el tema común permite comparar qué informa cada cartel.',
-  task:{label:'En la revisión entre pares',text:'Busca en el desarrollo de tu compañero el dato, el criterio o la condición que sostiene cada paso.'},
+  task:{label:'Al revisar tu argumento',text:'Identifica en el texto el dato, el criterio o la condición que sostiene cada paso.'},
   source:'Ejemplo. Premisa, ley de paso y conclusión: Plantin (1996: 38), en Calsamiglia y Tusón (2012, §10.3 · página 297 del archivo); pasos implícitos, página 298 del archivo.',
   anchors:['cierre del mismo parque','el segundo cartel actualiza al primero','La conclusión se apoya en una regla implícita','el número de la resolución y el enlace']
  },
@@ -446,12 +446,12 @@ export const visualSchemas={
   top:{label:'Afirmación parcial',text:'La carta pide una decisión a la dirección. El aviso invita directamente a primer semestre a sugerir qué ejemplos le servirían, aunque ese público también pueda leer la carta.'},
   rejected:{label:'Excede los datos',text:'«Los estudiantes de primer semestre entendieron que se les pedía sugerir ejemplos».',note:'Para afirmarlo hacen falta respuestas de estudiantes de primer semestre que hayan leído el aviso.'},
   limit:'los pasajes permiten explicar a quién se dirige cada petición. Las respuestas de lectores servirían para estudiar su interpretación.',
-  task:{label:'En el hito 3',text:'Explica qué muestra cada segmento, cómo se relacionan, qué objeción afecta a la conclusión y hasta dónde llega.'},
+  task:{label:'Para el ensayo',text:'Explica qué muestra cada segmento, cómo se relacionan, qué objeción afecta a la conclusión y hasta dónde llega.'},
   source:'Ejemplo retomado de la semana 11. Efectos y evidencias de lectura: apartado «Qué pueden mostrar las evidencias» de la lectura integrada de «Teoría» y de la guía de la unidad 5. Procesos de lectura: Calsamiglia y Tusón (2012, §3.4.2 · páginas 83–85 del archivo).',
-  anchors:['Retomamos la carta y el aviso de la semana 11','Propongo que la carrera publique ejemplos de uso de IA','Si estás en primer semestre, ¿qué ejemplos te ayudarían?','Una pregunta directa invita a estudiantes de primer semestre','los estudiantes también pueden leer la carta']
+  anchors:['Retomamos la carta y el aviso del ejemplo de clase','Propongo que la carrera publique ejemplos de uso de IA','Si estás en primer semestre, ¿qué ejemplos te ayudarían?','Una pregunta directa invita a estudiantes de primer semestre','los estudiantes también pueden leer la carta']
  },
  'explicar-justificar':{
-  type:'contrast',planned:'s13-e2',topic:'Explicar y justificar tienen preguntas distintas',placed:true,replaces:'example',
+  type:'contrast',planned:'s14-e1',topic:'Explicar y justificar tienen preguntas distintas',placed:true,replaces:'example',
   label:'Una explicación seguida de una propuesta',
   question:'¿Qué pregunta contesta cada frase del aviso sobre el encuentro?',
   columns:[
@@ -459,7 +459,7 @@ export const visualSchemas={
    {label:'Justificar · ¿por qué aceptar la propuesta?',text:'«Por eso, propongo trasladar el encuentro al salón».',marks:['Por eso'],note:'La inundación se presenta como razón para trasladar el encuentro.'}
   ],
   verdict:'La propuesta se sostiene si el salón está disponible y permite realizar el encuentro en condiciones adecuadas. Esa condición vincula la explicación con la decisión.',
-  task:{label:'En la ficha 6',text:'Compara los dos tramos que ya elegiste. Explica qué cambia entre ellos y qué aporta ese cambio al texto.'},
+  task:{label:'En el ejemplo',text:'Compara los dos tramos. Explica qué cambia entre ellos y qué aporta ese cambio al texto.'},
   source:'Ejemplo. Explicación y argumentación: Calsamiglia y Tusón (2012, §10.4 · páginas 308–312 del archivo; §10.3 · páginas 295–300 del archivo).',
   anchors:['El patio se inundó porque se tapó el desagüe','Por eso, propongo trasladar el encuentro al salón','de que el salón esté disponible','qué razón sostiene la propuesta']
  },
@@ -473,8 +473,8 @@ export const visualSchemas={
    {text:'«En la carta se pide una decisión a la dirección. En el aviso se piden sugerencias a estudiantes de primer semestre».',label:'Así queda la conclusión revisada. «Propongo que la carrera publique ejemplos de uso de IA» y la pregunta del aviso muestran el cambio de destinatario y de acción.'},
    {text:'«Los estudiantes de primer semestre entendieron que se les pedía sugerir ejemplos».',label:'Aquí aparece un límite de evidencia. Para sostener esa afirmación harían falta respuestas de estudiantes de primer semestre que leyeron el aviso. El comentario de un compañero documenta su propia lectura.'}
   ],
-  task:{label:'En el hito 4',text:'Precisa qué sostienes en «Conclusión revisada y límites». En «Registro de cambios», indica qué pasaje u objeción te llevó a esa decisión.'},
-  source:'Carta y aviso retomados de la semana 11. Las afirmaciones sobre el destinatario exclusivo y sobre la recepción se escribieron para este esquema. Corpus pequeño y explicación acotada: apartado «Hacer visible la propia posición» de la lectura integrada de «Teoría» y de la guía de la unidad 3. Selección de corpus: Calsamiglia y Tusón (2012, apéndice, §4 · páginas 368–370 del archivo).',
+  task:{label:'Para el ensayo',text:'Precisa qué sostienes en la conclusión y qué pasaje u objeción te llevó a esa decisión.'},
+  source:'Carta y aviso del ejemplo de clase. Las afirmaciones sobre el destinatario exclusivo y sobre la recepción se escribieron para este esquema. Corpus pequeño y explicación acotada: apartado «Hacer visible la propia posición» de la lectura integrada de «Teoría» y de la guía de la unidad 3. Selección de corpus: Calsamiglia y Tusón (2012, apéndice, §4 · páginas 368–370 del archivo).',
   anchors:['La carta y el aviso se dirigen exclusivamente a la dirección de la carrera','Si estás en primer semestre, ¿qué ejemplos te ayudarían?','La carta propone a la dirección que publique ejemplos de uso de IA','el aviso pide sugerencias a estudiantes de primer semestre','El comentario de un compañero de clase documenta su propia lectura']
  },
  'revision-atribucion':{
@@ -485,14 +485,14 @@ export const visualSchemas={
   after:{label:'Atribución revisada',text:'Márquez expresa su acuerdo con la orientación que atribuye a Davis y desarrolla su argumento con el ejemplo del agua.'},
   reason:'El paso de «ella» a «yo» ayuda a distinguir la idea atribuida, la coincidencia que expresa Márquez y el ejemplo propio con que la desarrolla.',
   limit:'la fuente para esta lectura es la respuesta publicada de Márquez.',
-  task:{label:'En la ficha 4',text:'Comprueba la frase elegida con tu compañero. Puedes mantenerla si las palabras del pasaje la respaldan.'},
+  task:{label:'En el ejemplo',text:'Comprueba la atribución de la frase. Puedes mantenerla si las palabras del pasaje la respaldan.'},
   source:'Entrevista a Francia Márquez, LatFem (2021), respuesta sobre la candidatura feminista, pasajes sobre Davis y el agua. Locutor y punto de vista: Calsamiglia y Tusón (2012, §5.2 · página 150 del archivo).',
   anchors:['«dice ella»','«Y yo creo que hoy estoy en el mismo lugar»','«Dice ella» remite a Davis','expresa su coincidencia','El ejemplo del agua']
  },
  'recorrido-consigna':{
   type:'path',planned:'s15-e2',topic:'Convertir el análisis en una enseñanza',placed:true,replaces:'example',
   label:'De la consigna redactada a la consigna ajustada',
-  object:{label:'Carta y aviso de la semana 11',text:'Carta: «Propongo que la carrera publique ejemplos de uso de IA». Aviso: «Si estás en primer semestre, ¿qué ejemplos te ayudarían?».'},
+  object:{label:'Carta y aviso del ejemplo de clase',text:'Carta: «Propongo que la carrera publique ejemplos de uso de IA». Aviso: «Si estás en primer semestre, ¿qué ejemplos te ayudarían?».'},
   claimLabel:'Qué observar',
   steps:[
    {verb:'Redactar',dimension:'la consigna',question:'¿Qué pide y sobre qué material?',claim:'Subraya qué se le pide a la dirección en la carta y qué se les pide a los estudiantes en el aviso. Explica cómo cambia lo que se espera de cada destinatario.',evidence:'una expresión de cada frase que sostenga la diferencia.'},
@@ -500,7 +500,7 @@ export const visualSchemas={
    {verb:'Ajustar',dimension:'la instrucción',question:'¿Qué hay que cambiar?',claim:'¿La dificultad procede del concepto, del material o de la instrucción?',evidence:'la respuesta observada y el criterio de revisión.'}
   ],
   scale:'Probar la consigna revisa la instrucción, no solo al lector.',
-  task:{label:'En el expediente',text:'Usa un fragmento de tu informe para guiar la lectura y ajusta la consigna después de probarla en el trío.'},
+  task:{label:'Para el ensayo',text:'Elige un pasaje de tu ensayo y redacta una pregunta que oriente su análisis.'},
   limit:'la consigna admite interpretaciones discrepantes que se justifiquen con evidencia.',
   source:'Consigna y criterios propios del curso. Probar la consigna y admitir lecturas discrepantes justificadas: apartado «Transformar un análisis en enseñanza» de la lectura integrada de «Teoría» y de la guía de la unidad 6. No se atribuyen estos criterios a un autor externo.',
   anchors:['Propongo que la carrera publique ejemplos de uso de IA','¿qué ejemplos te ayudarían?','Una respuesta lograda usa una expresión de cada frase','¿La dificultad observada procede del concepto, del material o de la instrucción?','producir una respuesta examinable','Admite interpretaciones discrepantes que se justifiquen con evidencia']
@@ -552,7 +552,7 @@ export const visualSchemas={
     },
     {
       "name": "Comportamiento no verbal",
-      "example": "Cómo intervienen las personas con el cuerpo. Para describir un gesto o una mirada haría falta observar la intervención o contar con una grabación. En este documento escrito quedan fuera de observación."
+      "example": "Cómo intervienen las personas con el cuerpo. Para describir un gesto o una mirada haría falta observar la intervención o contar con una grabación. En el escrito sí son observables el título, la posición de la firma y los elementos gráficos visibles."
     },
     {
       "name": "La lengua como contexto",
@@ -564,13 +564,13 @@ export const visualSchemas={
     }
   ],
   "task": {
-    "label": "En la ficha 3",
+    "label": "En el ejemplo",
     "text": "Relaciona tu dato con el aspecto de la situación que ayuda a explicar."
   },
   "source": "Cuatro dimensiones del contexto: Goodwin y Duranti (1992), en Calsamiglia y Tusón (2012, §4.3 · páginas 127–128 del archivo). Aplicación docente al pronunciamiento de Sarayaku (2012).",
   "anchors": [
     "cuatro dimensiones del contexto",
-    "observar a las personas mientras intervienen",
+    "la posición de la firma",
     "qué vigilará el pueblo",
     "punto 3 de «Y dispone»"
   ]

@@ -1,0 +1,648 @@
+import {openingNotice} from './foundations.js';
+import {questionExamples} from './activities.js';
+
+// Content of the visual schemas. Each entry names the class it belongs to (`planned`), the theory topic
+// it accompanies and `anchors`: phrases that must appear in that class, so a schema never adds content.
+// `placed` marks the schemas already shown in their class; the rest wait in the author gallery.
+// Examples are the course's own; an adaptation written for a schema says so in its source.
+export const visualSchemas={
+ 'analisis-tres-pasos':{
+  type:'path',planned:'s1-e1',topic:'El análisis del discurso: estudiar el lenguaje en uso',placed:true,
+  label:'Adaptación de Fairclough: tres operaciones relacionadas para analizar el aviso',
+  object:{label:'El aviso',text:openingNotice.text},
+  steps:[
+   {verb:'Describir',dimension:'el texto',question:'¿Qué dicen las palabras?',claim:'«Solo» limita el servicio a una categoría: «estudiantes con matrícula vigente».',evidence:'el texto; otro lector puede comprobarlo.'},
+   {verb:'Interpretar',dimension:'la práctica discursiva',question:'¿Quién lo produce, cómo circula, cómo se lee?',claim:'El aviso presenta una condición de atención al público; «Desde mañana» fija su comienzo respecto de la publicación.',evidence:'datos de la publicación, de su emisor y de sus lectores.'},
+   {verb:'Explicar',dimension:'la práctica social',question:'¿Qué relación social mantiene o cambia?',claim:'Vincula el acceso a la biblioteca con una condición administrativa: la matrícula vigente. Determinar si aplica una norma o anuncia un cambio exige contrastarlo.',evidence:'reglamentos, avisos anteriores, testimonios.'}
+  ],
+  scale:'Adaptación didáctica de Fairclough: describir, interpretar y explicar son operaciones; texto, práctica discursiva y práctica social son dimensiones relacionadas. Vuelve a las marcas y a los datos entre operaciones: no es una secuencia fija ni un método universal del AD.',
+  task:{label:'En el diagnóstico',text:'Con A, B y C: una observación que otro lector pueda comprobar (paso 1), dos hipótesis (pasos 2 y 3) y el dato que te permitiría decidir entre ellas.'},
+  limit:'describir ya supone categorías; ninguna fase es descripción pura (Fairclough, 1992: 199). Para estudiar intenciones o efectos, reúne datos de producción y recepción.',
+  source:'Fuentes: Fairclough (1992: 73 y 198–199). Uso lingüístico contextualizado: Calsamiglia y Tusón (2012, §1.1 · página 12 del archivo).',
+  anchors:[openingNotice.text]
+ },
+ 'contexto-versiones':{
+  type:'contrast',planned:'s1-e2',topic:'El contexto pone a prueba una lectura',placed:true,replaces:'example',
+  label:'La misma oración con cotexto y aislada',
+  question:'¿Quién canceló la reunión?',
+  columns:[
+   {label:'Versión 1 · con cotexto',text:'«El comité adoptó la medida. Se canceló la reunión».',marks:['El comité'],note:'Hay un candidato recuperable en el cotexto: el comité.'},
+   {label:'Versión 2 · aviso aislado',text:'«Se canceló la reunión».',note:'Falta ese dato: la oración no nombra a quien canceló.'}
+  ],
+  verdict:'Con cotexto, la cancelación puede leerse como resultado de una medida del comité; aislada, comunica el resultado sin identificar quién decidió. Ninguna de las dos demuestra por sí sola una finalidad de ocultamiento.',
+  task:{label:'Al contrastar los contextos',text:'Explica qué hipótesis de tu lectura inicial gana o pierde apoyo, y por qué.'},
+  source:'Ejemplo. Cotexto: Calsamiglia y Tusón (2012, §4.2 · página 110 del archivo, entre los factores del contexto; §8.2.2 · página 238 del archivo, referencias dentro del texto).',
+  anchors:['El comité adoptó la medida. Se canceló la reunión','candidato recuperable en el cotexto','Ninguna de las dos demuestra por sí sola una finalidad de ocultamiento']
+ },
+ 'revision-pausa':{
+  type:'revision',planned:'s3-e2',topic:'Revisar es cambiar una afirmación con razones',placed:true,replaces:'example',
+  label:'Una interpretación revisada con razones',
+  before:{label:'Primera lectura',text:'«La pausa expresa inseguridad».'},
+  evidence:{label:'Palabras y pausa del ejemplo',text:'«La propuesta tiene dos ventajas: reduce el costo y acorta el plazo. [pausa] En cuanto a sus límites, requiere personal especializado».'},
+  after:{label:'Lectura revisada',text:'La pausa coincide con el paso de las ventajas a los límites de la misma propuesta y puede ayudar a distinguir esas partes.'},
+  reason:'Las palabras «ventajas», «límites» y «en cuanto a» marcan el paso de un subtema a otro, y la pausa cae justo en esa frontera. Esa coincidencia respalda una función organizadora —compatible con tomar aire—, mientras que hablar de inseguridad exigiría otros indicios.',
+  task:{label:'En la ficha 1',text:'Conserva la primera lectura y explica qué dato justificó el cambio y qué evidencia falta todavía.'},
+  source:'Ejemplo del curso: [pausa] indica la interrupción prevista en su realización. Prosodia: Calsamiglia y Tusón (2012, §2.8.1 · página 57 del archivo); organización temática: §2.8.4 · páginas 60–64 del archivo; transcripción: apéndice, §1.2 · páginas 358–361 del archivo.',
+  anchors:['la pausa expresa inseguridad','La propuesta tiene dos ventajas','En cuanto a sus límites','cambio de subtema']
+ },
+ 'deixis-taller':{
+  type:'annotated',planned:'s2-e1',topic:'Enunciar construye una situación',placed:true,replaces:'example',
+  label:'Tres marcas que sitúan un enunciado',
+  context:'En un taller',
+  text:'«Hoy les propongo revisar nuestra primera explicación».',
+  marks:[
+   {words:'Hoy',label:'Tiempo',note:'remite al día del taller.'},
+   {words:'les',label:'Destinatario',note:'remite a quienes participan.'},
+   {words:'nuestra',label:'Pertenencia',note:'¿incluye a quienes escuchan? Lo decide la situación.'}
+  ],
+  verdict:'Estas referencias solo cobran sentido concreto dentro de la situación de aula en que se pronuncian.',
+  task:{label:'Con la charla de Drexler',text:'Antes de transcribir, reconoce quién habla, a quién se dirige y en qué situación.'},
+  source:'Ejemplo. Situación de enunciación: Calsamiglia y Tusón (2012, §2.1 · páginas 29–30 del archivo). Deixis de persona, posesivos incluidos, y de tiempo: §4.2.1 · páginas 117–122 del archivo.',
+  anchors:['Hoy les propongo revisar nuestra primera explicación','construyen tiempo, destinatario y pertenencia']
+ },
+ 'secuencias-solicitud':{
+  type:'segments',planned:'s13-e1',topic:'Un texto puede combinar secuencias',placed:true,replaces:'example',
+  label:'Un texto que combina tres secuencias',
+  segments:[
+   {text:'En el primer taller de lectura, el grupo entregó respuestas muy breves. La docente incorporó un intercambio en parejas y, en la siguiente entrega, aparecieron más referencias al cuento.',label:'Narración',note:'Presenta una transformación favorable y sitúa entre ambas entregas la intervención docente.'},
+   {text:'El curso reúne a treinta estudiantes y cuenta con quince ejemplares impresos, con márgenes amplios para anotar.',label:'Descripción',note:'Selecciona condiciones materiales pertinentes para valorar el trabajo compartido: estudiantes, ejemplares y espacio para anotar.'},
+   {text:'Conviene mantener el intercambio para contrastar interpretaciones, pero habrá que comprobar quiénes participan y qué cambia en cada escrito antes de atribuirle la mejora.',label:'Argumentación',note:'Convierte el contraste de interpretaciones en una razón para mantener la práctica y deja su eficacia por comprobar.'}
+  ],
+  verdict:'El conjunto presenta una práctica docente como valiosa: relata una mejora, sitúa los recursos y recomienda mantener el intercambio. Esa organización sostiene una propuesta; comprobar que el intercambio causó la mejora requiere otros datos.',
+  task:{label:'En el ejemplo',text:'Explica qué hace cada tramo y qué marcas muestran la transición.'},
+  source:'Ejemplo. Textos heterogéneos y secuencia dominante: Calsamiglia y Tusón (2012, §9.2.2 · páginas 266–268 del archivo). Narración, descripción y argumentación: §10.1 · páginas 270–274 del archivo; §10.2 · páginas 280–282 del archivo; §10.3 · páginas 295–300 del archivo.',
+  anchors:['En el primer taller de lectura, el grupo entregó respuestas muy breves','El curso reúne a treinta estudiantes','Conviene mantener el intercambio para contrastar interpretaciones','Cada tramo adquiere función en esa intervención completa']
+ },
+ 'agencia-escala':{
+  type:'matrix',planned:'s4-e2',topic:'Agencia y representación de participantes',placed:true,replaces:'example',
+  label:'Dónde queda quien revisa en cuatro formulaciones',
+  columns:['Formulación','¿Aparece quien revisa?'],
+  rows:[
+   {head:'Activa',cells:['«La comisión revisó las solicitudes».','Sí: la comisión es sujeto y agente; se presenta qué hizo.']},
+   {head:'Pasiva con agente',cells:['«Las solicitudes fueron revisadas por la comisión».','Sí, en «por la comisión»; las solicitudes pasan a ser sujeto y punto de partida.']},
+   {head:'Con «se», sin agente',cells:['«Se revisaron las solicitudes».','No aquí: informa la revisión realizada sin nombrar a quien revisó; el cotexto puede identificarlo.']},
+   {head:'Nominalización',sub:'el proceso como nombre',cells:['«La revisión de las solicitudes».','No: convierte la acción en un asunto nombrado, sin indicar aquí quién revisa ni cuándo.']}
+  ],
+  limit:'para distinguir quién actúa y quién decide, contrasta la formulación con otros pasajes o documentos sobre la decisión.',
+  task:{label:'En tu carta',text:'Señala a quién atribuyes una acción. Explica cómo esa formulación representa su responsabilidad ante los lectores.'},
+  source:'Ejemplos. Pasiva sin agente y nominalización: Fairclough (1992: 178–179). Impersonales y pasivas sin agente que borran al locutor: Calsamiglia y Tusón (2012, §5.1.1 · página 138 del archivo).',
+  anchors:['La comisión revisó las solicitudes','Las solicitudes fueron revisadas por la comisión','Se revisaron las solicitudes','La revisión de las solicitudes duró dos días']
+ },
+ 'personas-cuadrante':{
+  type:'quadrant',planned:'s9-e1',topic:'Personas y destinatarios se reconstruyen',placed:true,position:'after-example',
+  label:'A quién incluye cada referencia en su situación',
+  rowQuestion:'¿Incluye a quien enuncia?',colQuestion:'¿Incluye a quien recibe?',
+  cells:{
+   yy:{forms:'Plural que incluye al destinatario',example:'Una guía dice a su grupo «Vamos a cruzar la plaza». La acción reúne a la guía y al grupo.'},
+   yn:{forms:'«yo» o «la comisión» al firmar',example:'En «La comisión publicará los resultados», la propia comisión se nombra para anunciar lo que hará.'},
+   ny:{forms:'«tú», «usted» o «los solicitantes»',example:'En una convocatoria, «Los solicitantes deben firmar» se dirige a quienes van a presentar la solicitud.'},
+   nn:{forms:'«ellas» o «la comisión» cuando se habla de otras personas',example:'Una persona comenta con su vecina «La comisión se reúne mañana». La comisión es el grupo del que hablan.'}
+  },
+  limit:'la forma por sí sola no decide a quién incluye: «la comisión» cambia de casilla según quién enuncia. El destinatario construido no identifica a todos los lectores reales.',
+  task:{label:'En el ejemplo',text:'En estos pasajes, los nombres, posesivos y formas verbales ayudan a distinguir a quien habla, al público y a los grupos mencionados.'},
+  source:'Formas de persona: Calsamiglia y Tusón (2012, §§5.1.1–5.1.4 · páginas 138–143 del archivo); receptor nombrado como «estudiante» o «usuario», página 139 del archivo; «nosotros» inclusivo y su ejemplo, página 141 del archivo; el locutor que se nombra a sí mismo, como «este departamento», página 143 del archivo. El cuadrante es síntesis del curso.',
+  anchors:['«considero» está en primera persona','el saludo nombra al Comité Nobel','De quién habla','a quien habla y a quien escucha']
+ },
+ 'enfoques-matriz':{
+  "type": "matrix",
+  "planned": "s7-e1",
+  "topic": "Elegir un enfoque cambia la investigación",
+  "placed": true,
+  "replaces": "example",
+  "label": "Tres perspectivas sobre el pronunciamiento de Sarayaku",
+  "object": {
+    "label": "El caso",
+    "text": "Sarayaku cuenta que recibió la notificación del fallo en un caso que seguía desde 2003. En el pasaje de cierre anuncia ante la opinión pública que vigilará su cumplimiento."
+  },
+  "columns": [
+    "Marca y lectura posible",
+    "Datos para sostenerla"
+  ],
+  "rows": [
+    {
+      "head": "Fairclough",
+      "sub": "dialéctico-relacional",
+      "cells": [
+        "El pueblo lleva una decisión judicial al espacio público y expresa qué hará tras conocerla.",
+        "En la apertura, «nos» identifica a quién se comunicó el fallo. En el pasaje de cierre, «estaremos» identifica a quienes anuncian su vigilancia. La firma del presidente enmarca esa declaración como voz del pueblo."
+      ]
+    },
+    {
+      "head": "Van Dijk",
+      "sub": "sociocognitivo",
+      "cells": [
+        "El primer párrafo sitúa el caso para lectores que pueden desconocerlo.",
+        "La fecha, el nombre de la Corte y la referencia al proceso muestran qué información ofrece el texto. Averiguar qué sabía un lector concreto exigiría su testimonio."
+      ]
+    },
+    {
+      "head": "Wodak y colaboradores",
+      "sub": "histórico-discursivo",
+      "cells": [
+        "El escrito presenta al pueblo como participante en un proceso y atribuye la victoria al esfuerzo colectivo.",
+        "En el pasaje de cierre, el pueblo reconoce su propio esfuerzo y nombra a personas y organizaciones solidarias. Esa elección presenta la victoria como un logro compartido."
+      ]
+    }
+  ],
+  "verdict": "Una misma expresión admite preguntas distintas. Para explicar el compromiso público, relaciona la voz del pueblo con el fallo que acaba de conocer.",
+  "task": {
+    "label": "En el ejemplo",
+    "text": "La pregunta sobre la voz colectiva puede resolverse siguiendo la primera persona del plural en los dos pasajes."
+  },
+  "source": "Análisis docente del pronunciamiento de Sarayaku (25 de julio de 2012), apertura y pasaje que comienza «Sarayaku manifiesta su satisfacción». Fairclough (1992: 73–75), dimensiones, y en Wodak y Meyer (2003: 184–185), enfoque dialéctico-relacional; van Dijk (1999: 124–125), modelos de contexto y de acontecimiento; Wodak (2003: 113–115), estrategias discursivas; Pardo (2012: 48), panorama de enfoques.",
+  "anchors": [
+    "seguía el caso desde 2003",
+    "qué necesita saber el destinatario",
+    "a quién atribuye el pueblo el mérito"
+  ]
+},
+ 'partitura-propuesta':{
+  type:'score',planned:'s2-e2',topic:'Palabras, voz y cuerpo',placed:true,replaces:'example',
+  label:'Palabras, voz y cuerpo alineados en el tiempo',
+  duration:2.5,
+  rows:[
+   {label:'Palabras',events:[{start:0,end:1.3,text:'«Esa es mi propuesta»'}]},
+   {label:'Voz',events:[{start:1.3,end:2.1,text:'Pausa'}]},
+   {label:'Cuerpo',events:[{start:1,end:2.4,text:'Mirada al público'}]}
+  ],
+  verdict:'La transcripción de palabras permite analizar la formulación, pero comprobar la pausa exige el audio y verificar la mirada exige el video. Conservar intervalos exactos hace posible estudiar cómo se coordinan.',
+  limit:'demostración inventada: los tiempos son ilustrativos, no una medición.',
+  task:{label:'En la ficha 1',text:'Registra voz y cuerpo del mismo episodio con su intervalo, cuando sean observables.'},
+  source:'Ejemplo. Mirada, entre los elementos cinésicos: Calsamiglia y Tusón (2012, §2.6.2 · páginas 50–52 del archivo). Pausas: §2.8.1 · página 57 del archivo.',
+  anchors:['Esa es mi propuesta','una pausa y de una mirada al público','La transcripción de palabras permite examinar la formulación','conservando intervalos']
+ },
+ 'tema-global':{
+  type:'tree',planned:'s5-e2',topic:'Del significado local al tema global',placed:true,replaces:'example',
+  label:'De las proposiciones del texto a una síntesis, y lo que se pierde en el camino',
+  leaves:[{label:'Uso propuesto',text:'«Propongo permitir IA para revisar borradores».'},{label:'Condición',text:'«Cuando podamos justificar los cambios».'}],
+  operation:{label:'Condensar y comprobar qué se pierde',text:'Una síntesis fiel sería «Propone permitir IA para revisar borradores si el autor justifica los cambios».'},
+  top:{label:'Síntesis que hay que revisar',text:'Un compañero escribe «Propone permitir la IA».'},
+  loss:{label:'Qué se pierde',items:['«Para revisar borradores» delimita el uso propuesto.','«Cuando podamos justificar los cambios» expresa la condición.'],question:'Al omitir ambas precisiones, el resumen parece abarcar cualquier uso de IA.'},
+  rejected:{label:'Una lectura más amplia que la carta',text:'«Propone que la IA escriba los trabajos completos».',note:'El autor se refiere a la revisión de un borrador.'},
+  limit:'el lector elige qué detalles conservar al resumir. La propuesta cambia si desaparece una condición que delimita su alcance.',
+  task:{label:'Al leer la carta del compañero',text:'Retoma tu frase sobre la propuesta y comprueba qué palabras de la carta la sostienen.'},
+  source:'Ejemplo. Macroestructura y macrorreglas: Calsamiglia y Tusón (2012, §8.1.2 · páginas 225–226 del archivo). Generalización y operaciones selectivas y constructivas: van Dijk (1980: 216–217).',
+  anchors:['Propongo permitir IA para revisar borradores cuando podamos justificar los cambios','Propone permitir la IA','conserva el uso permitido y su condición']
+ },
+ 'regla-de-paso':{
+  type:'argument',planned:'s14-e1',topic:'El argumento necesita una regla de paso',placed:true,replaces:'example',
+  label:'La razón, el criterio que la conecta y la conclusión',
+  premise:{label:'Premisa',connector:'dado que',text:'la función termina a las ocho y media y el último autobús sale a las ocho'},
+  conclusion:{label:'Conclusión',text:'conviene adelantar la función'},
+  law:{label:'Ley de paso',connector:'puesto que',text:'programar la salida antes del último autobús facilita el regreso de quien depende de ese servicio'},
+  backing:{label:'Garantía',connector:'debido a que',text:'la pauta de accesibilidad del centro cultural pide que el horario permita volver en transporte público'},
+  reserve:{label:'Reserva',connector:'a menos que',text:'haya un servicio alternativo a la salida'},
+  limit:'la garantía apoya la ley de paso. Una objeción puede cuestionar la premisa si el autobús tiene un horario distinto el día de la función.',
+  task:{label:'En el ejemplo',text:'Di qué sostienes, qué expresión lo respalda y por qué. Después examina una objeción.'},
+  source:'Ejemplo. Esquema de Plantin (1996: 38) con garantía y reserva de Toulmin (1958), en Calsamiglia y Tusón (2012, §10.3 · páginas 297–298 del archivo).',
+  anchors:['Conviene adelantar la función','la hora del último autobús','La garantía respalda esa regla','Si alguien señala que los sábados el último autobús sale más tarde']
+ },
+ 'triangulacion-fuentes':{
+  "type": "triangle",
+  "planned": "s8-e1",
+  "topic": "Triangular para resolver una dificultad",
+  "placed": true,
+  "replaces": "example",
+  "label": "Dos pasajes y un dato para revisar la interpretación",
+  "detailLabel": "Comprobar",
+  "center": {
+    "label": "Explicación",
+    "text": "Distingue qué se anuncia, qué se ordena y qué tendría que comprobarse después."
+  },
+  "vertices": [
+    {
+      "label": "Apertura del comunicado",
+      "gives": "El pueblo recibe la notificación y recuerda su participación en el proceso.",
+      "limit": "En el párrafo 1, localiza quién recibe la noticia y desde cuándo sigue el caso."
+    },
+    {
+      "label": "Cierre del comunicado",
+      "gives": "El pueblo anuncia que vigilará el cumplimiento y vincula esa postura con la defensa de los territorios indígenas.",
+      "limit": "Párrafo 5: localiza el verbo que anuncia una actuación futura."
+    },
+    {
+      "label": "Sentencia de la Corte",
+      "gives": "Documenta qué debe hacer el Estado ante determinados proyectos.",
+      "limit": "Página 100, «Y dispone», punto 3: identifica al obligado y la circunstancia."
+    }
+  ],
+  "verdict": "La consulta previa es una de las medidas que el pueblo puede exigir al Estado. Conocerla aclara una razón para mantenerse atento incluso después de la victoria.",
+  "task": {
+    "label": "En el ejemplo",
+    "text": "Comprueba tu explicación con estos registros y precisa qué sostienes después del contraste."
+  },
+  "source": "Pronunciamiento de Sarayaku, párrs. 1 y 5. Corte Interamericana, sentencia de 27 de junio de 2012, «Y dispone», punto 3. Principio de triangulación: Wodak, en Wodak y Meyer (comps., 2003: 104).",
+  "anchors": [
+    "dos fuentes",
+    "una de las medidas del fallo",
+    "registros de lo que se hizo"
+  ]
+},
+ 'recontextualizar-clausula':{
+  type:'transform',planned:'s11-e2',topic:'Recontextualizar implica seleccionar',placed:true,replaces:'example',
+  label:'Una propuesta pasa de la carta abierta al aviso',
+  from:{label:'Carta abierta a la dirección',text:'«Propongo que la carrera publique ejemplos de uso de IA».'},
+  to:{label:'Aviso para primer semestre · adaptación propia',text:'«Propuse a la carrera que publique ejemplos de uso de IA. Si estás en primer semestre, ¿qué ejemplos te ayudarían?».'},
+  operations:[
+   {kind:'Conserva',text:'La idea de publicar ejemplos de uso de IA sigue siendo una propuesta.'},
+   {kind:'Reformula',text:'La carta pide que la carrera decida. En el aviso, «propuse» cuenta al estudiantado qué se ha solicitado.'},
+   {kind:'Invita a responder',text:'«¿Qué ejemplos te ayudarían?» da al estudiante un papel preciso: sugerir ejemplos desde su experiencia.'}
+  ],
+  verdict:'Quien leía la carta como parte de la comunidad universitaria pasa a ser la persona a quien se dirige la pregunta.',
+  task:{label:'En el ejemplo',text:'Compara el aviso con el artículo 10. Explica qué se conserva o cambia y qué podría entender el lector.'},
+  source:'Carta de ejemplo del curso. La adaptación es propia. Recontextualización: apartado «Recontextualizar implica seleccionar» de la lectura integrada de «Teoría» y de la guía de la unidad 5, síntesis docente de Fairclough, Discourse and Social Change (1992).',
+  anchors:['La misma propuesta pasa de una carta abierta a un aviso','el autor pide una decisión a la dirección','La pregunta «¿qué ejemplos te ayudarían?» invita al estudiante','La respuesta de la dirección permitiría conocer su decisión']
+ },
+ 'intercambio-accesible':{
+  type:'turns',planned:'s14-e2',topic:'Una respuesta modifica la interacción',placed:true,replaces:'example',
+  comic:{
+   file:'img/vineta-inscripcion-acceso.webp',width:2172,height:724,ai:true,
+   credit:'Ilustración original generada con IA · OpenAI',
+   panels:[
+    {speaker:'Organización',alt:'Un organizador junto a un portátil conversa con una estudiante que sostiene un teléfono.'},
+    {speaker:'Estudiante',alt:'La misma estudiante interviene con el teléfono en la mano; el organizador la escucha.'},
+    {speaker:'Organización',alt:'El organizador señala el espacio de atención en el campus mientras continúa la conversación con la estudiante.'}
+   ]
+  },
+  label:'Un intercambio en el que una objeción desplaza el foco de la respuesta',
+  turns:[
+   {speaker:'A',text:'«La inscripción al taller de lectura es accesible: se completa en línea».',move:'Presenta la inscripción en línea como razón para valorar el acceso.'},
+   {speaker:'B',text:'«¿Y cómo se inscribe quien no tiene conexión?».',move:'Cuestiona que la conexión esté al alcance de todas las personas.'},
+   {speaker:'A',text:'«Por eso ofrecemos un punto de atención en el campus, de ocho a doce».',move:'Desplaza el foco hacia una alternativa presencial con horario limitado.'}
+  ],
+  note:'A defiende que la inscripción es «accesible» porque se realiza en línea. Al preguntar por quienes no tienen conexión, B cuestiona ese criterio y obliga a reajustar la respuesta hacia un punto presencial con lugar y horario acotados. Seguir los tres turnos permite ver cómo se negocia una valoración en el intercambio.',
+  limit:'para estudiar un cambio en la atención institucional, compara otros intercambios y prácticas a lo largo del tiempo.',
+  task:{label:'En el ejemplo',text:'Usa este diálogo para repasar. Puedes examinar una pregunta y su respuesta en la entrevista a Rosa María Torres.'},
+  source:'Ejemplo. Intervenciones e intercambios: Calsamiglia y Tusón (2012, §10.5 · páginas 319–323 del archivo). Diálogo, evaluación y escalas de cambio: Bolívar (2024: 99–100 / páginas 7–8 del archivo).',
+  anchors:['La inscripción al taller de lectura es accesible: se completa en línea','¿Y cómo se inscribe quien no tiene conexión?','Por eso ofrecemos un punto de atención en el campus, de ocho a doce','compara otros intercambios y prácticas a lo largo del tiempo']
+ },
+ 'negacion-voces':{
+  type:'voices',planned:'s9-e2',topic:'Responsabilidad y perspectiva',placed:true,replaces:'example',
+  label:'Dos interpretaciones del premio en el discurso de Menchú',
+  object:{label:'Fragmento del discurso',text:'«Considero este Premio, no como un galardón hacia mí en lo personal, sino como una de las conquistas […]».'},
+  subject:{role:'Sujeto hablante',text:'Rigoberta Menchú Tum, la persona que pronuncia el discurso.'},
+  speaker:{role:'Locutor (L)',text:'La primera persona de «considero» muestra quién asume la valoración. Menchú presenta el premio como un reconocimiento de la lucha colectiva.'},
+  evoked:{role:'Enunciador evocado',text:'El premio se entiende como una distinción personal.',stance:'Menchú descarta esta lectura'},
+  assumed:{role:'Enunciador asumido',text:'El premio se entiende como una conquista de una lucha colectiva.',stance:'Menchú sostiene esta lectura'},
+  task:{label:'Cómo leer el cuadro',text:'E1 y E2 señalan dos perspectivas dentro del mismo enunciado. La expresión con «sino» indica cuál sostiene Menchú.'},
+  source:'Rigoberta Menchú Tum, discurso de aceptación del Nobel (1992), párrafo «Considero este Premio». Sujeto hablante («ser empírico»), locutor y enunciador: Ducrot (1984), en Calsamiglia y Tusón (2012, §5.2 · página 150 del archivo).',
+  anchors:['«Considero este Premio','el galardón personal y la conquista colectiva','«no como… sino como…»','qué interpretación sostiene']
+ },
+ 'operaciones-analisis':{
+  type:'matrix',planned:'s1-e2',topic:'Cuatro operaciones del análisis',placed:true,replaces:'example',
+  label:'Cuatro operaciones aplicadas al aviso B del diagnóstico',
+  object:{label:'Aviso B del diagnóstico',text:'Se suspendieron las becas de cuarenta estudiantes.'},
+  columns:['Ejemplo de análisis','En qué se apoya y qué falta comprobar'],
+  rows:[
+   {head:'Observar',cells:['El aviso dice «Se suspendieron», cuantifica a cuarenta estudiantes y no nombra a quien tomó la decisión.','Se comprueba leyendo las palabras del aviso B.']},
+   {head:'Inferir',cells:['Entiendo que esos estudiantes tenían una ayuda y que ahora se interrumpe.','Relaciono «suspendieron las becas» con lo que sé de esas ayudas. La resolución permitiría comprobar el alcance de la suspensión.']},
+   {head:'Explicar',cells:['El aviso presenta la suspensión como un hecho realizado y organiza la información en torno a las ayudas afectadas y al grupo de estudiantes.','«Se suspendieron» presenta el resultado sin nombrar a quien decidió. Quizá se omite al responsable porque ya aparece en otra parte del documento; leerlo completo permite contrastar esa explicación.']},
+   {head:'Valorar',cells:['Como aviso aislado para saber ante quién reclamar, ofrece información insuficiente.','Criterio: identificar al órgano al que dirigirse. El aviso B no lo nombra; el documento completo podría aportar ese dato.']}
+  ],
+  verdict:'El lector recibe el resultado de la decisión y el número de estudiantes afectados; para identificar quién decidió necesita otra información. Las cuatro operaciones distinguen esa representación, su posible explicación y su valoración según un criterio explícito.',
+  task:{label:'En tu diagnóstico',text:'Toma una frase de tu lectura inicial y separa qué proviene de las palabras y qué supusiste sobre la situación.'},
+  source:'Ejemplo y operaciones de esta clase, síntesis del curso.',
+  anchors:['Se suspendieron las becas de cuarenta estudiantes','Observar: el aviso dice «Se suspendieron»','Inferir: entiendo que esos estudiantes tenían una ayuda','Explicar: quizá se omite al responsable','Valorar: como aviso aislado para saber ante quién reclamar','Distingue lo que puedes comprobar en el aviso, lo que interpretas y los datos que necesitas para sostenerlo.']
+ },
+ 'transcripcion-marcas':{
+  type:'contrast',planned:'s2-e1',topic:'Transcribir implica seleccionar',placed:true,replaces:'example',
+  label:'Las mismas palabras como subtítulo y como transcripción',
+  question:'¿Qué registra cada versión de la realización oral?',
+  columns:[
+   {label:'Subtítulo',text:'«No aceptamos esa explicación».',note:'La puntuación organiza la frase escrita. Escucha la grabación para localizar la pausa.'},
+   {label:'Transcripción con leyenda',text:'«No [pausa] aceptamos esa explicación».',marks:['[pausa]'],note:'La marca declara una pausa que habría que comprobar en el audio; la leyenda explica la convención.'}
+  ],
+  verdict:'Escucha qué se dice antes y después para explicar la función de la pausa.',
+  task:{label:'Al transcribir el tramo de Drexler',text:'Usa tu pregunta provisional para elegir 20–30 segundos dentro de 00:39–01:47. Ejemplo: «¿Qué recursos de voz usa Drexler al reproducir las palabras de Sabina?». Anota ambos intervalos en el localizador: episodio observado y fragmento transcrito. Toma las marcas de la escucha y añade una leyenda.'},
+  source:'Representación didáctica del curso. Transcripción: Calsamiglia y Tusón (2012, apéndice, §1.2 · páginas 358–361 del archivo).',
+  anchors:['No [pausa] aceptamos esa explicación','La puntuación de un subtítulo es una decisión de escritura que debe contrastarse con el audio','La leyenda precisa qué representa cada marca y la escucha decide dónde corresponde','su posible función requiere las palabras próximas y la continuación']
+ },
+ 'accion-clausula':{
+  type:'annotated',planned:'s4-e1',topic:'La modalidad en una carta abierta',placed:true,replaces:'example',
+  label:'Artículo 3: obligación y criterios de reparto',
+  text:'«Se deberá destinar el 65% de las becas para excelencia académica y el 35 % por vulnerabilidad».',
+  marks:[
+   {words:'Se deberá destinar',label:'Obligación',note:'establece cómo deben repartirse las becas. Es una expresión de modalidad deóntica.'},
+   {words:'65% de las becas para excelencia académica',label:'Primer criterio y proporción',note:'reserva la mayor parte de las becas para excelencia académica.'},
+   {words:'35 % por vulnerabilidad',label:'Segundo criterio y proporción',note:'reserva otra parte para vulnerabilidad. Las categorías indican cómo se agrupa a los posibles beneficiarios.'}
+  ],
+  verdict:'El Consejo Universitario dicta esta norma. El artículo 1 identifica a las instancias que administran las becas y el artículo 3 les fija las proporciones del reparto. La obligación procede de la autoridad del Consejo y recae sobre quienes administran las ayudas.',
+  task:{label:'En la carta sobre IA',text:'«La dirección debería acordar criterios» también se refiere a una acción, pero aquí una estudiante recomienda a la dirección qué hacer.'},
+  source:'UCE, Reglamento de Becas para Estudiantes de Tercer Nivel, ejemplar con reforma de 2022, artículo 3, página 2 del archivo. Interpretación del curso. Modalidad en Calsamiglia y Tusón (2012, §6.4.1 · páginas 166–167 impresas, 177–178 en el visor).',
+  anchors:['Se deberá destinar','65%','35 %','excelencia académica','vulnerabilidad']
+ },
+ 'presuposicion-certificado':{
+  type:'annotated',planned:'s5-e1',topic:'El lector aporta conocimientos',placed:true,replaces:'example',
+  label:'Presuposición e implicatura en dos escenas',
+  comic:{
+   file:'img/vineta-presuposicion-implicatura.webp',width:1774,height:887,ai:true,
+   credit:'Ilustración original generada con IA · OpenAI',
+   panels:[
+    {label:'Presuposición',speaker:'Asesora',alt:'Una asesora habla con un estudiante que sostiene un certificado junto a una mesa de consulta.'},
+    {label:'Implicatura',speaker:'Docente',alt:'Una docente comenta las entregas con dos estudiantes sentados en una mesa de trabajo.',text:'«Algunos grupos entregaron».',continuation:'«De hecho, todos».',note:'La primera frase puede sugerir «no todos». La continuación cancela esa implicatura: aclara que entregaron todos los grupos.'}
+   ]
+  },
+  text:'«Adjunte nuevamente el certificado».',
+  marks:[
+   {words:'nuevamente',label:'Presuposición',note:'presenta una entrega anterior como dada por supuesta; no prueba que haya ocurrido.'},
+   {words:'el certificado',label:'Referencia',note:'identificarlo exige otras referencias del texto o de la situación.'}
+  ],
+  verdict:'En la primera escena, «nuevamente» trata la entrega anterior como un dato compartido. En la segunda, el oyente interpreta que todavía faltan entregas. El docente puede aclarar «de hecho, todos» porque «algunos» dejaba abierta esa posibilidad.',
+  task:{label:'Al leer la carta del compañero',text:'Marca un pasaje que requiera aportar información. Explica qué entendiste y qué palabras o conocimientos te ayudaron.'},
+  source:'Ejemplo. Presuposición: Calsamiglia y Tusón (2012, §7.2.1 · páginas 191–192 del archivo) y Brown y Yule (1983: 28–31). Implicatura y su cancelación: Grice, en Escandell (1996: 86–87).',
+  anchors:['Adjunte nuevamente el certificado','presenta una entrega anterior como información compartida','«algunos grupos» puede sugerir que quedan entregas pendientes','«De hecho, todos» retira esa sugerencia']
+ },
+ 'composicion-aviso':{
+  type:'composition',planned:'s6-e1',topic:'La composición orienta la lectura',placed:true,replaces:'example',
+  label:'Dos maneras de anunciar el cambio de sala del coro',
+  words:{title:'Ensayo del coro',body:'Jueves, 17:00.',requirements:'Esta vez ensayamos en el auditorio.'},
+  layouts:[
+   {label:'Disposición 1',style:'first',description:'Disposición 1: «Ensayo del coro» aparece en grande arriba. Siguen «Jueves, 17:00» y, al pie y en letra pequeña, «Esta vez ensayamos en el auditorio».',blocks:[{role:'title'},{role:'body'},{role:'requirements'}]},
+   {label:'Disposición 2',style:'second',description:'Disposición 2: «Esta vez ensayamos en el auditorio» aparece arriba, en grande y dentro de un recuadro. Después se leen «Ensayo del coro» y «Jueves, 17:00».',blocks:[{role:'requirements'},{role:'title'},{role:'body'}]}
+  ],
+  criteria:[
+   {label:'Posición · dónde aparece el cambio de sala',values:['Al pie, después de la hora.','Al comienzo, antes del título.']},
+   {label:'Prominencia visual · qué destaca',values:['El título tiene mayor tamaño.','El lugar del ensayo gana tamaño y grosor.']},
+   {label:'Encuadre · qué queda separado',values:['El lugar aparece junto a los demás datos.','Un recuadro separa el lugar del título y la hora.']}
+  ],
+  verdict:'La primera disposición ayuda a reconocer enseguida de qué actividad se trata; la segunda prioriza la novedad que importa a quienes ya asisten al coro: esta vez deben acudir al auditorio.',
+  task:{label:'En tu carta',text:'Si el permiso que propones depende de una condición, prueba qué ocurre al destacarlos juntos. El comentario del lector te ayudará a elegir la disposición.'},
+  source:'Ejemplo del curso. Tipografía y diseño gráfico: Calsamiglia y Tusón (2012, §3.5 · página 86 del archivo). Valor informativo, prominencia y encuadre: Kress y van Leeuwen (2021: 181–182).',
+  anchors:['Esta vez ensayamos en el auditorio','posición indica por dónde puede empezar la lectura','prominencia es lo que hace que algo destaque','encuadre es lo que agrupa o separa la información']
+ },
+ 'diseno-lectura':{
+  type:'contrast',planned:'s6-e2',topic:'Revisar la carta a partir de la lectura del compañero',placed:true,replaces:'example',
+  label:'Una decisión de revisión a partir de un comentario sobre la voz',
+  question:'La autora quiere pedir criterios comunes para usar IA. Solo ella firma la carta.',
+  columns:[
+   {label:'Borrador de la autora',text:'«Los estudiantes exigimos criterios comunes».',marks:['Los estudiantes exigimos'],note:'El plural presenta la petición como una postura compartida.'},
+   {label:'Comentario de su compañero',text:'«Entendí que hablabas por todo el curso. ¿Lo acordamos entre todos?».',note:'El lector identifica la voz colectiva y pregunta a quién representa.'}
+  ],
+  verdict:'La autora cambia el borrador por «Como estudiante, solicito criterios comunes». Así mantiene intacta la petición, adopta una voz individual y puede justificar el ajuste con claridad: firma sola y responde por su propia postura.',
+  task:{label:'En tu carta',text:'La decisión de presentación ya cuenta. Al justificar las otras dos, relaciona el pasaje, el comentario que recibiste y la formulación que elegiste conservar o cambiar.'},
+  source:'Ejemplo del curso. Marcas de persona y papeles de emisor y receptor: Calsamiglia y Tusón (2012, §5.1 · páginas 137–149 del archivo). La lectura como construcción de sentido: §3.4.2, páginas 83–84 del archivo.',
+  anchors:['Los estudiantes exigimos criterios comunes','¿Lo acordamos entre todos?','Como estudiante, solicito criterios comunes','porque solo ella firma la carta']
+ },
+ 'recorrido-reparto':{
+  type:'path',planned:'s7-e2',topic:'De una formulación a un problema social',placed:true,replaces:'example',
+  label:'El recorrido de la semana 1, clase 1 aplicado al reparto del reglamento de becas',
+  object:{label:'La cláusula',text:'Artículo 3: 65 % para excelencia académica y 35 % por vulnerabilidad.'},
+  claimLabel:'En la cláusula',
+  steps:[
+   {verb:'Describir',dimension:'el texto',question:'¿Qué dispone?',claim:'Asigna una proporción a cada criterio.',evidence:'los dos porcentajes del artículo 3.'},
+   {verb:'Interpretar',dimension:'la práctica discursiva',question:'¿Cómo se justifica la decisión?',claim:'El Consejo invoca inclusión y equidad al presentar la norma.',evidence:'el encabezado y los considerandos, donde se exponen sus razones.'},
+   {verb:'Explicar',dimension:'la práctica social',question:'¿Cómo se organiza el acceso?',claim:'El reparto previsto da mayor peso a la excelencia académica.',evidence:'las categorías de beneficiarios y las proporciones del artículo 3.'}
+  ],
+  scale:'Adaptación de Fairclough: texto, práctica discursiva y práctica social. Volver a las marcas del texto permite comprobar cómo se justifica el reparto.',
+  task:{label:'Sentido del contraste',text:'Aquí la institución explica su propia decisión. Sarayaku hace pública su posición ante una decisión que tomó la Corte.'},
+  limit:'para saber quién recibió las ayudas, consulta registros de adjudicación y contrasta su aplicación con los criterios del reglamento.',
+  source:'Paráfrasis del curso del artículo 3 del Reglamento de Becas (2022). Tres dimensiones del análisis: Fairclough (1992: 73).',
+  anchors:['dos criterios de asignación','los considerandos exponen las razones','la institución invoca inclusión y equidad']
+ },
+ 'verbos-cita':{
+  type:'contrast',planned:'s10-e1',topic:'La voz de Davis en la respuesta de Márquez',placed:true,replaces:'example',
+  label:'Dos maneras de presentar lo que dijo la directora de un teatro',
+  question:'¿Cómo presenta cada verbo lo que dijo la directora?',
+  columns:[
+   {label:'Con «aseguró»',text:'«La directora aseguró que se habían cancelado dos funciones».',marks:['aseguró'],note:'El verbo presenta la intervención como una afirmación firme.'},
+   {label:'Con «admitió»',text:'«La directora admitió que se habían cancelado dos funciones».',marks:['admitió'],note:'El verbo presenta la intervención como un reconocimiento, quizá ante un reclamo.'}
+  ],
+  verdict:'Ambas versiones atribuyen a la directora exactamente el mismo hecho, pero el verbo elegido orienta desde el comienzo cómo leerá el público su declaración.',
+  task:{label:'Qué cambia',text:'«Aseguró» y «admitió» muestran dos maneras de presentar la misma intervención.'},
+  source:'Ejemplo del curso. Verbos que anuncian la cita (verba dicendi), en Calsamiglia y Tusón (2012, §5.2.1 · página 152 del archivo).',
+  anchors:['La directora aseguró que se habían cancelado dos funciones','La directora admitió que se habían cancelado dos funciones','afirmación firme']
+ },
+ 'genero-piezas':{
+  type:'matrix',planned:'s11-e1',topic:'Género, secuencia y medio',placed:true,replaces:'example',
+  label:'Cómo se aprueban y se anuncian las mismas becas en la UNAE',
+  object:{label:'Caso UNAE',text:'Las dos piezas tratan de las becas de grado del primer semestre de 2023 y comparten el modo escrito.'},
+  columns:['Quién la emite','A quién se dirige','Qué hace'],
+  rows:[
+   {head:'Resolución',cells:['Comité de Becas.','A las instancias encargadas de aplicar y publicar la decisión.','Aprueba las bases y el cronograma. Ordena publicar la decisión.']},
+   {head:'Aviso de convocatoria',cells:['Dirección de Bienestar Universitario.','A la comunidad estudiantil.','Informa de la decisión, indica las fechas de postulación y enlaza las bases.']}
+  ],
+  verdict:'El cambio de género modifica la relación con el lector. Ante el aviso, un estudiante puede reconocerse como posible postulante y saber cuándo actuar.',
+  task:{label:'Cómo reconocer el género',text:'Fíjate en quién puede tomar la decisión y en qué parte del documento se orienta a quien debe actuar.'},
+  source:'UNAE, Resolución 001-UNAE-CBAEEE-002-2023, página 5, y aviso «Becas nuevas y renovación», 5 de mayo de 2023. Géneros discursivos: Bajtín, en Calsamiglia y Tusón (2012, §9.1.2 · páginas 258–259 del archivo; §9.1.4 · páginas 261–263 del archivo).',
+  anchors:['Comité de Becas','Dirección de Bienestar Universitario','las mismas ayudas','orientan la postulación','modo escrito']
+ },
+ 'puente-faltante':{
+  type:'argument',planned:'s12-e1',topic:'Un salto inferencial necesita un puente',placed:true,replaces:'example',
+  label:'Una conclusión que descansa en una ley de paso implícita',
+  premise:{label:'Premisa · dato',text:'ambos carteles anuncian el cierre del mismo parque'},
+  conclusion:{label:'Conclusión',connector:'por eso',text:'el segundo actualiza al primero'},
+  law:{label:'Ley de paso implícita, sin justificar',text:'si dos carteles anuncian el mismo cierre, el segundo actualiza al primero',missing:true},
+  verdict:'Para comprobar la actualización, busca una referencia al cartel anterior o un registro del cambio. En la UNAE, el número y el enlace del aviso permiten identificar la resolución que este comunica.',
+  limit:'el tema común permite comparar qué informa cada cartel.',
+  task:{label:'Al revisar tu argumento',text:'Identifica en el texto el dato, el criterio o la condición que sostiene cada paso.'},
+  source:'Ejemplo. Premisa, ley de paso y conclusión: Plantin (1996: 38), en Calsamiglia y Tusón (2012, §10.3 · página 297 del archivo); pasos implícitos, página 298 del archivo.',
+  anchors:['cierre del mismo parque','el segundo cartel actualiza al primero','La conclusión se apoya en una regla implícita','el número de la resolución y el enlace']
+ },
+ 'evidencias-argumento':{
+  type:'tree',planned:'s12-e1',topic:'De las evidencias al argumento parcial',placed:true,replaces:'example',
+  label:'Un argumento que compara la carta y el aviso de aula',
+  leaves:[{label:'Carta a la dirección',text:'«Propongo que la carrera publique ejemplos de uso de IA».'},{label:'Aviso para primer semestre · adaptación propia',text:'«Si estás en primer semestre, ¿qué ejemplos te ayudarían?».'}],
+  operation:{label:'Relación explicada',text:'«Propongo que» presenta a la dirección una decisión por tomar. La pregunta directa invita a estudiantes de primer semestre a sugerir ejemplos.'},
+  top:{label:'Afirmación parcial',text:'La carta pide una decisión a la dirección. El aviso invita directamente a primer semestre a sugerir qué ejemplos le servirían, aunque ese público también pueda leer la carta.'},
+  rejected:{label:'Excede los datos',text:'«Los estudiantes de primer semestre entendieron que se les pedía sugerir ejemplos».',note:'Para afirmarlo hacen falta respuestas de estudiantes de primer semestre que hayan leído el aviso.'},
+  limit:'los pasajes permiten explicar a quién se dirige cada petición. Las respuestas de lectores servirían para estudiar su interpretación.',
+  task:{label:'Para el ensayo',text:'Explica qué muestra cada segmento, cómo se relacionan, qué objeción afecta a la conclusión y hasta dónde llega.'},
+  source:'Ejemplo retomado de la semana 11. Efectos y evidencias de lectura: apartado «Qué pueden mostrar las evidencias» de la lectura integrada de «Teoría» y de la guía de la unidad 5. Procesos de lectura: Calsamiglia y Tusón (2012, §3.4.2 · páginas 83–85 del archivo).',
+  anchors:['Retomamos la carta y el aviso del ejemplo de clase','Propongo que la carrera publique ejemplos de uso de IA','Si estás en primer semestre, ¿qué ejemplos te ayudarían?','Una pregunta directa invita a estudiantes de primer semestre','los estudiantes también pueden leer la carta']
+ },
+ 'explicar-justificar':{
+  type:'contrast',planned:'s14-e1',topic:'Explicar y justificar tienen preguntas distintas',placed:true,replaces:'example',
+  label:'Una explicación seguida de una propuesta',
+  question:'¿Qué pregunta contesta cada frase del aviso sobre el encuentro?',
+  columns:[
+   {label:'Explicar · ¿por qué ocurrió?',text:'«El patio se inundó porque se tapó el desagüe».',marks:['porque'],note:'El desagüe tapado explica por qué se acumuló el agua.'},
+   {label:'Justificar · ¿por qué aceptar la propuesta?',text:'«Por eso, propongo trasladar el encuentro al salón».',marks:['Por eso'],note:'La inundación se presenta como razón para trasladar el encuentro.'}
+  ],
+  verdict:'La propuesta se sostiene si el salón está disponible y permite realizar el encuentro en condiciones adecuadas. Esa condición vincula la explicación con la decisión.',
+  task:{label:'En el ejemplo',text:'Compara los dos tramos. Explica qué cambia entre ellos y qué aporta ese cambio al texto.'},
+  source:'Ejemplo. Explicación y argumentación: Calsamiglia y Tusón (2012, §10.4 · páginas 308–312 del archivo; §10.3 · páginas 295–300 del archivo).',
+  anchors:['El patio se inundó porque se tapó el desagüe','Por eso, propongo trasladar el encuentro al salón','de que el salón esté disponible','qué razón sostiene la propuesta']
+ },
+ 'alcance-conclusion':{
+  type:'scale',planned:'s15-e1',topic:'Contraejemplo y límite de evidencia',placed:true,replaces:'example',
+  label:'Revisión de una afirmación sobre la carta y el aviso',
+  question:'¿Qué afirmación corrige el aviso y qué queda por saber sobre sus lectores?',
+  axis:{from:'Lo que el corpus sostiene',to:'Lo que exige otros datos'},
+  items:[
+   {text:'«La carta y el aviso se dirigen exclusivamente a la dirección de la carrera».',label:'El aviso ofrece un contraejemplo. «Si estás en primer semestre, ¿qué ejemplos te ayudarían?» interpela directamente a estudiantes. Esa frase contradice «exclusivamente».'},
+   {text:'«En la carta se pide una decisión a la dirección. En el aviso se piden sugerencias a estudiantes de primer semestre».',label:'Así queda la conclusión revisada. «Propongo que la carrera publique ejemplos de uso de IA» y la pregunta del aviso muestran el cambio de destinatario y de acción.'},
+   {text:'«Los estudiantes de primer semestre entendieron que se les pedía sugerir ejemplos».',label:'Aquí aparece un límite de evidencia. Para sostener esa afirmación harían falta respuestas de estudiantes de primer semestre que leyeron el aviso. El comentario de un compañero documenta su propia lectura.'}
+  ],
+  task:{label:'Para el ensayo',text:'Precisa qué sostienes en la conclusión y qué pasaje u objeción te llevó a esa decisión.'},
+  source:'Carta y aviso del ejemplo de clase. Las afirmaciones sobre el destinatario exclusivo y sobre la recepción se escribieron para este esquema. Corpus pequeño y explicación acotada: apartado «Hacer visible la propia posición» de la lectura integrada de «Teoría» y de la guía de la unidad 3. Selección de corpus: Calsamiglia y Tusón (2012, apéndice, §4 · páginas 368–370 del archivo).',
+  anchors:['La carta y el aviso se dirigen exclusivamente a la dirección de la carrera','Si estás en primer semestre, ¿qué ejemplos te ayudarían?','La carta propone a la dirección que publique ejemplos de uso de IA','el aviso pide sugerencias a estudiantes de primer semestre','El comentario de un compañero de clase documenta su propia lectura']
+ },
+ 'revision-atribucion':{
+  type:'revision',planned:'s10-e2',topic:'Revisar una atribución con marcas',placed:true,position:'after-example',
+  label:'De la idea atribuida a Davis a la posición de Márquez',
+  before:{label:'Primera lectura',text:'Atribuí a Davis el ejemplo del acceso al agua.'},
+  evidence:{label:'Al volver al texto',text:'«Dice ella» remite a Davis. Después, la expresión «yo creo» introduce lo que Márquez afirma antes de comparar las dos experiencias con el agua.'},
+  after:{label:'Atribución revisada',text:'Márquez expresa su acuerdo con la orientación que atribuye a Davis y desarrolla su argumento con el ejemplo del agua.'},
+  reason:'El paso de «ella» a «yo» ayuda a distinguir la idea atribuida, la coincidencia que expresa Márquez y el ejemplo propio con que la desarrolla.',
+  limit:'la fuente para esta lectura es la respuesta publicada de Márquez.',
+  task:{label:'En el ejemplo',text:'Comprueba la atribución de la frase. Puedes mantenerla si las palabras del pasaje la respaldan.'},
+  source:'Entrevista a Francia Márquez, LatFem (2021), respuesta sobre la candidatura feminista, pasajes sobre Davis y el agua. Locutor y punto de vista: Calsamiglia y Tusón (2012, §5.2 · página 150 del archivo).',
+  anchors:['«dice ella»','«Y yo creo que hoy estoy en el mismo lugar»','«Dice ella» remite a Davis','expresa su coincidencia','El ejemplo del agua']
+ },
+ 'recorrido-consigna':{
+  type:'path',planned:'s15-e2',topic:'Convertir el análisis en una enseñanza',placed:true,replaces:'example',
+  label:'De la consigna redactada a la consigna ajustada',
+  object:{label:'Carta y aviso del ejemplo de clase',text:'Carta: «Propongo que la carrera publique ejemplos de uso de IA». Aviso: «Si estás en primer semestre, ¿qué ejemplos te ayudarían?».'},
+  claimLabel:'Qué observar',
+  steps:[
+   {verb:'Redactar',dimension:'la consigna',question:'¿Qué pide y sobre qué material?',claim:'Subraya qué se le pide a la dirección en la carta y qué se les pide a los estudiantes en el aviso. Explica cómo cambia lo que se espera de cada destinatario.',evidence:'una expresión de cada frase que sostenga la diferencia.'},
+   {verb:'Probar',dimension:'con un lector',question:'¿Qué respuesta produce?',claim:'Si la respuesta sorprende, pregunta cómo leyó la consigna. Ejemplo: «¿Qué entendiste que debías hacer primero?». Ajusta las instrucciones a partir de esa explicación.',evidence:'una respuesta examinable.'},
+   {verb:'Ajustar',dimension:'la instrucción',question:'¿Qué hay que cambiar?',claim:'¿La dificultad procede del concepto, del material o de la instrucción?',evidence:'la respuesta observada y el criterio de revisión.'}
+  ],
+  scale:'Probar la consigna revisa la instrucción, no solo al lector.',
+  task:{label:'Para el ensayo',text:'Elige un pasaje de tu ensayo y redacta una pregunta que oriente su análisis.'},
+  limit:'la consigna admite interpretaciones discrepantes que se justifiquen con evidencia.',
+  source:'Consigna y criterios propios del curso. Probar la consigna y admitir lecturas discrepantes justificadas: apartado «Transformar un análisis en enseñanza» de la lectura integrada de «Teoría» y de la guía de la unidad 6. No se atribuyen estos criterios a un autor externo.',
+  anchors:['Propongo que la carrera publique ejemplos de uso de IA','¿qué ejemplos te ayudarían?','Una respuesta lograda usa una expresión de cada frase','¿La dificultad observada procede del concepto, del material o de la instrucción?','producir una respuesta examinable','Admite interpretaciones discrepantes que se justifiquen con evidencia']
+ },
+ // Theory models: each draws a model that its source presents and that the class already names.
+ 'turnos-mecanismos':{
+  type:'branch',planned:'s2-e2',topic:'El género organiza la intervención',placed:true,
+  label:'Los dos mecanismos del cambio de turno',
+  model:'Modelo · Cambio de turno, según el manual',
+  question:'Termina una intervención: ¿quién habla después?',
+  branches:[
+   {name:'Heteroselección',text:'Quien habla elige al siguiente.'},
+   {name:'Autoselección',text:'Alguien empieza sin ser elegido.'}
+  ],
+  verdict:'Observa qué respuestas son posibles. La duración aislada no acredita dominación.',
+  task:{label:'En la ficha 1',text:'Si tu episodio incluye un intercambio, anota cómo se asigna el turno y qué respuestas quedaban abiertas.'},
+  source:'Mecanismos del cambio de turno: Calsamiglia y Tusón (2012, §2.2 · páginas 32–33 del archivo). El manual explica también cuándo puede producirse el relevo entre hablantes: los «lugares apropiados para la transición» (página 33 del archivo).',
+  anchors:['Heteroselección: quien habla elige al siguiente','Autoselección: alguien empieza sin ser elegido','Para explicar la participación interesa la secuencia completa y las posibilidades de responder','examinar oportunidades negadas o intervenciones que se impiden, además de la duración del turno']
+ },
+ 'escritura-procesos':{
+  type:'cycle',planned:'s4-e1',topic:'Escribir y representar una posición',placed:true,
+  label:'Escribir para un lector: planificar, textualizar y revisar se interrelacionan',
+  model:'Modelo · Flower y Hayes, procesos de escritura, según el manual',
+  steps:[
+   {name:'Planificar',text:'Fija objetivos y organiza ideas.'},
+   {name:'Textualizar',text:'Pone las ideas por escrito.'},
+   {name:'Revisar',text:'Evalúa lo escrito y su adecuación a los objetivos.'}
+  ],
+  back:'No forman un circuito fijo: cada proceso puede activar los otros, y revisar puede llevar a cambiar el plan.',
+  task:{label:'En tu carta',text:'Mientras escribes, vuelve a tu posición y a tus razones cuando necesites ajustarlas. Conserva el primer borrador para explicar después tus decisiones.'},
+  source:'Modelo de Flower y Hayes (1980, 1981), en Calsamiglia y Tusón (2012, §3.4.1 · página 81 del archivo). En el modelo completo, un «monitor» coordina cuándo planificar, poner las ideas por escrito o revisar.',
+  anchors:['asume la propuesta y señala quién puede actuar','Al planificar, escribir y revisar la carta']
+ },
+ 'contexto-dimensiones':{
+  "type": "facets",
+  "planned": "s7-e2",
+  "topic": "Contextualizar exige fuentes y función",
+  "placed": true,
+  "label": "El contexto del pronunciamiento en cuatro dimensiones",
+  "model": "Modelo · Goodwin y Duranti, según el manual",
+  "center": {
+    "label": "Contexto",
+    "text": "Sarayaku habla del fallo ante la opinión pública. Cada dimensión ayuda a identificar qué información tenemos para interpretar ese acto."
+  },
+  "facets": [
+    {
+      "name": "Localización o marco socioespacial",
+      "example": "Dónde, cuándo y ante quién se toma la palabra. Al pie del escrito, el lugar y la fecha sitúan el pronunciamiento en Sarayaku el 25 de julio de 2012. El nombre y el cargo identifican a José Gualinga como presidente. El título indica a qué público se dirige."
+    },
+    {
+      "name": "Comportamiento no verbal",
+      "example": "Cómo intervienen las personas con el cuerpo. Para describir un gesto o una mirada haría falta observar la intervención o contar con una grabación. En el escrito sí son observables el título, la posición de la firma y los elementos gráficos visibles."
+    },
+    {
+      "name": "La lengua como contexto",
+      "example": "Unas palabras ayudan a interpretar otras. En el pasaje de cierre, «la sentencia» remite a la decisión de la Corte presentada al comienzo. Ese entorno de palabras es el cotexto."
+    },
+    {
+      "name": "Contexto extrasituacional",
+      "example": "Información que se conoce más allá del pasaje. El punto 3 del fallo precisa el deber estatal de consulta ante determinados proyectos. Ese dato ayuda a entender qué puede exigir el pueblo cuando anuncia que seguirá atento."
+    }
+  ],
+  "task": {
+    "label": "En el ejemplo",
+    "text": "Relaciona tu dato con el aspecto de la situación que ayuda a explicar."
+  },
+  "source": "Cuatro dimensiones del contexto: Goodwin y Duranti (1992), en Calsamiglia y Tusón (2012, §4.3 · páginas 127–128 del archivo). Aplicación docente al pronunciamiento de Sarayaku (2012).",
+  "anchors": [
+    "cuatro dimensiones del contexto",
+    "la posición de la firma",
+    "qué vigilará el pueblo",
+    "punto 3 de «Y dispone»"
+  ]
+}
+};
+
+// Image slots. While `file` is empty students see nothing and the author view shows the specification.
+// The teacher saves the image as dist/<file> (WebP, about 1600 × 900, under 250 KB) and fills `credit`.
+// AI images are scenes only: no text inside the image and no people; any needed text is laid over in HTML.
+const unaeBecasPair={
+ id:'unae-is2023',
+ label:'Ejemplo documental: resolución y aviso de las mismas becas UNAE',
+ intro:'Becas de grado IS2023 · UNAE, Ecuador. El aviso enlaza la resolución que aprueba las bases y el cronograma.'
+};
+export const visualImages={
+ 'img-aviso-puerta':{
+  planned:'s1-e1',topic:'El discurso: lenguaje en una situación concreta',kind:'Escena',ai:true,placed:true,
+  show:'Puerta de vidrio de la biblioteca de una facultad con una hoja en blanco pegada a la altura de los ojos. El texto del aviso se superpone en HTML.',
+  alt:'Escena ficticia de una puerta de vidrio de biblioteca, con una hoja blanca pegada y estanterías al fondo. El aviso se muestra como texto sobre la hoja.',
+  caption:'Escena ficticia para situar el aviso: «desde mañana» depende del día en que se pegó.',
+  overlay:openingNotice.text,
+  prompt:'Fotografía realista, plano medio, puerta de vidrio de la biblioteca de una facultad universitaria latinoamericana, luz de día, una hoja A4 en blanco pegada con cinta a la altura de los ojos, sin texto legible, sin personas, sin logotipos.',
+  file:'img/img-aviso-puerta.webp',credit:'OpenAI · ilustración creada para este curso',width:1600,height:900
+ },
+ 'img-entonacion-bueno':{
+  planned:'s3-e1',topic:'Una marca de voz necesita contraste',kind:'Evidencia',ai:false,placed:true,
+  show:'Captura de Praat con la curva de tono de tu grabación de «bueno» dicho dos veces: para iniciar una respuesta y para cerrar una discusión.',
+  alt:'Dos curvas de tono de «bueno»: [describe la dirección de cada curva al añadir la imagen].',
+  caption:'Demostración de aula: grabación del docente.',
+  file:null,credit:null,width:1600,height:900
+ },
+ 'img-cartelera':{
+  planned:'s6-e1',topic:'La composición orienta la lectura',kind:'Objeto de análisis',ai:false,placed:true,
+  show:'Foto propia de un aviso o una cartelera real de la facultad, sin nombres, rostros ni datos personales.',
+  alt:'Aviso real de la facultad: [describe qué aparece primero, qué es más grande y qué está recuadrado].',
+  caption:'Segundo objeto para describir la composición: orden, tamaño y encuadre.',
+  file:null,credit:null,width:1600,height:1200
+ },
+ 'img-resolucion':{
+  planned:'s11-e1',topic:'Género, secuencia y medio',kind:'Evidencia',ai:false,placed:true,
+  show:'Recorte fiel de la página 5 de la Resolución 001-UNAE-CBAEEE-002-2023: autoridad, bloque RESUELVE, artículo 1, disposiciones y fecha.',
+  alt:'Resolución UNAE: bajo el rótulo RESUELVE, el artículo 1 aprueba las bases y el cronograma de becas de grado IS2023. Después se ordena su publicación. Es un recorte de la página 5.',
+  caption:'Resolución 001-UNAE-CBAEEE-002-2023 (4 de mayo de 2023) · recorte de la p. 5. El artículo 1 aprueba las bases y el cronograma de postulación; la disposición general ordena su publicación.',
+  pair:unaeBecasPair,
+  source:{url:'https://unae.edu.ec/wp-content/uploads/2023/05/resoluciO%CC%81n_no._001-unae-cbaeee-002-2023-signed-signed-1.pdf#page=5',label:'Fuente: resolución original · página 5 del archivo',consulted:'18 de octubre de 2026'},
+  transcript:[
+   'En ejercicio de las atribuciones que le confiere la Constitución de la República del Ecuador, Ley Orgánica de Educación Superior, Reglamento de Becas, Ayudas Económicas y Estímulos Económicos para los Estudiantes de la Universidad Nacional de Educación, y demás normativa aplicable:',
+   'RESUELVE:',
+   'Artículo 1.- Aprobar las bases de postulación y el cronograma de postulación, precalificación y adjudicación a becas de grado IS2023, de conformidad con el documento adjunto que forma parte integrante de la presente resolución.',
+   'DISPOSICIÓNES GENERALES',
+   'PRIMERA. - Notifíquese con el contenido de la presente resolución a la Dirección de Comunicación Estratégica y Secretaría General, a fin de que proceda con su inmediata publicación.',
+   'DISPOSICIÓN FINAL:',
+   'La presente resolución entrará en vigencia a partir de su aprobación.',
+   'Dado y suscrito en la ciudad de Azogues, provincia de Cañar a los cuatro días del mes de mayo de 2023.'
+  ],
+  file:'img/img-resolucion.webp',credit:'Universidad Nacional de Educación (UNAE) · 2023',width:1601,height:1126
+ },
+ 'img-convocatoria':{
+  planned:'s11-e1',topic:'Género, secuencia y medio',kind:'Evidencia',ai:false,placed:true,
+  show:'Captura del cuerpo del aviso oficial «Becas nuevas y renovación», con el enlace a la misma resolución, plazo, emisor y fecha de publicación.',
+  alt:'Aviso de Bienestar Universitario UNAE: se dirige a la comunidad estudiantil, enlaza la Resolución 001-UNAE-CBAEEE-002-2023, destaca la postulación del 8 al 21 de mayo de 2023 y enlaza las bases. La fecha publicada es el 5 de mayo de 2023.',
+  caption:'Aviso «Becas nuevas y renovación» (5 de mayo de 2023) · recorte de la página web. Difunde la decisión y destaca cuándo postular. Su primer párrafo identifica y enlaza la misma resolución.',
+  pair:unaeBecasPair,
+  source:{url:'https://unae.edu.ec/becas-nuevas-y-renovacion/',label:'Fuente: aviso original · página web',consulted:'18 de octubre de 2026'},
+  transcript:[
+   'Estimada Comunidad Estudiantil:',
+   'Por medio del presente ponemos en su conocimiento la RESOLUCIÓN No.001-UNAE-CBAEEE-002-2023, de fecha 04 de mayo del 2023; el Comité de Becas, Ayudas Económicas y Estímulos Económicos, resuelve en el Artículo 1.- Aprobar las bases de postulación y el cronograma de postulación, precalificación y adjudicación a becas de grado IS2023.',
+   'Fechas de postulación: 08 al 21 de mayo del 2023.',
+   '>> BASES DE POSTULACIÓN <<',
+   'Dirección de Bienestar Universitario',
+   '5 mayo, 2023'
+  ],
+  file:'img/img-convocatoria.webp',credit:'Dirección de Bienestar Universitario, UNAE · 2023',width:858,height:640
+ }
+};

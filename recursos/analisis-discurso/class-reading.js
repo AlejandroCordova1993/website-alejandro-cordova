@@ -1,3 +1,4 @@
+import {revisedClasses,sampleNotice} from './unit-work.js';
 import {classContent} from './class-content.js';
 import {cafeExampleHtml} from './cafe-enunciacion.js';
 import {lessons} from './lessons.js';
@@ -49,8 +50,11 @@ export function createClassReading({button,resourceCard,prose,referenceNotes,not
  }
  function theory(s){
   const topics=classContent[s.id]||[];
-  const guide=(preparationLessons[s.id]||[]).map(i=>lessons[s.unit][i]).filter(Boolean);
-  const assigned=resourceById[s.resource]?.kind==='teoria'?resourceById[s.resource]:null;
+  // For the public workshops, keep each comparison with the group that explains it.
+  const workshopReadings={'s12-e1':[4,5],'s12-e2':[],'s13-e2':[],'s14-e1':[1,2]};
+  const selection=(!showSaveStatus?workshopReadings[s.id]:null)??preparationLessons[s.id]??[];
+  const guide=selection.map(i=>lessons[s.unit][i]).filter(Boolean);
+  const assigned=(showSaveStatus||s.unit<3)&&resourceById[s.resource]?.kind==='teoria'?resourceById[s.resource]:null;
   const guideHasConcept=guide.some(([,text,points])=>[text,...lessonStrings(points)].some(hasConcept));
   const topicsHaveConcept=topics.some(t=>[t.explanation,t.reading,t.takeaway,...(t.points||[])].some(hasConcept));
   const preclassBar=guide.length?`<div class="preclass-bar"><span class="preclass-meta">${guide.length} ${guide.length===1?'apartado':'apartados'} · ~${readingMinutes(guide)} min · Trabajo autónomo (AA)</span>${topics.length?`<button type="button" class="button preclass-jump" data-action="focus-section" data-target="class-topics-start"><span>Ir a En clase</span>${uiIcon('arrowDown')}</button>`:''}</div>`:'';
@@ -62,7 +66,7 @@ export function createClassReading({button,resourceCard,prose,referenceNotes,not
    const checkPrompt=t.prompt?`<p class="theory-prompt">${uiIcon('question')}<span><strong>Para comprobar tu lectura:</strong> ${prose(t.prompt)}</span></p>`:'';
    return `<article class="theory-topic">${topicIndex}<h3>${esc(t.title)}</h3><p>${prose(t.explanation)}</p>${body}${topicImages(s.id,t.title)}${t.takeaway?`<p class="theory-takeaway"><strong>${esc(t.takeawayLabel||'Idea central')}:</strong> ${prose(t.takeaway)}</p>`:''}${checkPrompt}</article>`;
   };
-  return `${sectionStart('teoria','theory','Teoría',1)}${guideHasConcept||topicsHaveConcept?glossaryHintHtml(s):''}${guide.length?`<details class="theory-reading"${asksForGuide(s,guide)?' open':''}><summary>Lectura para antes de clase</summary><div class="theory-preclass-body">${preclassBar}${guide.map(([title,text,points])=>`<h3>${esc(title)}</h3><p>${prose(text)}</p>${renderLessonBlocks(points,prose)}${referenceNotes(lessonReferences[s.unit]?.[lessons[s.unit].findIndex(l=>l[0]===title)])}`).join('')}</div></details>`:''}${assigned&&s.week<15?`<div class="assigned-reading"><h3>Lectura para preparar esta clase</h3>${resourceCard(assigned,true)}</div>`:''}${guide.length&&topics.length?'<p class="theory-class-divider" id="class-topics-start"><span>En clase · Aplicación y análisis</span></p>':''}${topics.map(renderTopic).join('')}${classManualSources[s.id]?.length?`<p class="caption manual-source">${esc(manualCitation(classManualSources[s.id]))}</p>`:''}${s.id==='s1-e2'?`<details class="theory-reading"><summary>Recordatorio para la actividad: Benveniste y Fairclough</summary><div class="theory-preclass-body">${perspectives.filter(p=>['Émile Benveniste','Norman Fairclough'].includes(p.author)).map(p=>`<h3>${esc(p.author)}</h3><p>${esc(p.summary)}</p>`).join('')}</div></details>`:''}${sectionEnd}`;
+  return `${sectionStart('teoria','theory','Teoría',1)}${guideHasConcept||topicsHaveConcept?glossaryHintHtml(s):''}${guide.length?`<details class="theory-reading"${(showSaveStatus||s.unit<3)&&asksForGuide(s,guide)?' open':''}><summary>${s.unit>=3?'Lectura de apoyo':'Lectura para antes de clase'}</summary><div class="theory-preclass-body">${preclassBar}${guide.map(([title,text,points])=>`<h3>${esc(title)}</h3><p>${prose(text)}</p>${renderLessonBlocks(points,prose)}${referenceNotes(lessonReferences[s.unit]?.[lessons[s.unit].findIndex(l=>l[0]===title)])}`).join('')}</div></details>`:''}${assigned&&s.week<15?`<div class="assigned-reading"><h3>Lectura para preparar esta clase</h3>${resourceCard(assigned,true)}</div>`:''}${guide.length&&topics.length?'<p class="theory-class-divider" id="class-topics-start"><span>En clase · Aplicación y análisis</span></p>':''}${topics.map(renderTopic).join('')}${classManualSources[s.id]?.length?`<p class="caption manual-source">${esc(manualCitation(classManualSources[s.id]))}</p>`:''}${s.id==='s1-e2'?`<details class="theory-reading"><summary>Recordatorio para la actividad: Benveniste y Fairclough</summary><div class="theory-preclass-body">${perspectives.filter(p=>['Émile Benveniste','Norman Fairclough'].includes(p.author)).map(p=>`<h3>${esc(p.author)}</h3><p>${esc(p.summary)}</p>`).join('')}</div></details>`:''}${sectionEnd}`;
  }
  function compactResource(r){
   if(resourceLanguage(r)[0]!=='es')return resourceCard(r,true);
@@ -70,12 +74,16 @@ export function createClassReading({button,resourceCard,prose,referenceNotes,not
   return `<article class="compact-reference"><h3>${esc(r.author)} · ${esc(r.title)}</h3><p>${esc(r.selection)}</p>${href?`<a href="${esc(href)}" ${href.startsWith('https:')?'target="_blank" rel="noopener noreferrer"':''}>Consultar ${r.format==='pdf'?'PDF':'recurso'}<span class="sr-only">: ${esc(r.title)}</span></a>`:`<p class="caption">Consulta en ejemplar o biblioteca. La explicación del curso permite realizar la actividad.</p>`}</article>`;
  }
  function resourceSection(s,opening=''){
-  const sources=[...new Set((classContent[s.id]||[]).flatMap(t=>t.perspectives?perspectives.map(p=>p.source):[t.source]).filter(Boolean))].map(id=>resourceById[id]).filter(r=>r&&!r.id.startsWith('guia')&&r.id!==s.resource).map(r=>referenceForClass(r,s));
-  const corpusBlock=opening?`<div class="resource-group"><h3 class="resource-group-title">Documento de análisis</h3>${opening}</div>`:'';
+  const ids=s.id==='s12-e2'?[]:revisedClasses[s.id]?.resources||[];
+  const shownIds=new Set(ids.length&&s.unit!==4?ids:[]);
+  const sources=[...new Set((classContent[s.id]||[]).flatMap(t=>t.perspectives?perspectives.map(p=>p.source):[t.source]).filter(Boolean))].map(id=>resourceById[id]).filter(r=>r&&!r.id.startsWith('guia')&&r.id!==s.resource&&!shownIds.has(r.id)).map(r=>referenceForClass(r,s));
+  const mainSources=ids.length&&s.unit!==4?'<div class="resource-group"><h3 class="resource-group-title">'+(s.unit>=3?'Documentos de consulta opcional':'Lecturas de la actividad')+'</h3>'+ids.map(id=>compactResource(resourceById[id])).join('')+'</div>':'';
+  const comparison=s.id==='s11-e2'?'<details class="resource-more"><summary>Aviso de contraste · versión común generada por IA</summary><blockquote>'+esc(sampleNotice)+'</blockquote><p class="caption">Versión generada con ChatGPT para analizar en clase, a partir de los numerales 10.2 y 10.3. Propuesta de aviso para primer semestre.</p></details>':'';
+  const corpusBlock=opening?`<div class="resource-group"><h3 class="resource-group-title">${s.unit>=3?'Fuentes de la clase':'Documento de análisis'}</h3>${opening}</div>`:'';
   const regulationSource=s.id==='s4-e1'?`<p class="consult-links">Fuente del ejemplo de obligación institucional · <a href="${esc(resourceHref(resourceById.becas))}" target="_blank" rel="noopener noreferrer">Reglamento de Becas de la UCE, artículos 1–3</a>.</p>`:'';
   const writingSource=s.unit===2&&s.week===4?`<div class="resource-group"><h3 class="resource-group-title">Fuente para apoyar tu carta</h3>${compactResource(resourceById['unesco-ia'])}${regulationSource}</div>`:'';
-  const unit3Doc=s.unit===3&&s.id!=='s8-e2'?`<div class="resource-group"><h3 class="resource-group-title">${s.id==='s7-e1'?'Documento de análisis':'Fuente de contexto documentado'}</h3>${compactResource(resourceById[s.id==='s7-e1'?'sarayaku':'sentencia-sarayaku'])}</div>`:'';
-  return `${sectionStart('recursos','resources','Recursos',3)}${corpusBlock}${writingSource}${unit3Doc}${sources.length?`<details class="resource-more"><summary>Para ampliar · ${sources.length} ${sources.length===1?'lectura opcional':'lecturas opcionales'}</summary>${sources.map(compactResource).join('')}</details>`:''}<p class="consult-links">Para repasar toda la unidad: <a href="#unidad/${s.unit}/observar">guía de la unidad</a></p>${sectionEnd}`;
+  const unit3Doc=!revisedClasses[s.id]&&s.unit===3&&s.id!=='s8-e2'?`<div class="resource-group"><h3 class="resource-group-title">${s.id==='s7-e1'?'Documento de análisis':'Fuente de contexto documentado'}</h3>${compactResource(resourceById[s.id==='s7-e1'?'sarayaku':'sentencia-sarayaku'])}</div>`:'';
+  return `${sectionStart('recursos','resources','Recursos',3)}${corpusBlock}${writingSource}${unit3Doc}${mainSources}${comparison}${sources.length?`<details class="resource-more"><summary>Para ampliar · ${sources.length} ${sources.length===1?'lectura opcional':'lecturas opcionales'}</summary>${sources.map(compactResource).join('')}</details>`:''}<p class="consult-links">Para repasar toda la unidad: <a href="#unidad/${s.unit}/observar">guía de la unidad</a></p>${sectionEnd}`;
  }
  return {classBar,theory,resourceSection,topicExample};
 }

@@ -1,3 +1,4 @@
+import {revisedClasses} from './unit-work.js';
 // Each class has one final definition. Edit its preparation, product and agenda here.
 // Identifiers, order and timing also support saved work and navigation.
 import {questionExamples} from './activities.js';
@@ -1286,13 +1287,38 @@ export const sessions=[
         "Entrega en el formato indicado por el docente. Si la entrega es digital y trabajaste en papel, puedes enviar fotos legibles o un escaneo. Si usaste el cuaderno web, puedes guardar un respaldo."
       ]
     ],
-    "preparation": "Trae el expediente completo, sus referencias y anexos elegidos. Confirma si estás entre los últimos 15 turnos y prepara el guion; consulta de Bolívar solo el pasaje ya utilizado.",
+    "preparation": "Trae el expediente completo, sus referencias y anexos elegidos. Confirma si estás entre los últimos 15 turnos y prepara el guion; si citaste a Bolívar, ten a mano ese pasaje.",
     "defensePlan": {
       "slots": 15,
       "slotMinutes": 4
     }
   }
 ];
+for(const s of sessions){
+ const revised=revisedClasses[s.id];
+ if(!revised)continue;
+ s.preparation=revised.read;
+ s.product=revised.end;
+ const descriptions=[revised.prepare,revised.teach,revised.today,revised.end];
+ const minutes=s.duration===60?[10,15,25,10]:[20,30,40,20];
+ s.agenda=revised.agenda.map((title,i)=>[minutes[i],title,descriptions[i]]);
+ if(s.duration===120)s.agenda.splice(2,0,[10,'Pausa','Receso.']);
+ if(s.id==='s7-e1')s.resource='guia-3';
+ if(s.id==='s7-e2')s.question='¿Qué dato de la sentencia ayuda a interpretar los pasajes que elegiste?';
+ if(s.id==='s8-e1')s.question='¿Qué aporta el contexto a tu interpretación y hasta dónde llega la evidencia?';
+ if(s.id==='s14-e2')s.question='¿Cómo responde la entrevistada a lo que plantea la pregunta?';
+}
+const supportTitles={
+ 's8-e2':'Transferencia individual · primera sumativa',
+ 's9-e2':'Polifonía y puntos de vista',
+ 's10-e1':'Discurso directo e indirecto',
+ 's12-e2':'Imagen, titular y circulación',
+ 's13-e2':'Narración y descripción',
+ 's14-e1':'Explicar un hecho y defender una tesis',
+ 's15-e2':'Del análisis a la enseñanza',
+ 's16-e2':'La conclusión del ensayo'
+};
+for(const session of sessions)if(supportTitles[session.id])session.title=supportTitles[session.id];
 export const sessionById=Object.fromEntries(sessions.map(s=>[s.id,s]));
 export const getSession=(week,encounter)=>sessionById[`s${week}-e${encounter}`];
 

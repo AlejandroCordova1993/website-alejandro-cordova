@@ -1,104 +1,164 @@
-import {units,unitById,unitForWeek} from './course.js';
-import {resourceById} from './resources.js';
+import {unitById} from './course.js';
 import {getSession} from './encounters.js';
-import {parseRoute} from './navigation.js';
-import {workStatus,STORAGE_KEY,validateState,hasWork,evidenceDraftKey} from './state.js';
-import {createNotebook} from './notebook.js';
-import {esc,deliveryHtml,exportMarkdown,insertEvidence,sectionTitle} from './export.js';
-import {button,renderPage,sidebar,libraryResults,conceptHtml,renderClass,evidenceForm} from './render.js';
+import {publicPage,publicRoute,publicSidebar} from './public-course.js';
+import {conceptHtml,glossaryResults,libraryResults} from './render.js';
+import {isAuthorView,setAuthorMode} from './visual-schemas.js';
 
-const $=selector=>document.querySelector(selector),main=$('#main');
-if(location.pathname.includes('/recursos/analisis-discurso/'))$('#catalog-link').href='../../recursos.html';
-let route=parseRoute(location.hash),routeHash=location.hash||'#inicio',draftForm=false,editingEvidence=null,importCandidate=null,dialogReturn=null,confirmCallback=null,classSession=null,classStep=0,caret=null,lastActivity=Date.now(),notebook,requestedPane=null,requestedUnit=null;
-const blockedStorage={getItem:()=>{throw Error('unavailable');},setItem:()=>{throw Error('unavailable');},removeItem:()=>{throw Error('unavailable');}};
-let storage;try{storage=window.localStorage;}catch{storage=blockedStorage;}
-const lock=navigator.locks?.request?fn=>navigator.locks.request('ad-cuaderno-v1-write',fn):null;
-notebook=createNotebook({storage,lock,onChange:event=>{refreshStatus();if(event.kind!=='status'){if(['locked','consult','deleted','deleted-conflict','reloaded'].includes(event.kind)){closeDialogs();for(const d of document.querySelectorAll('dialog'))d.innerHTML='';$('#delivery-print')?.remove();delete document.body.dataset.print;draftForm=false;editingEvidence=null;}if(event.kind==='deleted'||event.kind==='deleted-conflict')toast('El cuaderno fue borrado de este navegador.');if(event.kind==='synced')toast('Actualizado con cambios de otra pestaña.');render(true);}}});
-function toast(text){$('#status').textContent=text;$('#status').classList.add('visible');clearTimeout(toast.timeout);toast.timeout=setTimeout(()=>$('#status').classList.remove('visible'),7000);}
-function refreshStatus(){if(!notebook)return;const mode=notebook.mode,phase=notebook.phase;
- const labels={saved:'Guardado en este navegador',pending:'Cambios en preparación',saving:'Guardando…',unavailable:'Copia en memoria · guarda un JSON',conflict:'Guardado detenido · otra pestaña cambió el cuaderno'};
- $('#save-status').textContent=['locked','consult','invalid'].includes(mode)?mode==='invalid'?'El cuaderno guardado no pudo abrirse':'Modo consulta · notas ocultas':labels[phase]||labels.unavailable;
- $('#save-status').dataset.state=phase;
- let message='';if(mode==='locked')message=`<p><strong>Hay un cuaderno guardado.</strong> Sus notas están ocultas. Continúalo solo si es tu trabajo.</p><div class="actions">${button('resume','Continuar este cuaderno','',true)}${button('consult','Recorrer el curso en consulta')}</div>`;
- if(mode==='consult')message=`<p><strong>Modo consulta.</strong> Puedes leer y proyectar el curso sin modificar el cuaderno guardado.</p>${button('resume','Continuar mi cuaderno')}`;
- if(mode==='invalid')message=`<p><strong>El cuaderno guardado no es legible o compatible.</strong> Se conserva en el navegador y no se sobrescribe.</p><div class="actions">${button('raw','Descargar el archivo guardado')}${button('clear','Borrar el archivo y empezar')}</div>`;
- if(mode==='memory')message=`<p><strong>El guardado local no está disponible.</strong> Puedes trabajar durante esta sesión; descarga un JSON para conservarlo antes de cerrar.</p>${button('json','Guardar copia en memoria')}`;
- if(mode==='conflict')message=`<p><strong>${notebook.reason==='deleted'?'Otra pestaña borró el cuaderno.':'Otra pestaña modificó el cuaderno.'}</strong> Se conserva tu copia y sus preparaciones en memoria. ${notebook.reason==='deleted'?'Las notas quedan ocultas. ':''}La escritura está detenida; descarga el JSON antes de releer.</p><div class="actions">${button('json','Descargar mi copia en memoria','',true)}${button('reload','Releer el cuaderno del navegador')}</div>`;
- $('#session-message').hidden=!message;$('#session-message').innerHTML=message;
- document.querySelectorAll('[data-work-status]').forEach(el=>el.textContent=workStatus(notebook.state,el.dataset.workStatus));
- document.querySelectorAll('[data-word-count]').forEach(el=>{const input=document.getElementById(el.dataset.wordCount);const text=input?.value||'';const count=text.trim()?text.trim().split(/\s+/u).length:0;el.textContent=`${count} palabras${el.dataset.wordCount==='proyecto-argument'?' · orientación: 1800–2200, excluidos anexos y referencias':''}`;});
+const $=selector=>document.querySelector(selector);
+const main=$('#main');
+const sidebar=$('#sidebar');
+const menu=$('#course-menu-toggle');
+const conceptDialog=$('#concept-dialog');
+let origin=null,dialogReturn=null,sectionFrame=null;
+
+if(isAuthorView(location)){
+ setAuthorMode(true);
+ $('footer').insertAdjacentHTML('beforeend',' <a href="#galeria-visual">Galería visual · vista de autor</a>');
 }
-function render(keep=false){const y=scrollY,active=document.activeElement,id=active?.id,selection=typeof active?.selectionStart==='number'?[active.selectionStart,active.selectionEnd]:null;draftForm=false;
- main.innerHTML=renderPage(route,notebook.state,notebook.editable());$('#sidebar').innerHTML=sidebar(route,notebook.state);document.querySelectorAll('[data-nav]').forEach(a=>{const page=route.page==='unidad'||route.page==='semana'?'inicio':route.page;a.toggleAttribute('aria-current',a.dataset.nav===page);if(a.hasAttribute('aria-current'))a.setAttribute('aria-current','page');});
- document.title=`${route.page==='unidad'?unitById[route.unit].title:route.page==='semana'?getSession(route.week,route.encounter).title:'Análisis del discurso'} · Alejandro Córdova`;
- for(const [key,draft] of Object.entries(notebook.state.drafts||{})){let form=document.getElementById(key.startsWith('evidence-')?'evidence-form':'relation-form');if(form&&(key==='relation'||+form.dataset.unit===draft.unit)){if(key.startsWith('evidence-')){form.outerHTML=evidenceForm(draft.unit,draft.data,notebook.editable());form=$('#evidence-form');}else for(const [name,value] of Object.entries(draft.data)){const field=form.elements.namedItem(name);if(field)field.value=value;}draftForm=notebook.editable();}}
- if(requestedPane&&route.page==='proyecto'){const tab=document.querySelector(`[data-desk-tab="${requestedPane}"]`);if(tab)switchDesk(tab,false);const ficha=requestedUnit&&document.getElementById(`project-ficha-${requestedUnit}`);if(ficha)ficha.open=true;requestedPane=null;requestedUnit=null;}
- refreshStatus();if(keep){scrollTo(0,y);const el=id&&document.getElementById(id);if(el){el.focus({preventScroll:true});if(selection&&el.setSelectionRange)el.setSelectionRange(...selection);}}else{scrollTo(0,0);(main.querySelector('h1')||main).setAttribute('tabindex','-1');(main.querySelector('h1')||main).focus({preventScroll:true});}
+
+function setMenu(open){
+ document.body.dataset.courseMenu=open?'open':'closed';
+ menu.setAttribute('aria-expanded',String(open));
 }
-function navigate(hash){draftForm=false;editingEvidence=null;location.hash=hash;}
-function dialog(id,html){dialogReturn=document.activeElement;const el=document.getElementById(id);el.innerHTML=html;el.showModal();}
-function confirm(title,text,callback,label='Confirmar'){confirmCallback=callback;dialog('action-dialog',`<div class="dialog-heading"><h2 id="action-title">${esc(title)}</h2>${button('close-dialog','Cancelar','autofocus')}</div><p>${esc(text)}</p><div class="actions">${button('confirm',esc(label),'',true)}</div><p id="action-error" role="alert" class="field-error"></p>`);}
-function closeDialogs(){for(const d of document.querySelectorAll('dialog[open]'))d.close();}
-function download(content,name,type){const url=URL.createObjectURL(new Blob([content],{type})),a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);}
-function exportJSON(){if(['locked','consult','invalid'].includes(notebook.mode)){toast('Continúa tu cuaderno antes de exportarlo; las notas guardadas siguen ocultas.');return;}download(JSON.stringify(notebook.exportState,null,2),'analisis-discurso-respaldo.json','application/json');toast('JSON preparado. Conserva notas y preparaciones para continuar editando.');}
-function showClass(week,encounter){const selected=route.page==='semana'?getSession(route.week,route.encounter):getSession(route.page==='unidad'?unitById[route.unit].weeks[0]:1,1);classSession=getSession(+week||selected.week,+encounter||selected.encounter);classStep=0;dialog('class-dialog',renderClass(classSession,classStep));}
-function updateClass(){const active=document.activeElement,id=active?.id,action=active?.dataset.action;$('#class-dialog').innerHTML=renderClass(classSession,classStep);const target=id?document.getElementById(id):action?$('#class-dialog').querySelector(`[data-action="${action}"]:not(:disabled)`):null;(target||$('#class-dialog').querySelector('[data-action="class-prev"]:not(:disabled),[data-action="class-next"]:not(:disabled)'))?.focus();}
-function deliveryChoices(){return [...new Set([...Object.keys(notebook.state.notes).filter(key=>key!=='proyecto'&&Object.values(notebook.state.notes[key]).some(v=>v.trim())),...notebook.state.evidence.map(e=>`ficha-${e.unit}`)])];}
-function showDelivery(){const state=notebook.state,d=state.delivery;dialog('delivery-dialog',`<div class="dialog-heading"><h2 id="delivery-title">Preparar mi entrega</h2>${button('close-dialog','Cerrar','autofocus')}</div><p>El cuerpo contiene informe, revisión, actividad de enseñanza y referencias. Elige qué notas compartir como anexos.</p><fieldset><legend>Anexos elegidos</legend>${deliveryChoices().map(key=>`<label class="check"><input type="checkbox" data-annex="${key}" ${d.annexes.includes(key)?'checked':''} ${notebook.editable()?'':'disabled'}> ${esc(sectionTitle(key))}</label>`).join('')||'<p class="caption">Todavía no hay notas o evidencias para anexar.</p>'}<label class="check"><input type="checkbox" data-delivery="includeMap" ${d.includeMap?'checked':''} ${notebook.editable()?'':'disabled'}> Relaciones y sus fuentes</label><label class="check"><input type="checkbox" data-delivery="includeAssessment" ${d.includeAssessment?'checked':''} ${notebook.editable()?'':'disabled'}> Autoevaluación</label></fieldset><div class="actions">${button('print','Imprimir / guardar como PDF','',true)}${button('json','Guardar respaldo JSON')}</div><p class="caption">PDF para entregar; JSON para recuperar la edición. La vista previa contiene solo los anexos seleccionados.</p><div id="delivery-preview">${deliveryHtml(state)}</div>`);}
-function printDelivery(){const old=$('#delivery-print');old?.remove();const print=document.createElement('div');print.id='delivery-print';print.innerHTML=deliveryHtml(notebook.state);document.body.append(print);document.body.dataset.print='delivery';window.print();}
-function saveLocation(){notebook.rememberLocation(location.hash||'#inicio');}
-function evidenceData(form){const values=Object.fromEntries(new FormData(form));return {...values,id:values.id||crypto.randomUUID(),unit:+form.dataset.unit};}
-function resetEvidence(){const form=$('#evidence-form');if(form){notebook.removeDraft('evidence',+form.dataset.unit);form.outerHTML=evidenceForm(+form.dataset.unit,null,notebook.editable());}editingEvidence=null;draftForm=false;}
-function capturePreparation(form){if(!form)return;draftForm=true;notebook.draft(form.getAttribute('id')==='evidence-form'?'evidence':'relation',+form.dataset.unit||1,Object.fromEntries(new FormData(form)));saveLocation();}
-document.addEventListener('input',event=>{const el=event.target;if(el.dataset.note){if(notebook.note(el.dataset.note,el.dataset.field,el.value)){saveLocation();refreshStatus();}}else capturePreparation(el.closest('#evidence-form,#relation-form'));if(el.closest('#library-filters'))$('#library-results').innerHTML=libraryResults(Object.fromEntries(new FormData($('#library-filters'))));});
-document.addEventListener('change',event=>{const el=event.target;if(el.closest('#library-filters'))$('#library-results').innerHTML=libraryResults(Object.fromEntries(new FormData($('#library-filters'))));if(el.id==='e-resource'){const r=resourceById[el.value];$('#e-source').value=r?`${r.author} · ${r.title} · ${r.year}`:'';}capturePreparation(el.closest('#evidence-form,#relation-form'));
- if(el.dataset.annex||el.dataset.delivery){notebook.mutate(state=>{if(el.dataset.annex){const key=el.dataset.annex;state.delivery.annexes=el.checked?[...new Set([...state.delivery.annexes,key])]:state.delivery.annexes.filter(k=>k!==key);}else state.delivery[el.dataset.delivery]=el.checked;});$('#delivery-preview').innerHTML=deliveryHtml(notebook.state);}
- if(el.id==='class-week'||el.id==='class-encounter'){classSession=getSession(+$('#class-week').value,+$('#class-encounter').value);classStep=0;updateClass();}
+
+function activeSection(tone){
+ for(const shortcut of main.querySelectorAll('.class-bar [data-section-tone]')){
+  if(shortcut.dataset.sectionTone===tone)shortcut.setAttribute('aria-current','location');
+  else shortcut.removeAttribute('aria-current');
+ }
+}
+
+function observeSections(){
+ const bar=main.querySelector('.class-bar'),sections=[...main.querySelectorAll('[data-class-section]')];
+ if(!bar||!sections.length)return;
+ const current=sections.findLast(section=>section.getBoundingClientRect().top<=Math.max(0,bar.getBoundingClientRect().bottom)+24)||sections[0];
+ activeSection(current.dataset.classSection);
+}
+
+function focusSection(id){
+ const target=document.getElementById(id);
+ if(!target)return;
+ target.tabIndex=-1;
+ target.style.scrollMarginTop=`${(main.querySelector('.class-bar')?.getBoundingClientRect().height||0)+16}px`;
+ target.focus({preventScroll:true});
+ target.scrollIntoView({block:'start'});
+ activeSection(target.closest('[data-class-section]')?.dataset.classSection);
+}
+
+function render(){
+ const route=publicRoute(location.hash),scroll=sidebar.scrollTop;
+ if(route.redirect)history.replaceState(null,'',route.redirect);
+ if(route.page==='semana')origin=getSession(route.week,route.encounter);
+ if(route.page==='inicio')origin=null;
+ main.innerHTML=publicPage(route,origin);
+ sidebar.innerHTML=publicSidebar(route,origin);
+ sidebar.scrollTop=scroll;
+ setMenu(false);
+ const heading=main.querySelector('h1')||main;
+ document.title=`${route.page==='semana'?origin.title:route.unit?unitById[route.unit].title:heading.textContent} · Alejandro Córdova`;
+ if(route.section==='actividad')focusSection('activity-title');
+ else{
+  scrollTo(0,0);
+  heading.tabIndex=-1;
+  heading.focus({preventScroll:true});
+ }
+ observeSections();
+}
+
+function closeRecap(restoreFocus=false){
+ const recap=main.querySelector('.class-recap[open]');
+ if(!recap)return false;
+ recap.open=false;
+ if(restoreFocus)recap.querySelector('summary').focus();
+ return true;
+}
+
+function openConcept(control){
+ dialogReturn=control;
+ conceptDialog.innerHTML=conceptHtml(control.dataset.concept);
+ const body=document.createElement('div');
+ body.className='dialog-body';
+ while(conceptDialog.children.length>1)body.append(conceptDialog.children[1]);
+ conceptDialog.append(body);
+ conceptDialog.showModal();
+ body.scrollTop=0;
+}
+
+function refreshLibrary(){
+ const form=$('#library-filters');
+ $('#library-results').innerHTML=libraryResults(Object.fromEntries(new FormData(form)));
+}
+
+function refreshGlossary(){
+ const form=$('#glossary-filters');
+ $('#glossary-results').innerHTML=glossaryResults(Object.fromEntries(new FormData(form)));
+}
+
+document.addEventListener('input',event=>{
+ if(event.target.id==='library-query')refreshLibrary();
+ if(event.target.id==='glossary-query')refreshGlossary();
 });
-document.addEventListener('submit',event=>{event.preventDefault();const form=event.target;if(!notebook.editable()){toast('Continúa tu cuaderno para registrar trabajo.');return;}try{
- if(form.getAttribute('id')==='evidence-form'){const item=evidenceData(form);if(![item.source,item.locator,item.observation].every(v=>v?.trim())){$('#evidence-error').textContent='Completa fuente, localizador y fragmento o descripción.';return;}notebook.evidence(item);notebook.removeDraft('evidence',item.unit);draftForm=false;editingEvidence=null;render(true);toast('Evidencia añadida. Puedes completar su análisis o pasar a Argumentar.');}
- if(form.getAttribute('id')==='relation-form'){const relation={...Object.fromEntries(new FormData(form)),id:crypto.randomUUID()};if(![relation.from,relation.to,relation.evidence].every(v=>v?.trim())){$('#relation-error').textContent='Identifica ambos extremos y la evidencia del vínculo.';return;}notebook.mutate(state=>{state.relations=validateState({...state,relations:[...state.relations,relation]}).relations;});notebook.removeDraft('relation');draftForm=false;render(true);toast('Relación registrada con su estado y fuente.');}
- }catch(error){const target=form.querySelector('.field-error');if(target)target.textContent=error.message;}});
-document.addEventListener('click',async event=>{const concept=event.target.closest('[data-concept]');if(concept){dialog('concept-dialog',conceptHtml(concept.dataset.concept));return;}
- const tab=event.target.closest('[data-desk-tab]');if(tab){switchDesk(tab);return;}
- const anchor=event.target.closest('a[href^="#"]');if(anchor?.getAttribute('href')==='#main'){event.preventDefault();main.setAttribute('tabindex','-1');main.focus();return;}
- if(anchor?.dataset.projectPane){requestedPane=anchor.dataset.projectPane;requestedUnit=anchor.dataset.projectUnit;if(route.page==='proyecto'){event.preventDefault();const tab=document.querySelector(`[data-desk-tab="${requestedPane}"]`);if(tab)switchDesk(tab);const ficha=requestedUnit&&document.getElementById(`project-ficha-${requestedUnit}`);if(ficha)ficha.open=true;requestedPane=null;requestedUnit=null;}}
- const control=event.target.closest('[data-action]');if(!control)return;const action=control.dataset.action;
- if(action==='close-dialog'){control.closest('dialog')?.close();return;}
- if(action==='confirm'){const run=confirmCallback;confirmCallback=null;if(run)await run();return;}
- if(action==='resume'){notebook.resume();lastActivity=Date.now();return;}
- if(action==='consult'){notebook.consult();return;}
- if(action==='json'){exportJSON();return;}
- if(action==='markdown'){if(['locked','consult','invalid'].includes(notebook.mode)){toast('Continúa tu cuaderno para exportar tus notas.');return;}download(exportMarkdown(notebook.exportState),'analisis-discurso-cuaderno.md','text/markdown;charset=utf-8');return;}
- if(action==='raw'){try{download(storage.getItem(STORAGE_KEY)||'','analisis-discurso-archivo-guardado.txt','text/plain;charset=utf-8');}catch{toast('No se puede leer el archivo de este navegador.');}return;}
- if(action==='lock'){await notebook.hide();return;}
- if(action==='reload'){confirm('Releer el cuaderno del navegador','Tu copia en memoria se sustituirá por la guardada. Descarga primero tu JSON si necesitas conservar tus cambios.',()=>{draftForm=false;closeDialogs();notebook.reload();},'Releer el cuaderno');return;}
- if(action==='clear'){confirm('Borrar este cuaderno','Se borrarán notas, evidencias y relaciones de este navegador. Conserva antes el respaldo JSON. Las otras pestañas también recibirán el borrado.',async()=>{const result=await notebook.clear();if(result.ok){draftForm=false;closeDialogs();render();}else $('#action-error').textContent='No se pudo borrar: el guardado no está disponible o el cuaderno cambió en otra pestaña. Conserva una copia y vuelve a leerlo.';},'Confirmar borrado');return;}
- if(action==='import'){if(!notebook.editable()){toast('Continúa tu cuaderno o inicia una sesión editable antes de recuperar un respaldo.');return;}$('#import-file').value='';$('#import-file').click();return;}
- if(action==='confirm-import'){control.disabled=true;try{const result=await notebook.restore(importCandidate);if(result.ok){closeDialogs();render();toast('Cuaderno recuperado. Puedes continuar editando.');}else{$('#import-error').textContent='El cuaderno cambió o el guardado no está disponible. Se conserva tu trabajo actual; descarga una copia y vuelve a leerlo.';control.disabled=false;}}catch(error){$('#import-error').textContent=error.message;control.disabled=false;}return;}
- if(action==='class'){showClass(control.dataset.week,control.dataset.encounter);return;}
- if(action==='class-prev'||action==='class-next'){classStep+=action==='class-prev'?-1:1;classStep=Math.max(0,Math.min(classSession.agenda.length-1,classStep));updateClass();return;}
- if(action==='delivery'){showDelivery();return;}
- if(action==='focus-field'){const target=document.getElementById(control.dataset.target);if(target){for(let parent=target.parentElement;parent;parent=parent.parentElement)if(parent.tagName==='DETAILS')parent.open=true;if(target.tagName==='DETAILS')target.open=true;target.focus({preventScroll:true});target.scrollIntoView({block:'center',behavior:'auto'});}return;}
- if(action==='print'){printDelivery();return;}
- if(action==='review'){const result=notebook.review(control.dataset.key);if(result.ok){refreshStatus();toast('Revisión registrada. El estado no es una calificación.');}else{const labels={argument:'argumento',revision:'interpretación revisada',revisionReason:'explicación del cambio'};$('#review-error').innerHTML=`Completa ${result.missing.map(f=>esc(labels[f])).join(', ')} antes de registrar la revisión. ${result.missing.includes('argument')?`<a href="#unidad/${route.unit}/argumentar">Volver al argumento</a>`:''}`;const first=document.getElementById(`${control.dataset.key}-${result.missing[0]}`);first?.focus();}return;}
- if(action==='edit-evidence'){const item=notebook.state.evidence.find(e=>e.id===control.dataset.id);if(!item||!notebook.editable())return;const open=()=>{notebook.removeDraft('evidence',item.unit);editingEvidence=item;draftForm=false;if(route.page==='unidad'&&route.unit===item.unit&&route.step==='analizar'){$('#evidence-form').outerHTML=evidenceForm(item.unit,item,true);$('#e-source').focus();}else location.hash=`#unidad/${item.unit}/analizar`;};if(notebook.state.drafts[evidenceDraftKey(item.unit)])confirm('Hay una preparación en esta unidad','Se sustituirá por la evidencia que elegiste editar. Puedes cancelar para conservar la preparación.',()=>{closeDialogs();open();},'Sustituir preparación y editar');else open();return;}
- if(action==='cancel-evidence'){resetEvidence();return;}
- if(action==='cancel-relation'){notebook.removeDraft('relation');$('#relation-form')?.reset();draftForm=false;toast('Preparación de relación vaciada.');return;}
- if(action==='delete-evidence'||action==='delete-relation'){if(!notebook.editable())return;const id=control.dataset.id;confirm(action==='delete-evidence'?'Eliminar esta evidencia':'Eliminar esta relación','La entrada se quitará del cuaderno. Las referencias ya insertadas en el informe no se modifican.',()=>{if(action==='delete-evidence')notebook.removeEvidence(id);else notebook.mutate(s=>s.relations=s.relations.filter(r=>r.id!==id));closeDialogs();render(true);},'Eliminar entrada');return;}
- if(action==='insert-evidence'){const item=notebook.state.evidence.find(e=>e.id===control.dataset.id);const key=route.page==='proyecto'?'proyecto':`ficha-${route.unit}`,input=document.getElementById(`${key}-argument`);if(!item||!input||!notebook.editable()){toast('Continúa tu cuaderno para insertar evidencia en el argumento.');return;}const saved=caret?.id===input.id?caret:{start:input.value.length,end:input.value.length};const result=insertEvidence(input.value,saved.start,saved.end,item);input.value=result.text;notebook.note(key,'argument',result.text);for(let p=input.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;input.focus();input.setSelectionRange(result.caret,result.caret);caret={id:input.id,start:result.caret,end:result.caret};refreshStatus();return;}
+document.addEventListener('change',event=>{
+ if(event.target.matches('#library-filters select'))refreshLibrary();
+ if(event.target.matches('#glossary-filters select'))refreshGlossary();
 });
-function switchDesk(tab,focus=true){for(const t of document.querySelectorAll('[data-desk-tab]')){const selected=t===tab;t.setAttribute('aria-selected',String(selected));t.tabIndex=selected?0:-1;document.getElementById(t.getAttribute('aria-controls')).hidden=!selected;}if(focus)tab.focus();}
-document.addEventListener('keydown',event=>{const tab=event.target.closest('[data-desk-tab]');if(tab&&['ArrowLeft','ArrowRight','Home','End'].includes(event.key)){event.preventDefault();const list=[...document.querySelectorAll('[data-desk-tab]')],index=list.indexOf(tab);switchDesk(list[event.key==='Home'?0:event.key==='End'?list.length-1:(index+(event.key==='ArrowRight'?1:-1)+list.length)%list.length]);}});
-for(const name of ['keyup','click','select'])document.addEventListener(name,event=>{const el=event.target;if(el.matches('textarea[data-field="argument"]'))caret={id:el.id,start:el.selectionStart,end:el.selectionEnd};});
-$('#import-file').addEventListener('change',async event=>{const file=event.target.files[0];if(!file)return;try{if(file.size>5*1024*1024)throw Error('El archivo supera 5 MB. Elige un respaldo del cuaderno.');importCandidate=validateState(JSON.parse(await file.text()));const sections=Object.values(importCandidate.notes).filter(n=>Object.values(n).some(v=>v.trim())).length;dialog('import-dialog',`<div class="dialog-heading"><h2 id="import-title">Revisar el respaldo</h2>${button('close-dialog','Cancelar','autofocus')}</div><p>Respaldo de <strong>Análisis del discurso</strong>: ${sections} secciones con texto, ${importCandidate.evidence.length} evidencias y ${importCandidate.relations.length} relaciones; ${Object.keys(importCandidate.drafts).length} preparaciones sin registrar.</p><p>La recuperación <strong>reemplazará</strong> el cuaderno de este navegador. Guarda primero su JSON si necesitas conservarlo.</p><div class="actions">${button('json','Guardar mi cuaderno actual')}${button('confirm-import','Reemplazar con este respaldo','',true)}</div><p id="import-error" role="alert" class="field-error"></p>`);}catch(error){dialog('import-dialog',`<div class="dialog-heading"><h2 id="import-title">El respaldo no se puede recuperar</h2>${button('close-dialog','Cerrar','autofocus')}</div><p role="alert">${esc(error instanceof SyntaxError?'El archivo no tiene un JSON legible. Elige el respaldo descargado desde esta página.':error.message)}</p><p>Tu cuaderno actual no se ha modificado.</p>`);}});
-window.addEventListener('hashchange',()=>{const nextHash=location.hash||'#inicio';routeHash=nextHash;route=parseRoute(nextHash);saveLocation();render();if(editingEvidence&&route.page==='unidad'&&route.step==='analizar'){$('#evidence-form').outerHTML=evidenceForm(route.unit,editingEvidence,notebook.editable());$('#e-source').focus();editingEvidence=null;}});
-window.addEventListener('storage',event=>{if(event.key===STORAGE_KEY||event.key===null)notebook.external(draftForm);});
-window.addEventListener('beforeunload',event=>{if(notebook.dirty||notebook.phase==='saving'||(['memory','conflict'].includes(notebook.mode)&&hasWork(notebook.exportState))){event.preventDefault();event.returnValue='';}});
-document.addEventListener('visibilitychange',()=>{if(document.hidden)notebook.flush();else{notebook.external(draftForm);checkIdle();}});
-for(const name of ['pointerdown','keydown','input'])document.addEventListener(name,()=>lastActivity=Date.now(),{passive:true});
-async function checkIdle(){if(notebook.editable()&&hasWork(notebook.state)&&Date.now()-lastActivity>=20*60*1000){draftForm=false;editingEvidence=null;await notebook.hide();toast('Cuaderno oculto por inactividad. Continúalo si es tu trabajo.');}}
-setInterval(checkIdle,15000);
-for(const d of document.querySelectorAll('dialog'))d.addEventListener('close',()=>{if(d.id==='class-dialog')classSession=null;if(dialogReturn?.isConnected)dialogReturn.focus({preventScroll:true});});
-window.addEventListener('afterprint',()=>{delete document.body.dataset.print;$('#delivery-print')?.remove();});
+document.addEventListener('submit',event=>{
+ if(event.target.getAttribute('id')==='library-filters'){event.preventDefault();refreshLibrary();return;}
+ if(event.target.getAttribute('id')==='glossary-filters'){event.preventDefault();refreshGlossary();}
+});
+
+document.addEventListener('click',event=>{
+ const {target}=event;
+ if(!target.closest('.class-recap'))closeRecap();
+ const concept=target.closest('[data-concept]');
+ if(concept){openConcept(concept);return;}
+ const link=target.closest('a[href^="#"]');
+ if(link?.getAttribute('href')==='#main'){event.preventDefault();main.focus();return;}
+ if(link&&link.getAttribute('href')===location.hash&&sidebar.contains(link))setMenu(false);
+ const control=target.closest('[data-action]');
+ if(!control)return;
+ switch(control.dataset.action){
+  case 'course-menu':setMenu(document.body.dataset.courseMenu!=='open');break;
+  case 'show-index':{
+   if(getComputedStyle(menu).display!=='none')setMenu(true);
+   const summary=sidebar.querySelector('.side-unit[open]>summary')||sidebar.querySelector('.side-unit>summary');
+   summary?.scrollIntoView({block:'nearest'});
+   summary?.focus({preventScroll:true});
+   break;
+  }
+  case 'focus-section':closeRecap();focusSection(control.dataset.target);break;
+  case 'close-recap':closeRecap(true);break;
+  case 'close-dialog':control.closest('dialog')?.close();break;
+  case 'glossary-clear':{
+   const form=$('#glossary-filters');
+   for(const name of ['query','unit'])form.elements.namedItem(name).value='';
+   refreshGlossary();
+   form.elements.namedItem('query').focus();
+   break;
+  }
+  case 'library-clear':{
+   const form=$('#library-filters');
+   const names=control.dataset.filter==='all'?['query','unit','kind','scope']:['scope'];
+   for(const name of names)form.elements.namedItem(name).value='';
+   refreshLibrary();
+   form.elements.namedItem(names[0]).focus();
+   break;
+  }
+ }
+});
+
+conceptDialog.addEventListener('close',()=>{if(dialogReturn?.isConnected)dialogReturn.focus({preventScroll:true});});
+document.addEventListener('keydown',event=>{
+ if(event.key!=='Escape'||conceptDialog.open)return;
+ if(closeRecap(true)){event.preventDefault();return;}
+ if(document.body.dataset.courseMenu==='open'){setMenu(false);menu.focus();}
+});
+window.addEventListener('scroll',()=>{
+ if(sectionFrame!==null)return;
+ sectionFrame=requestAnimationFrame(()=>{sectionFrame=null;observeSections();});
+},{passive:true});
+window.addEventListener('resize',observeSections);
+window.addEventListener('hashchange',render);
 render();
+document.documentElement.dataset.appReady='true';
+document.dispatchEvent(new Event('ad:ready'));
