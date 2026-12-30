@@ -24,6 +24,15 @@ export const manualPassages={
  intentions:'cap. 7, intención e interpretación, metas y productos · páginas 184–190',
  materiality:'§3.5 · páginas 85–90',
  texture:'coherencia, §8.1 · páginas 222–230; cohesión: repeticiones, §8.2.1 · páginas 231–232; anáfora, §8.2.2 · páginas 237–238; conectores, §8.2.4 · página 246',
+ themes:'la progresión temática, §8.2.3 · páginas 241–245',
+ coherence:'coherencia, §8.1 · páginas 222–230',
+ macrorules:'coherencia de contenido y macrorreglas, §8.1.2 · páginas 225–227',
+ repetition:'procedimientos léxicos, §8.2.1 · páginas 231–236',
+ anaphora:'procedimientos gramaticales, §8.2.2 · páginas 237–241',
+ connectors:'marcadores y conectores, §8.2.4 · páginas 246–251',
+ paratext:'paratexto, §3.5 · páginas 85–86',
+ intertext:'intertextualidad, §4.2 · página 112',
+ coveredQuotes:'citas encubiertas, §5.2.2 · páginas 154–156',
  thematicProgression:'§8.2.2, elipsis · páginas 238–241; §8.2.3, la progresión temática · páginas 241–245',
  context:'§4.2 · páginas 108–116; §4.3 · páginas 127–133',
  deixis:'§4.2.1 · páginas 117–126',
@@ -61,20 +70,21 @@ export const classManualSources={
  's13-e2':['narrative','description'],'s14-e1':['explanation','argument'],'s14-e2':['dialogue']
 };
 export const conceptManualSources={
- discurso:['foundations'],'analisis-discurso':['foundations'],enunciado:['foundations'],enunciacion:['foundations','deixis'],
+ discurso:['foundations'],'analisis-discurso':['foundations'],enunciado:['foundations','persons'],enunciacion:['foundations','deixis'],
  multimodalidad:['foundations','materiality'],dialogismo:['voices','genres'],
  'acto-habla':['speechActs','speechActTypes'],deixis:['deixis'],cotexto:['cotext'],corpus:['corpus'],cortesia:['politeness'],modalidad:['modalityTypes','modality'],presuposicion:['implicit'],implicatura:['implicatures'],
- 'cambio-turno':['dialogue'],cohesion:['texture','thematicProgression'],coherencia:['texture'],'progresion-tematica':['thematicProgression'],'prominencia-visual':['materiality'],
+ 'cambio-turno':['dialogue'],cohesion:['repetition','anaphora','connectors'],coherencia:['coherence'],'referencia-textual':['anaphora'],'recurrencia-lexica':['repetition'],conector:['connectors'],'marcador-discursivo':['connectors'],microestructura:['macrorules'],macrorreglas:['macrorules'],paratexto:['paratext'],
+ intertextualidad:['intertext','coveredQuotes'],transcripcion:['transcription'],'persona-gramatical':['persons'],atribucion:['voices'],'salto-inferencial':['argument'],'progresion-tematica':['themes'],'prominencia-visual':['materiality'],
  representacion:['persons','modality'],tesis:['argument'],'razon-argumentativa':['argument'],'apoyo-argumentativo':['argument'],objecion:['argument'],
- paraverbal:['voice'],inferencia:['processes','implicit'],macroestructura:['texture'],contexto:['context','deixis'],
- reflexividad:['position'],persona:['persons'],polifonia:['voices'],'discurso-referido':['voices'],
+ paraverbal:['voice'],inferencia:['processes','implicit'],macroestructura:['macrorules'],contexto:['context','deixis'],
+ reflexividad:['position'],persona:['persons'],polifonia:['voices'],'discurso-referido':['voices','coveredQuotes'],
  ethos:['ethos'],genero:['genres'],secuencia:['sequences'],argumentacion:['argument'],dialogo:['dialogue'],
  'descripcion-tramo':['description'],narracion:['narrative'],explicacion:['explanation'],'ley-de-paso':['argument']
 };
 export const manualSelection=keys=>[...new Set(keys||[])].map(key=>manualPassages[key]).filter(Boolean).join('; ');
-export const manualCitation=keys=>keys?.length?`Apoyo en Las cosas del decir, Calsamiglia y Tusón (2012): ${manualSelection(keys)}. Las páginas sin indicación de edición impresa corresponden al archivo consultado. Síntesis y ejemplos propios del curso; consulta opcional del manual.`:'';
+export const manualCitation=keys=>keys?.length?`Apoyo en Calsamiglia y Tusón, Las cosas del decir (2012; páginas del archivo, salvo indicación): ${manualSelection(keys)}. Síntesis y ejemplos propios del curso.`:'';
 export function referenceForClass(resource,session){
- if(resource?.id==='calsamiglia'&&classManualSources[session.id])return {...resource,selection:'Consulta opcional en el ejemplar consultado: '+manualSelection(classManualSources[session.id])};
+ if(resource?.id==='calsamiglia'&&classManualSources[session.id])return {...resource,selection:'Consulta opcional. Los apartados que usa esta clase están citados al final de «Teoría».'};
  if(resource?.id==='caldiz'&&session.unit===4)return {...resource,startPage:3,url:resource.url.replace(/#page=\d+$/,'#page=3'),selection:'Consulta opcional para voces y negación: páginas 3 y 5 del archivo, presentación de la polifonía de Ducrot. La teoría de esta clase explica las definiciones necesarias; no se repite la lectura de oralidad.'};
  return resource;
 }

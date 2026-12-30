@@ -2,373 +2,380 @@ export const lessons={
  "1": [
   [
    "Una realización situada",
-   "En esta unidad trasladamos la [[enunciacion|enunciación]] de la semana 1 al terreno de la oralidad. A diferencia de la escritura, el discurso oral se despliega en tiempo real y cambia según cuánto esté planificado y quién pueda tomar la palabra. Una conferencia preparada como una charla TED, una conversación espontánea y un debate de aula ofrecen condiciones muy distintas para intervenir. Incluso una exposición ensayada puede reajustarse ante las reacciones del público o incorporar diálogos pasados.",
+   "Hablar es dirigirse a alguien en un momento concreto. En la semana 1 llamamos [[enunciacion|enunciación]] a ese acto. Cuando es oral, ocurre en tiempo real y cambia según cuánto se haya preparado y quién pueda tomar la palabra. Una charla TED, una conversación y un debate de aula dan oportunidades muy distintas para intervenir. Hasta una exposición ensayada puede cambiar por la reacción del público.",
    [
-    "Al hablar también ejecutamos acciones sociales. Según Austin, todo [[acto-habla|acto de habla]] reúne tres dimensiones simultáneas:",
+    "Al hablar también hacemos cosas. Según Austin, todo [[acto-habla|acto de habla]] reúne tres dimensiones:",
     [
-     ["Acto locutivo","Emitir palabras con un sentido y una referencia determinados."],
-     ["Acto ilocutivo","La acción que se realiza al decir esas palabras, como pedir, afirmar, prometer o agradecer."],
-     ["Acto perlocutivo","El efecto que esas palabras provocan en quien escucha."]
+     ["Acto locutivo","Decir unas palabras con un sentido y una referencia."],
+     ["Acto ilocutivo","Lo que se hace al decirlas, como pedir, afirmar, prometer o agradecer."],
+     ["Acto perlocutivo","El efecto que provocan en quien escucha."]
     ],
-    "En la vida cotidiana se ve con facilidad por qué conviene separar estos planos. Si en medio de un seminario un estudiante pregunta «¿Podrías repetir el último criterio de la rúbrica?», la frase tiene forma de pregunta, pero en esa situación funciona como una petición (acto directivo). Esta formulación indirecta responde además a la [[cortesia|cortesía verbal]]: atenúa la imposición sobre el interlocutor y protege su imagen social. Comprender una petición, aceptarla y cumplirla son hechos distintos que solo se verifican en la respuesta.",
-    "Conviene articular ambos conceptos desde el inicio. La enunciación explica cómo quien habla construye su posición y fija coordenadas de tiempo y espacio mediante la [[deixis|deixis]]; el acto de habla permite precisar qué acción ejecuta en el intercambio. Al seguir una intervención oral, distingue también el asunto (de qué se habla) de la idea principal (qué se sostiene o propone sobre él). Por ejemplo, si una compañera dice «Mantener la tutoría semanal evita llegar con dudas al examen», el asunto es la tutoría semanal y la idea principal defiende su utilidad."
+    "En un seminario, alguien pregunta «¿Podrías repetir el último criterio de la rúbrica?». La frase tiene forma de pregunta y funciona como una petición. Pedir así es una muestra de [[cortesia|cortesía verbal]], porque suaviza la exigencia y cuida la imagen del otro. Entender la petición, aceptarla y cumplirla son hechos distintos. Solo la respuesta muestra cuáles ocurrieron.",
+    "Los dos conceptos se complementan. La enunciación explica desde qué persona, tiempo y lugar se habla, y eso se reconoce en la [[deixis|deixis]]. El acto de habla explica qué se hace al hablar.",
+    "Al seguir una intervención, distingue también el asunto de la idea principal. Si una compañera dice «Mantener la tutoría semanal evita llegar con dudas al examen», el asunto es la tutoría semanal. La idea principal es que resulta útil."
    ]
   ],
   [
    "Tres planos de observación",
-   "Una vez identificada la situación de enunciación, analizar un registro oral exige observar cómo se coordinan tres planos que Calsamiglia y Tusón estudian de manera complementaria: las palabras (§2.8), la voz (recursos [[paraverbal|paraverbales]] y prosodia, §§2.7–2.8.1) y el cuerpo (elementos no verbales, §2.6). En una misma intervención confluyen lo semiótico, lo gramatical y lo retórico.",
+   "Para analizar un registro oral se observan tres planos: las palabras, la voz y el cuerpo. Calsamiglia y Tusón los estudian como partes de una misma intervención: las palabras (§2.8), la voz, con los recursos [[paraverbal|paraverbales]] y la prosodia (§§2.7–2.8.1), y el cuerpo, con los elementos no verbales (§2.6).",
    [
     [
-     ["Voz y prosodia","La prosodia organiza la melodía y el ritmo del habla. Distingue la [[nivel-tonal|altura tonal]] (lo grave o agudo), el [[contorno-entonativo|contorno entonativo]] (si la voz sube, baja o se sostiene), la [[intensidad|intensidad]] (el volumen) y la [[prominencia|prominencia]] (el destaque de una sílaba por duración, altura o fuerza). A ello se suman el timbre, las pausas y vocalizaciones como la risa o el suspiro."],
-     ["Cuerpo y espacio","Los gestos, la mirada, la postura y la distancia espacial intervienen en la referencia y en el vínculo con la audiencia. Conviene separar siempre el rasgo visible de la interpretación: señalar la diapositiva mientras se dice «esa» es una observación comprobable; hablar de «seguridad» o «nerviosismo» ya es una hipótesis que requiere más apoyo. También inciden la dicción, la velocidad del habla y las condiciones de grabación."],
-     ["Palabras y organización del habla","En el plano verbal, la [[deixis|deixis]] ancla el discurso en la escena y la [[modalidad|modalidad]] gradúa la postura del hablante, incluida su valoración léxica (no es lo mismo hablar de una «propuesta» que de una «imposición»). Los [[marcador-discursivo|marcadores discursivos]] como «bueno» o «entonces» ordenan transiciones, y las [[reparacion-conversacional|reparaciones]] corrigen un tropiezo sobre la marcha o ajustan el trato con fines de [[cortesia|cortesía verbal]] («nos vemos el jueves… perdón, el viernes»)."],
-     ["Turnos y participación","En una interacción, el [[cambio-turno|cambio de turno]] opera por heteroselección (quien habla designa al siguiente con un nombre o una pregunta) o por autoselección (alguien interviene sin haber sido designado). La duración de un turno depende del género y siempre se interpreta junto con las oportunidades reales de responder."]
+     ["Voz y prosodia","La prosodia es la melodía y el ritmo del habla. La [[nivel-tonal|altura tonal]] indica si la voz es grave o aguda. El [[contorno-entonativo|contorno entonativo]] indica si sube, baja o se sostiene. La [[intensidad|intensidad]] es el volumen. La [[prominencia|prominencia]] es el destaque de una sílaba por duración, altura o fuerza. También cuentan el timbre, las pausas y sonidos como la risa o el suspiro."],
+     ["Cuerpo y espacio","Los gestos, la mirada, la postura y la distancia señalan cosas y crean relación con el público. Separa lo que se ve de lo que interpretas. «Señala la diapositiva mientras dice “esa”» se puede comprobar. «Está nerviosa» es una hipótesis que necesita más apoyo. También influyen la velocidad del habla y la calidad de la grabación."],
+     ["Palabras y organización del habla","La [[deixis|deixis]] une las palabras con la situación. La [[modalidad|modalidad]] muestra la postura de quien habla, también en las palabras que elige: una «propuesta» y una «imposición» valoran de manera distinta. Los [[marcador-discursivo|marcadores discursivos]], como «bueno» o «entonces», ordenan el paso de una idea a otra. Las [[reparacion-conversacional|reparaciones]] corrigen algo sobre la marcha, como «nos vemos el jueves… perdón, el viernes», y a veces cuidan la [[cortesia|cortesía verbal]]."],
+     ["Turnos y participación","El [[cambio-turno|cambio de turno]] puede ocurrir por heteroselección, cuando quien habla elige al siguiente con un nombre o una pregunta. También por autoselección, cuando alguien empieza sin ser elegido. La duración de un turno depende del género. Para interpretarla, mira además si los demás pudieron responder."]
     ]
    ]
   ],
   [
    "La transcripción ya interpreta",
-   "Como advierte el apéndice de Calsamiglia y Tusón, transcribir no equivale a copiar de manera neutra. Es una primera decisión analítica: al pasar una grabación a papel eliges qué rasgos conservar y cuáles dejar fuera según tu pregunta de investigación. Para que otro lector pueda verificar tu registro, incluye siempre la fuente, el intervalo exacto y una leyenda breve con las convenciones utilizadas.",
+   "[[transcripcion|Transcribir]] no es copiar de manera neutra. Lo advierte el apéndice de Calsamiglia y Tusón. Al pasar una grabación a papel eliges qué rasgos anotas y cuáles dejas fuera, según tu pregunta. Para que otra persona pueda comprobar tu trabajo, incluye la fuente, el intervalo exacto y una leyenda breve.",
    [
-    "En el taller empleamos tres marcas básicas de transcripción:",
+    "En el taller usamos tres marcas:",
     [
-     ["[pausa]","Señala una interrupción audible en el flujo del habla."],
-     ["[énfasis: palabra]","Indica una palabra o sílaba prosódicamente destacada; conviene anotar qué rasgo oíste, como alargamiento, subida melódica o mayor fuerza."],
-     ["[inaudible]","Marca un tramo que sigue sin reconocerse después de volver a escucharlo."]
+     ["[pausa]","Una interrupción que se oye."],
+     ["[énfasis: palabra]","Una palabra o sílaba destacada. Anota qué oíste: mayor duración, una subida de la melodía o más fuerza."],
+     ["[inaudible]","Una parte que no se reconoce después de volver a escucharla."]
     ],
-    "Un error habitual consiste en confiar en los subtítulos automáticos. La puntuación de un subtítulo obedece a reglas de escritura, mientras que una pausa, una risa o un cambio de timbre solo se comprueban escuchando el audio. Recuerda también el límite entre registrar e interpretar: la leyenda explica cómo anotaste lo oído; el argumento explica después qué función cumple en la secuencia."
+    "Los subtítulos automáticos pueden confundir. Su puntuación sigue reglas de escritura. Una pausa, una risa o un cambio de timbre solo se comprueban con el audio. Distingue también entre registrar e interpretar. La leyenda explica cómo anotaste lo que oíste. El argumento explica después qué función cumple."
    ]
   ],
   [
    "La escena y la escena narrada",
-   "En una exposición grabada como la charla de Jorge Drexler se superponen varios planos comunicativos. Por un lado está la conferencia presencial ante el público de TED; por otro, su circulación posterior como video digital; y, dentro del relato, la conversación pasada con Joaquín Sabina que el conferencista reconstruye ante la audiencia.",
+   "En la charla de Jorge Drexler hay varias situaciones a la vez. Una es la conferencia ante el público de TED. Otra es la circulación posterior del video. La tercera está dentro del relato: la conversación pasada con Joaquín Sabina que Drexler cuenta al público.",
    [
-    "Diferenciar estas escenas evita un desliz frecuente: confundir a quienes están presentes en la sala con las voces evocadas dentro de la historia. Mediante el [[discurso-referido|discurso referido]], quien habla trae palabras ajenas y las encuadra desde su situación actual. El [[cotexto|cotexto]] y la escena de la conferencia orientan cómo interpreta el público ese relato; más adelante, en la Unidad 4, retomaremos este fenómeno al estudiar la [[polifonia|polifonía]] y el [[ethos|ethos]] discursivo.",
-    "Una anécdota o una cita bien elegidas pueden reforzar una idea y construir credibilidad ante el público. Sin embargo, describir cómo una intervención busca persuadir es distinto de demostrar que convenció a la audiencia o que reproduce palabra por palabra una conversación pasada."
+    "Si las distingues, no confundirás a quienes están en la sala con quienes aparecen en la historia. Con el [[discurso-referido|discurso referido]], quien habla trae palabras ajenas y las presenta desde su situación actual. El [[cotexto|cotexto]] y la conferencia orientan cómo interpreta el público ese relato. En la Unidad 4 volverás sobre este tema con la [[polifonia|polifonía]] y el [[ethos|ethos]].",
+    "Una anécdota o una cita pueden reforzar una idea y dar credibilidad a quien habla. Puedes describir cómo la intervención busca persuadir. Para afirmar que convenció al público, o que repite una conversación palabra por palabra, harían falta otras pruebas."
    ]
   ],
   [
    "Observar sin anticipar una conclusión",
-   "Revisar un análisis oral significa volver a la grabación para comprobar si las categorías aplicadas se sostienen con la escucha y el cotexto. Una revisión rigurosa avanza en tres pasos: describir el rasgo en su intervalo exacto, explicar qué función cumple en relación con las palabras vecinas y contrastar esa hipótesis con otra explicación plausible.",
+   "Revisar un análisis oral es volver a la grabación. Primero describe el rasgo en su intervalo exacto. Después explica qué función cumple junto a las palabras vecinas. Por último, compara tu explicación con otra que también sea posible.",
    [
-    "A veces el ajuste empieza por la propia descripción. Si en tu primer borrador anotaste «sube el tono» cuando en realidad la voz sonaba más fuerte, la escucha atenta permite corregir a «aumenta la intensidad» antes de discutir qué efecto produce.",
-    "Otras veces el cambio corrige un salto psicológico. Si una pausa coincide con un giro temático como «en cuanto a sus límites», las palabras cercanas respaldan una función organizadora —compatible con tomar aire—, mientras que atribuir «inseguridad» carecería de indicios observables. Conservar el borrador junto a tu versión revisada deja a la vista qué dato del registro o qué distinción teórica motivó el ajuste."
+    "A veces se corrige la descripción. Si anotaste «sube el tono» y la voz sonaba más fuerte, escribe «aumenta la intensidad» antes de hablar del efecto.",
+    "Otras veces se corrige una conclusión apresurada. Imagina una pausa justo antes de «en cuanto a sus límites». Las palabras muestran que cambia el tema, así que la pausa puede ayudar a organizarlo, aunque también sirva para respirar. Hablar de «inseguridad» no tendría apoyo. Conserva el borrador junto a la versión revisada para mostrar qué dato motivó el cambio."
    ]
   ],
   [
    "Antes de leer a Caldiz",
-   "El artículo de Adriana M. Caldiz estudia cómo las variaciones prosódicas de un marcador discursivo organizan una exposición oral. Lee las páginas 6 a 9 y 13 del archivo, contando la portada como página 1; el ejemplo 18 (página 13) condensa el hallazgo principal. Puedes abrir las definiciones subrayadas a medida que avanzas.",
+   "Adriana M. Caldiz estudia cómo la voz cambia la función de una palabra como «bueno» en una exposición oral. Lee las páginas 6 a 9 y 13 del archivo, contando la portada como página 1. El ejemplo 18, en la página 13, reúne el hallazgo principal. Puedes abrir las definiciones subrayadas mientras avanzas.",
    [
-    "Antes de mirar las curvas acústicas, conviene fijarse en una distinción sencilla. En «un informe bueno», la palabra califica una cualidad; en «Bueno, pasemos al siguiente punto», funciona como [[marcador-discursivo|marcador discursivo]] que anuncia una transición. Lo dicho antes y después confirma su papel.",
-    "Al escuchar cada fragmento, separa tres preguntas analíticas:",
+    "Compara dos usos. En «un informe bueno», la palabra califica. En «Bueno, pasemos al siguiente punto», funciona como [[marcador-discursivo|marcador discursivo]] y anuncia una transición. Lo que se dice antes y después confirma su papel.",
+    "Al escuchar cada fragmento, haz tres preguntas:",
     [
-     ["¿Qué sílaba sobresale?","Observa la [[prominencia|prominencia]] prosódica."],
-     ["¿Hacia dónde se mueve la melodía?","Describe el [[contorno-entonativo|contorno entonativo]], al que Caldiz llama «tono» siguiendo el modelo de Brazil."],
-     ["¿Qué tan grave o aguda arranca la voz frente al tramo vecino?","Compara el [[nivel-tonal|nivel o altura tonal]]."]
+     ["¿Qué sílaba sobresale?","Observa la [[prominencia|prominencia]]."],
+     ["¿Hacia dónde va la melodía?","Describe el [[contorno-entonativo|contorno entonativo]]. Caldiz lo llama «tono», como en el modelo de Brazil."],
+     ["¿Empieza más grave o más aguda que la parte vecina?","Compara el [[nivel-tonal|nivel o altura tonal]]."]
     ],
-    "Una [[unidad-tonal|unidad tonal]] agrupa un bloque melódico alrededor de una sílaba núcleo. En el ejemplo 18, «bueno» conforma una unidad propia y «hasta el momento» abre la siguiente en un nivel más alto. Lee el gráfico de la página 13 de izquierda a derecha y observa ese salto en el eje vertical (frecuencia fundamental en Hz); en la página 8, los ejemplos 1 y 2 muestran descensos dentro de «bueno» en distintas voces (escala mel).",
-    "Presta especial atención al giro metodológico de la autora: Caldiz dejó de clasificar el marcador por su altura aislada y pasó a estudiar su contraste con el tramo siguiente. Usa esa misma lógica en tu ficha cuando expliques qué continuidad o cambio anuncia una marca de voz."
+    "Una [[unidad-tonal|unidad tonal]] es un bloque de melodía alrededor de una sílaba principal. En el ejemplo 18, «bueno» forma una unidad y «hasta el momento» abre la siguiente en un nivel más alto. Lee el gráfico de la página 13 de izquierda a derecha. El salto se ve en el eje vertical, que mide la frecuencia fundamental en Hz. En la página 8, los ejemplos 1 y 2 muestran descensos dentro de «bueno» en distintas voces (escala mel).",
+    "Fíjate en cómo cambió el método de la autora. Caldiz dejó de clasificar el marcador por su altura aislada y pasó a compararlo con lo que sigue. Haz lo mismo en tu ficha cuando expliques qué anuncia una marca de voz."
    ]
   ]
  ],
  "2": [
   [
    "La escritura organiza una acción",
-   "En la Unidad 1 observamos cómo el habla sitúa a sus participantes en tiempo real. Al pasar a la [[enunciacion|enunciación]] escrita, la distancia entre quien escribe y quien lee cambia las condiciones, pero no vuelve pasivo al texto: un documento también ejecuta acciones sociales. Puede solicitar una medida, fijar una norma o establecer criterios de evaluación.",
+   "Un escrito también hace cosas. Puede pedir una medida, fijar una norma o establecer cómo se evalúa. La diferencia con la [[enunciacion|enunciación]] oral de la Unidad 1 es la distancia: quien escribe y quien lee no comparten el momento ni el lugar.",
    [
-    "Antes incluso de leer el primer párrafo, el [[paratexto|paratexto]] —encabezado, destinatario, fecha y firma— indica quién responde por el escrito y desde qué posición habla. Los documentos distribuyen además papeles y relaciones de [[poder-discursivo|poder]]. Un reglamento universitario impone obligaciones desde una autoridad institucional que trasciende a quien lo redactó, mientras que una carta estudiantil interpela a esa autoridad desde la propuesta o la petición.",
-    "Esa diferencia de posición se refleja claramente en la [[modalidad|modalidad]] y en la [[cortesia|cortesía verbal]]. En el artículo 3 del Reglamento de Becas de la UCE, «se deberá destinar» expresa una obligación; en una carta abierta, «la dirección debería acordar criterios» formula una recomendación atenuada para cuidar la relación institucional. Ambas tienen valor deóntico porque regulan acciones. En cambio, «es posible que ya exista una pauta» expresa valor epistémico (grado de certeza), y calificar una norma como «lamentable» o «arbitraria» introduce modalidad valorativa o apreciativa.",
-    "Escribir sobre un asunto público pone también en juego criterios de valor y una orientación [[ideologia|ideológica]]. Priorizar la autonomía estudiantil, el control del plagio o la equidad de acceso se hace visible en cómo se nombra a cada grupo y qué responsabilidades se le asignan."
+    "Antes del primer párrafo ya hay información. El encabezado, el destinatario, la fecha y la firma forman el [[paratexto|paratexto]] e indican quién responde por el escrito y desde qué posición habla. Los documentos también reparten papeles y relaciones de [[poder-discursivo|poder]]. Un reglamento obliga en nombre de la institución. Una carta estudiantil propone o pide algo a esa autoridad.",
+    "Esa posición se nota en la [[modalidad|modalidad]] y en la [[cortesia|cortesía verbal]]. En el artículo 3 del Reglamento de Becas de la UCE, «se deberá destinar» expresa una obligación. En una carta abierta, «la dirección debería acordar criterios» recomienda con más cuidado. Las dos regulan acciones, así que tienen valor deóntico. «Es posible que ya exista una pauta» expresa cuánta certeza hay y tiene valor epistémico. Decir que una norma es «lamentable» o «arbitraria» la califica: es modalidad valorativa o apreciativa.",
+    "Al escribir sobre un asunto público también defendemos valores y tomamos una posición [[ideologia|ideológica]]. Se puede dar prioridad a la autonomía de los estudiantes, al control del plagio o a la equidad. Esa prioridad se ve en cómo se nombra a cada grupo y en las responsabilidades que se le dan."
    ]
   ],
   [
    "Leer desde conocimientos",
-   "Comprender un texto escrito nunca se reduce a decodificar palabras aisladas. Quien lee cruza las marcas del texto con lo que sabe sobre la institución, el género y el debate en curso. De ese encuentro nacen distintas [[inferencia|inferencias]], entre las cuales la pragmática distingue dos mecanismos con propiedades diferentes.",
+   "Leer es unir lo que dice el texto con lo que ya sabemos sobre la institución, el género y el tema. De esa unión salen las [[inferencia|inferencias]], es decir, lo que entendemos aunque no esté escrito.",
    [
-    "Según el modelo interactivo de lectura recogido por Calsamiglia y Tusón (§3.4.2), comprender un escrito supone un vaivén continuo entre dos direcciones. El procesamiento ascendente reconoce signos gráficos, léxico y sintaxis; el descendente activa conocimientos previos, esquemas de género y expectativas sobre la situación. Gracias a esa interacción el lector construye sentido más allá de lo literal.",
-    "La [[presuposicion|presuposición]] introduce información de fondo presentada como ya conocida o aceptada por los participantes. Suele activarse mediante expresiones como «volver a», «nuevamente» o «mantener». Piensa en cómo opera en una discusión universitaria: si alguien escribe «Mantengamos el permiso para revisar borradores con IA», el verbo instala la idea de que ese permiso ya existe, e incluso al negarlo («No mantengamos el permiso») el supuesto sigue en pie. En cambio, «Propongo autorizar la revisión con IA» presenta la medida como una iniciativa nueva.",
-    "La [[implicatura|implicatura conversacional]] (Grice) es un significado comunicado de manera indirecta al cruzar lo dicho con las expectativas de cooperación. Si un docente pregunta «¿Todos los grupos entregaron el borrador?» y una estudiante responde «Algunos grupos entregaron», lo habitual es entender que otros aún faltan. Sin embargo, a diferencia de lo afirmado literalmente, una implicatura puede cancelarse sin contradicción: «Algunos grupos entregaron; de hecho, entregaron todos».",
-    "Al leer la carta de tu compañero, separa siempre tres planos: lo que el escrito afirma de forma literal, lo que presupone como terreno compartido y lo que tú completas a partir de tu conocimiento de la facultad."
+    "Calsamiglia y Tusón (§3.4.2) recogen un modelo de lectura en dos direcciones. En el procesamiento ascendente reconocemos letras, palabras y frases. En el descendente usamos lo que sabemos y lo que esperamos del texto. Las dos direcciones trabajan a la vez.",
+    "La [[presuposicion|presuposición]] presenta una información como ya conocida. Suele aparecer con expresiones como «volver a», «nuevamente» o «mantener». «Mantengamos el permiso para revisar borradores con IA» da por hecho que el permiso existe. Si alguien responde «No mantengamos el permiso», la idea sigue en pie. «Propongo autorizar la revisión con IA», en cambio, presenta la medida como nueva.",
+    "La [[implicatura|implicatura conversacional]] (Grice) es algo que se comunica sin decirlo. Un docente pregunta «¿Todos los grupos entregaron el borrador?» y una estudiante responde «Algunos grupos entregaron». Entendemos que faltan otros. Esa idea se puede retirar sin contradicción: «Algunos grupos entregaron; de hecho, entregaron todos».",
+    "En la carta de tu compañero, separa tres cosas: lo que afirma, lo que da por hecho y lo que tú completas con lo que sabes de la facultad."
    ]
   ],
   [
    "Del significado local al global",
-   "Cuando leemos un texto largo, no recordamos cada frase por separado: integramos los enlaces locales en una idea de conjunto. En ese proceso operan dos propiedades complementarias: la [[cohesion|cohesión]], que reúne los vínculos observables en la superficie verbal, y la [[coherencia|coherencia]], que corresponde al sentido unitario que construye el lector en situación. Para estudiar cómo se articulan conviene distinguir tres escalas.",
+   "Después de leer un texto largo recordamos una idea de conjunto, no cada frase. La [[cohesion|cohesión]] reúne los enlaces que se ven entre las palabras. La [[coherencia|coherencia]] es el sentido unitario que construye el lector en una situación. Para estudiarlas se distinguen tres escalas.",
    [
-    "En la [[microestructura|microestructura]] analizamos cómo se enlazan las frases vecinas mediante cuatro recursos principales:",
+    "La [[microestructura|microestructura]] muestra cómo se enlazan las frases vecinas. Hay cuatro recursos principales:",
     [
-     ["[[referencia-textual|Referencia anafórica]]","Un pronombre o demostrativo retoma algo ya nombrado: en «Pedimos criterios comunes; necesitamos conocerlos antes de redactar», «los» remite a «criterios comunes»."],
-     ["[[recurrencia-lexica|Recurrencia léxica]]","El mismo referente se mantiene activo mediante repeticiones o términos afines, como «criterios», «pautas» y «lineamientos»."],
-     ["Elipsis","Omite un elemento recuperable en el cotexto para evitar repeticiones innecesarias: en «Unos cursos prohíben la IA; otros, solo en exámenes», el verbo «prohíben» queda sobreentendido en la segunda cláusula."],
-     ["[[conector|Conectores discursivos]]","Expresiones como «por eso», «sin embargo» o «además» proponen una relación lógica entre cláusulas, aunque la solidez real de ese vínculo siempre debe evaluarse aparte."]
+     ["[[referencia-textual|Referencia anafórica]]","Una palabra retoma algo ya nombrado. En «Pedimos criterios comunes; necesitamos conocerlos antes de redactar», «los» se refiere a «criterios comunes»."],
+     ["[[recurrencia-lexica|Recurrencia léxica]]","El mismo asunto sigue presente con repeticiones o palabras cercanas, como «criterios», «pautas» y «lineamientos»."],
+     ["Elipsis","Se omite algo que el lector puede recuperar. En «Unos cursos prohíben la IA; otros, solo en exámenes», se sobreentiende «prohíben»."],
+     ["[[conector|Conectores discursivos]]","Expresiones como «por eso», «sin embargo» o «además» proponen una relación entre ideas. Hay que comprobar aparte si esa relación es sólida."]
     ],
-    "A estos enlaces se suma la [[progresion-tematica|progresión temática]], que organiza el paso entre el tema (información conocida o punto de partida) y el rema (información nueva). Un texto puede avanzar de modo lineal (el rema se vuelve el tema siguiente), de tema constante (un mismo referente recibe nuevos remas) o mediante temas derivados de un asunto común.",
-    "En la [[mesoestructura|mesoestructura]] (Adam), varias cláusulas o párrafos se agrupan formando bloques funcionales reconocibles. En una carta abierta, un bloque suele delimitar el problema de criterios dispares entre asignaturas, el siguiente fundamenta la propuesta y un tercero responde a una objeción. Un movimiento funcional puede ocupar medio párrafo o extenderse a varios.",
-    "En la [[macroestructura|macroestructura]] (van Dijk), el lector condensa el sentido global en una o varias macroproposiciones jerarquizadas. Para pasar del plano local a esa síntesis intervienen tres [[macrorreglas|macrorreglas]] (van Dijk y Kintsch):",
+    "La [[progresion-tematica|progresión temática]] muestra cómo avanza la información. El tema es lo conocido y el rema es lo nuevo. En la progresión lineal, lo nuevo de una frase es el punto de partida de la siguiente. En la de tema constante se dicen cosas nuevas sobre lo mismo. En la de temas derivados, varios temas salen de un asunto común.",
+    "La [[mesoestructura|mesoestructura]] (Adam) agrupa frases o párrafos en bloques con una función. En una carta abierta, un bloque presenta el problema, otro fundamenta la propuesta y otro responde a una objeción. Un bloque puede ocupar medio párrafo o varios.",
+    "La [[macroestructura|macroestructura]] (van Dijk) es el sentido global, que el lector resume en una o varias ideas. Para llegar a ellas se usan tres [[macrorreglas|macrorreglas]] (van Dijk y Kintsch):",
     [
-     ["Supresión","Deja fuera detalles que no alteran el sentido principal, como el nombre comercial de una aplicación si la propuesta abarca cualquier herramienta."],
-     ["Generalización","Reúne varios casos concretos bajo una categoría más amplia; por ejemplo, agrupar «ortografía, puntuación y sintaxis» como «revisión formal»."],
-     ["Construcción","Integra una secuencia de acciones en la proposición global que las engloba, como resumir «entregar el borrador, señalar tres ajustes y justificarlos» en «documentar el proceso de revisión»."]
+     ["Supresión","Quita detalles que no cambian el sentido principal, como el nombre de una aplicación si la propuesta vale para cualquiera."],
+     ["Generalización","Reúne varios casos en una categoría. «Ortografía, puntuación y sintaxis» se resume como «revisión formal»."],
+     ["Construcción","Une varias acciones en una sola. «Entregar el borrador, señalar tres ajustes y justificarlos» se resume como «documentar el proceso de revisión»."]
     ],
-    "Aunque aplicamos estas operaciones casi sin notarlo, en el análisis crítico conviene vigilar qué se pierde al resumir. Abreviar «permitir la IA solo para revisar borradores bajo justificación» como «permitir la IA» borra precisamente la condición que define el alcance real de la tesis."
+    "Al resumir se puede perder algo importante. Una carta dice «permitir la IA solo para revisar borradores bajo justificación». Si el resumen dice «permitir la IA», desaparece la condición que limita la tesis."
    ]
   ],
   [
    "La página también orienta",
-   "Un escrito no actúa solo por sus palabras: su diseño gráfico y su soporte proponen un recorrido de lectura y jerarquizan qué debe captar primero el destinatario. El soporte (papel o pantalla), el formato y la tipografía forman parte de las condiciones materiales del discurso.",
+   "El diseño de una página también comunica. El papel o la pantalla, el formato y la tipografía orientan qué lee primero el destinatario.",
    [
-    "El [[paratexto|paratexto]] enmarca la lectura antes del primer párrafo. Un título preciso como «Propuesta para regular la revisión de borradores con IA» orienta expectativas muy distintas de un título genérico como «Sobre la inteligencia artificial».",
-    "Desde la semiótica social, Kress y van Leeuwen analizan la [[composicion|composición visual]] a partir de tres principios:",
+    "El [[paratexto|paratexto]] prepara la lectura. «Propuesta para regular la revisión de borradores con IA» anuncia un contenido concreto. «Sobre la inteligencia artificial» dice mucho menos.",
+    "Kress y van Leeuwen estudian la [[composicion|composición visual]] con tres principios:",
     [
-     ["Valor informativo","El peso que adquiere un dato según su ubicación en la página, por ejemplo al abrir el documento o al quedar relegado al pie."],
-     ["[[prominencia-visual|Prominencia visual]]","El destaque perceptivo logrado mediante tamaño, grosor tipográfico o contraste, distinto de la prominencia prosódica estudiada en la Unidad 1."],
-     ["Encuadre","Los espacios, líneas o recuadros que agrupan elementos relacionados o los separan visualmente del resto."]
+     ["Valor informativo","El peso que tiene un dato según su lugar en la página, por ejemplo al comienzo o al pie."],
+     ["[[prominencia-visual|Prominencia visual]]","Lo que destaca por tamaño, grosor o contraste. Es distinta de la prominencia de la voz, que viste en la Unidad 1."],
+     ["Encuadre","Los espacios, líneas o recuadros que agrupan o separan elementos."]
     ],
-    "En tu carta abierta, estos recursos ayudan a que el lector capte juntas la propuesta y la condición que la limita. Probar la página con un compañero te permitirá comprobar si la jerarquía prevista coincide con lo que vio primero."
+    "En tu carta, estos recursos ayudan a que la propuesta y su condición se lean juntas. Muestra la página a un compañero y pregúntale qué vio primero. Así sabrás si la lectura coincide con lo que buscabas."
    ]
   ],
   [
    "Personas y responsabilidades en la escritura",
-   "Al redactar sobre un problema académico o institucional, cada oración toma decisiones sobre quién actúa y quién recibe los efectos de esa acción. La unidad básica para estudiar ese reparto es la [[clausula|cláusula]], organizada alrededor de un verbo que expresa un proceso junto con sus participantes.",
+   "Cada oración muestra quién actúa y quién recibe la acción. Para estudiarlo partimos de la [[clausula|cláusula]], que reúne un verbo y sus participantes.",
    [
-    "Al analizar la [[agencia|agencia]], conviene separar siempre el sujeto gramatical (el que concuerda con el verbo) del agente semántico (quien ejecuta la acción). En «La comisión revisó las solicitudes», ambos coinciden. En la pasiva «Las solicitudes fueron revisadas por la comisión», el foco pasa al trámite, pero el responsable sigue visible. En cambio, en «Se revisaron las solicitudes», el agente desaparece de la cláusula y el lector tiene que buscarlo en el cotexto.",
-    "Un desplazamiento parecido produce la [[nominalizacion|nominalización]], que transforma un verbo en sustantivo («revisar» pasa a «la revisión»; «suspender», a «la suspensión»). Este recurso sirve para sintetizar procesos y hablar de sus propiedades («La revisión de las solicitudes duró dos días»), pero también presenta la acción como un hecho consumado sin nombrar necesariamente a quien decidió ni cuándo.",
-    "Estas elecciones pesan directamente en tu propia carta. Firmar «Los estudiantes exigimos» proyecta una voz colectiva cuya representatividad habría que respaldar, mientras «Como estudiante, propongo» asume una iniciativa individual. Del mismo modo, comparar «La dirección debería acordar criterios con docentes y estudiantes» con «Se deberían acordar criterios» deja en evidencia quién queda interpelado a actuar y qué relaciones de [[poder-discursivo|poder]] se dibujan."
+    "Al analizar la [[agencia|agencia]], distingue el sujeto gramatical, que concuerda con el verbo, del agente, que realiza la acción. En «La comisión revisó las solicitudes» son el mismo. En «Las solicitudes fueron revisadas por la comisión» el trámite va primero y la comisión sigue visible. En «Se revisaron las solicitudes» el agente desaparece y hay que buscarlo en el cotexto.",
+    "La [[nominalizacion|nominalización]] convierte un verbo en sustantivo: «revisar» pasa a «la revisión» y «suspender», a «la suspensión». Sirve para resumir una acción y decir algo sobre ella, como «La revisión de las solicitudes duró dos días». A cambio, puede dejar fuera quién decidió y cuándo.",
+    "Estas elecciones importan en tu carta. «Los estudiantes exigimos» habla por un colectivo, y habría que justificar esa representación. «Como estudiante, propongo» es una iniciativa individual. Compara también «La dirección debería acordar criterios con docentes y estudiantes» y «Se deberían acordar criterios». Solo la primera dice quién debe actuar, y así muestra una relación de [[poder-discursivo|poder]]."
    ]
   ],
   [
    "Escribir una posición y representar a otros",
-   "Una carta abierta siempre tiene un doble público: se dirige formalmente a una autoridad con capacidad de decisión —en esta unidad, la dirección de carrera— y circula a la vez ante la comunidad estudiantil para abrir conversación. En este género, sostener un argumento y construir una [[representacion|representación discursiva]] de los actores son tareas inseparables.",
+   "Una carta abierta tiene dos públicos. Se dirige a una autoridad que puede decidir, aquí la dirección de carrera, y la lee también la comunidad estudiantil. Al escribirla defiendes una postura y, al mismo tiempo, das una imagen de los demás: su [[representacion|representación discursiva]].",
    [
-    "Según el modelo cognitivo de Flower y Hayes (Calsamiglia y Tusón, §3.4.1), escribir responde a un problema retórico —destinatario, propósito y género— y articula tres procesos recursivos: planificar, textualizar y revisar. Un monitor regula cuándo conviene volver atrás. No ocurren en fila india; el comentario de un lector puede llevarte a reformular la tesis desde el comienzo.",
+    "Según el modelo de Flower y Hayes (Calsamiglia y Tusón, §3.4.1), escribir es resolver un problema: a quién me dirijo, para qué y con qué género. Hay tres procesos: planificar, textualizar y revisar. Se puede volver de uno a otro en cualquier momento. El comentario de un lector puede llevarte a cambiar la tesis.",
     "Para armar tu argumento, distingue cinco componentes:",
     [
-     ["Tema","El asunto general que aborda el escrito, como el uso de IA en trabajos universitarios."],
-     ["[[tesis|Tesis]]","La posición discutible y acotada que defiendes frente a ese asunto."],
-     ["[[razon-argumentativa|Razón]]","El argumento que explica por qué conviene aceptar la propuesta."],
-     ["[[apoyo-argumentativo|Apoyo]]","Un dato, fuente o criterio verificable que respalda la razón, como la orientación de la UNESCO hacia una educación centrada en las personas."],
-     ["[[objecion|Objeción]]","Una dificultad seria frente a tu propuesta que anticipas para refutarla o acotar las condiciones."]
+     ["Tema","El asunto general, como el uso de IA en trabajos universitarios."],
+     ["[[tesis|Tesis]]","La postura discutible y acotada que defiendes."],
+     ["[[razon-argumentativa|Razón]]","Lo que explica por qué conviene aceptar la propuesta."],
+     ["[[apoyo-argumentativo|Apoyo]]","Un dato, una fuente o un criterio verificable que respalda la razón, como la orientación de la UNESCO hacia una educación centrada en las personas."],
+     ["[[objecion|Objeción]]","Una dificultad seria frente a tu propuesta. La respondes o la usas para añadir condiciones."]
     ],
-    "Observa cómo se combinan estos elementos en un ejemplo integrado: «A la dirección de la carrera: como estudiante, propongo autorizar la IA únicamente para revisar borradores cuando podamos justificar los cambios. Comparar formulaciones ofrece criterio para mejorar la claridad, y explicar cada ajuste permite al docente evaluar nuestras decisiones de escritura. La guía de la UNESCO respalda que el criterio final permanezca en quien aprende. Existe el riesgo de aceptar sugerencias sin comprenderlas; por eso propongo conservar el borrador inicial y documentar tres decisiones de revisión».",
-    "Fíjate en el cruce entre argumentación y representación: «como estudiante» fija una voz individual, «la dirección» señala a la autoridad facultada para decidir y «podamos justificar» incluye al propio autor dentro del compromiso propuesto."
+    "Mira cómo se combinan en este ejemplo: «A la dirección de la carrera: como estudiante, propongo autorizar la IA únicamente para revisar borradores cuando podamos justificar los cambios. Comparar formulaciones ofrece criterio para mejorar la claridad, y explicar cada ajuste permite al docente evaluar nuestras decisiones de escritura. La guía de la UNESCO respalda que el criterio final permanezca en quien aprende. Existe el riesgo de aceptar sugerencias sin comprenderlas; por eso propongo conservar el borrador inicial y documentar tres decisiones de revisión».",
+    "Observa quién aparece en la carta. «Como estudiante» presenta una voz individual. «La dirección» nombra a quien puede decidir. «Podamos justificar» incluye al autor en el compromiso."
    ]
   ]
  ],
  "3": [
   [
    "El contexto se documenta y se construye",
-   "Después de estudiar la oralidad y la escritura en escenas de aula, esta unidad amplía la escala hacia el debate público y el análisis crítico. Un [[pronunciamiento|pronunciamiento público]] permite a un colectivo fijar su posición ante la sociedad frente a un hecho relevante. En nuestro caso central, el Pueblo Originario Kichwa de Sarayaku se dirige a la opinión pública nacional e internacional el 25 de julio de 2012 para comentar la sentencia que la Corte Interamericana de Derechos Humanos dictó el 27 de junio de ese año.",
+   "El 27 de junio de 2012, la Corte Interamericana de Derechos Humanos dictó una sentencia a favor del Pueblo Originario Kichwa de Sarayaku. El 25 de julio, el pueblo se dirigió a la opinión pública nacional e internacional para comentarla. Ese texto es un [[pronunciamiento|pronunciamiento público]]: un colectivo fija su posición ante la sociedad sobre un hecho importante. Con él pasamos de la oralidad y la escritura en el aula al debate público.",
    [
-    "El [[contexto|contexto discursivo]] abarca las condiciones situacionales, institucionales e históricas que hacen comprensible un texto. Pero el contexto no es un telón de fondo inmóvil: los participantes también lo configuran con su intervención. Al fechar el documento en Sarayaku, firmarlo a través de su presidente José Gualinga e interpelar a la opinión pública internacional, el pueblo transforma una notificación judicial en una declaración política colectiva.",
-    "Aquí resultan útiles dos distinciones de las unidades 1 y 2 para no mezclar fuentes. Por la [[deixis|deixis]], el «hoy» inicial se fija en el 25 de julio de 2012; por el [[cotexto|cotexto]], «la sentencia» del cierre remite al fallo presentado al inicio. Para ordenar el análisis con precisión, el enfoque histórico-discursivo de Wodak propone distinguir cuatro niveles de contexto: el cotexto inmediato, las relaciones de [[intertextualidad|intertextualidad]] e [[interdiscursividad|interdiscursividad]] entre textos y géneros, la situación institucional inmediata y el contexto sociopolítico e histórico amplio. Así, para saber qué obligaciones impuso la Corte al Estado —como la consulta previa— hay que salir del comunicado y consultar el texto mismo de la sentencia."
+    "El [[contexto|contexto discursivo]] reúne las condiciones de la situación, la institución y la historia que ayudan a entender un texto. Quienes participan también lo construyen. Sarayaku fecha el documento en su territorio, lo firma con su presidente, José Gualinga, y habla a la opinión pública internacional. Así convierte una notificación judicial en una declaración política colectiva.",
+    "Dos conceptos anteriores ayudan a no mezclar fuentes. Por la [[deixis|deixis]], el «hoy» del inicio es el 25 de julio de 2012. Por el [[cotexto|cotexto]], «la sentencia» del cierre es el fallo presentado al comienzo.",
+    "El enfoque histórico-discursivo de Wodak distingue cuatro niveles de contexto. El primero es el cotexto. El segundo son las relaciones con otros textos y géneros, es decir, la [[intertextualidad|intertextualidad]] y la [[interdiscursividad|interdiscursividad]]. El tercero es la situación institucional. El cuarto es el contexto político e histórico. Para saber qué obligaciones impuso la Corte al Estado, como la consulta previa, hay que salir del comunicado y leer la sentencia."
    ]
   ],
   [
    "Elegir un enfoque cambia la evidencia",
-   "En el análisis crítico del discurso, el marco teórico define qué preguntas se formulan, qué [[categoria-analisis|categorías de análisis]] se aplican y qué fuentes contextuales hacen falta. Sobre exactamente las mismas [[marca-discursiva|marcas observables]] —por ejemplo, la primera persona plural en «nos ha comunicado» y «estaremos atentos» en el pronunciamiento de Sarayaku—, cada tradición ilumina un ángulo distinto.",
+   "En el pronunciamiento de Sarayaku aparecen «nos ha comunicado» y «estaremos atentos», en primera persona del plural. Los tres enfoques que siguen parten de las mismas [[marca-discursiva|marcas observables]] y hacen preguntas distintas. El enfoque que elijas decide también qué [[categoria-analisis|categorías de análisis]] aplicas y qué fuentes buscas.",
    [
     [
-     ["Enfoque dialéctico-relacional (Fairclough)","Articula tres dimensiones: el texto (elecciones léxicas y gramaticales), la [[practica|práctica discursiva]] (producción, circulación, [[intertextualidad|intertextualidad]] e [[interdiscursividad|interdiscursividad]]) y la práctica social (la defensa territorial frente a proyectos extractivos). Con la interdiscursividad, Fairclough adapta los órdenes del discurso de Foucault al análisis de cómo se combinan discursos y géneros en un mismo texto."],
-     ["Perspectiva sociocognitiva (van Dijk)","Amplía el análisis semántico de macroestructuras (1980) hacia un triángulo discurso–cognición–sociedad (1999, 2003): entre las estructuras sociales y el texto median los [[modelo-contexto|modelos mentales]] y la cognición social. Un modelo de acontecimiento controla el plano semántico (cómo entiende alguien lo ocurrido), mientras que un modelo de contexto representa cómo entiende la situación comunicativa, sus papeles, propósitos y conocimientos relevantes, controlando el plano pragmático. En Sarayaku, nombrar a la Corte y situar el proceso en 2003 ofrece pistas sobre el lector previsto; en el análisis de van Dijk (2003, pp. 160–164) sobre la petición de Microsoft, el modelo contextual explica por qué el texto interpela a los «Conciudadanos» llamados a firmar mientras apunta al Congreso y al Presidente para decidir."],
-     ["Enfoque histórico-discursivo (Wodak y colaboradores)","Articula cuatro niveles de contexto documentado con estrategias discursivas como la [[nominacion-predicacion|nominación]] (cómo se nombra a los actores), la predicación (qué cualidades se les atribuyen) y la argumentación ([[topos|topoi]]). En el cierre de Sarayaku, nombrar a las personas y organizaciones acompañantes y calificarlas como solidarias encuadra la victoria como un logro colectivo."]
+     ["Enfoque dialéctico-relacional (Fairclough)","Relaciona tres dimensiones. El texto son las palabras y la gramática. La [[practica|práctica discursiva]] es cómo se produce y circula, y qué otros textos y discursos reúne ([[intertextualidad|intertextualidad]] e [[interdiscursividad|interdiscursividad]]). La práctica social es aquí la defensa del territorio frente a proyectos extractivos. Fairclough toma de Foucault los órdenes del discurso y los adapta para estudiar cómo se mezclan discursos y géneros en un texto."],
+     ["Perspectiva sociocognitiva (van Dijk)","Estudia la relación entre discurso, cognición y sociedad (1999, 2003), después de sus trabajos sobre macroestructuras (1980). Entre la sociedad y el texto están los [[modelo-contexto|modelos mentales]] y los conocimientos compartidos. Un modelo de acontecimiento es cómo entiende alguien lo que ocurrió, y controla el plano semántico. Un modelo de contexto es cómo entiende la situación en que se comunica, y controla el plano pragmático. En Sarayaku, nombrar a la Corte y situar el proceso en 2003 da pistas sobre el lector previsto. En la petición sobre Microsoft (van Dijk, 2003, pp. 160–164), el modelo de contexto explica por qué el texto llama a firmar a los «Conciudadanos» y a la vez apunta al Congreso y al Presidente, que deciden."],
+     ["Enfoque histórico-discursivo (Wodak y colaboradores)","Relaciona los cuatro niveles de contexto con estrategias del discurso. La [[nominacion-predicacion|nominación]] es cómo se nombra a los actores. La predicación es qué cualidades se les atribuyen. La argumentación se estudia con los [[topos|topoi]]. En el cierre, Sarayaku nombra a quienes lo acompañaron y los llama solidarios. Así presenta la victoria como un logro colectivo."]
     ]
    ]
   ],
   [
    "Del texto a una explicación crítica",
-   "Una explicación crítica muestra cómo ciertas elecciones verbales participan en distribuir autoridad, legitimar decisiones y disputar significados públicos. Al comunicar la sentencia con su propia voz, Sarayaku interpreta su alcance histórico y abre una agenda pública hacia el futuro.",
+   "Una explicación crítica muestra cómo las palabras reparten autoridad, justifican decisiones o discuten significados públicos. Al comunicar la sentencia con su propia voz, Sarayaku interpreta su alcance histórico y anuncia lo que hará.",
    [
-    "Tres categorías ayudan a sostener ese paso sin caer en opiniones generales:",
+    "Tres categorías ayudan a dar ese paso con apoyo en el texto:",
     [
-     ["Relaciones de [[poder-discursivo|poder]]","Se observan en qué actores aparecen facultados para dictar normas, asumir deberes o exigir cumplimiento. En este caso, la Corte emite el fallo, el Estado queda obligado a cumplirlo y el pueblo se presenta como sujeto colectivo que vigilará su ejecución."],
-     ["Procedimientos de [[legitimacion|legitimación]]","Aportan fundamentos jurídicos, históricos o éticos para que una postura sea reconocida como justa. Sarayaku enlaza los derechos declarados por la Corte con el esfuerzo sostenido de su comunidad y sus aliados."],
-     ["[[ideologia|Ideología]] y [[hegemonia|hegemonía]]","En el enfoque sociocognitivo de van Dijk (2003, pp. 154 y 167–170), la cognición social reúne tres niveles: el conocimiento (personal, grupal y cultural), las actitudes compartidas y las ideologías básicas de grupo, incluidas las de resistencia. Como un iceberg, el discurso presupone una amplia base compartida y suele organizar una polarización entre «nosotros» y «ellos» —autopresentación positiva y presentación negativa del otro— mediante selección léxica, implícitos, pasivas sin agente y omisiones estratégicas. Fairclough, por su parte, analiza cómo esos significados reproducen o disputan relaciones de hegemonía y sentido común. Un solo texto documenta una postura situada, nunca el sistema completo de creencias de una comunidad."]
+     ["Relaciones de [[poder-discursivo|poder]]","Se ven en quién puede dictar normas, asumir deberes o exigir su cumplimiento. Aquí la Corte emite el fallo, el Estado debe cumplirlo y el pueblo se presenta como quien vigilará."],
+     ["Procedimientos de [[legitimacion|legitimación]]","Son las razones jurídicas, históricas o éticas que hacen que una postura se reconozca como justa. Sarayaku une los derechos declarados por la Corte con el esfuerzo de su comunidad y de quienes la apoyaron."],
+     ["[[ideologia|Ideología]] y [[hegemonia|hegemonía]]","Para van Dijk (2003, pp. 154 y 167–170), la cognición social reúne conocimientos, actitudes compartidas e ideologías de grupo, también las de resistencia. El discurso es como un iceberg, porque da por supuesta una gran base compartida. Suele separar a «nosotros» y «ellos», con una imagen positiva de los propios y negativa de los otros. Lo hace con las palabras que elige, los implícitos, las pasivas sin agente y lo que omite. Fairclough estudia cómo esos significados mantienen o disputan la hegemonía y el sentido común. Un solo texto muestra una postura en una situación. No muestra todas las creencias de una comunidad."]
     ],
-    "El capítulo de van Dijk sobre «Una propuesta contra la persecución de Microsoft» (en Wodak y Meyer, 2003, pp. 149–170) ilustra cuatro planos que se relacionan en el análisis. La [[macroestructura|macroestructura]] exige detener el pleito judicial, mientras los significados locales oponen a los «genios creativos» del mercado frente a «funcionarios ávidos de poder» y omiten prácticas anticompetitivas. A la vez, el modelo contextual distingue a los posibles firmantes de las autoridades, y una ideología neoliberal del libre mercado sostiene todo el alegato."
+    "El capítulo de van Dijk sobre «Una propuesta contra la persecución de Microsoft» (en Wodak y Meyer, 2003, pp. 149–170) reúne cuatro planos. La [[macroestructura|macroestructura]] pide detener el pleito judicial. Las palabras oponen a los «genios creativos» y a los «funcionarios ávidos de poder», y omiten las prácticas anticompetitivas. El modelo de contexto distingue a los posibles firmantes de las autoridades. Una ideología neoliberal del libre mercado sostiene todo el texto."
    ]
   ],
   [
    "Triangular con propósito",
-   "En el enfoque histórico-discursivo de Wodak, la [[triangulacion|triangulación]] propone contrastar fuentes, niveles de contexto o procedimientos distintos para poner a prueba una hipótesis y acotar su alcance. No consiste en acumular documentos sin rumbo, sino en asignar una función precisa a cada fuente.",
+   "La [[triangulacion|triangulación]] consiste en comparar fuentes, niveles de contexto o procedimientos distintos para comprobar una hipótesis. Forma parte del enfoque histórico-discursivo de Wodak. Cada fuente debe cumplir una función.",
    [
-    "En el caso Sarayaku, los párrafos inicial y final pertenecen al pronunciamiento (tu objeto de análisis). El punto 3 resolutivo de la sentencia aporta una segunda fuente verificable que documenta el deber estatal de consulta previa y aclara por qué el pueblo anuncia que seguirá atento. Si trabajas con tu carta de la Unidad 2, el borrador, la versión final y el comentario recibido cumplen papeles diferenciados dentro del mismo contraste."
+    "En el caso Sarayaku analizas los párrafos inicial y final del pronunciamiento. El punto 3 resolutivo de la sentencia es la segunda fuente. Documenta el deber de consulta previa y aclara por qué el pueblo anuncia que seguirá atento. Si trabajas con tu carta de la Unidad 2, el borrador, la versión final y el comentario recibido también cumplen papeles distintos."
    ]
   ],
   [
    "Hacer visible la propia posición",
-   "La [[reflexividad|reflexividad]] consiste en examinar cómo tus propias decisiones —qué documentos elegiste, qué fragmentos recortaste y qué categorías aplicaste— moldean la explicación final. Por ejemplo, si solo recortaras las expresiones de alegría del comunicado de Sarayaku, parecería un texto puramente celebratorio; al incluir el futuro «estaremos atentos», aparece la vigilancia política frente a proyectos extractivos.",
+   "La [[reflexividad|reflexividad]] consiste en examinar cómo tus decisiones influyen en el resultado. Imagina que solo citas las expresiones de alegría de Sarayaku. El comunicado parecería una celebración. Si añades «estaremos atentos», aparece también la vigilancia frente a proyectos extractivos.",
    [
-    "Para sostener esta vigilancia metodológica en tu ensayo, cuida dos criterios. Primero, delimita el [[corpus|corpus]] separando el documento analizado (y sus pasajes como unidades de análisis) de las fuentes contextuales que lo iluminan. Segundo, declara con honestidad el alcance de tus fuentes: el pronunciamiento documenta la lectura pública de Sarayaku en julio de 2012, pero evaluar el cumplimiento posterior del Estado exigiría incorporar registros de años siguientes. Si continúas con tu carta de la Unidad 2, haz visible esa trazabilidad contrastando el borrador, el comentario recibido y la versión final."
+    "Para tu ensayo, cuida dos cosas. Primero, delimita el [[corpus|corpus]]: separa el texto que analizas de las fuentes que ayudan a entenderlo. Segundo, di hasta dónde llegan tus fuentes. El pronunciamiento muestra la lectura pública de Sarayaku en julio de 2012. Para saber si el Estado cumplió después harían falta registros de otros años. Si continúas con tu carta de la Unidad 2, compara el borrador, el comentario recibido y la versión final."
    ]
   ]
  ],
  "4": [
   [
    "Personas y destinatarios",
-   "En la Unidad 3 vimos cómo un comunicado construye una voz colectiva ante la opinión pública. Ahora afinamos el foco sobre las personas del discurso: las relaciones entre quien habla, a quién interpela y de quién habla dejan huellas observables en la [[persona-gramatical|persona gramatical]] (pronombres, posesivos y verbos) y en las formas de saludo y tratamiento.",
+   "Cuando alguien habla, deja señales de quién es, a quién se dirige y de quién habla. Esas señales están en los pronombres, los posesivos y los verbos, es decir, en la [[persona-gramatical|persona gramatical]]. También están en los saludos y en las formas de tratamiento.",
    [
-    "Un rasgo clave es el alcance variable del «nosotros». Con valor inclusivo, reúne a quien habla y a su audiencia («Revisemos juntos los criterios del taller»). Con valor exclusivo, nombra solo al grupo en cuyo nombre habla el emisor sin abarcar al destinatario («En nuestra carrera aplicamos esta rúbrica», dicho ante autoridades de otra facultad).",
-    "También importa separar al [[persona|destinatario]] interpelado de los colectivos mencionados como tema. En su discurso del Nobel, Rigoberta Menchú saluda a «Apreciables compatriotas guatemaltecos» como destinatarios directos y evoca luego los derechos de los pueblos indígenas, colectivo referido con el que enlaza el sentido político del premio."
+    "«Nosotros» puede incluir o excluir a quien escucha. En «Revisemos juntos los criterios del taller», reúne a quien habla y a su público: es un «nosotros» inclusivo. En «En nuestra carrera aplicamos esta rúbrica», dicho ante autoridades de otra facultad, nombra solo al grupo de quien habla: es exclusivo.",
+    "Distingue también al [[persona|destinatario]] de las personas de quienes se habla. En su discurso del Nobel, Rigoberta Menchú saluda a «Apreciables compatriotas guatemaltecos». Ellos son destinatarios. Después menciona los derechos de los pueblos indígenas, un colectivo del que habla para dar sentido político al premio."
    ]
   ],
   [
    "Responsabilidad y punto de vista",
-   "Incluso cuando habla una sola persona, en un mismo enunciado pueden cruzarse varios puntos de vista. La [[polifonia|polifonía]] enunciativa explica cómo se ponen en escena esas perspectivas y qué postura adopta quien habla frente a cada una: adhesión, matiz, ironía o rechazo.",
+   "Una sola persona puede reunir varios puntos de vista en una frase. La [[polifonia|polifonía]] estudia cuáles aparecen y qué postura toma quien habla: los acepta, los matiza, los trata con ironía o los rechaza.",
    [
-    "Para no confundir a la persona de carne y hueso con las figuras que construye el texto, Oswald Ducrot distingue tres instancias:",
+    "Oswald Ducrot distingue tres figuras:",
     [
-     ["Sujeto hablante","Ducrot llama sujeto hablante a la persona real que produce las palabras."],
-     ["Locutor (L)","La figura discursiva que asume la responsabilidad de lo dicho dentro del enunciado."],
-     ["Enunciadores (E1, E2)","Los distintos puntos de vista puestos en escena por el locutor."]
+     ["Sujeto hablante","La persona real que produce las palabras."],
+     ["Locutor (L)","La figura que asume la responsabilidad de lo dicho dentro del enunciado."],
+     ["Enunciadores (E1, E2)","Los puntos de vista que el locutor presenta."]
     ],
-    "La negación polémica hace muy visible este mecanismo. Pensemos en una frase corriente en una asamblea estudiantil: «Cerrar la biblioteca a las cinco no mejora el servicio; deja sin espacio de estudio a quienes cursamos por la tarde». Aquí el locutor evoca una postura que circula en el debate (E1: cerrar antes sería una mejora) para rechazarla, y asume un segundo punto de vista (E2) que fundamenta enseguida. Como ves, un enunciador no siempre corresponde a una persona citable con nombre propio; a menudo condensa una idea o expectativa social."
+    "La negación lo muestra bien. En una asamblea, alguien dice «Cerrar la biblioteca a las cinco no mejora el servicio; deja sin espacio de estudio a quienes cursamos por la tarde». El locutor recuerda una idea que circula en el debate, que cerrar antes sería una mejora (E1). La rechaza y defiende otra (E2), con su razón. Un enunciador puede ser una idea o una expectativa. No siempre es una persona que se pueda citar con nombre."
    ]
   ],
   [
    "Citar también encuadra",
-   "Al incorporar palabras o ideas ajenas mediante el [[discurso-referido|discurso referido]], quien habla selecciona qué recorte traer, con qué expresión introducirlo y qué papel le asigna en su propio argumento. La [[atribucion|atribución]] marca a quién presenta el discurso como fuente de cada enunciado.",
+   "Para incorporar palabras ajenas usamos el [[discurso-referido|discurso referido]]. Quien habla elige qué parte cita, con qué verbo la presenta y para qué la usa. La [[atribucion|atribución]] indica de quién es cada idea.",
    [
-    "Las dos formas más frecuentes dejan huellas distintas. En la cita directa («La decana respondió: “Publicaremos el cronograma mañana”»), se conservan los tiempos verbales y los deícticos de la escena evocada. En la cita indirecta («La decana respondió que publicarían el cronograma al día siguiente»), quien relata integra lo dicho en su propia sintaxis y adapta las referencias. En ambos casos, el verbo introductor («afirmó», «admitió», «denunció», «prometió») orienta cómo interpreta el lector las palabras citadas.",
-    "A estas formas se suman dos recursos muy frecuentes en prensa, ensayo y narrativa. Un islote textual incorpora unas palabras ajenas dentro de la sintaxis de quien escribe, como en «La decana afirmó que el plazo sería “improrrogable”». Se habla de comillas de distanciamiento cuando el contexto muestra que quien escribe toma distancia de esas palabras. En la petición sobre Microsoft que comenta van Dijk (2003, p. 156), la palabra «pretexto» orienta la lectura hacia la desconfianza. El discurso indirecto libre, por su parte, filtra valoraciones o expresiones de otra voz dentro del relato sin verbo introductor ni comillas, generando una fusión de voces que exige revisar con cuidado el cotexto.",
-    "A la vez, la forma de seleccionar citas, apelar a la experiencia y dirigirse a la audiencia construye un [[ethos|ethos]] discursivo. Se trata de la imagen de autoridad, rigor o legitimidad colectiva que proyecta el propio discurso, nunca de un juicio psicológico sobre la sinceridad privada de quien habla."
+    "Las dos formas más frecuentes son la cita directa y la indirecta. En la directa se conservan los tiempos y las referencias de la situación original: «La decana respondió: “Publicaremos el cronograma mañana”». En la indirecta, quien cuenta adapta la frase a la suya: «La decana respondió que publicarían el cronograma al día siguiente». En las dos, el verbo orienta la lectura. «Afirmó», «admitió», «denunció» y «prometió» presentan las palabras de manera distinta.",
+    "Hay otros recursos en la prensa, el ensayo y la narrativa:",
+    [
+     ["Islote textual","Unas palabras ajenas quedan entre comillas dentro de la frase propia, como en «La decana afirmó que el plazo sería “improrrogable”»."],
+     ["Comillas de distanciamiento","Quien escribe toma distancia de unas palabras. La petición sobre Microsoft dice «con el pretexto de “proteger al público”». Según van Dijk (2003, p. 156), esas comillas dan a entender que las leyes no protegen al público."],
+     ["Discurso indirecto libre","La voz de otra persona entra en el relato sin verbo que la anuncie ni comillas. Hay que leer con cuidado el cotexto para saber quién habla."]
+    ],
+    "Al elegir citas, apelar a la experiencia y dirigirse al público, quien habla construye su [[ethos|ethos]]. Es la imagen de autoridad, rigor o legitimidad que proyecta el discurso. Analizarlo no permite juzgar si la persona es sincera."
    ]
   ],
   [
    "Contrastar la atribución",
-   "Comprobar una [[atribucion|atribución]] requiere revisar tanto la expresión que introduce la voz ajena como las marcas con que quien habla retoma la palabra. En «Según el informe técnico, el plazo alcanzaba; a mi juicio, impidió revisar los borradores», «según el informe técnico» delimita la perspectiva atribuida y «a mi juicio» señala el regreso a la valoración propia.",
+   "Para comprobar una [[atribucion|atribución]], busca qué expresión introduce la voz ajena y dónde vuelve a hablar quien cita. En «Según el informe técnico, el plazo alcanzaba; a mi juicio, impidió revisar los borradores», hay dos voces. «Según el informe técnico» presenta la primera. «A mi juicio» marca la vuelta a la opinión propia.",
    [
-    "Al revisar tu interpretación, vuelve siempre al texto completo. Si dos lecturas son posibles, compara las pistas que ofrece el cotexto para cada una. Si una marca favorece claramente una lectura, explica cuál y por qué."
+    "Vuelve siempre al texto completo. Si hay dos lecturas posibles, compara qué pistas ofrece el cotexto para cada una. Si una tiene más apoyo, explica cuál y por qué."
    ]
   ]
  ],
  "5": [
   [
    "El género es una práctica reconocible",
-   "Hasta aquí hemos analizado enunciados, voces y contextos en documentos particulares. En esta unidad observamos cómo esos textos se agrupan en prácticas sociales estables y se transforman al circular entre públicos distintos. Para Bajtín, un [[genero|género discursivo]] es un tipo relativamente estable de enunciado vinculado a una esfera de actividad social.",
+   "Reconocemos una receta, una noticia o un reglamento antes de terminar de leerlos. Cada uno pertenece a un [[genero|género discursivo]]. Para Bajtín, un género es un tipo relativamente estable de enunciado que se usa en una esfera de la actividad social. En esta unidad verás cómo cambian los textos cuando pasan de un género o de un público a otro.",
    [
-    "Una resolución universitaria aprueba formalmente unas bases, mientras que un aviso de convocatoria informa al estudiantado cuándo y cómo postular. Ambos documentos tratan sobre el mismo programa de becas, pero cumplen acciones sociales diferentes y configuran destinatarios distintos.",
-    "Cada género entrelaza tres rasgos interdependientes: el tema (qué asuntos admite), el estilo (registro, léxico y fórmulas propias) y la composición textual (el orden convencional de sus partes, como encabezado, considerandos y artículos en una resolución). No confundas esta composición textual de Bajtín con la composición visual de la página trabajada en la Unidad 2."
+    "Una resolución universitaria aprueba las bases de un programa de becas. Un aviso dice al estudiante cuándo y cómo postular. Los dos tratan de las mismas becas, pero hacen cosas distintas y se dirigen a lectores distintos.",
+    "Cada género combina tres rasgos. El tema son los asuntos que admite. El estilo es su vocabulario, su registro y sus fórmulas. La composición es el orden de sus partes, como el encabezado, los considerandos y los artículos de una resolución. Esta composición textual de Bajtín es distinta de la composición visual de la página, que viste en la Unidad 2."
    ]
   ],
   [
    "Género y secuencia",
-   "Conviene no confundir el género con la organización interna de cada tramo. Mientras el género nombra la práctica comunicativa completa (carta abierta, resolución, entrevista), la [[secuencia|secuencia textual]] (Adam) describe cómo se estructuran las frases dentro de un bloque. Un mismo texto suele combinar varias secuencias subordinadas a una dominante; aquí presentamos sus cinco prototipos y en la Unidad 6 estudiaremos cómo se articulan.",
+   "El género nombra el texto completo: carta abierta, resolución, entrevista. La [[secuencia|secuencia textual]] (Adam) nombra cómo se organiza una parte de ese texto. Una entrevista, por ejemplo, puede contar un hecho, describir un lugar y defender una idea. Aquí verás los cinco tipos. En la Unidad 6 estudiarás cómo se combinan.",
    [
     [
-     ["Narrativa","Relata una transformación de hechos en el tiempo («En el primer taller las entregas fueron breves; tras sumar la revisión en parejas, aumentaron las citas al texto»)."],
-     ["Descriptiva","Expone partes o propiedades de un objeto o situación («El curso reúne a treinta estudiantes y cuenta con quince ejemplares impresos»)."],
-     ["Explicativa","Aclara una causa, concepto o mecanismo ante una duda («El patio se inundó porque se obstruyó el desagüe»)."],
-     ["Argumentativa","Presenta razones para sostener una propuesta o postura («Conviene acordar criterios comunes porque hoy cada asignatura aplica reglas distintas»)."],
-     ["Dialogal","Articula intervenciones interdependientes entre participantes («¿Qué ejemplos te ayudarían?» / «Casos de revisión de citas y bibliografía»)."]
+     ["Narrativa","Cuenta cómo cambia una situación en el tiempo: «En el primer taller las entregas fueron breves; tras sumar la revisión en parejas, aumentaron las citas al texto»."],
+     ["Descriptiva","Dice qué partes o características tiene algo: «El curso reúne a treinta estudiantes y cuenta con quince ejemplares impresos»."],
+     ["Explicativa","Aclara una causa, un concepto o un mecanismo: «El patio se inundó porque se obstruyó el desagüe»."],
+     ["Argumentativa","Da razones para defender una propuesta o una postura: «Conviene acordar criterios comunes porque hoy cada asignatura aplica reglas distintas»."],
+     ["Dialogal","Reúne intervenciones que dependen una de otra: «¿Qué ejemplos te ayudarían?» / «Casos de revisión de citas y bibliografía»."]
     ]
    ]
   ],
   [
    "Modo, medio y soporte",
-   "Cuando un mensaje viaja de un ámbito a otro, conviene precisar qué cambió exactamente en su materialidad mediante la distinción entre [[modo-medio-soporte|modo, medio y soporte]]:",
+   "La misma convocatoria puede leerse en el teléfono o en un cartel del pasillo. Para decir con precisión qué cambia, distinguimos [[modo-medio-soporte|modo, medio y soporte]]:",
    [
     [
-     ["Modo","El recurso semiótico que produce sentido, como la escritura, la voz, la imagen fija o el gesto."],
-     ["Medio","El dispositivo técnico y cultural de producción y difusión, como la prensa, la radio, el cine o la web."],
-     ["Soporte","La superficie física o el aparato donde se fija o recibe el mensaje, como el papel, una cartelera o el teléfono."]
+     ["Modo","El recurso con que se produce el sentido, como la escritura, la voz, la imagen o el gesto."],
+     ["Medio","El canal técnico y cultural de producción y difusión, como la prensa, la radio, el cine o la web."],
+     ["Soporte","El objeto o la superficie donde se recibe el mensaje, como el papel, una cartelera o el teléfono."]
     ],
-    "Una convocatoria de becas puede combinar escritura y diseño gráfico en un medio digital y leerse en pantalla o impresa en un corredor sin cambiar por eso de género. Cuando una obra se adapta o dialoga deliberadamente entre medios distintos —por ejemplo, llevar una crónica escrita a un pódcast documental—, esa relación se estudia como [[intermedialidad|intermedialidad]] (Rajewsky), concepto de ampliación para corpus que cruzan varios medios."
+    "Una convocatoria de becas puede combinar escritura y diseño, difundirse en la web y leerse en pantalla o impresa. El género sigue siendo el mismo. Cuando una obra pasa de un medio a otro o los relaciona, como una crónica escrita que se convierte en pódcast documental, se habla de [[intermedialidad|intermedialidad]] (Rajewsky). Este concepto es una ampliación, útil si tu ensayo reúne varios medios."
    ]
   ],
   [
    "Recontextualizar implica seleccionar",
-   "Hablamos de [[recontextualizacion|recontextualización]] cuando una decisión, propuesta o enunciado se traslada a una situación nueva, con otro género o destinatario. Ese paso nunca es una copia mecánica: obliga a decidir qué información conservar, cuál omitir y en qué orden presentarla. Por ejemplo, el paso del artículo 10 de la UCE al aviso para primer semestre te permitirá observar esa operación de primera mano.",
+   "Un consejo de facultad cambia la semana de matrículas. El acta cuenta con detalle por qué y qué comisiones intervinieron. Bienestar estudiantil publica después un aviso breve, con la nueva fecha arriba, los pasos a seguir y un enlace al trámite. El contenido pasó a otro género y a otro público: eso es la [[recontextualizacion|recontextualización]].",
    [
-    "Piensa en cómo ocurre en la vida universitaria cotidiana. Un acta del consejo de facultad registra con detalle por qué se reprogramará la semana de matrículas y qué comisiones intervinieron. Cuando bienestar estudiantil recontextualiza esa decisión en un aviso breve, coloca arriba la nueva fecha y los pasos a seguir, y deja el trámite interno en un enlace al pie.",
-    "Desde los enfoques críticos (Bernstein y Fairclough), recontextualizar no es un mero ajuste de brevedad o tono: implica decisiones atravesadas por relaciones de [[poder-discursivo|poder]] e [[ideologia|ideología]]. Al pasar de una esfera social a otra, cambian qué autoridades quedan legitimadas, qué criterios se presentan como obligatorios y qué debates o disensos del ámbito original desaparecen de la vista del nuevo público."
+    "Ese paso obliga a decidir qué se conserva, qué se omite y en qué orden se presenta. El artículo 10 de los lineamientos de IA de la UCE y el aviso para primer semestre permiten observar esas decisiones.",
+    "Para Bernstein y Fairclough, recontextualizar implica también relaciones de [[poder-discursivo|poder]] e [[ideologia|ideología]]. Al cambiar de lugar social, el mensaje puede dar autoridad a otras personas o presentar unos criterios como obligatorios. También puede dejar fuera debates que estaban en el texto original y que el nuevo público ya no ve."
    ]
   ],
   [
    "Qué pueden mostrar las evidencias",
-   "Al comparar dos piezas, un argumento analítico sólido traza una frontera clara entre lo que prueban los textos y lo que requeriría estudiar a sus lectores reales. Un cartel que dice «Ingreso por la puerta norte» autoriza a describir qué recorrido propone la institución, pero comprobar si los visitantes lo entendieron exige observarlos o preguntarles.",
+   "Un cartel dice «Ingreso por la puerta norte». Con esas palabras puedes describir qué recorrido propone la institución. Para saber si los visitantes lo entendieron tendrías que observarlos o preguntarles. Al comparar textos, separa lo que muestran sus palabras de lo que habría que averiguar con sus lectores.",
    [
-    "En esa revisión conviene separar dos nociones. Una [[objecion|objeción]] cuestiona la solidez o el alcance de tu explicación; un límite de evidencia declara hasta dónde llegan tus fuentes. Si una objeción advierte que el aviso quedó poco visible, puedes conservar tu análisis de su redacción y señalar que estudiar su recepción queda fuera de este corpus."
+    "Distingue también dos nociones. Una [[objecion|objeción]] discute tu explicación. Un límite de evidencia dice hasta dónde llegan tus fuentes. Si alguien objeta que el aviso estaba poco visible, puedes mantener el análisis de su redacción y decir que tu corpus no permite estudiar cómo se leyó."
    ]
   ],
   [
    "Cómo comprobar el vínculo entre dos piezas",
-   "Cometemos un [[salto-inferencial|salto inferencial]] cuando pasamos de una observación comprobable a una conclusión más amplia sin explicitar ni respaldar la regla que autorizaría ese paso. Por ejemplo, que dos carteles anuncien el cierre del mismo parque acredita que comparten tema, pero no prueba que el segundo actualice al primero. Dar por hecho ese vínculo descansa en una regla implícita, que en la Unidad 6 formalizaremos como [[ley-de-paso|ley de paso]].",
+   "Dos carteles anuncian el cierre del mismo parque. Comparten el tema, pero eso no prueba que el segundo actualice al primero. Quien lo afirma da un [[salto-inferencial|salto inferencial]]: pasa del dato a la conclusión sin explicar qué regla los une. En la Unidad 6 llamaremos [[ley-de-paso|ley de paso]] a esa regla.",
    [
-    "Para demostrar un vínculo intertextual en un corpus real hacen falta huellas verificables. En los documentos de la UNAE, el aviso estudiantil cita el número exacto de la resolución del Comité de Becas y la enlaza directamente: esa marca sí respalda que el aviso recontextualiza aquella decisión oficial."
+    "Para demostrar un vínculo hacen falta señales que otra persona pueda comprobar. El aviso de la UNAE cita el número exacto de la resolución del Comité de Becas y la enlaza. Esa señal respalda que el aviso recontextualiza la decisión oficial."
    ]
   ]
  ],
  "6": [
   [
    "Reconstruir organizaciones mixtas",
-   "En la Unidad 5 distinguimos el género de los cinco prototipos de [[secuencia|secuencia textual]]. En la práctica, casi todos los textos académicos, periodísticos e institucionales son heterogéneos: combinan varias secuencias subordinadas a una intención dominante. Mientras la [[mesoestructura|mesoestructura]] nombra la escala de bloques intermedios del texto, las secuencias clasifican qué hace cada bloque y cómo se subordina al conjunto.",
+   "Casi todos los textos combinan varias [[secuencia|secuencias textuales]]. Un informe puede contar un hecho, describir las condiciones y proponer una medida. Una de ellas suele dominar y las demás la apoyan. La [[mesoestructura|mesoestructura]] es la escala de esos bloques intermedios. Las secuencias dicen qué hace cada bloque.",
    [
-    "Al segmentar un texto real, guíate por estos cinco criterios:",
+    "Para dividir un texto real, guíate por estos cinco criterios:",
     [
-     ["Delimitación funcional","Un mismo escrito puede relatar un hecho («En la primera entrega hubo pocas citas»), describir condiciones («El aula tiene treinta estudiantes y quince ejemplares») y proponer una medida («Conviene mantener el trabajo en parejas»). La frontera entre secuencias aparece donde cambia lo que hacen juntas las frases."],
-     ["Descripción ([[descripcion-tramo|anclaje, aspectualización y puesta en relación]])","La descripción selecciona partes o propiedades (aspectualización) y puede relacionar el objeto con un lugar, un tiempo u otro referente. El anclaje identifica ese objeto y puede aparecer al inicio o después de sus rasgos, como en «Alta, de madera y con dos aldabas. Así era la puerta» (Adam; Calsamiglia y Tusón, §10.2)."],
-     ["[[narracion|Narración]] (estructura y función en textos mixtos)","Toda secuencia narrativa articula temporalidad, unidad de acción y causalidad en un esquema canónico: situación inicial, complicación, acción transformadora, resolución, situación final y evaluación (Adam; Calsamiglia y Tusón, §10.1). En informes o propuestas, un relato breve suele subordinarse a la argumentación como indicio empírico que prepara una medida."],
-     ["Explicación inserta","Un bloque explicativo suele intercalarse dentro de un reglamento o una propuesta para aclarar un término técnico o un procedimiento antes de retomar el argumento principal."],
-     ["Diálogo inserto","Un informe o una crónica puede incorporar un breve intercambio de pregunta y respuesta para mostrar cómo se discutió o resolvió una dificultad concreta."]
+     ["Delimitación funcional","La división está donde cambia lo que hacen las frases. «En la primera entrega hubo pocas citas» relata. «El aula tiene treinta estudiantes y quince ejemplares» describe. «Conviene mantener el trabajo en parejas» propone."],
+     ["Descripción ([[descripcion-tramo|anclaje, aspectualización y puesta en relación]])","El anclaje dice qué se describe. La aspectualización elige sus partes o propiedades. La puesta en relación lo une con un lugar, un tiempo u otra cosa. El anclaje puede ir al inicio o al final, como en «Alta, de madera y con dos aldabas. Así era la puerta» (Adam; Calsamiglia y Tusón, §10.2)."],
+     ["[[narracion|Narración]] (estructura y función en textos mixtos)","Una narración reúne tiempo, unidad de acción y causalidad. Su esquema completo tiene situación inicial, complicación, acción transformadora, resolución, situación final y evaluación (Adam; Calsamiglia y Tusón, §10.1). En un informe o una propuesta, un relato breve suele servir de indicio para la medida que se defiende."],
+     ["Explicación inserta","Un reglamento o una propuesta se detiene a aclarar un término o un procedimiento y luego sigue con el argumento."],
+     ["Diálogo inserto","Un informe o una crónica reproduce una pregunta y su respuesta para mostrar cómo se resolvió una dificultad."]
     ]
    ]
   ],
   [
    "Explicar, justificar y evaluar",
-   "Al analizar textos académicos o institucionales conviene separar dos operaciones que a menudo aparecen pegadas. Una [[explicacion|explicación]] aclara un concepto, un proceso o una causa ante una duda del lector; una justificación (argumentación) ofrece razones para defender una valoración o una decisión discutible.",
+   "Una [[explicacion|explicación]] aclara un concepto, un proceso o una causa. Una justificación da razones para defender una valoración o una decisión que se puede discutir. A menudo aparecen juntas, así que conviene separarlas.",
    [
-    "Las secuencias explicativas recurren habitualmente a cinco procedimientos:",
+    "Las explicaciones suelen usar cinco procedimientos:",
     [
-     ["Definición","Delimita los rasgos esenciales de un concepto: «La evaluación formativa es el seguimiento continuo que orienta ajustes durante el aprendizaje»."],
-     ["Clasificación","Agrupa casos según un criterio explícito, como distinguir evaluación diagnóstica, formativa y sumativa según el momento y el propósito."],
-     ["Reformulación","Expresa una idea técnica con palabras más accesibles mediante conectores como «es decir»: «La rúbrica es analítica, es decir, desglosa cada criterio por separado»."],
-     ["Ejemplificación","Aporta un caso concreto que aterriza el concepto, como comentar un borrador antes de la entrega final."],
-     ["Analogía","Ilumina un mecanismo comparándolo con otro más familiar, como contrastar una evaluación formativa con la afinación de un instrumento antes del concierto."]
+     ["Definición","Dice qué es algo: «La evaluación formativa es el seguimiento continuo que orienta ajustes durante el aprendizaje»."],
+     ["Clasificación","Agrupa casos con un criterio, como distinguir la evaluación diagnóstica, la formativa y la sumativa según su momento y su propósito."],
+     ["Reformulación","Dice lo mismo con palabras más accesibles: «La rúbrica es analítica, es decir, desglosa cada criterio por separado»."],
+     ["Ejemplificación","Muestra un caso concreto, como comentar un borrador antes de la entrega final."],
+     ["Analogía","Compara con algo más conocido, como la evaluación formativa con la afinación de un instrumento antes del concierto."]
     ],
-    "En el análisis crítico importa vigilar el instante exacto en que un texto pasa de explicar una causa a justificar una medida. Si un aviso dice «El patio se inundó porque se tapó el desagüe; por eso propongo trasladar el encuentro al salón», la primera cláusula explica qué ocurrió, pero no basta por sí sola para zanjar si el salón es la mejor alternativa."
+    "Fíjate en el momento en que un texto pasa de explicar a justificar. Un aviso dice «El patio se inundó porque se tapó el desagüe; por eso propongo trasladar el encuentro al salón». La primera parte explica qué ocurrió. No basta para demostrar que el salón sea la mejor opción."
    ]
   ],
   [
    "Una afirmación necesita un puente",
-   "En la Unidad 2 trabajaste la argumentación con cuatro piezas: tesis, razón, apoyo y objeción. Ese esquema sirve muy bien para planificar una carta, pero al analizar argumentos complejos —o al defender tu propio ensayo— aparece una pregunta más fina: ¿por qué exactamente este dato autoriza llegar a esta conclusión?",
+   "Alguien propone adelantar una función para que el público alcance el último autobús. ¿Por qué ese dato lleva a esa propuesta? En la Unidad 2 trabajaste con tesis, razón, apoyo y objeción. Ahora añadimos la regla que une el dato con la conclusión.",
    [
-    "Para responderla, el modelo de Plantin y Toulmin recogido por Calsamiglia y Tusón descompone el razonamiento en cinco partes:",
+    "Calsamiglia y Tusón recogen el modelo de Plantin y Toulmin, que distingue cinco partes:",
     [
-     ["Premisa","El dato de partida que se ofrece como base (equivale a la razón)."],
-     ["Conclusión","La postura o propuesta defendida (equivale a la tesis)."],
-     ["[[ley-de-paso|Ley de paso]]","La regla que legitima pasar de la premisa a la conclusión."],
-     ["Garantía","El respaldo normativo, empírico o conceptual que sostiene esa regla."],
-     ["Reserva","La excepción o condición bajo la cual la regla dejaría de aplicarse."]
+     ["Premisa","El dato del que se parte. Equivale a la razón."],
+     ["Conclusión","La postura o la propuesta que se defiende. Equivale a la tesis."],
+     ["[[ley-de-paso|Ley de paso]]","La regla que permite pasar de la premisa a la conclusión."],
+     ["Garantía","El respaldo de esa regla, que puede ser una norma, un dato o un concepto."],
+     ["Reserva","El caso en que la regla dejaría de aplicarse."]
     ],
-    "Cada pieza exige pruebas distintas. Si alguien propone adelantar una función cultural para que el público alcance el último autobús, consultar el horario verifica la premisa, mientras que una pauta institucional de accesibilidad respalda la ley de paso (actúa como garantía). Una [[objecion|objeción]] puede atacar el dato —por ejemplo, si los sábados el último autobús sale más tarde—, cuestionar la regla o activar una reserva. En el enfoque histórico-discursivo de Wodak, esta regla de conexión entre premisa y conclusión se analiza como [[topos|topos]]."
+    "Cada parte se comprueba de otra manera. El horario del autobús comprueba la premisa. Una pauta de accesibilidad de la institución respalda la ley de paso, así que es la garantía. Una [[objecion|objeción]] puede discutir el dato, por ejemplo si los sábados el último autobús sale más tarde. También puede discutir la regla o señalar una reserva. En el enfoque de Wodak, la regla que une premisa y conclusión se analiza como [[topos|topos]]."
    ]
   ],
   [
    "El diálogo hace algo con la evaluación",
-   "En el [[dialogo|diálogo]], el sentido se negocia turno a turno: cada intervención retoma lo dicho antes y puede aceptarlo, matizarlo o desplazar el criterio con que se discute el problema. En el enfoque interaccional de Adriana Bolívar, la evaluación observa precisamente cómo los participantes expresan criterios, juicios o valoraciones durante el intercambio. Conviene distinguirla tanto de la operación analítica de «valorar» vista en la Semana 1 como de la calificación escolar.",
+   "En un [[dialogo|diálogo]], cada intervención responde a la anterior. Puede aceptarla, matizarla o cambiar el criterio con que se habla del problema. Adriana Bolívar llama evaluación a los criterios, juicios o valoraciones que expresan los participantes durante el intercambio. Aquí la palabra no se refiere a la calificación escolar.",
    [
-    "Fíjate en cómo una pregunta basta para mover el criterio de una conversación. Si una oficina anuncia «Atendemos rápido porque seguimos orden de llegada» y una estudiante pregunta «¿Y si solo tenemos quince minutos entre clases?», la respuesta «Podemos habilitar turnos por franja horaria» desplaza el foco desde el orden de la fila hacia el tiempo disponible.",
-    "Para segmentar un diálogo en tu análisis, distingue tres unidades:",
+    "Una oficina anuncia «Atendemos rápido porque seguimos orden de llegada». Una estudiante pregunta «¿Y si solo tenemos quince minutos entre clases?». La oficina responde «Podemos habilitar turnos por franja horaria». La pregunta cambió el criterio: ya no importa solo el orden de la fila, también el tiempo disponible.",
+    "Para dividir un diálogo, distingue tres unidades:",
     [
      ["Turno","Cada intervención de un participante."],
-     ["Intercambio","Conjunto de intervenciones vinculadas entre sí, como una propuesta, una objeción y su respuesta."],
-     ["Episodio","Serie de intercambios agrupados alrededor de un mismo foco temático."]
+     ["Intercambio","Las intervenciones que dependen unas de otras, como una propuesta, una objeción y su respuesta."],
+     ["Episodio","Varios intercambios sobre el mismo tema."]
     ]
    ]
   ],
   [
    "Revisar una conclusión",
-   "Al cerrar una investigación discursiva, cada conclusión merece pasar por dos pruebas de rigor: buscar contraejemplos y declarar límites de evidencia.",
+   "Antes de cerrar un análisis, comprueba dos cosas: si algún pasaje contradice tu conclusión y si tus fuentes alcanzan para sostenerla.",
    [
-    "Un contraejemplo es un pasaje del propio corpus que contradice una generalización y obliga a corregirla. Si afirmas que todos los avisos de una facultad indican horario y encuentras uno que solo indica el lugar de ingreso, debes reformular tu afirmación.",
-    "Un límite de evidencia señala con honestidad qué preguntas legítimas quedan fuera de tus fuentes. Analizar avisos muestra cómo la institución orienta a sus lectores, pero saber cómo comprendieron esos avisos los estudiantes requeriría encuestas o entrevistas."
+    "Un contraejemplo es un pasaje de tu propio material que contradice lo que afirmas. Si dices que todos los avisos de una facultad indican el horario y encuentras uno que solo indica la entrada, corrige la afirmación.",
+    "Un límite de evidencia es lo que tus fuentes no permiten saber. Los avisos muestran cómo la institución orienta a sus lectores. Para saber cómo los entendieron los estudiantes harían falta encuestas o entrevistas."
    ]
   ],
   [
    "Transformar un análisis en enseñanza",
-   "En formación docente, convertir un análisis discursivo en una consigna de aula significa diseñar una actividad breve que guíe a otro lector desde una marca verificable hasta su función en contexto.",
+   "Tu ensayo termina con una pregunta para enseñar a analizar un pasaje. Esa pregunta debe guiar a otro lector desde unas palabras concretas hasta la función que cumplen en su contexto.",
    [
-    "Una buena microconsigna presenta un fragmento localizable, formula una pregunta que invite a explicar qué hace una elección expresiva en esa situación y deja espacio para interpretaciones discrepantes respaldadas por evidencia. Probarla con compañeros ayuda a detectar si una dificultad nace del concepto, del texto elegido o de la redacción de la consigna."
+    "Elige un fragmento fácil de localizar. Pregunta qué hace una expresión en esa situación y deja espacio para respuestas distintas, siempre apoyadas en el texto. Prueba la pregunta con un compañero. Si tiene dificultades, averigua si vienen del concepto, del pasaje o de la redacción de la pregunta."
    ]
   ]
  ]

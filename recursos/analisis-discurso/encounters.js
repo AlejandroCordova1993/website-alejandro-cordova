@@ -10,7 +10,7 @@ export const sessions=[
     "unit": 1,
     "duration": 60,
     "title": "Discurso y AD · Diagnóstico inicial",
-    "question": "Comprender qué es el discurso y reconocer qué información expresa cada versión del aviso de becas.",
+    "question": "¿Qué es el discurso y qué información da cada versión del aviso de becas?",
     "resource": "agencia",
     "product": "Un párrafo con una observación respaldada por el texto, dos hipótesis y el dato necesario para contrastarlas.",
     "agenda": [
@@ -51,7 +51,7 @@ export const sessions=[
     "title": "Contrastar y revisar una interpretación",
     "question": "¿Qué contexto cambia nuestra lectura?",
     "resource": "agencia",
-    "product": "Diagnóstico: interpretación inicial y revisada",
+    "product": "Tu párrafo inicial y la versión revisada, con la evidencia que explica qué cambió.",
     "agenda": [
       [
         10,
@@ -89,7 +89,7 @@ export const sessions=[
         "Completa «Qué cambió y qué evidencia falta». Explica qué dato modificó tu lectura y lo que aún no puedes afirmar. Comprueba el guardado sin borrar «Mi lectura inicial». En la semana 2 comenzarás una ficha oral distinta de este diagnóstico."
       ]
     ],
-    "preparation": "Retoma «Mi lectura inicial»: la interpretación que guardaste y sus dos hipótesis. Los conceptos de esta clase te ayudarán a contrastarlas."
+    "preparation": "Ten a mano el párrafo que escribiste en la clase anterior, con sus dos hipótesis. Los conceptos de esta clase te ayudarán a contrastarlas."
   },
   {
     "id": "s2-e1",
@@ -100,7 +100,7 @@ export const sessions=[
     "title": "Enunciar y transcribir",
     "question": "¿Qué decide una transcripción?",
     "resource": "guia-1",
-    "product": "Ficha 1: pregunta provisional y una evidencia guardada con fuente, situación, intervalos, transcripción y leyenda.",
+    "product": "Ficha 1: pregunta provisional y transcripción de un fragmento, con su fuente, la situación, los intervalos y la leyenda.",
     "agenda": [
       [
         5,
@@ -187,7 +187,7 @@ export const sessions=[
         "En «Mi argumento» de la ficha 1, conserva una interpretación inicial, su alternativa y un límite. Anota qué necesitas comprobar para revisar esa lectura en la semana 3."
       ]
     ],
-    "preparation": "Lee «Tres planos de observación» en «Teoría». Ten a mano la pregunta y la transcripción guardadas en la ficha 1. En clase añadirás voz y cuerpo al mismo episodio."
+    "preparation": "Lee «Tres planos de observación» en «Teoría». Ten a mano la pregunta y la transcripción de tu ficha 1. En clase añadirás voz y cuerpo al mismo episodio."
   },
   {
     "id": "s3-e1",
@@ -1309,7 +1309,7 @@ for(const s of sessions){
  if(s.id==='s14-e2')s.question='¿Cómo responde la entrevistada a lo que plantea la pregunta?';
 }
 const supportTitles={
- 's8-e2':'Transferencia individual · primera sumativa',
+ 's8-e2':'Aplicar el método a un caso nuevo',
  's9-e2':'Polifonía y puntos de vista',
  's10-e1':'Discurso directo e indirecto',
  's12-e2':'Imagen, titular y circulación',

@@ -191,3 +191,5 @@ export function createClassroomRenderer({field,button,link,resourceCard,prose,re
  }
  return {index,classPage,ficha,myWork};
 }
+
+

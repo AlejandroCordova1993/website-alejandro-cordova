@@ -249,7 +249,7 @@ export const visualSchemas={
    {kind:'Invita a responder',text:'«¿Qué ejemplos te ayudarían?» da al estudiante un papel preciso: sugerir ejemplos desde su experiencia.'}
   ],
   verdict:'Quien leía la carta como parte de la comunidad universitaria pasa a ser la persona a quien se dirige la pregunta.',
-  task:{label:'En el ejemplo',text:'Compara el aviso con el artículo 10. Explica qué se conserva o cambia y qué podría entender el lector.'},
+  task:{label:'En el ejemplo',text:'Compara la carta con el aviso. Explica qué se conserva, qué cambia y qué se le pide al lector en cada texto.'},
   source:'Carta de ejemplo del curso. La adaptación es propia. Recontextualización: apartado «Recontextualizar implica seleccionar» de la lectura integrada de «Teoría» y de la guía de la unidad 5, síntesis docente de Fairclough, Discourse and Social Change (1992).',
   anchors:['La misma propuesta pasa de una carta abierta a un aviso','el autor pide una decisión a la dirección','La pregunta «¿qué ejemplos te ayudarían?» invita al estudiante','La respuesta de la dirección permitiría conocer su decisión']
  },
@@ -313,7 +313,7 @@ export const visualSchemas={
    {label:'Transcripción con leyenda',text:'«No [pausa] aceptamos esa explicación».',marks:['[pausa]'],note:'La marca declara una pausa que habría que comprobar en el audio; la leyenda explica la convención.'}
   ],
   verdict:'Escucha qué se dice antes y después para explicar la función de la pausa.',
-  task:{label:'Al transcribir el tramo de Drexler',text:'Usa tu pregunta provisional para elegir 20–30 segundos dentro de 00:39–01:47. Ejemplo: «¿Qué recursos de voz usa Drexler al reproducir las palabras de Sabina?». Anota ambos intervalos en el localizador: episodio observado y fragmento transcrito. Toma las marcas de la escucha y añade una leyenda.'},
+  task:{label:'Al transcribir el tramo de Drexler',text:'Usa tu pregunta provisional para elegir 20–30 segundos dentro de 00:39–01:47. Ejemplo: «¿Qué recursos de voz usa Drexler al reproducir las palabras de Sabina?». Anota dos intervalos, el del episodio completo y el del fragmento que transcribiste. Escribe las marcas que oíste y explícalas en una leyenda.'},
   source:'Representación didáctica del curso. Transcripción: Calsamiglia y Tusón (2012, apéndice, §1.2 · páginas 358–361 del archivo).',
   anchors:['No [pausa] aceptamos esa explicación','La puntuación de un subtítulo es una decisión de escritura que debe contrastarse con el audio','La leyenda precisa qué representa cada marca y la escucha decide dónde corresponde','su posible función requiere las palabras próximas y la continuación']
  },

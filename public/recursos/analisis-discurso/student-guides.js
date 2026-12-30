@@ -9,6 +9,16 @@ export const essayPage = `<p class="meta">ANÁLISIS DEL DISCURSO &nbsp; / &nbsp;
 <li><strong>Unidad 5. Examina el género.</strong> Explica cómo el tipo de publicación y su público influyen en una decisión concreta, como el titular de una noticia o las preguntas de una entrevista.</li>
 <li><strong>Unidad 6. Construye el argumento.</strong> Explica cómo se organizan las ideas del discurso. Considera otra lectura posible, compárala con la tuya y revisa tu tesis. Integra tus párrafos en un ensayo con introducción, desarrollo y conclusión.</li>
 </ol>
+<h2>Un párrafo de análisis comentado</h2>
+<p>Este párrafo analiza la petición sobre Microsoft que comenta van Dijk. Los números señalan qué hace cada frase.</p>
+<blockquote><p>El Centro para la Defensa Moral del Capitalismo presenta la acción del Gobierno como una agresión. <strong>[1]</strong> El título habla de «persecución» y el segundo párrafo opone a los «genios creativos del mundo empresarial» y a los «funcionarios ávidos de poder» (pp. 149–150). <strong>[2]</strong> Esta selección léxica muestra una imagen negativa del otro y presenta a Microsoft como víctima (van Dijk, 2003, pp. 154–155). <strong>[3]</strong> Se podría pensar que el texto solo expresa una opinión sobre las leyes. Sin embargo, van Dijk (2003, p. 157) observa que no menciona una práctica conocida, la de asociar productos a la fuerza, como Windows y su buscador de Internet. <strong>[4]</strong> Con esas palabras y esa omisión, la petición da al lector motivos para firmar y le oculta uno para dudar. <strong>[5]</strong></p></blockquote>
+<ol>
+<li><strong>Afirma algo.</strong> La frase responde a la pregunta del ensayo.</li>
+<li><strong>Muestra el pasaje.</strong> Cita las palabras exactas y dice dónde están.</li>
+<li><strong>Explica con un concepto.</strong> «Selección léxica» une las palabras con la idea de víctima. La fuente está citada.</li>
+<li><strong>Considera otra lectura.</strong> La admite como posible y responde con un dato.</li>
+<li><strong>Vuelve a la tesis.</strong> Dice qué demuestra el párrafo.</li>
+</ol>
 <h2>Entrega y defensa</h2>
 <p>Entrega <strong>un único ensayo de 1.800 a 2.200 palabras</strong>, con título, referencias y enlace o copia del material analizado. Localiza los pasajes por página, párrafo o minuto. Al final incluye una pregunta breve que usarías para enseñar a analizar uno de ellos. Por ejemplo, «¿Qué cambia si sustituimos “persecución” por “proceso judicial”?».</p>
 <p>En la <strong>defensa individual</strong>, enuncia tu tesis, muestra un pasaje, explica cómo la sostiene y responde una pregunta. Dispondrás de un turno de hasta tres minutos. El ensayo y la defensa reciben una sola nota, equivalente al <strong>30 % de la asignatura</strong>.</p>

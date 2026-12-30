@@ -1,5 +1,6 @@
 export const aiSource='https://repositorio.uce.edu.ec/archivos/privadeneirac/Facultad/Noticias/LINEAMIENTOS_PARA_LA_ELABORACI%C3%93N_Y_VALORACI%C3%93N_DE_TRABAJOS_DE_TITULACI%C3%93N_Y_ACTIVIDADES_ACAD%C3%89MICAS_CON_EL_USO_DE_INTELIGENCIA_ARTIFICIAL_EN_LA_UCE.pdf#page=9';
-export const entrevistaTorres='https://planv.com.ec/historias/rosa-maria-torres-el-ecuador-el-modelo-pedagogico-no-ha-cambiado/';
+// El certificado https de planv.com.ec no corresponde al dominio y el navegador lo bloquea; la dirección http sí abre.
+export const entrevistaTorres='http://planv.com.ec/historias/rosa-maria-torres-el-ecuador-el-modelo-pedagogico-no-ha-cambiado/';
 export const aiDisclosure='Si la IA contribuyó a tu trabajo, indica en ese mismo documento la herramienta, para qué la usaste y qué parte recibió apoyo. Comprueba las sugerencias con la fuente original.';
 export const supervisedAI='Realiza esta evaluación individual en aula sin IA generativa.';
 export const finalAI='Puedes usar IA para revisar la redacción o explorar objeciones. Verifica cualquier sugerencia con tus fuentes y redacta tu análisis. La prueba en trío y la defensa se realizan sin IA generativa.';
@@ -186,3 +187,4 @@ export const revisedClasses={
   resources:['torres-entrevista','bolivar']
  }
 };
+
