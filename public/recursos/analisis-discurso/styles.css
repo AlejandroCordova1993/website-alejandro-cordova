@@ -1011,6 +1011,9 @@ dialog p{font-size:var(--text-md)}
 .student-guide .points th,.student-guide .points td{padding:.65rem;text-align:left;border-bottom:1px solid var(--theory-line);vertical-align:top}
 .student-guide .points thead{background:var(--theory-surface);color:var(--theory-ink)}
 .student-guide .points td:last-child{font-weight:bold;text-align:center}
+.student-guide .points thead th{white-space:nowrap}
+/* Las referencias APA necesitan cursiva y la letra del sitio no la incluye. */
+.student-guide em{font-style:italic;font-synthesis:style}
 @media(max-width:680px){
  #sidebar .side-main-nav{grid-template-columns:repeat(2,minmax(0,1fr))}
  #sidebar .side-main-nav a:first-child{grid-column:1/-1}

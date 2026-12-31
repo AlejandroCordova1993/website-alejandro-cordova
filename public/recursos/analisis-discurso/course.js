@@ -34,7 +34,7 @@ export const unitForWeek=week=>units.find(u=>week>=u.weeks[0]&&week<=u.weeks[1])
 export const milestones=[{week:7,title:'Delimitar el problema',fields:['question','corpus'],description:'Delimita una pregunta y selecciona 2–4 documentos o episodios que permitan responderla.'},{week:8,title:'Justificar el método',fields:['method'],description:'Retoma de la ficha 3 el enfoque y el dato que ayudan a responder la pregunta del informe.'},{week:12,title:'Construir el argumento',fields:['argument'],description:'Relaciona evidencias de las fichas en el argumento del informe y examina una objeción.'},{week:16,title:'Revisar y enseñar',fields:['revision','mediation','defense'],description:'Revisa el informe, convierte un fragmento ya analizado en una consigna y defiende una decisión con su evidencia.'}];
 export const evaluation=[
  ['Formativa individual',35,'Trabajos individuales realizados durante el curso. El ejercicio de Sarayaku es opcional.'],
- ['Formativa grupal',25,'Exposición de investigación y clase a cargo del grupo. La clase se califica sobre 20, con 16 puntos compartidos y 4 individuales.'],
+ ['Formativa grupal',25,'Exposición de investigación y clase a cargo del grupo, con su informe. La clase y el informe forman una nota sobre 20, con 16 puntos compartidos y 4 individuales.'],
  ['Sumativa 1',10,'Examen del primer hemisemestre, ya realizado.'],
  ['Sumativa 2',30,'Ensayo individual y defensa breve, con una sola calificación sobre 20.']
 ];
