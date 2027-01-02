@@ -611,9 +611,9 @@ export const classContent={
   {
     "block": 0,
     "title": "Defender una decisión con evidencia",
-    "explanation": 'En la defensa explicas por qué tu interpretación se sostiene. Dispones de un turno de hasta tres minutos.',
+    "explanation": 'Una interpretación se sostiene cuando explicas la relación entre un pasaje y tu tesis. Esa explicación forma parte del ensayo. Si se confirma la defensa oral, puedes retomar el mismo pasaje.',
     "points": [
-    'Elige una idea central del ensayo. Di qué sostienes, muestra el pasaje que lo apoya y explica con qué concepto o dato del contexto lo interpretas.',
+    'Elige una idea central del ensayo. Expón qué sostienes, muestra el pasaje que lo apoya y explica con qué concepto o dato del contexto lo interpretas.',
     'Si recibes una objeción, piensa qué pone en duda. Un contraejemplo obliga a corregir la afirmación. Un límite del material pide decir hasta dónde llega tu conclusión.'
    ],
     "example": "«Restringí mi conclusión a estos avisos porque mi selección no permite generalizar a todos los documentos».",

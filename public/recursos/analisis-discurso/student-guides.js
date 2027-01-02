@@ -10,30 +10,30 @@ export const essayPage = `<p class="meta">ANÁLISIS DEL DISCURSO &nbsp; / &nbsp;
 <li><strong>Unidad 6. Construye el argumento.</strong> Explica cómo se organizan las ideas del discurso. Considera otra lectura posible, compárala con la tuya y revisa tu tesis. Integra tus párrafos en un ensayo con introducción, desarrollo y conclusión.</li>
 </ol>
 <h2>Un párrafo de análisis comentado</h2>
-<p>Este párrafo analiza la petición sobre Microsoft que comenta van Dijk. Los números señalan qué hace cada frase.</p>
-<blockquote><p>El Centro para la Defensa Moral del Capitalismo presenta la acción del Gobierno como una agresión. <strong>[1]</strong> El título habla de «persecución» y el segundo párrafo opone a los «genios creativos del mundo empresarial» y a los «funcionarios ávidos de poder» (pp. 149–150). <strong>[2]</strong> Esta selección léxica muestra una imagen negativa del otro y presenta a Microsoft como víctima (van Dijk, 2003, pp. 154–155). <strong>[3]</strong> Se podría pensar que el texto solo expresa una opinión sobre las leyes. Sin embargo, van Dijk (2003, p. 157) observa que no menciona una práctica conocida, la de asociar productos a la fuerza, como Windows y su buscador de Internet. <strong>[4]</strong> Con esas palabras y esa omisión, la petición da al lector motivos para firmar y le oculta uno para dudar. <strong>[5]</strong></p></blockquote>
+<p>En este ejemplo, las cuatro unidades ayudan a explicar una misma estrategia de la petición sobre Microsoft.</p>
+<blockquote><p>Durante el litigio del Gobierno de Estados Unidos contra Microsoft, el Centro para la Defensa Moral del Capitalismo presenta a la empresa como víctima de una «persecución» (van Dijk, 2003, pp. 149–150). <strong>[1]</strong> Con «Nosotros sostenemos», el Centro habla en nombre de un colectivo que defiende la libertad de vender Windows 95 e Internet Explorer juntos (p. 150). <strong>[2]</strong> La petición invita al lector a sumarse a esa voz con su firma (p. 149). <strong>[3]</strong> El argumento parte de que la empresa puede decidir cómo vender sus productos. Desde esa premisa, la intervención estatal amenaza su libertad. <strong>[4]</strong> Van Dijk señala que la petición omite el carácter forzoso de la asociación de productos (p. 157). Al destacar la libertad del vendedor, el Centro deja en segundo plano la libertad de elección del comprador y da al lector una razón para apoyar a Microsoft. <strong>[5]</strong></p></blockquote>
 <ol>
-<li><strong>Afirma algo.</strong> La frase responde a la pregunta del ensayo.</li>
-<li><strong>Muestra el pasaje.</strong> Cita las palabras exactas y dice dónde están.</li>
-<li><strong>Explica con un concepto.</strong> «Selección léxica» une las palabras con la idea de víctima. La fuente está citada.</li>
-<li><strong>Considera otra lectura.</strong> La admite como posible y responde con un dato.</li>
-<li><strong>Vuelve a la tesis.</strong> Dice qué demuestra el párrafo.</li>
+<li><strong>Contexto (U3).</strong> En el litigio, el título habla de «persecución» y la petición enfrenta a «genios creativos del mundo empresarial» con «funcionarios ávidos de poder» (pp. 149–150). Van Dijk analiza esa elección de palabras (pp. 154–155).</li>
+<li><strong>Persona (U4).</strong> «Nosotros» identifica la voz que asume la postura.</li>
+<li><strong>Género (U5).</strong> La petición busca adhesiones mediante la firma.</li>
+<li><strong>Argumentación (U6).</strong> La premisa permite entender cómo se justifica la tesis.</li>
+<li><strong>Considera otra lectura.</strong> La perspectiva del comprador permite precisar qué libertad defiende el Centro.</li>
 </ol>
-<h2>Entrega y defensa</h2>
-<p>Entrega <strong>un único ensayo de 1.800 a 2.200 palabras</strong>, con título, referencias y enlace o copia del material analizado. Localiza los pasajes por página, párrafo o minuto. Al final incluye una pregunta breve que usarías para enseñar a analizar uno de ellos. Por ejemplo, «¿Qué cambia si sustituimos “persecución” por “proceso judicial”?».</p>
-<p>En la <strong>defensa individual</strong>, enuncia tu tesis, muestra un pasaje, explica cómo la sostiene y responde una pregunta. Dispondrás de un turno de hasta tres minutos. El ensayo y la defensa reciben una sola nota, equivalente al <strong>30 % de la asignatura</strong>.</p>
-<h2>Rúbrica del ensayo y la defensa</h2>
+<h2>Entrega del ensayo</h2>
+<p>Entrega en Uvirtual <strong>un único ensayo en PDF de 1.800 a 2.200 palabras</strong>, con título, referencias y enlace o copia del material analizado. Localiza los pasajes por página, párrafo o minuto. Al final incluye una pregunta breve que usarías para enseñar a analizar uno de ellos. Por ejemplo, «¿Qué cambia si sustituimos “persecución” por “proceso judicial”?».</p>
+<p><strong>El ensayo escrito vale el 30 % del curso y puede obtener los 20 puntos.</strong> La defensa oral solo se realizará si el docente confirma que hay tiempo para todo el curso. En ese caso, tendrás hasta tres minutos para presentar la tesis, explicar un pasaje y responder una pregunta.</p>
+<h2>Rúbrica del ensayo</h2>
 <table class="points">
 <thead><tr><th scope="col">Criterio</th><th scope="col">Para obtener el puntaje completo</th><th scope="col">Puntos</th></tr></thead>
 <tbody>
 <tr><th scope="row">Pregunta y tesis</th><td>Delimitas una pregunta, justificas la elección del material y sostienes una tesis que responde a la pregunta.</td><td>3</td></tr>
 <tr><th scope="row">Análisis de pasajes</th><td>Localizas los fragmentos, identificas rasgos concretos y explicas cómo respaldan tu interpretación.</td><td>6</td></tr>
-<tr><th scope="row">Teoría y contexto</th><td>Aplicas con precisión conceptos de las unidades 3 a 6 y usas datos documentados de la situación para explicar el discurso.</td><td>5</td></tr>
+<tr><th scope="row">Teoría y contexto</th><td>Explicas un pasaje con un dato documentado del contexto (U3) y aplicas al menos un concepto de cada unidad (U4, U5 y U6) para sostener la tesis.</td><td>5</td></tr>
 <tr><th scope="row">Contraste</th><td>Examinas otra interpretación y explicas con evidencias qué parte de tu tesis mantienes o precisas.</td><td>3</td></tr>
 <tr><th scope="row">Escritura y enseñanza</th><td>Conectas las ideas, atribuyes las fuentes y propones una pregunta que se puede resolver con el pasaje elegido.</td><td>3</td></tr>
 </tbody></table>
-<p class="small"><strong>Total sobre 20.</strong> Cada criterio recibe el 100 %, 75 %, 50 %, 25 % o 0 % de su valor según el logro sea completo, mayoritario, parcial, inicial o sin evidencia. La defensa permite aclarar y justificar las decisiones del ensayo.</p>
-<p class="small"><strong>Uso de IA.</strong> Puedes revisar la redacción o explorar objeciones con IA. Si la usas, indica la herramienta, el propósito y el apartado en que te ayudó. Verifica las fuentes y escribe tu propio análisis. La defensa se realiza sin IA.</p>`;
+<p class="small"><strong>Total sobre 20.</strong> Cada criterio recibe el 100 %, 75 %, 50 %, 25 % o 0 % de su valor según el logro sea completo, mayoritario, parcial, inicial o sin evidencia. La posible defensa sirve para aclarar el análisis. Su realización no cambia el puntaje disponible ni los cinco criterios.</p>
+<p class="small"><strong>Uso de IA.</strong> Puedes revisar la redacción o explorar objeciones con IA. Si la usas, indica la herramienta, el propósito y el apartado en que te ayudó. Verifica las fuentes y escribe tu propio análisis. Si se confirma la defensa, se realiza sin IA.</p>`;
 
 export const groupInstructions = `<p class="meta">ANÁLISIS DEL DISCURSO &nbsp; / &nbsp; UNIDADES 4, 5 Y 6 &nbsp; / &nbsp; TRABAJO GRUPAL</p>
 <h1>Una clase a cargo de tu grupo</h1>
@@ -60,9 +60,9 @@ export const groupInstructions = `<p class="meta">ANÁLISIS DEL DISCURSO &nbsp; 
 <li><strong>Redacción.</strong> Informe coherente, revisado y en APA 7.</li>
 </ul>
 <p>Decidan en conjunto la interpretación del ejemplo y la práctica. Cualquier integrante debe poder explicar el trabajo completo. En la clase, cada persona interviene en algún momento, pero no todas en la teoría.</p>
-<p>Si alguien no cumple, intenten resolverlo primero dentro del grupo. Si no lo logran, comuníquenlo al docente antes de la clase. También pueden consultar sus dudas hasta el viernes anterior.</p>
+<p>Si alguien no cumple, intenten resolverlo primero dentro del grupo. Si no lo logran, comuníquenlo al docente antes de la clase. Hasta el viernes anterior pueden consultar al docente si los fragmentos elegidos son pertinentes.</p>
 <h2>El informe del grupo</h2>
-<p>El informe muestra qué investigaron y qué trabajo práctico presentaron a la clase. Tiene unas <strong>4 páginas</strong>, sin contar portada ni referencias, y se entrega <strong>el viernes posterior a la clase</strong>.</p>
+<p>Una persona entrega en Uvirtual un PDF por grupo. Tiene unas <strong>4 páginas</strong>, sin contar portada ni referencias, y se entrega <strong>el viernes posterior a la clase</strong>.</p>
 <ol>
 <li><strong>Investigación · 1 página.</strong> El concepto con palabras propias, apoyado en al menos dos fuentes académicas, y su diferencia con otro que suele confundirse.</li>
 <li><strong>Ejemplo desarrollado · 1 a 1,5 páginas.</strong> Un fragmento real y localizable, las marcas que importan, su explicación y otra lectura posible.</li>
@@ -80,15 +80,17 @@ export const groupInstructions = `<p class="meta">ANÁLISIS DEL DISCURSO &nbsp; 
 <li><strong>Publicación en redes.</strong> Autor [@usuario]. (año, día de mes). <em>Primeras palabras de la publicación</em> [Publicación]. Nombre de la red. Enlace completo</li>
 </ul>
 <h2>Cómo se califican la clase y el informe</h2>
-<p>Forman una sola nota sobre 20, independiente del ensayo final. Son <strong>16 puntos compartidos</strong> por el grupo y <strong>4 individuales</strong>.</p>
+<p><strong>16 puntos compartidos</strong> (8 del informe y 8 de la clase) y <strong>4 individuales</strong>. Esta nota sobre 20 se promedia con la exposición de investigación ya realizada. Cada una vale la mitad del componente grupal (25 % del curso).</p>
 <table class="points">
 <thead><tr><th scope="col">Criterio</th><th scope="col">Para obtener el puntaje completo</th><th scope="col">Puntos</th></tr></thead>
 <tbody>
-<tr><th scope="row">Informe: investigación</th><td>Explican el concepto con precisión y con palabras propias, citan dos fuentes académicas y lo distinguen de otro.</td><td>4</td></tr>
-<tr><th scope="row">Informe: ejemplo desarrollado</th><td>Analizan un fragmento real con marcas concretas, consideran otra lectura posible y presentan las referencias en APA 7.</td><td>4</td></tr>
-<tr><th scope="row">Informe: trabajo práctico y organización</th><td>Registran las respuestas del curso, resuelven una dificultad y muestran responsabilidades claras.</td><td>4</td></tr>
-<tr><th scope="row">Clase del grupo</th><td>Respetan el tiempo de la teoría, dan una instrucción clara y comentan las respuestas con el fragmento a la vista.</td><td>4</td></tr>
-<tr><th scope="row">Participación individual en la clase</th><td>Explicas, conduces la práctica o respondes al curso con dominio del tema.</td><td>4</td></tr>
+<tr><th scope="row">Informe: investigación</th><td>Definen el concepto con sus palabras, lo distinguen de otro y citan dos fuentes académicas.</td><td>3</td></tr>
+<tr><th scope="row">Informe: análisis</th><td>Localizan el fragmento, justifican su lectura con marcas precisas, consideran otra interpretación y citan en APA 7.</td><td>3</td></tr>
+<tr><th scope="row">Informe: práctica y organización</th><td>Registran una respuesta del curso, la dificultad y cómo la resolvieron. Indican los aportes de cada integrante.</td><td>2</td></tr>
+<tr><th scope="row">Clase: explicación</th><td>Definen con precisión, distinguen conceptos cercanos y enseñan a reconocerlos dentro del tiempo previsto.</td><td>3</td></tr>
+<tr><th scope="row">Clase: demostración</th><td>Señalan una marca en el fragmento y explican qué sentido produce en esa situación.</td><td>2</td></tr>
+<tr><th scope="row">Clase: práctica y devolución</th><td>Dan una instrucción clara, escuchan al curso y aclaran una dificultad con el fragmento a la vista.</td><td>3</td></tr>
+<tr><th scope="row">Participación individual</th><td>Explicas, diriges la práctica o respondes una pregunta con dominio del tema.</td><td>4</td></tr>
 </tbody></table>
 <p class="small"><strong>Uso de IA.</strong> Si el grupo la usa, indica al final del informe la herramienta, el propósito y la parte asistida. Verifiquen las fuentes y escriban su propio análisis.</p>
 <p class="small">Los números de página de las lecturas corresponden a la edición impresa, salvo indicación expresa.</p>`;

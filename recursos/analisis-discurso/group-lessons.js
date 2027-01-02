@@ -53,9 +53,9 @@ export const essaySteps={
  's14-e1':'Escribe la regla que une tu mejor pasaje con tu tesis. Piensa en qué caso no se aplicaría y ajusta la conclusión.',
  's14-e2':'Integra los párrafos en una introducción, un desarrollo y una conclusión. Compara tu tesis con otra interpretación posible.',
  's15-e1':'Revisa el ensayo con la rúbrica. Comprueba los pasajes, las citas y las referencias.',
- 's15-e2':'Escribe la pregunta para enseñar a analizar uno de tus pasajes. Prepara la defensa con la tesis, un pasaje y su explicación.',
- 's16-e1':'Presenta tu tesis, explica un pasaje y responde una pregunta en tu turno de defensa.',
- 's16-e2':'Presenta tu tesis, explica un pasaje y responde una pregunta en tu turno de defensa.'
+ 's15-e2':'Escribe la pregunta para enseñar a analizar uno de tus pasajes. Inclúyela al final del ensayo.',
+ 's16-e1':'La entrega es el ensayo escrito en PDF. Si ya lo entregaste, tu trabajo está completo. La defensa solo se realizará si el docente la confirma para todo el curso.',
+ 's16-e2':'La entrega es el ensayo escrito en PDF. Si ya lo entregaste, tu trabajo está completo. La defensa solo se realizará si el docente la confirma para todo el curso.'
 };
 export function workshop(session){
  const group=groupForSession(session);
@@ -63,6 +63,6 @@ export function workshop(session){
  <p><a href="#grupo/${group.id}">Ver la guía del grupo ${group.id}</a></p>`:'';
  const stage=essaySteps[session.id];
  const prior=session.id==='s13-e2'?'<p><a href="#semana/13/1">Consultar el esquema de las secuencias y la estructura del relato</a></p>':session.unit===3?'<p>El mapa de van Dijk y la primera sumativa ya se realizaron. El ejercicio de Sarayaku es opcional.</p>':'';
- return `<div class="student-guide">${prior}${reference}<h3>${session.week===16?'Defensa individual':'En el mismo ensayo'}</h3>
+ return `<div class="student-guide">${prior}${reference}<h3>${session.week===16?'Cierre del ensayo':'En el mismo ensayo'}</h3>
  <p class="activity-question">${stage}</p><p class="consult-links"><button type="button" class="button" data-action="focus-section" data-target="resources-title">Consultar recursos de apoyo</button></p><p class="consult-links"><a href="#ensayo">Proyecto final y rúbrica</a> · <a href="#grupos">Clases grupales y evaluación</a></p></div>`;
 }
