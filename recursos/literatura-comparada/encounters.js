@@ -27,7 +27,7 @@ export const encounters=[
  ['Acompaña la selección y el cotejo de pasajes.','Registra indicios de narrador, violencia y empatía con localizador.'],
  ['Pide explicar una diferencia formal o contextual relevante para el criterio; confronta inferencias.','Contrasta resultados en parejas e inicia una conclusión argumentada.'],
  ['Delimita la Ficha 1 y sus criterios.','Elige los dos pasajes que desarrollarás y una duda por resolver.'])),
- meeting(2,'miercoles','Taller de la primera ficha','Transformar la matriz en un argumento que pueda discutirse.','Ficha 1 · borrador de 250–350 palabras, para revisar y cerrar antes de la siguiente semana.',regular(
+ meeting(2,'miercoles','Taller de la primera ficha','Transformar la matriz en un argumento que pueda discutirse.','Ficha 1 · borrador de 250–350 palabras, para entregar revisado en papel al inicio de la primera clase de la semana 3.',regular(
  ['Recoge dudas sobre ediciones y localizadores.','Comprueba tus pasajes y tu criterio común.'],
  ['Trabaja el argumento comentado de Teoría y modela el vínculo entre tesis, evidencia, explicación y respuesta a una objeción.','Examina el modelo comentado de Teoría: identifica tesis, análisis de ambos relatos, diferencia, objeción, respuesta y límite.'],
  ['Acompaña la escritura y plantea preguntas a cada pareja.','Escribe el núcleo de la ficha, conservando diferencias contextuales.'],
@@ -75,7 +75,7 @@ export const encounters=[
  ['Guía la lectura de pp. 84–87 y las versiones de Takina/Poema. Dentro del mismo tiempo de lectura, lee el apartado de Kowii sobre rimanakuy.','Examina voz, destinatario y disposición; usa la pregunta por escucha y diálogo como apoyo y declara el alcance de tu lectura del castellano.'],
  ['Confronta los procedimientos con la crónica colonial.','Elige un detalle de cada obra y explica cómo una diferencia de época, género o mediación afecta a tu comparación.'],
  ['Si la identidad del destinatario queda abierta, ayuda al grupo a precisar qué pistas ofrece el pasaje.','Elige un detalle de la crónica de Guamán Poma y otro de «Takina/Poema». Apóyate en cada detalle para explicar a quién se dirige la voz en esa obra.'])),
- meeting(6,'miercoles','Comparar sin homogeneizar las voces','Argumentar diferencias entre la crónica y el poema.','Ficha 3 · borrador de 250–350 palabras; revisión y entrega de la versión final antes de la siguiente semana.',regular(
+ meeting(6,'miercoles','Comparar sin homogeneizar las voces','Argumentar diferencias entre la crónica y el poema.','Ficha 3 · borrador de 250–350 palabras; entrega revisada en papel al inicio de la primera clase de la semana 7.',regular(
  ['Recupera límites lingüísticos y preguntas de la primera sesión.','Comprueba atribuciones y localizadores de ambos objetos.'],
  ['Explica cómo sostener una relación de poder sin reducir las obras a identidades.','Pon a prueba una afirmación general con un pasaje.'],
  ['Acompaña la escritura de la Ficha 3.','Desarrolla una comparación de voz y destinatario con una diferencia relevante.'],
@@ -116,35 +116,35 @@ export const encounters=[
  ['Acompaña el cotejo de presupuestos y evidencias.','Formula una objeción que explique el mismo indicio de otra manera.'],
  ['Facilita intercambio y revisión escrita.','Responde la objeción y registra tu hipótesis final: qué cambias, precisas o mantienes y por qué.'],
  ['Conecta comprensión y recepción sin confundir sus objetos.','Guarda el desarrollo para recuperarlo al contrastar métodos.'])),
- meeting(10,'lunes','Recepción teatral: Ibsen y el horizonte de expectativas','Distinguir respuesta personal, espectador implícito y recepción histórica con Casa de muñecas.','Registros de I1, I2 e I3 para la Ficha 4.',regular(
+ meeting(10,'lunes','Recepción teatral: Ibsen y el horizonte de expectativas','Distinguir respuesta personal, espectador implícito y recepción histórica con Casa de muñecas.','Detalles de los dos finales y una reacción documentada para la Ficha 4.',regular(
  ['Recupera expectativas de Carrington–Bierce.','Distingue tu reacción personal de una señal del texto.'],
  ['Sitúa Jauss, Iser y Eco con preguntas y evidencias distintas.','Identifica qué fuente exige cada afirmación sobre un público o un lector.'],
- ['Guía los dos finales de Casa de muñecas (1879 y 1880, I1–I2) y la carta a Nationaltidende (I3).','Registra fecha, contexto teatral y qué expectativa chocó con el portazo original.'],
+ ['Guía la lectura de los dos finales (I1–I2), la carta (I3) y las reacciones de Múnich y Berlín (I4–I5). Ayuda a ver qué final vio cada público.','Anota un detalle de cada final y una reacción: qué ve o escucha el espectador, quién cuenta la reacción y dónde ocurrió.'],
  ['Acompaña el caso Tess, pp. 120–122 del manual, leído en aula.','Distingue relato mediado y documento directo; contrasta su alcance con Ibsen.'],
- ['Delimita la Ficha 4 (Nivel 1 · Sin IA).','Conserva una afirmación escénica (Iser) y otra histórica (Jauss) con sus localizadores.'])),
- meeting(10,'miercoles','Argumentar una recepción situada','Contrastar los dos cierres de Ibsen y declarar el alcance de las fuentes.','Ficha 4 · borrador de 250–350 palabras. Entrega revisada en papel al inicio de la semana 11.',regular(
- ['Recupera I1, I2 e I3 (o la alternativa Avellaneda/Cervantes).','Comprueba fechas y contexto de cada documento.'],
- ['Modela cómo separar operación escénica, presión del público y opinión personal.','Reconoce qué generalización requeriría reseñas adicionales de 1880.'],
- ['Acompaña la escritura en papel de la Ficha 4 (Sin IA).','Contrasta los dos cierres y la carta de Ibsen con localizadores exactos.'],
- ['Discute objeciones sobre representatividad (Eco).','Revisa tus afirmaciones y explicita qué no prueban estas fuentes.'],
- ['Anticipa el taller de traducción local de la semana 11.','Guarda el borrador para entregarlo limpio al iniciar la próxima semana.'])),
+ ['Delimita la Ficha 4 (Nivel 1 · Sin IA).','Elige los dos detalles y la reacción que usarás, con sus localizadores.'])),
+ meeting(10,'miercoles','Argumentar una recepción situada','Explicar qué cambia al modificar el final de Nora y por qué la obra dividió al público de 1880.','Ficha 4 · borrador de 250–350 palabras. Entrega revisada en papel al inicio de la primera clase de la semana 11.',regular(
+ ['Recupera los dos finales y las reacciones (o la alternativa Avellaneda/Cervantes).','Comprueba qué final vio el público de la reacción que elegiste.'],
+ ['Muestra con un ejemplo cómo pasar de un detalle de la escena a lo que el espectador debe imaginar.','Explica con tus palabras qué cambia para el espectador entre oír la puerta y ver a Nora ante la habitación de los niños.'],
+ ['Acompaña la escritura en papel de la Ficha 4 (Sin IA).','Responde la pregunta con un detalle de cada final y una reacción documentada, con sus localizadores.'],
+ ['Discute objeciones sobre representatividad (Eco).','Escribe una afirmación que estas fuentes no permiten hacer.'],
+ ['Anticipa el taller de traducción local de la semana 11 y presenta la consigna de la microclase.','Guarda el borrador para entregarlo en limpio al inicio de la primera clase de la semana 11.'])),
  meeting(11,'lunes','Versiones, testimonio y decisiones de traducción','Cotejar lugares precisos de Baudelaire, Díez-Canedo y Casal en el material local.','Tres diferencias observables y una duda sobre el francés.',regular(
  ['Recupera la entrega de la Ficha 4 y presenta el material local de El puerto.','Describe la escena y el observador que imaginas en tu primera lectura.'],
  ['Sitúa mediación, invisibilidad del traductor y alcance del control del francés.','Distingue lo observable en español de lo que necesita cotejo guiado del francés.'],
  ['Guía el cotejo de los cuatro lugares en el material local.','Elige tres diferencias y examina su relación con la frase completa.'],
  ['Discute efectos en escena, ritmo u observador.','Anota una duda concreta sobre el francés para comprobar en clase.'],
  ['Delimita el comentario de 350–450 palabras (Sin IA).','Conserva tus tres diferencias y localizadores para la sesión 2.'])),
- meeting(11,'miercoles','Comentario de traducción y revisión','Transformar el cotejo en un comentario claro de decisiones y efectos.','Borrador del comentario de 350–450 palabras. Entrega revisada en papel al inicio de la semana 12.',regular(
+ meeting(11,'miercoles','Comentario de traducción y revisión','Transformar el cotejo en un comentario claro de decisiones y efectos.','Borrador del comentario de 350–450 palabras. Entrega revisada en papel al inicio de la primera clase de la semana 12.',regular(
  ['Recupera tus tres diferencias y tu duda sobre el francés.','Verifica cada palabra exacta en Casal y Díez-Canedo.'],
  ['Discute variante, decisión y error sin atribuir intenciones no documentadas.','Revisa qué parte de la oración sostiene realmente el efecto que propones.'],
  ['Acompaña la redacción en papel con apoyo del manual, pp. 133–136.','Desarrolla las tres diferencias con localizadores, efectos y tu duda fundamentada.'],
  ['Guía revisión por pares sobre claridad y precisión.','Comprueba qué cambió respecto de tu primera impresión del poema.'],
- ['Anticipa Virginia Woolf y la auditoría crítica de IA de la semana 12.','Guarda el borrador para entregarlo al comenzar la semana 12.'])),
- meeting(12,'lunes','Métodos contemporáneos, ensayo y auditoría de IA','Contrastar dos métodos sobre «Judith Shakespeare» (Woolf) y auditar una explicación de IA.','Matriz de dos métodos + auditoría de IA (Nivel 3) y esquema del ensayo.',regular(
+ ['Anticipa Virginia Woolf y la auditoría crítica de IA de la semana 12, y confirma los turnos de microclase.','Guarda el borrador para entregarlo en limpio al inicio de la primera clase de la semana 12.'])),
+ meeting(12,'lunes','Métodos contemporáneos, ensayo y auditoría de IA','Contrastar dos métodos sobre «Judith Shakespeare» (Woolf) y auditar una explicación de IA.','Un párrafo por enfoque, tres problemas comentados de la explicación automática (Nivel 3) y una decisión para el ensayo.',regular(
  ['Recoge el comentario de traducción e introduce Una habitación propia (1929).','Comenta cómo cruza Woolf ensayo argumentativo y ficción especulativa (porosidad de géneros).'],
  ['Sitúa el contraste entre enfoque formal/retórico y lectura hermenéutico-materialista.','Identifica objeto, procedimiento, evidencia y límite de cada enfoque.'],
- ['Guía la lectura de J1–J5 en el material local.','Aplica ambos enfoques a «Judith Shakespeare» citando localizadores exactos.'],
- ['Coordina la única auditoría crítica de IA del curso (Nivel 3).','Detecta y corrige los tres errores de la explicación automática del dossier usando J1–J5.'],
+ ['Guía la lectura de J1–J6 en el material local.','Aplica ambos enfoques a «Judith Shakespeare» citando localizadores exactos.'],
+ ['Coordina la única auditoría crítica de IA del curso (Nivel 3).','Encuentra al menos tres problemas en la explicación automática y justifica cada uno con J1–J6.'],
  ['Conecta el ejercicio con el esquema del ensayo y la 1.ª jornada de microclases.','Registra tu tesis provisional y tres evidencias en el hito Esquema del ensayo.'])),
  meeting(12,'miercoles','Microclases: comparar para enseñar','Hacer que el público compare evidencias y discuta sus interpretaciones.','1.ª jornada de microclases según turnos y guion revisado.',[
  stage(8,'Abrir la jornada','Recuerda criterios (25/35/25/15) y distribución de turnos.','Identifica qué evidencia observarás al participar como público.'),
@@ -155,7 +155,7 @@ export const encounters=[
  ['Introduce la tensión entre lo local, nacional, continental y mundial.','Distingue lugar de escritura, lugar de edición y lectores documentados.'],
  ['Contrasta Goethe/Eckermann (1827) con Borges («El escritor argentino y la tradición», 1951).','Examina apertura, jerarquías clásicas e irreverencia desde América Latina.'],
  ['Guía Ortiz Wallner, pp. 132–135, como circuito Sur–Sur (América Latina–India).','Registra mediadores, fechas y cambios de función del testimonio.'],
- ['Orienta el trabajo grupal de cartografía (revisión desde S7 o construcción completa en S13).','Elijan dos obras y dos criterios de escala, verificando cada dato en fuente real (Nivel 2).'],
+ ['Devuelve a cada grupo su mapa de la semana 7 o ayuda a empezarlo. Muestra con un ejemplo cómo cambia la escala al cambiar el criterio.','Elijan dos obras del mapa y dos criterios de escala. Comprueben cada dato en una fuente (Nivel 2).'],
  ['Delimita el cierre de la cartografía en la sesión 2.','Conserven los vínculos documentados y las conexiones «por investigar».'])),
  meeting(13,'miercoles','Cartografía de circulación y escalas','Cerrar un mapa verificable con escalas, asimetrías y límites.','Cartografía grupal única con mapa, comentario y fuentes.',regular(
  ['Recupera criterios de escala y fuentes de la sesión 1.','Comprueba que ningún dato sin fuente figure como vínculo probado.'],
@@ -167,16 +167,16 @@ export const encounters=[
  ['Recupera las primeras impresiones de «Pierre Menard, autor del Quijote».','Observa cómo el cuento adopta el formato de nota crítica (porosidad cuento–ensayo).'],
  ['Explica las cinco relaciones transtextuales de Genette (cap. I).','Distingue intertextualidad, metatextualidad e hipertextualidad con ejemplos concretos.'],
  ['Guía el contraste Cervantes (A1–B2), Montalvo (M1–M2) y Borges.','Contrasta la imitación estilística de Montalvo con el cambio de atribución en Borges.'],
- ['Presenta las dos modalidades de la Ficha 5 (analítica o micro-recreación C9).','Elige tu modalidad y selecciona pasajes y localizadores.'],
+ ['Presenta las dos modalidades de la Ficha 5 (análisis o recreación con explicación).','Elige tu modalidad y selecciona pasajes y localizadores.'],
  ['Delimita la redacción de la sesión 2 (Nivel 1 · Sin IA).','Guarda tus citas y una objeción posible para la Ficha 5.'])),
- meeting(14,'miercoles','Argumentar o recrear el diálogo entre textos','Redactar la Ficha 5 (modalidad analítica o micro-recreación con justificación).','Ficha 5 · borrador de 250–350 palabras; entrega revisada antes de la semana 15.',regular(
+ meeting(14,'miercoles','Argumentar o recrear el diálogo entre textos','Redactar la Ficha 5 (análisis, o recreación con explicación).','Ficha 5 · borrador de 250–350 palabras; entrega revisada en papel al inicio de la primera clase de la semana 15.',regular(
  ['Recupera localizadores y categorías de Genette.','Comprueba a qué voz pertenece cada afirmación en Cervantes, Montalvo y Borges.'],
  ['Modela cómo justificar una operación transtextual sin afirmar influencia inversa.','Revisa qué cambia al trasladar palabras o convenciones a otra época o género.'],
- ['Acompaña la redacción en papel de la Ficha 5 (Sin IA).','Redacta Modalidad A (análisis comparado) o Modalidad B (micro-recreación ~120 palabras + ~150 de justificación crítica).'],
+ ['Acompaña la redacción en papel de la Ficha 5 (Sin IA).','Redacta la modalidad que elegiste: A, análisis comparado; o B, recreación de unas 120 palabras y explicación de unas 150.'],
  ['Facilita revisión entre pares sobre precisión conceptual y límites.','Verifica que las referencias y el límite de la relación queden claros.'],
- ['Anticipa Antígona (Sófocles y Watanabe) para la semana 15.','Guarda el borrador para entregarlo limpio antes de la próxima semana.'])),
+ ['Anticipa Antígona (Sófocles y Watanabe) para la semana 15.','Guarda el borrador para entregarlo en limpio al inicio de la próxima clase.'])),
  meeting(15,'lunes','Tematología, teatro y relaciones entre medios','Comparar el derecho al duelo en Sófocles–Watanabe y extender el contraste a crónica y cine.','Matriz tematológica Sófocles–Watanabe, contraste entre medios y ajuste al ensayo.',[
- stage(10,'Abrir el motivo del duelo','Sitúa el hilo temático: el cuerpo insepulto y el derecho al duelo en teatro, crónica y cine.','Distingue tema amplio, motivo concreto y variación formal/histórica (Guillén).'),
+ stage(10,'Abrir el motivo del duelo','Sitúa el hilo temático: el cuerpo insepulto y el derecho al duelo en teatro, crónica y cine.','Distingue el tema amplio, el motivo concreto y lo que cambia en cada obra.'),
  stage(20,'Sófocles y Watanabe','Contrasta el enfrentamiento Antígona–Creonte (vv. 446–460) con la versión poético-teatral de José Watanabe (2000).','Observa el giro hacia la voz de Ismene y la porosidad entre poesía y teatro.'),
  stage(35,'Matriz tematológica','Acompaña la matriz de 4 puntos en el cuaderno.','Registra motivo, voz/género, variación histórica y límite sin equiparar Tebas y el Perú actual.'),
  stage(35,'Extensión entre medios','Proyecta Historia de un oso (10 min 30 s) y guía el contraste con Ataúd en llamas (pp. 41–43) bajo Rajewsky.','Compara palabra, imagen, música, silencios y teatrillo mecánico sin afirmar adaptación.'),
@@ -204,20 +204,20 @@ const a=(before,between,after)=>[
 ];
 export const autonomousPlan={
  1:a([0,'La introducción y el diagnóstico comienzan en clase; no exigen una lectura previa.'],[70,'Lee Palacio completo y Guillén, pp. 13–15; selecciona dos indicios.'],[50,'Consolida tu pregunta y tus localizadores a partir del contraste realizado.']),
- 2:a([75,'Lee Machado completo y Guillén, pp. 93–95 hasta cerrar el modelo C; recupera Palacio.'],[20,'Relee los pasajes elegidos y prepara una objeción.'],[25,'Revisa y cierra la Ficha 1 antes de la siguiente semana.']),
- 3:a([70,'Lee los fundamentos sobre Bloom y Bourdieu y las listas A/B del dossier.'],[20,'Lee la explicación de Guillory y consulta los registros C/D del dossier.'],[30,'Conserven las primeras obras y razones del equipo. Recuperen lecturas conocidas y detalles para justificar las elecciones; definan institución, público y propósito. No se exigen ocho libros nuevos completos en estas dos semanas.']),
+ 2:a([75,'Lee Machado completo y Guillén, pp. 93–95 hasta cerrar el modelo C; recupera Palacio.'],[20,'Relee los pasajes elegidos y prepara una objeción.'],[25,'Revisa la Ficha 1 para entregarla en papel al inicio de la primera clase de la semana 3.']),
+ 3:a([70,'Trae la ficha 1 en papel al inicio de la clase. Lee los fundamentos sobre Bloom y Bourdieu y las listas A/B del dossier.'],[20,'Lee la explicación de Guillory y consulta los registros C/D del dossier.'],[30,'Conserven las primeras obras y razones del equipo. Recuperen lecturas conocidas y detalles para justificar las elecciones; definan institución, público y propósito. No se exigen ocho libros nuevos completos en estas dos semanas.']),
  4:a([40,'Lee tipos de canon y repertorio; recupera tus notas y revisa los pasajes de las obras elegidas.'],[35,'Revisen la consigna y el ejemplo parcial de la sesión 4·2. Preparen reseñas, justificaciones y tres conceptos aplicados; organicen la comparación en un espacio propio.'],[45,'Conserven el producto presentado y sus fuentes. Recupera individualmente las decisiones útiles para tu ensayo, que es otro trabajo.']),
  5:a([75,'Examina los dos testimonios de Guamán Poma y lee Rivera, pp. 19–26.'],[20,'Relee el inicio de 962 [976]. Localiza un detalle que te ayude a revisar tu lectura del dibujo de la audiencia.'],[25,'Consolida el mapa de voces y su límite.']),
- 6:a([60,'Lee el estudio, pp. 84–87, que ya incluye Takina/Poema y ambas versiones.'],[30,'Relee el contraste con Guamán Poma y prepara tus localizadores.'],[30,'Revisa y entrega la versión final de la ficha 3 en papel antes de la siguiente semana.']),
- 7:a([60,'Lee la presentación y bloques delimitados de Martínez y la pieza de Esparza, pp. 41–43.'],[30,'Recuperen los registros de Miriam y Esparza. Vuelvan a la introducción de Martínez para el primero y a la nota de correspondencia del libro de Ruiz Agila para el segundo. Anoten qué vínculo acredita cada fuente.'],[30,'Conserva la cartografía inicial y explica sus límites.']),
+ 6:a([60,'Lee el estudio, pp. 84–87, que ya incluye Takina/Poema y ambas versiones.'],[30,'Relee el contraste con Guamán Poma y prepara tus localizadores.'],[30,'Revisa la ficha 3 para entregarla en papel al inicio de la primera clase de la semana 7.']),
+ 7:a([60,'Trae la ficha 3 en papel al inicio de la clase. Lee la presentación y bloques delimitados de Martínez y la pieza de Esparza, pp. 41–43.'],[30,'Recuperen los registros de Miriam y Esparza. Vuelvan a la introducción de Martínez para el primero y a la nota de correspondencia del libro de Ruiz Agila para el segundo. Anoten qué vínculo acredita cada fuente.'],[30,'Conserva la cartografía inicial y explica sus límites.']),
  8:a([45,'Elige dos objetos ya trabajados y recupera sus pasajes; no hay lectura nueva.'],[30,'Ordena las notas y localizadores para la sumativa en aula.'],[45,'Revisa el procedimiento utilizado y organiza tus materiales para las siguientes relecturas.']),
  9:a([80,'Durante la primera lectura de Carrington y Bierce registra tus expectativas antes del desenlace y los indicios que las ponen a prueba. Después lee el dossier de hermenéutica.'],[15,'Relee uno de tus pasajes. Anota otra manera de interpretarlo y señala qué detalle del cuento apoya esa lectura.'],[25,'Consolida la hipótesis revisada y justifica qué cambias, precisas o mantienes.']),
- 10:a([55,'Lee el dossier de recepción y la selección local de Ibsen (finales 1879 y 1880 y carta I3).'],[25,'Distingue qué evidencia necesita cada afirmación sobre horizonte histórico, espectador implícito y reacción personal.'],[40,'Revisa la Ficha 4 en papel (250–350 palabras, Sin IA) para entregarla al inicio de la semana 11.']),
- 11:a([40,'Trae la ficha 4 en papel al inicio de la clase. Lee en el material local las versiones de El puerto y el manual, pp. 133–136 (antes de «Transducción»).'],[40,'Desarrolla tres diferencias con sus efectos en el poema y una duda sobre el francés.'],[40,'Revisa el comentario de traducción (350–450 palabras, Sin IA) para entregarlo al inicio de la semana 12.']),
- 12:a([45,'Trae el comentario de traducción en papel al inicio de la clase. Lee «Judith Shakespeare» (Virginia Woolf, J1–J5) en el material local.'],[40,'Prepara o revisa la microclase según tu turno.'],[35,'Consolida el esquema de tu ensayo final en el espacio digital.']),
- 13:a([50,'Lee la selección de Goethe (1827) y el recorte de Borges («El escritor argentino y la tradición»).'],[25,'Reúne las fuentes verificables de tu cartografía grupal; Ortiz Wallner se trabaja en aula.'],[45,'Cierra la cartografía grupal (entrega única) e inicia «Pierre Menard» para la semana 14.']),
- 14:a([65,'Termina «Pierre Menard», lee los recortes locales de Cervantes y Montalvo y el cap. I de Genette (pp. 9–17).'],[20,'Elige modalidad analítica o micro-recreación (C9) y ordena tus localizadores.'],[35,'Revisa y entrega la Ficha 5 en papel (250–350 palabras, Sin IA) antes de la semana 15.']),
- 15:a([45,'Lee Sófocles (Antígona, vv. 446–460) y la selección docente de José Watanabe; retoma Ataúd en llamas (pp. 41–43).'],[40,'Avanza el borrador del ensayo y prepara la microclase solo si corresponde a tu turno.'],[35,'Revisa tesis, evidencia y objeción en tu borrador digital antes de la defensa.']),
+ 10:a([55,'Lee el dossier de recepción y la selección de Ibsen: los dos finales, la carta y las reacciones de Múnich y Berlín (I1–I5).'],[25,'Elige un detalle de cada final y la reacción que usarás en la Ficha 4. Comprueba sus localizadores.'],[40,'Revisa la Ficha 4 (250–350 palabras, a mano y sin IA) para entregarla en papel al inicio de la primera clase de la semana 11.']),
+ 11:a([40,'Trae la ficha 4 en papel al inicio de la clase. Lee en el material local las versiones de El puerto y el manual, pp. 133–136 (antes de «Transducción»).'],[40,'Desarrolla tres diferencias con sus efectos en el poema y una duda sobre el francés.'],[40,'Revisa el comentario de traducción (350–450 palabras, Sin IA) para entregarlo en papel al inicio de la primera clase de la semana 12.']),
+ 12:a([45,'Trae el comentario de traducción en papel al inicio de la clase. Lee «Judith Shakespeare» (Virginia Woolf, J1–J6) en el material local.'],[40,'Prepara o revisa la microclase según tu turno.'],[35,'Consolida el esquema de tu ensayo final en el espacio digital.']),
+ 13:a([45,'Lee la selección de Goethe (1827) y el recorte de Borges («El escritor argentino y la tradición»).'],[20,'Reúne las fuentes verificables de tu cartografía grupal; Ortiz Wallner se trabaja en aula.'],[55,'Empieza a leer «Pierre Menard, autor del Quijote» y anota quién habla y qué opina de Menard (30 min). Escribe el primer párrafo de tu ensayo en el borrador digital: tu tesis y un pasaje que la apoye (25 min).']),
+ 14:a([60,'Termina «Pierre Menard», lee los recortes locales de Cervantes y Montalvo y el cap. I de Genette (pp. 9–17).'],[25,'Confirma tu modalidad (análisis o recreación) y ordena tus localizadores. Añade al borrador del ensayo un segundo párrafo, breve, con un pasaje de tu otro objeto.'],[35,'Revisa la Ficha 5 (250–350 palabras, a mano y sin IA) para entregarla en papel al inicio de la primera clase de la semana 15.']),
+ 15:a([45,'Trae la ficha 5 en papel al inicio de la clase. Lee Sófocles (Antígona, vv. 446–460) y la selección docente de José Watanabe; retoma Ataúd en llamas (pp. 41–43).'],[40,'Avanza el borrador del ensayo y prepara la microclase solo si corresponde a tu turno.'],[35,'Revisa tesis, evidencia y objeción en tu borrador digital antes de la defensa.']),
  16:a([70,'Revisa ensayo, referencias y consigna; organiza la defensa con pasajes ya trabajados.'],[35,'Completa atribuciones, autoevaluación y revisiones para el cierre.'],[15,'Conserva la entrega y el respaldo del cuaderno; no hay corpus nuevo.'])
 };
 // Reservation only: assigning actual turns waits for the lecturer's cohort information.

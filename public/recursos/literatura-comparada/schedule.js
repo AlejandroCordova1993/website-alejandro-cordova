@@ -27,8 +27,8 @@ export const weeks=[
   },
   {
     "week": 6,
-    "title": "Oralitura lengua y autorrepresentación",
-    "description": "Docencia: oralitura, autorrepresentación indígena contemporánea y versiones lingüísticas. En clase se lee el fragmento de Kowii sobre palabra y diálogo. Práctica: comparar la voz y el destinatario en la crónica de Guamán Poma y en «Takina/Poema». En la sesión 2 se redacta el borrador de la ficha 3. Autónomo: leer a Brígido-Corachán y Domínguez, pp. 84–87, incluido el poema de la p. 85. Evidencia: cada estudiante revisa y entrega en papel la ficha 3 de 250–350 palabras antes de la semana 7. En la semana 7 comienza la cartografía grupal."
+    "title": "Oralitura, lengua y autorrepresentación",
+    "description": "Docencia: oralitura, autorrepresentación indígena contemporánea y versiones lingüísticas. En clase se lee el fragmento de Kowii sobre palabra y diálogo. Práctica: comparar la voz y el destinatario en la crónica de Guamán Poma y en «Takina/Poema». En la sesión 2 se redacta el borrador de la ficha 3. Autónomo: leer a Brígido-Corachán y Domínguez, pp. 84–87, incluido el poema de la p. 85. Evidencia: cada estudiante revisa la ficha 3 de 250–350 palabras y la entrega en papel al inicio de la primera clase de la semana 7. En la semana 7 comienza la cartografía grupal."
   },
   {
     "week": 7,
@@ -48,7 +48,7 @@ export const weeks=[
   {
     "week": 10,
     "title": "Recepción y límites de la lectura",
-    "description": "Docencia: horizonte de expectativas en Jauss, lector/espectador implícito en Iser y límites interpretativos en Eco. Práctica: contraste teatral de los dos finales de Casa de muñecas de Ibsen (1879 vs. 1880) y carta a Nationaltidende, junto al caso Tess del manual (pp. 120–122) en aula. Autónomo: dossier de recepción, selección de Ibsen y Ficha 4 (alternativa en Biblioteca: Avellaneda/Cervantes). Evidencia: distinguir horizonte histórico, espectador implícito y respuesta personal."
+    "description": "Docencia: horizonte de expectativas en Jauss, lector/espectador implícito en Iser y límites interpretativos en Eco. Práctica: contraste teatral de los dos finales de Casa de muñecas de Ibsen (1879 y 1880), carta a Nationaltidende y reacciones documentadas de Múnich y Berlín, junto al caso Tess del manual (pp. 120–122) en aula. Autónomo: dossier de recepción, selección de Ibsen y Ficha 4 (alternativa en Biblioteca: Avellaneda/Cervantes). Evidencia: distinguir horizonte histórico, espectador implícito y respuesta personal."
   },
   {
     "week": 11,
@@ -58,17 +58,17 @@ export const weeks=[
   {
     "week": 12,
     "title": "Métodos, ensayo y auditoría de IA",
-    "description": "Docencia: contrastar enfoque formal/retórico y hermenéutica materialista o de género, porosidad entre ensayo y ficción especulativa, y hermenéutica aplicada a problemáticas actuales con Virginia Woolf («Judith Shakespeare», Una habitación propia). Práctica: matriz de dos métodos + auditoría crítica de una explicación generada por IA (Nivel 3); primera jornada de microclases. Autónomo: lectura breve de Woolf (J1–J5), preparación de microclase y esquema del ensayo."
+    "description": "Docencia: contrastar enfoque formal/retórico y hermenéutica materialista o de género, porosidad entre ensayo y ficción especulativa, y hermenéutica aplicada a problemáticas actuales con Virginia Woolf («Judith Shakespeare», Una habitación propia). Práctica: matriz de dos métodos + auditoría crítica de una explicación generada por IA (Nivel 3); primera jornada de microclases. Autónomo: lectura breve de Woolf (J1–J6), preparación de microclase y esquema del ensayo."
   },
   {
     "week": 13,
     "title": "Literatura mundial y mapas literarios",
-    "description": "Docencia: Weltliteratur en Goethe (1827), tradición y escalas en Borges («El escritor argentino y la tradición», 1951) y circuitos Sur–Sur en Ortiz Wallner (pp. 132–135). Práctica: cartografía grupal de circulación y escalas (revisa el mapa de la semana 7 si existe, o se construye completa y autónoma en la semana 13). Autónomo: Goethe, selección de Borges e inicio de «Pierre Menard». Evidencia: cartografía grupal única con escalas, fuentes y límites."
+    "description": "Docencia: Weltliteratur en Goethe (1827), tradición y escalas en Borges («El escritor argentino y la tradición», 1951) y circuitos Sur–Sur en Ortiz Wallner (pp. 132–135). Práctica: cartografía grupal de circulación y escalas (retoma el mapa de la semana 7). Autónomo: Goethe, selección de Borges e inicio de «Pierre Menard». Evidencia: cartografía grupal única con escalas, fuentes y límites."
   },
   {
     "week": 14,
     "title": "Intertextualidad, reescritura y recreación",
-    "description": "Docencia: relaciones transtextuales con Genette y porosidad cuento–ensayo. Práctica: diálogo España–Ecuador–Argentina entre Cervantes (Quijote I, IX), Juan Montalvo (Capítulos que se le olvidaron a Cervantes) y Borges («Pierre Menard»). Autónomo: terminar Borges, recortes de Cervantes y Montalvo, capítulo I de Genette y Ficha 5 (modalidad analítica o micro-recreación breve C9 con justificación crítica)."
+    "description": "Docencia: relaciones transtextuales con Genette y porosidad cuento–ensayo. Práctica: diálogo España–Ecuador–Argentina entre Cervantes (Quijote I, IX), Juan Montalvo (Capítulos que se le olvidaron a Cervantes) y Borges («Pierre Menard»). Autónomo: terminar Borges, recortes de Cervantes y Montalvo, capítulo I de Genette y Ficha 5 (análisis, o recreación con explicación)."
   },
   {
     "week": 15,
@@ -140,7 +140,7 @@ export const minimumContents=[
     "module": 3,
     "title": "La hermenéutica Literaria: Teoría de la recepción",
     "weeks": "10",
-    "evidence": "Distinguir Jauss, Iser y Eco contrastando los dos finales de Casa de muñecas de Ibsen (1879–1880) y su carta pública."
+    "evidence": "Distinguir Jauss, Iser y Eco contrastando los dos finales de Casa de muñecas de Ibsen (1879–1880), su carta pública y dos reacciones del público de 1880."
   },
   {
     "module": 3,
@@ -170,7 +170,7 @@ export const minimumContents=[
     "module": 4,
     "title": "Intertextualidad: diálogos entre textos de diferentes escalas (continental y nacional y local).",
     "weeks": "14",
-    "evidence": "Ficha 5 (analítica o micro-recreación C9): diálogo España–Ecuador–Argentina entre Cervantes, Montalvo y Borges con Genette."
+    "evidence": "Ficha 5 (análisis o recreación con explicación): diálogo España–Ecuador–Argentina entre Cervantes, Montalvo y Borges con Genette."
   },
   {
     "module": 4,

@@ -1,9 +1,10 @@
-import {activityFromHash} from './activities.js?v=lc-69cd586a0ccf';
-import {taskNotes,courseModules,unitActivities} from './curriculum.js?v=lc-69cd586a0ccf';
-import {workDestination} from './class-flow.js?v=lc-69cd586a0ccf';
+import {activityFromHash} from './activities.js?v=lc-f16a8bea1759';
+import {taskNotes,courseModules,unitActivities} from './curriculum.js?v=lc-f16a8bea1759';
+import {workDestination} from './class-flow.js?v=lc-f16a8bea1759';
+import {temas,clavesTema,paginasDe,temaPorNumero} from './temas.js?v=lc-f16a8bea1759';
 export const STORAGE_KEY='lc-cuaderno-v1';
 export const fields=['hypothesis','evidenceA','locatorA','evidenceB','locatorB','difference','objection','argument','revision','revisionReason','translation','initialTranslation','title','question','corpus','method','mediation','credits','reflection','intro','student','deliveryDate','defense','selfAssessment','preparation'];
-export const notebookKeys=['intro','1-A','2-A','2-B','3-A','3-B','3-traduccion','4-A','4-B','proyecto','2-oralitura','3-hermeneutica','4-intertexto','4-medios','ensayo','2-ampliacion',...Object.keys(taskNotes)];
+export const notebookKeys=['intro','1-A','2-A','2-B','3-A','3-B','3-traduccion','4-A','4-B','proyecto','2-oralitura','3-hermeneutica','4-intertexto','4-medios','ensayo','2-ampliacion',...Object.keys(taskNotes),...clavesTema];
 export function freshState(){return {version:1,updatedAt:null,routes:{2:'A',3:'A',4:'A'},notes:{},relations:[],relationDraft:null,delivery:{annexes:[],includeMap:false,includeAssessment:false},completed:[],modified:[],reviewedAt:{},reviewedModules:[],lastLocation:'#introduccion'};}
 export function validateState(input){
  if(!input||typeof input!=='object'||Array.isArray(input)||input.version!==1)throw new Error('El archivo no es un respaldo compatible del cuaderno.');
@@ -30,7 +31,7 @@ export function validateState(input){
  if(Array.isArray(input.modified))clean.modified=[...new Set(input.modified.filter(k=>clean.completed.includes(k)))];
  if(Array.isArray(input.reviewedModules))clean.reviewedModules=[...new Set(input.reviewedModules.filter(n=>[1,2,3,4].includes(n)))];
  for(const key of notebookKeys)if(typeof input.reviewedAt?.[key]==='string'&&Number.isFinite(Date.parse(input.reviewedAt[key])))clean.reviewedAt[key]=input.reviewedAt[key];
- if(typeof input.lastLocation==='string'&&/^#(introduccion|proyecto|ampliacion|semana\/(?:[1-9]|1[0-6])(?:\/[12])?|modulo\/[1-4]\/(orientar|leer|comparar|traduccion|argumentar|revisar))$/.test(input.lastLocation))clean.lastLocation=input.lastLocation;
+ if(typeof input.lastLocation==='string'&&/^#(introduccion|proyecto|dar-clase|comparacion|(?:notas\/tema-|tema\/)(?:[1-9]|1[0-6])|ampliacion|semana\/(?:[1-9]|1[0-6])(?:\/[12](?:\/(?:teoria|lecturas|actividad|todo))?)?|modulo\/[1-4]\/(orientar|leer|comparar|traduccion|argumentar|revisar))$/.test(input.lastLocation))clean.lastLocation=input.lastLocation;
  if(activityFromHash(input.lastLocation))clean.lastLocation=input.lastLocation;
  if(typeof input.updatedAt==='string')clean.updatedAt=input.updatedAt;
  return clean;
@@ -62,8 +63,10 @@ export function fileName(kind,date=new Date()){const p=n=>String(n).padStart(2,'
 const fieldNames={hypothesis:'Hipótesis inicial',evidenceA:'Evidencia A',locatorA:'Fuente y localizador A',evidenceB:'Evidencia B',locatorB:'Fuente y localizador B',difference:'Diferencia relevante',objection:'Objeción',argument:'Argumento',revision:'Hipótesis revisada',revisionReason:'Qué cambió y por qué',translation:'Comentario de traducción',initialTranslation:'Observación inicial de traducción',title:'Título',question:'Pregunta',corpus:'Corpus',method:'Decisiones del método',mediation:'Consigna didáctica',credits:'Créditos individuales',reflection:'Reflexión final',intro:'Primer problema comparativo',student:'Nombre del estudiante',deliveryDate:'Fecha de entrega',defense:'Guion de defensa oral',selfAssessment:'Autoevaluación con la rúbrica'};
 const keyNames={intro:'Introducción','1-A':'M1 · Palacio / Machado','2-A':'M2 · Arguedas / Guamán Poma','2-B':'M2 · Sor Juana / Castellanos','3-A':'M3 · Relectura Palacio / Machado','3-B':'M3 · Borges / Cervantes','3-traduccion':'M3 · Un puerto, dos traducciones','4-A':'M4 · Guamán Poma / Falco','4-B':'M4 · Memoria y medios',proyecto:'Libro-invento'};
 for(const k of ['2-A','2-B','3-A','3-B','4-A','4-B','proyecto'])keyNames[k]+=' · versión anterior';
-Object.assign(keyNames,{'2-ampliacion':'Ampliación · Sor Juana / Castellanos','2-oralitura':'M2 · Guamán Poma / Chikangana','3-hermeneutica':'M3 · Carrington / Bierce','4-intertexto':'M4 · Cervantes / Borges','4-medios':'M4 · Memoria y medios (una crónica)',ensayo:'Ensayo final'},Object.fromEntries(Object.entries(taskNotes).map(([k,t])=>[k,t.title])));
+Object.assign(keyNames,{'2-ampliacion':'Ampliación · Sor Juana / Castellanos','2-oralitura':'M2 · Guamán Poma / Chikangana','3-hermeneutica':'M3 · Carrington / Bierce','4-intertexto':'M4 · Cervantes / Borges','4-medios':'M4 · Memoria y medios (una crónica)',ensayo:'Ensayo final'},Object.fromEntries(Object.entries(taskNotes).map(([k,t])=>[k,t.title])),Object.fromEntries(temas.map(t=>[clavesTema[t.n-1],`Tema ${t.n}. ${t.corto}`])));
+const temaDeClave=key=>temaPorNumero[String(key).match(/^tema-(\d+)$/)?.[1]];
 export function fieldLabel(key,field){
+ const tema=temaDeClave(key);if(tema)return paginasDe(tema).find(([f])=>f===field)?.[1]||fieldNames[field];
  if(field==='preparation')return 'Preparación conservada por separado';
  if(key==='2-cartografia'&&field==='student')return 'Integrantes del grupo';
  if(taskNotes[key])return ({argument:'Mi desarrollo',revisionReason:'Cambios y decisiones de revisión'})[field]||fieldNames[field];
@@ -74,7 +77,7 @@ export function exportMarkdown(state){
  let out='# Mi cuaderno de Literatura Comparada\n\nExportado: '+new Date().toLocaleDateString('es')+'\n\n';
  const section=(key,archived=false)=>{
   const entries=Object.entries(state.notes[key]||{}).filter(([,v])=>v.trim());if(!entries.length)return '';
-  return '## '+keyNames[key]+' · '+(archived?'Archivada':workStatus(state,key))+'\n\n'+entries.map(([k,v])=>'### '+fieldLabel(key,k)+'\n\n'+v+'\n\n').join('');
+  return '## '+keyNames[key]+(temaDeClave(key)?'':' · '+(archived?'Archivada':workStatus(state,key)))+'\n\n'+entries.map(([k,v])=>'### '+fieldLabel(key,k)+'\n\n'+v+'\n\n').join('');
  };
  for(const key of notebookKeys.filter(k=>!archivedKeys.includes(k)))out+=section(key);
  if(state.relationDraft)out+='## Relación pendiente de registrar\n\n'+state.relationDraft.from+' → '+state.relationDraft.to+'\n\n'+state.relationDraft.evidence+'\n\n';

@@ -1,6 +1,6 @@
 // Brief instructions for the remaining course. Existing note keys and products
 // stay in class-flow/session-learning; weeks 1 and 2 keep their current wording.
-import {paperSessionGuides} from './paper-activities.js?v=lc-69cd586a0ccf';
+import {paperSessionGuides} from './paper-activities.js?v=lc-f16a8bea1759';
 const briefs={
  "3/1":{...paperSessionGuides["3/1"],hint:"Formen el equipo e inicien sus dos selecciones."},
  "3/2":{...paperSessionGuides["3/2"],hint:"Distingue la disponibilidad del texto de las ayudas para aprender a interpretarlo."},
@@ -49,7 +49,7 @@ const briefs={
    'Si analizas una relación de poder, identifícala con un detalle. Señala qué afirmación tuya cuestionaría otro lector y responde con el pasaje.',
    'Explica un límite que afecte a tu argumento y revisa las referencias antes de entregar la ficha.'
   ],
-  result:'Una ficha 3 de 250–350 palabras. Revisa y entrega la ficha escrita a mano antes de la siguiente semana, como indique el docente. Conserva la preparación en tu cuaderno.',
+  result:'Una ficha 3 de 250–350 palabras. Entrega la versión revisada, escrita a mano, al inicio de la primera clase de la semana 7. Conserva la preparación en tu cuaderno.',
   label:'Mi ficha 3 · Guamán Poma / Chikangana',
   hint:'Relaciona los dos pasajes; explica la diferencia y responde una objeción dentro del mismo argumento.',
   check:'Cada afirmación sobre una voz, una lengua o una relación de poder necesita un apoyo identificable.'
@@ -128,25 +128,25 @@ const briefs={
  },
  '10/1':{
   steps:[
-   'Lee en el material local los dos finales de Casa de muñecas (1879 y 1880, I1–I2) y la carta de Ibsen a Nationaltidende (I3).',
-   'Registra qué expectativa histórica motivó el cambio de 1880 (Jauss) y qué operación distinta pide cada cierre al espectador implícito (Iser).',
-   'Examina en aula el caso Tess del manual (pp. 120–122) como relato mediado y sepáralo de tu respuesta personal.'
+   'Lee los dos finales de Casa de muñecas (I1 e I2) y anota un detalle de cada uno: qué ve o escucha el espectador y qué debe imaginar.',
+   'Lee las reacciones de Múnich (I4) y Berlín (I5). Anota quién cuenta cada una, qué final vio ese público y cómo respondió. Aparte, escribe tu reacción y lo que dice Ibsen en su carta (I3).',
+   'En clase, lee el caso Tess del manual (pp. 120–122). Distingue lo que ocurrió en el aula de lo que cuenta quien lo narra.'
   ],
-  result:'Registros de Ibsen (I1–I3) listos para preparar la ficha 4 en la sesión 2.',
+  result:'Un detalle de cada final y una reacción documentada, con sus localizadores, para escribir la ficha 4 en la sesión 2.',
   label:'Mis registros de Ibsen (1879–1880)',
-  hint:'Separa horizonte histórico (Jauss), operación escénica (Iser) y reacción personal.',
-  check:'Los documentos de 1880 no prueban por sí solos la opinión de todo el público europeo.'
+  hint:'Separa lo que muestra la escena, lo que cuentan los testimonios y lo que te pareció a ti.',
+  check:'Cada reacción lleva el nombre de quien la cuenta y la ciudad donde ocurrió.'
  },
  '10/2':{
   steps:[
-   'Recupera tus registros de I1, I2 e I3 (o de la alternativa Avellaneda/Cervantes).',
-   'Redacta a mano 250–350 palabras (Sin IA) contrastando los dos finales y la carta de Ibsen con localizadores exactos.',
-   'Distingue horizonte histórico, espectador implícito y respuesta personal, y declara el límite de las fuentes (Eco).'
+   'Elige un detalle de cada final (I1 e I2). Explica qué ve o escucha el espectador y qué debe imaginar (Iser).',
+   'Elige una reacción documentada, de Múnich (I4) o de Berlín (I5). Explica qué esperaba del teatro ese público (Jauss).',
+   'Termina con una afirmación que estas fuentes no permiten hacer (Eco).'
   ],
-  result:'Una ficha 4 de 250–350 palabras. Entrégala revisada en papel al inicio de la primera clase de la semana 11.',
+  result:'Una ficha 4 de 250–350 palabras, a mano y sin IA. Entrégala revisada en papel al inicio de la primera clase de la semana 11.',
   label:'Mi ficha 4 · Ibsen y recepción',
-  hint:'Contrasta I1, I2 e I3 separando horizonte histórico, escena y opinión personal.',
-  check:'No atribuyas la presión de unos teatros alemanes a todo el público del siglo XIX.'
+  hint:'Un detalle de cada final, una reacción documentada de 1880 y un límite de las fuentes.',
+  check:'Lo que ocurrió en una función no describe a todo el público del siglo XIX.'
  },
  '11/1':{
   steps:[
@@ -172,14 +172,15 @@ const briefs={
  },
  '12/1':{
   steps:[
-   'Lee «Judith Shakespeare» de Virginia Woolf (J1–J5) en el material local.',
-   'Aplica dos enfoques (formal/retórico y hermenéutico-materialista) en un párrafo cada uno, citando localizadores J1–J5.',
-   'Audita la explicación generada por IA del material (Nivel 3): corrige sus tres fallos con J1–J5 y traslada una decisión al ensayo.'
+   'Enfoque formal: elige dos rasgos de la voz o de la estructura, como el paralelo entre los dos hermanos, y explica qué efecto tienen en el argumento de Woolf.',
+   'Enfoque hermenéutico-materialista: señala qué condiciones de escuela, familia o trabajo separan a los dos hermanos y cita el pasaje que lo muestra.',
+   'Audita la explicación automática del material (Nivel 3). Encuentra al menos tres problemas y cita el localizador que permite discutir cada uno. Reescribe una frase para que diga solo lo que el texto permite afirmar.',
+   'Escribe una decisión que te sirva para el esquema de tu ensayo: qué enfoque usarás o qué afirmación tendrás que comprobar.'
   ],
   result:'Matriz de dos métodos + auditoría crítica de IA en tu cuaderno; práctica para el ensayo, sin ficha adicional.',
   label:'Mi matriz de métodos y auditoría de IA',
-  hint:'Un párrafo por enfoque + corrección documentada de los tres errores de la IA.',
-  check:'Distingue ficción especulativa de biografía real y respalda cada corrección con J1–J5.'
+  hint:'Un párrafo por enfoque y al menos tres problemas de la explicación automática, con sus localizadores.',
+  check:'Cada problema lleva las palabras exactas de la explicación y el localizador que permite discutirlas.'
  },
  '12/2':{
   steps:[
@@ -195,11 +196,11 @@ const briefs={
  },
  '13/1':{
   steps:[
-   'Contrasta Goethe (1827), Borges («El escritor argentino y la tradición») y Ortiz Wallner (pp. 132–135).',
-   'Definan dos criterios de escala (por ejemplo, lugar de edición y lengua/traducción) sobre dos obras elegidas.',
-   'Si existe mapa de S7, elijan qué vínculos revisarán; si comienzan en S13, registren mediadores y fuentes reales.'
+   'Traigan el mapa de la semana 7 y elijan dos de sus obras. El grupo que no lo tenga empieza hoy con dos obras del curso.',
+   'Acuerden dos criterios de escala y aplíquenlos a las dos obras. Por ejemplo, «La oralitura», de Chikangana, es nacional si miran dónde se publicó (Bogotá) y continental si miran los pueblos que reúne.',
+   'Con una idea de Goethe, de Borges o de Ortiz Wallner, expliquen qué deja ver uno de esos criterios y qué deja fuera. Anoten la fuente de cada dato.'
   ],
-  result:'Criterios de escala y fuentes verificables listos para cerrar la cartografía grupal en la sesión 2.',
+  result:'Dos obras, dos criterios de escala y las fuentes de cada dato, en las notas del grupo. En la sesión 2 pasarán todo al mapa.',
   label:'Mis criterios de escala para la cartografía',
   hint:'Distingue dónde se escribe una obra, dónde se edita y qué circulación documentan las fuentes.',
   check:'Verifica cada dato en fuente real (Nivel 2) antes de incorporarlo al mapa.'
@@ -217,31 +218,33 @@ const briefs={
  },
  '14/1':{
   steps:[
-   'Lee Cervantes (A1–B2), Montalvo (M1–M2), «Pierre Menard» de Borges y Genette (cap. I).',
-   'Distingue mediadores ficticios, imitación estilística (Montalvo) y cita/comentario del narrador (Borges).',
-   'Elige modalidad analítica (A) o micro-recreación con justificación crítica (B) para tu Ficha 5.'
+   'En Cervantes (A1–B2), anota quién encuentra el manuscrito, quién lo escribió según el relato y quién lo traduce. Copia la frase sobre la historia (B2).',
+   'En «Pierre Menard», busca esa misma frase. Borges la copia: es una cita (intertextualidad). Después el narrador opina sobre ella: es un comentario (metatextualidad). Anota unas palabras de cada cosa.',
+   'En Montalvo (M1–M2), subraya dos rasgos que suenen a Cervantes. Montalvo escribe páginas nuevas con ese estilo: es una imitación (hipertextualidad).',
+   'Elige la modalidad de tu Ficha 5: A, analizar cómo otros retoman el Quijote; o B, recrear un pasaje y explicar lo que hiciste.'
   ],
-  result:'Pasajes, categorías de Genette y modalidad elegida; redactarás la ficha 5 en la sesión 2.',
+  result:'Una cita, un comentario y dos rasgos de imitación, con sus localizadores, y la modalidad elegida; redactarás la ficha 5 en la sesión 2.',
   label:'Mi comparación inicial Cervantes / Montalvo / Borges',
   hint:'Separa cita, comentario e imitación estilística en el eje España–Ecuador–Argentina.',
   check:'La relectura posterior no demuestra influencia histórica inversa sobre Cervantes.'
  },
  '14/2':{
   steps:[
-   'Recupera tus pasajes y categorías de Genette de la sesión anterior.',
-   'Redacta a mano 250–350 palabras (Sin IA): Modalidad A (análisis Cervantes–Montalvo–Borges con objeción) o Modalidad B (micro-recreación ~120 palabras + ~150 de justificación crítica).',
-   'Revisa localizadores, contexto y límite antes de entregar.'
+   'Modalidad A, analizar: explica cómo Montalvo y Borges retoman a Cervantes. Usa un pasaje de cada autor, nombra al menos dos operaciones de Genette, responde a una objeción y señala un límite.',
+   'Modalidad B, recrear: reescribe un pasaje del Quijote en otra época, voz o género (unas 120 palabras). Después explica en unas 150 palabras qué conservaste, qué cambiaste y qué operación de Genette realizaste.',
+   'Revisa los localizadores y comprueba que no afirmas que Montalvo o Borges influyeron en Cervantes, que escribió mucho antes.'
   ],
-  result:'Una ficha 5 de 250–350 palabras (analítica o micro-recreación C9). Entrégala revisada en papel antes de la semana 15.',
+  result:'Una ficha 5 de 250–350 palabras, a mano y sin IA, en la modalidad A o B. Entrégala revisada en papel al inicio de la primera clase de la semana 15.',
   label:'Mi ficha 5 · Cervantes / Montalvo / Borges',
   hint:'Aplica Genette con pasajes localizados y límite explícito.',
   check:'Conserva diferencias históricas y declara la operación transtextual con precisión.'
  },
  '15/1':{
   steps:[
-   'Compara a Sófocles y José Watanabe en cuatro apartados. Examina el motivo del duelo, la voz de Ismene y la relación entre poesía y teatro, la variación histórica y un límite de la comparación.',
-   'Observa Historia de un oso y compáralo con Ataúd en llamas (pp. 41–43) distinguiendo recursos verbales, visuales y sonoros (Rajewsky).',
-   'Anota un ajuste concreto para pulir tu borrador digital del ensayo.'
+   'Lee el pasaje de Sófocles y la selección de Watanabe. Copia de cada obra unas palabras sobre la prohibición de enterrar a Polinices y di quién habla.',
+   'Completa la matriz con una o dos frases por apartado: qué se reclama; quién habla y en qué género; qué cambia entre Atenas y el Perú del año 2000; y un límite de la comparación.',
+   'Contraste breve: vean Historia de un oso. En dos o tres líneas, compara una imagen o un sonido que muestre una ausencia con un detalle de la pieza de Esparza (Ataúd en llamas, pp. 41–43).',
+   'Marca en el borrador de tu ensayo un párrafo que puedas mejorar con lo que observaste hoy.'
   ],
   result:'Matriz tematológica Sófocles–Watanabe y contraste entre medios en tu cuaderno; no añaden otra ficha evaluada.',
   label:'Mi matriz tematológica · Sófocles / Watanabe',

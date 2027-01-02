@@ -1,10 +1,13 @@
-import {activityByKey,activityFromHash,activityHref} from './activities.js?v=lc-69cd586a0ccf';
-import {encounters,autonomousPlan} from './encounters.js?v=lc-69cd586a0ccf';
-import {weeklyReadings} from './journey.js?v=lc-69cd586a0ccf';
+import {activityByKey,activityFromHash,activityHref} from './activities.js?v=lc-f16a8bea1759';
+import {encounters,autonomousPlan} from './encounters.js?v=lc-f16a8bea1759';
+import {weeklyReadings} from './journey.js?v=lc-f16a8bea1759';
 
 export const classHref=e=>`#semana/${e.week}/${e.day==='lunes'?1:2}`;
+// The open tab is part of the address, so Back and reload return to it: #semana/10/2/actividad.
+export const classTabs=['teoria','lecturas','actividad','todo'];
+export function classTabFromHash(hash){const tab=String(hash).match(/^#semana\/\d+\/[12]\/(\w+)$/)?.[1];return classTabs.includes(tab)?tab:'teoria';}
 export function classFromHash(hash){
- const match=String(hash).match(/^#semana\/(\d+)(?:\/([12]))?$/);
+ const match=String(hash).match(/^#semana\/(\d+)(?:\/([12])(?:\/(?:teoria|lecturas|actividad|todo))?)?$/);
  return match?encounters.find(e=>e.week===Number(match[1])&&e.day===(match[2]==='2'?'miercoles':'lunes'))||null:null;
 }
 // All encounters reuse the existing note keys. A class is a view of the work,
@@ -63,12 +66,12 @@ export function classReadingGroups(e){
 export function resumeHref(state){
  const hash=state.lastLocation;
  if(activityFromHash(hash))return hash;
- if(classFromHash(hash))return classHref(classFromHash(hash));
+ if(classFromHash(hash)){const tab=classTabFromHash(hash);return classHref(classFromHash(hash))+(tab==='teoria'?'':'/'+tab);}
  if(/^#modulo\/[1-4]\//.test(hash))return classHref(encounters[(Number(hash.split('/')[1])-1)*8]);
  return ['#proyecto','#ampliacion'].includes(hash)?hash:'#introduccion';
 }
 const workClasses={intro:[1,1],'1-A':[2,2],'1-canon':[4,2],'2-oralitura':[6,2],'2-cartografia':[13,2],'2-sumativa':[8,2],'3-hermeneutica':[9,2],'3-recepcion':[10,2],'3-traduccion':[11,2],'3-metodos':[12,1],'3-microclase':[12,2],'4-intertexto':[14,2],'4-temas':[15,1],'4-medios':[15,1]};
-export const fichaTitles={'1-A':'Ficha 1 · Palacio / Machado','1-canon':'Dos selecciones de lectura: personal e institucional','2-oralitura':'Ficha 3 · Guamán Poma / Chikangana','3-recepcion':'Ficha 4 · Recepción y límites','4-intertexto':'Ficha 5 · Cervantes / Borges'};
+export const fichaTitles={'1-A':'Ficha 1 · Palacio / Machado','1-canon':'Dos selecciones de lectura: personal e institucional','2-oralitura':'Ficha 3 · Guamán Poma / Chikangana','3-recepcion':'Ficha 4 · Recepción y límites','4-intertexto':'Ficha 5 · Cervantes, Montalvo y Borges'};
 export function workDestination(key,fallback){
  if(activityByKey[key])return {href:activityHref(key),field:key==='3-traduccion'?'3-traduccion-translation':key+'-argument'};
  const position=workClasses[key];

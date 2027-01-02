@@ -1,8 +1,8 @@
-import {weeks} from './schedule.js?v=lc-69cd586a0ccf';
-import {unitActivities} from './curriculum.js?v=lc-69cd586a0ccf';
-import {translationRows} from './corpus.js?v=lc-69cd586a0ccf';
-import {activityTitle} from './teaching.js?v=lc-69cd586a0ccf';
-import {encounterById,dayLabel} from './encounters.js?v=lc-69cd586a0ccf';
+import {weeks} from './schedule.js?v=lc-f16a8bea1759';
+import {unitActivities} from './curriculum.js?v=lc-f16a8bea1759';
+import {translationRows} from './corpus.js?v=lc-f16a8bea1759';
+import {activityTitle} from './teaching.js?v=lc-f16a8bea1759';
+import {encounterById,dayLabel} from './encounters.js?v=lc-f16a8bea1759';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // Teaching prompts are original syntheses. Texts and attributions are in Leer.
 const lessons={
@@ -53,10 +53,10 @@ const lessons={
   ['Carrington / Bierce: poner a prueba la interpretación','En Carrington examina desde cuándo se acepta lo extraordinario y cómo se juzga la violencia; en Bierce, qué cambia al releer el tiempo y la información. Explica qué mantienes, precisas o cambias. Conserva las diferencias de narrador, tiempo, verosimilitud y contexto.','Ejercicio de la semana 9; la ficha 4 tiene su propio espacio en la semana 10.']
  ],
  10:[
-  ['Jauss: horizonte de expectativas en teatro','Reconstruye qué convenciones morales y teatrales chocaron con el portazo de Casa de muñecas (1879) y motivaron el final alemán (1880).','Dos finales (I1–I2) y carta a Nationaltidende (I3); alternativa en Biblioteca: Avellaneda/Cervantes.'],
-  ['Iser: espectador implícito e indeterminación','Estudia qué operaciones propone cada cierre escénico: el silencio del portazo fuera de escena frente al regreso junto a los hijos.','Distingue la estructura escénica del texto de tu reacción personal.'],
-  ['Eco: límites de la interpretación','Contrasta explicaciones rivales mediante coherencia y evidencias. Indica qué dato debilitaría tu afirmación sobre el público de 1880.','Dossier local de recepción; síntesis docente con referencias.'],
-  ['Ibsen y el caso Tess','Coteja I1–I3 con sus fechas y contexto teatral; después discute el relato mediado de Tess (manual, pp. 120–122).','Ficha 4 (Nivel 1 · Sin IA): 250–350 palabras. Entrega al inicio de la semana 11.']
+  ['Jauss: horizonte de expectativas en teatro','Múnich vio el final original y Berlín uno muy cambiado. En las dos ciudades el público se dividió. ¿Qué esperaba del teatro cada público?','Reacciones documentadas de 1880 (I4–I5); alternativa en Biblioteca: Avellaneda/Cervantes.'],
+  ['Iser: espectador implícito e indeterminación','Observa qué ve o escucha el espectador en cada cierre y qué debe imaginar: una puerta que se cierra fuera de escena o Nora ante la puerta de los niños.','Distingue la estructura escénica del texto de tu reacción personal.'],
+  ['Eco: límites de la interpretación','Revisa qué permiten afirmar un final, una carta y dos reacciones. Busca una afirmación que esas fuentes no puedan sostener.','Dossier local de recepción; síntesis docente con referencias.'],
+  ['Ibsen y el caso Tess','Lee I1–I5 y fíjate en la fecha de cada documento; después discute el relato mediado de Tess (manual, pp. 120–122).','Ficha 4 (Nivel 1 · Sin IA): 250–350 palabras. Entrega en papel al inicio de la primera clase de la semana 11.']
  ],
  11:[
   ['Un puerto, dos traducciones','Coteja Le Port (1869) con Casal y Díez-Canedo en el material local. Explica efectos de léxico, ritmo, temporalidad o posición del observador.','Lectura 8 min · Cotejo 15 min · Discusión 7 min · Inicio del comentario 10 min.'],
@@ -64,20 +64,20 @@ const lessons={
   ['Comentario de traducción','Organiza tres decisiones, sus efectos y una duda concreta sobre el francés. Identifica traductores y versiones.','350–450 palabras (Nivel 1 · Sin IA); manual, pp. 133–136, hasta antes de Transducción.']
  ],
  12:[
-  ['Métodos contemporáneos y porosidad de géneros','Lee «Judith Shakespeare» (Virginia Woolf, Una habitación propia, cap. 3, J1–J5) desde dos enfoques: formal/retórico y hermenéutico-materialista.','Observa cómo Woolf cruza ensayo argumentativo y ficción especulativa.'],
-  ['Auditoría crítica de IA (Nivel 3)','Revisa el texto simulado de IA incluido en el material local: identifica tres fallos concretos (estatuto ficcional, generalización abusiva y cita inexacta) con J1–J5.','Única actividad de Nivel 3 del curso; cada corrección exige localizador.'],
+  ['Métodos contemporáneos y porosidad de géneros','Lee «Judith Shakespeare» (Virginia Woolf, Una habitación propia, cap. 3, J1–J6) desde dos enfoques: formal/retórico y hermenéutico-materialista.','Observa cómo Woolf cruza ensayo argumentativo y ficción especulativa.'],
+  ['Auditoría crítica de IA (Nivel 3)','Lee frase por frase la explicación automática del material. Encuentra al menos tres problemas y justifícalos con J1–J6.','Única actividad de Nivel 3 del curso; cada corrección exige localizador.'],
   ['Primera jornada de microclases','Cada grupo propone una comparación realizada por el público y discute sus respuestas.','12 min de actividad + 8 min de discusión. Consolidar también el esquema del ensayo.']
  ],
  13:[
   ['Weltliteratur y tradición desde América Latina','Contrasta la conversación de Goethe y Eckermann (1827) con «El escritor argentino y la tradición» de Borges (1951).','Apertura al intercambio, jerarquías clásicas e irreverencia latinoamericana.'],
   ['Escalas que debemos definir','Define criterios claros para lo local, nacional, continental y mundial. Distingue lugar de escritura, lugar de edición y circulación documentada.','Una obra puede estudiarse en varias escalas; indica qué cambia al elegirlas.'],
   ['Circulación Sur–Sur','El caso América Latina–India permite examinar mediadores y transformaciones del testimonio.','Ortiz Wallner, pp. 132–135, lectura guiada de 20–25 min.'],
-  ['Cartografía grupal (S7 → S13 o nueva en S13)','Si el equipo hizo el mapa en S7, revísalo con dos escalas; si inicia en S13, constrúyelo completo con fuentes verificables (Nivel 2).','Una sola cartografía grupal; inicia también la lectura de «Pierre Menard».']
+  ['Cartografía grupal','Retomen el mapa de la semana 7 y revísenlo con dos criterios de escala. El grupo que no lo tenga empieza hoy, con fuentes verificables (Nivel 2).','Una sola cartografía grupal; inicia también la lectura de «Pierre Menard».']
  ],
  14:[
   ['Genette: precisar la relación','Distingue cita (intertextualidad), comentario (metatextualidad) e imitación/transformación (hipertextualidad).','Palimpsestos, capítulo I, pp. 9–17.'],
   ['Cervantes, Montalvo y Borges','Contrasta los mediadores del Quijote (I, IX, A1–B2), la imitación estilística ecuatoriana de Juan Montalvo (M1–M2) y el cuento–ensayo «Pierre Menard».','La relectura posterior no demuestra influencia histórica inversa.'],
-  ['Ficha 5: analizar o recrear (C9)','Elige Modalidad A (análisis comparado) o Modalidad B (micro-recreación de ~120 palabras + ~150 palabras de justificación con Genette).','Ficha 5 (Nivel 1 · Sin IA): 250–350 palabras; España–Ecuador–Argentina.']
+  ['Ficha 5: analizar o recrear','Elige la modalidad A (análisis comparado) o la B (recreación de unas 120 palabras y explicación de unas 150 con Genette).','Ficha 5 (Nivel 1 · Sin IA): 250–350 palabras; España–Ecuador–Argentina.']
  ],
  15:[
   ['Tematología y teatro: Sófocles ↔ José Watanabe','Compara el motivo del cuerpo insepulto y el derecho al duelo en Sófocles (vv. 446–460) y la versión poético-teatral de Watanabe (2000).','Voz de Ismene, porosidad poesía/teatro y variación histórica.'],

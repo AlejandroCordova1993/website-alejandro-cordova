@@ -1,10 +1,10 @@
 // Política de uso de IA en 3 niveles y esquemas conceptuales accesibles en HTML/CSS (sin texto en SVG).
-import {uiIcon} from './ui-icons.js?v=lc-69cd586a0ccf';
+import {uiIcon} from './ui-icons.js?v=lc-f16a8bea1759';
 
 export const aiLevels={
  1:{level:1,icon:'ai1',short:'Nivel 1 · Sin IA',title:'Trabajo artesanal (sin IA)',detail:'Lectura, análisis textual y redacción propios en papel o en el editor. No uses IA para interpretar pasajes ni redactar el texto.'},
  2:{level:2,icon:'ai2',short:'Nivel 2 · IA acotada con verificación',title:'Apoyo instrumental verificado',detail:'Puedes usar IA solo para rastrear datos editoriales, organizar logística o revisar ortografía, verificando siempre cada dato en la fuente real y declarando su uso.'},
- 3:{level:3,icon:'ai3',short:'Nivel 3 · Auditoría crítica de IA',title:'Auditoría crítica de IA (Semana 12)',detail:'Único ejercicio donde examinas una explicación generada por IA para detectar generalizaciones, errores de género o citas falsas con evidencia del texto.'}
+ 3:{level:3,icon:'ai3',short:'Nivel 3 · Auditoría crítica de IA',title:'Auditoría crítica de IA',detail:'Único ejercicio donde examinas una explicación generada por IA. Compruebas cada afirmación en el texto y corriges lo que no se sostiene.'}
 };
 
 const keyLevel={
@@ -50,9 +50,9 @@ export function diagramHtml(week){
  if(week===2)return schema(
   'modelos-guillen','Marco comparativo','Tres modelos de comparación supranacional (Guillén)',3,
   [
-   {step:'Modelo A',title:'Contacto histórico',text:'Relación comprobable entre obras o tradiciones. <strong>Prueba:</strong> ediciones, traducciones, cartas o menciones fechadas.'},
-   {step:'Modelo B',title:'Condiciones sociohistóricas',text:'Procesos paralelos sin contacto directo. <strong>Prueba:</strong> estructuras históricas o culturales comparables.'},
-   {step:'Modelo C',title:'Problema teórico o formal',accent:true,text:'Contraste construido desde una categoría crítica. <strong>Prueba:</strong> pasajes y criterio común (caso Palacio ↔ Machado).'}
+   {step:'Modelo A',title:'Vínculos o premisas comunes',text:'Obras con un contacto histórico o con una base cultural compartida. <strong>Prueba:</strong> ediciones, traducciones, cartas o una tradición común identificada.'},
+   {step:'Modelo B',title:'Condiciones sociohistóricas',text:'Fenómenos independientes con condiciones sociohistóricas comunes. <strong>Prueba:</strong> fuentes sobre esas condiciones en cada caso.'},
+   {step:'Modelo C',title:'Problema teórico',accent:true,text:'La teoría literaria plantea la pregunta, y las obras permiten corregirla. <strong>Prueba:</strong> pasajes y criterio común (caso Palacio ↔ Machado).'}
   ],
   'Son modos de justificar una relación, no casillas obligatorias; una semejanza temática nunca demuestra contacto.',
   'Síntesis de Claudio Guillén, Entre lo uno y lo diverso (1985), pp. 93–95.'
@@ -82,10 +82,10 @@ export function diagramHtml(week){
  if(week===9||week===10)return schema(
   'instancias-recepcion','Cuatro planos','Comprensión hermenéutica e instancias de lectura',4,
   [
-   {step:'Comprensión',title:'Gadamer (S9)',text:'Círculo parte ↔ conjunto: leer revisa presupuestos históricos propios frente al texto.'},
-   {step:'Público histórico',title:'Jauss (S10)',accent:true,text:'Horizonte de expectativas de una época. <strong>Caso:</strong> rechazo de teatros alemanes a Ibsen en 1880 (I2–I3).'},
-   {step:'Estructura textual',title:'Iser (S10)',text:'Lector o espectador implícito: silencios y vacíos inscritos en la escena (el portazo en I1).'},
-   {step:'Límites',title:'Eco (S10)',text:'La apertura no es arbitrariedad: cada lectura debe rendir cuentas ante texto y archivo.'}
+   {step:'Comprensión',title:'Gadamer',text:'Círculo parte ↔ conjunto: leer revisa presupuestos históricos propios frente al texto.'},
+   {step:'Público histórico',title:'Jauss',accent:true,text:'Horizonte de expectativas de una época. <strong>Caso:</strong> los públicos de Múnich y Berlín ante Casa de muñecas en 1880 (I4–I5).'},
+   {step:'Estructura textual',title:'Iser',text:'Lector o espectador implícito: silencios y vacíos inscritos en la escena (el portazo en I1).'},
+   {step:'Límites',title:'Eco',text:'La apertura no es arbitrariedad: cada lectura debe rendir cuentas ante texto y archivo.'}
   ],
   'Tu reacción personal es un punto de partida legítimo, pero no sustituye un documento histórico ni la estructura de la obra.',
   'Síntesis de Gadamer (1960), Jauss (1967), Iser (1978) y Eco (1992) aplicada a Ibsen (1879–1880).'
@@ -94,10 +94,10 @@ export function diagramHtml(week){
   'metodos-porosidad','Contraste de métodos','Porosidad de géneros y auditoría crítica de IA (Woolf)',3,
   [
    {step:'Enfoque 1',title:'Formal / retórico',text:'Analiza el cruce ensayo ↔ ficción especulativa («Permítanme imaginar…», J1) y el paralelismo narrativo entre William y Judith.'},
-   {step:'Enfoque 2',title:'Hermenéutico-materialista',text:'Examina las condiciones históricas de escuela, matrimonio, acceso al teatro y archivo que problematiza el pasaje (J1–J5).'},
-   {step:'Nivel 3 · IA',title:'Auditoría crítica',accent:true,items:['¿Confunde hipótesis ficcional con biografía real?','¿Generaliza más allá del pasaje?','¿Cita un localizador inexacto o inventado?']}
+   {step:'Enfoque 2',title:'Hermenéutico-materialista',text:'Examina las condiciones históricas de escuela, matrimonio, acceso al teatro y archivo que problematiza el pasaje (J1–J6).'},
+   {step:'Nivel 3 · IA',title:'Auditoría crítica',accent:true,items:['¿Qué frases puedes comprobar en el pasaje?','¿Cuáles dicen más de lo que dice el pasaje?','¿Qué localizador lo muestra?']}
   ],
-  'Cambiar de método cambia pregunta, evidencia y alcance; auditar una IA exige siempre refutar con localizadores reales (J1–J5).',
+  'Cambiar de método cambia pregunta, evidencia y alcance; auditar una IA exige siempre refutar con localizadores reales (J1–J6).',
   'Virginia Woolf, Una habitación propia (1929), cap. 3 («Judith Shakespeare»).'
  );
  if(week===13)return schema(
@@ -114,8 +114,8 @@ export function diagramHtml(week){
  if(week===14||week===15)return schema(
   'genette-rajewsky','Frontera conceptual','Transtextualidad (Genette) frente a Intermedialidad (Rajewsky)',2,
   [
-   {step:'Semana 14 · Relaciones entre textos',title:'Gérard Genette (Palimpsestos, cap. I)',accent:true,items:['<strong>Intertextualidad:</strong> copresencia efectiva (cita, alusión, plagio).','<strong>Metatextualidad:</strong> comentario crítico sobre otro texto.','<strong>Hipertextualidad:</strong> imitación (Montalvo) o transformación (Borges, Watanabe).','<strong>Paratextualidad y architextualidad:</strong> títulos, prólogos, notas y género.']},
-   {step:'Semana 15 · Relaciones entre medios',title:'Irina Rajewsky (Intermedialidad)',items:['<strong>Transposición medial:</strong> adaptación documentada a otro medio.','<strong>Combinación de medios:</strong> dos medios coexisten en una misma obra.','<strong>Referencia intermedial:</strong> un medio evoca recursos de otro (teatrillo de hojalata en Historia de un oso).','<strong>Tematología (Guillén):</strong> el motivo del cuerpo insepulto en Sófocles ↔ Watanabe.']}
+   {step:'Relaciones entre textos',title:'Gérard Genette (Palimpsestos, cap. I)',accent:true,items:['<strong>Intertextualidad:</strong> copresencia efectiva (cita, alusión, plagio).','<strong>Metatextualidad:</strong> comentario crítico sobre otro texto.','<strong>Hipertextualidad:</strong> imitación (Montalvo) o transformación (Borges, Watanabe).','<strong>Paratextualidad y architextualidad:</strong> títulos, prólogos, notas y género.']},
+   {step:'Relaciones entre medios',title:'Irina Rajewsky (Intermedialidad)',items:['<strong>Transposición medial:</strong> adaptación documentada a otro medio.','<strong>Combinación de medios:</strong> dos medios coexisten en una misma obra.','<strong>Referencia intermedial:</strong> un medio evoca recursos de otro (teatrillo de hojalata en Historia de un oso).','<strong>Tematología (Guillén):</strong> el motivo del cuerpo insepulto en Sófocles ↔ Watanabe.']}
   ],
   'Compartir motivo no iguala contextos históricos, y comparar crónica y cine animado no demuestra adaptación.',
   'Genette (1982/1989), Guillén (1985) y Rajewsky (2005/2020).'
